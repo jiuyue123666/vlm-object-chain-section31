@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "airplane",
+    "runway",
+    "light"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "airplane": "A plane",
+        "runway": "a runway",
+        "light": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"airplane\": \"A plane\",\n  \"runway\": \"a runway\",\n  \"light\": null\n}",
+          "generated_tokens": 27,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "airplane": "airplanes",
+        "runway": null,
+        "light": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"airplane\": \"airplanes\",\n  \"runway\": null,\n  \"light\": null\n}",
+          "generated_tokens": 25,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "494",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "airplane",
+        "label": "airplane",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "runway",
+        "label": "runway",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "light",
+        "label": "light",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

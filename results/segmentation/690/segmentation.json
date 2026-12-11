@@ -1,0 +1,73 @@
+{
+  "input": {
+    "id": "690",
+    "prompts": [
+      "zebra",
+      "building",
+      "sign",
+      "sky"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/690.jpg"
+  },
+  "target": {
+    "width": 484,
+    "height": 500,
+    "candidates": 4,
+    "count": 4,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "zebra",
+        "score": 0.98046875,
+        "box_xyxy": [
+          178,
+          1,
+          484,
+          499
+        ],
+        "area_pixels": 96594
+      },
+      {
+        "id": "2",
+        "prompt": "sky",
+        "score": 0.94921875,
+        "box_xyxy": [
+          0,
+          63,
+          484,
+          388
+        ],
+        "area_pixels": 56932
+      },
+      {
+        "id": "3",
+        "prompt": "sign",
+        "score": 0.87109375,
+        "box_xyxy": [
+          88,
+          349,
+          133,
+          408
+        ],
+        "area_pixels": 2186
+      },
+      {
+        "id": "4",
+        "prompt": "sign",
+        "score": 0.66796875,
+        "box_xyxy": [
+          276,
+          0,
+          341,
+          54
+        ],
+        "area_pixels": 1914
+      }
+    ]
+  }
+}

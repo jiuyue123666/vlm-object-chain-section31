@@ -1,0 +1,196 @@
+{
+  "input": {
+    "id": "572",
+    "prompts": [
+      "person",
+      "sink",
+      "cabinet",
+      "window",
+      "bottle",
+      "knife",
+      "spatula"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/572.jpg"
+  },
+  "target": {
+    "width": 612,
+    "height": 612,
+    "candidates": 14,
+    "count": 14,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.9765625,
+        "box_xyxy": [
+          152,
+          165,
+          321,
+          535
+        ],
+        "area_pixels": 36182
+      },
+      {
+        "id": "2",
+        "prompt": "cabinet",
+        "score": 0.8828125,
+        "box_xyxy": [
+          2,
+          136,
+          182,
+          358
+        ],
+        "area_pixels": 25023
+      },
+      {
+        "id": "3",
+        "prompt": "bottle",
+        "score": 0.87109375,
+        "box_xyxy": [
+          504,
+          222,
+          531,
+          274
+        ],
+        "area_pixels": 1163
+      },
+      {
+        "id": "4",
+        "prompt": "sink",
+        "score": 0.8671875,
+        "box_xyxy": [
+          281,
+          433,
+          396,
+          472
+        ],
+        "area_pixels": 2768
+      },
+      {
+        "id": "5",
+        "prompt": "cabinet",
+        "score": 0.85546875,
+        "box_xyxy": [
+          377,
+          141,
+          569,
+          359
+        ],
+        "area_pixels": 25422
+      },
+      {
+        "id": "6",
+        "prompt": "bottle",
+        "score": 0.8359375,
+        "box_xyxy": [
+          64,
+          217,
+          88,
+          271
+        ],
+        "area_pixels": 1114
+      },
+      {
+        "id": "7",
+        "prompt": "window",
+        "score": 0.80859375,
+        "box_xyxy": [
+          187,
+          153,
+          380,
+          380
+        ],
+        "area_pixels": 8018
+      },
+      {
+        "id": "8",
+        "prompt": "cabinet",
+        "score": 0.79296875,
+        "box_xyxy": [
+          569,
+          120,
+          612,
+          368
+        ],
+        "area_pixels": 9377
+      },
+      {
+        "id": "9",
+        "prompt": "window",
+        "score": 0.78125,
+        "box_xyxy": [
+          206,
+          176,
+          361,
+          361
+        ],
+        "area_pixels": 15507
+      },
+      {
+        "id": "10",
+        "prompt": "knife",
+        "score": 0.75,
+        "box_xyxy": [
+          313,
+          213,
+          369,
+          241
+        ],
+        "area_pixels": 445
+      },
+      {
+        "id": "11",
+        "prompt": "bottle",
+        "score": 0.73828125,
+        "box_xyxy": [
+          344,
+          395,
+          362,
+          435
+        ],
+        "area_pixels": 465
+      },
+      {
+        "id": "12",
+        "prompt": "bottle",
+        "score": 0.71484375,
+        "box_xyxy": [
+          98,
+          218,
+          122,
+          271
+        ],
+        "area_pixels": 713
+      },
+      {
+        "id": "13",
+        "prompt": "bottle",
+        "score": 0.58984375,
+        "box_xyxy": [
+          124,
+          159,
+          146,
+          203
+        ],
+        "area_pixels": 867
+      },
+      {
+        "id": "14",
+        "prompt": "cabinet",
+        "score": 0.5234375,
+        "box_xyxy": [
+          283,
+          491,
+          384,
+          535
+        ],
+        "area_pixels": 4316
+      }
+    ]
+  }
+}

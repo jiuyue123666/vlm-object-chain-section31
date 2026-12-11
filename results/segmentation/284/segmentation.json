@@ -1,0 +1,121 @@
+{
+  "input": {
+    "id": "284",
+    "prompts": [
+      "bowl",
+      "apple",
+      "casserole dish",
+      "cooling rack"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/284.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 8,
+    "count": 8,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "apple",
+        "score": 0.94921875,
+        "box_xyxy": [
+          272,
+          0,
+          463,
+          124
+        ],
+        "area_pixels": 20277
+      },
+      {
+        "id": "2",
+        "prompt": "apple",
+        "score": 0.9453125,
+        "box_xyxy": [
+          81,
+          0,
+          272,
+          125
+        ],
+        "area_pixels": 19903
+      },
+      {
+        "id": "3",
+        "prompt": "bowl",
+        "score": 0.9375,
+        "box_xyxy": [
+          46,
+          0,
+          495,
+          204
+        ],
+        "area_pixels": 25251
+      },
+      {
+        "id": "4",
+        "prompt": "bowl",
+        "score": 0.91796875,
+        "box_xyxy": [
+          407,
+          132,
+          640,
+          446
+        ],
+        "area_pixels": 36158
+      },
+      {
+        "id": "5",
+        "prompt": "bowl",
+        "score": 0.91015625,
+        "box_xyxy": [
+          82,
+          152,
+          418,
+          464
+        ],
+        "area_pixels": 28929
+      },
+      {
+        "id": "6",
+        "prompt": "bowl",
+        "score": 0.8828125,
+        "box_xyxy": [
+          179,
+          405,
+          522,
+          480
+        ],
+        "area_pixels": 15547
+      },
+      {
+        "id": "7",
+        "prompt": "bowl",
+        "score": 0.86328125,
+        "box_xyxy": [
+          0,
+          212,
+          119,
+          480
+        ],
+        "area_pixels": 17846
+      },
+      {
+        "id": "8",
+        "prompt": "apple",
+        "score": 0.625,
+        "box_xyxy": [
+          241,
+          0,
+          284,
+          47
+        ],
+        "area_pixels": 934
+      }
+    ]
+  }
+}

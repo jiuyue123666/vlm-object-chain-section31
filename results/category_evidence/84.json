@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "railway car",
+    "track"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "railway car": "Conrail caboose",
+        "track": "train tracks"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"railway car\": \"Conrail caboose\",\n  \"track\": \"train tracks\"\n}",
+          "generated_tokens": 23,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "railway car": null,
+        "track": null
+      },
+      "attempts": [
+        {
+          "text": "{\"railway car\": null, \"track\": null}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "84",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "railway car",
+        "label": "railway car",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "track",
+        "label": "track",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

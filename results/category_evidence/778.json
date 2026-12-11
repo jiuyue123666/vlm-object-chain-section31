@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "cow",
+    "fence"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cow": "black and white cows",
+        "fence": "fenced area"
+      },
+      "attempts": [
+        {
+          "text": "{\"cow\":\"black and white cows\",\"fence\":\"fenced area\"}",
+          "generated_tokens": 16,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cow": "A cow",
+        "fence": null
+      },
+      "attempts": [
+        {
+          "text": "{\"cow\":\"A cow\",\"fence\":null}",
+          "generated_tokens": 12,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "778",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "cow",
+        "label": "cow",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

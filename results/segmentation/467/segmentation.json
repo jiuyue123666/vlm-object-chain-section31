@@ -1,0 +1,87 @@
+{
+  "input": {
+    "id": "467",
+    "prompts": [
+      "person",
+      "railing",
+      "staircase",
+      "rock",
+      "stream",
+      "backpack"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/467.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 5,
+    "count": 5,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.97265625,
+        "box_xyxy": [
+          372,
+          120,
+          500,
+          464
+        ],
+        "area_pixels": 22168
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.96875,
+        "box_xyxy": [
+          95,
+          48,
+          160,
+          195
+        ],
+        "area_pixels": 3397
+      },
+      {
+        "id": "3",
+        "prompt": "backpack",
+        "score": 0.89453125,
+        "box_xyxy": [
+          409,
+          160,
+          517,
+          278
+        ],
+        "area_pixels": 3120
+      },
+      {
+        "id": "4",
+        "prompt": "railing",
+        "score": 0.8359375,
+        "box_xyxy": [
+          133,
+          50,
+          388,
+          241
+        ],
+        "area_pixels": 10618
+      },
+      {
+        "id": "5",
+        "prompt": "staircase",
+        "score": 0.79296875,
+        "box_xyxy": [
+          0,
+          210,
+          124,
+          363
+        ],
+        "area_pixels": 8732
+      }
+    ]
+  }
+}

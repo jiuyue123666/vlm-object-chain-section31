@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "chicken",
+    "mushrooms",
+    "parsley",
+    "plate",
+    "broccoli"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "chicken": "cooked chicken",
+        "mushrooms": "mushrooms",
+        "parsley": "parsley",
+        "plate": "A plate",
+        "broccoli": "broccoli"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"chicken\": \"cooked chicken\",\n  \"mushrooms\": \"mushrooms\",\n  \"parsley\": \"parsley\",\n  \"plate\": \"A plate\",\n  \"broccoli\": \"broccoli\"\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "chicken": null,
+        "mushrooms": "mushrooms",
+        "parsley": null,
+        "plate": null,
+        "broccoli": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"chicken\": null,\n  \"mushrooms\": \"mushrooms\",\n  \"parsley\": null,\n  \"plate\": null,\n  \"broccoli\": null\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "571",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "chicken",
+        "label": "chicken",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "mushrooms",
+        "label": "mushrooms",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "parsley",
+        "label": "parsley",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "broccoli",
+        "label": "broccoli",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

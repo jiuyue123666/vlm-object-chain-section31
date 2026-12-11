@@ -1,0 +1,161 @@
+{
+  "input": {
+    "id": "696",
+    "prompts": [
+      "person",
+      "chair",
+      "desk",
+      "laptop",
+      "computer monitor",
+      "lamp",
+      "paper",
+      "office chair"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/696.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 426,
+    "candidates": 13,
+    "count": 11,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "laptop",
+        "score": 0.97265625,
+        "box_xyxy": [
+          494,
+          65,
+          640,
+          207
+        ],
+        "area_pixels": 12565
+      },
+      {
+        "id": "2",
+        "prompt": "office chair",
+        "score": 0.9140625,
+        "box_xyxy": [
+          343,
+          198,
+          590,
+          424
+        ],
+        "area_pixels": 32336
+      },
+      {
+        "id": "3",
+        "prompt": "desk",
+        "score": 0.8671875,
+        "box_xyxy": [
+          317,
+          81,
+          640,
+          249
+        ],
+        "area_pixels": 10947
+      },
+      {
+        "id": "4",
+        "prompt": "lamp",
+        "score": 0.83984375,
+        "box_xyxy": [
+          371,
+          0,
+          437,
+          46
+        ],
+        "area_pixels": 814
+      },
+      {
+        "id": "5",
+        "prompt": "paper",
+        "score": 0.83984375,
+        "box_xyxy": [
+          47,
+          312,
+          107,
+          387
+        ],
+        "area_pixels": 1438
+      },
+      {
+        "id": "6",
+        "prompt": "person",
+        "score": 0.8359375,
+        "box_xyxy": [
+          78,
+          216,
+          317,
+          399
+        ],
+        "area_pixels": 19776
+      },
+      {
+        "id": "7",
+        "prompt": "computer monitor",
+        "score": 0.82421875,
+        "box_xyxy": [
+          394,
+          13,
+          446,
+          79
+        ],
+        "area_pixels": 2385
+      },
+      {
+        "id": "8",
+        "prompt": "computer monitor",
+        "score": 0.80859375,
+        "box_xyxy": [
+          353,
+          35,
+          409,
+          84
+        ],
+        "area_pixels": 1548
+      },
+      {
+        "id": "9",
+        "prompt": "paper",
+        "score": 0.80078125,
+        "box_xyxy": [
+          616,
+          161,
+          640,
+          220
+        ],
+        "area_pixels": 1015
+      },
+      {
+        "id": "10",
+        "prompt": "chair",
+        "score": 0.6875,
+        "box_xyxy": [
+          276,
+          221,
+          356,
+          399
+        ],
+        "area_pixels": 6455
+      },
+      {
+        "id": "11",
+        "prompt": "paper",
+        "score": 0.5234375,
+        "box_xyxy": [
+          478,
+          76,
+          526,
+          103
+        ],
+        "area_pixels": 793
+      }
+    ]
+  }
+}

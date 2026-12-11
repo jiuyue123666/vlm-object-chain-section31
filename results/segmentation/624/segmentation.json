@@ -1,0 +1,124 @@
+{
+  "input": {
+    "id": "624",
+    "prompts": [
+      "truck",
+      "bicycle",
+      "backpack",
+      "road",
+      "hillside",
+      "sign",
+      "rocks"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/624.jpg"
+  },
+  "target": {
+    "width": 500,
+    "height": 375,
+    "candidates": 9,
+    "count": 8,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "bicycle",
+        "score": 0.94921875,
+        "box_xyxy": [
+          118,
+          69,
+          189,
+          115
+        ],
+        "area_pixels": 1949
+      },
+      {
+        "id": "2",
+        "prompt": "truck",
+        "score": 0.91796875,
+        "box_xyxy": [
+          103,
+          113,
+          199,
+          211
+        ],
+        "area_pixels": 7624
+      },
+      {
+        "id": "3",
+        "prompt": "backpack",
+        "score": 0.88671875,
+        "box_xyxy": [
+          332,
+          266,
+          380,
+          304
+        ],
+        "area_pixels": 1274
+      },
+      {
+        "id": "4",
+        "prompt": "bicycle",
+        "score": 0.875,
+        "box_xyxy": [
+          182,
+          240,
+          357,
+          338
+        ],
+        "area_pixels": 6748
+      },
+      {
+        "id": "5",
+        "prompt": "hillside",
+        "score": 0.85546875,
+        "box_xyxy": [
+          202,
+          0,
+          500,
+          200
+        ],
+        "area_pixels": 38858
+      },
+      {
+        "id": "6",
+        "prompt": "road",
+        "score": 0.77734375,
+        "box_xyxy": [
+          199,
+          163,
+          500,
+          301
+        ],
+        "area_pixels": 13669
+      },
+      {
+        "id": "7",
+        "prompt": "sign",
+        "score": 0.72265625,
+        "box_xyxy": [
+          279,
+          145,
+          290,
+          156
+        ],
+        "area_pixels": 71
+      },
+      {
+        "id": "8",
+        "prompt": "rocks",
+        "score": 0.578125,
+        "box_xyxy": [
+          0,
+          190,
+          500,
+          375
+        ],
+        "area_pixels": 53295
+      }
+    ]
+  }
+}

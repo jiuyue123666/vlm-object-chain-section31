@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "giraffe"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "giraffe": "Two giraffes"
+      },
+      "attempts": [
+        {
+          "text": "{\"giraffe\":\"Two giraffes\"}",
+          "generated_tokens": 11,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "giraffe": "Two giraffes"
+      },
+      "attempts": [
+        {
+          "text": "{\"giraffe\":\"Two giraffes\"}",
+          "generated_tokens": 11,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "221",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "giraffe",
+        "label": "giraffe",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

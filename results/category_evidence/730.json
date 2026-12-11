@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "wheel",
+    "plastic bag",
+    "carrot",
+    "street"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "wheel": null,
+        "plastic bag": null,
+        "carrot": "Freshly harvested carrots",
+        "street": "a street"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"wheel\": null,\n  \"plastic bag\": null,\n  \"carrot\": \"Freshly harvested carrots\",\n  \"street\": \"a street\"\n}",
+          "generated_tokens": 36,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "wheel": null,
+        "plastic bag": null,
+        "carrot": "freshly harvested carrots",
+        "street": "paved surface"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"wheel\": null,\n  \"plastic bag\": null,\n  \"carrot\": \"freshly harvested carrots\",\n  \"street\": \"paved surface\"\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "730",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "wheel",
+        "label": "wheel",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "plastic bag",
+        "label": "plastic bag",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "carrot",
+        "label": "carrot",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "street",
+        "label": "street",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

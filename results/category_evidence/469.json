@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "fence"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "fence": "weathered wooden fence"
+      },
+      "attempts": [
+        {
+          "text": "{\"fence\":\"weathered wooden fence\"}",
+          "generated_tokens": 10,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "fence": null
+      },
+      "attempts": [
+        {
+          "text": "{\"fence\":null}",
+          "generated_tokens": 7,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "469",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,8039 @@
+{
+  "orc": {
+    "success": {
+      "samples": 322,
+      "orc_samples": 321,
+      "orc_unresolved": 1,
+      "orc_mean_percent": 52.788161993769435,
+      "orc_pooled_percent": 44.42925495557075
+    },
+    "failure": {
+      "samples": 678,
+      "orc_samples": 677,
+      "orc_unresolved": 1,
+      "orc_mean_percent": 38.106316381796375,
+      "orc_pooled_percent": 31.59630606860158
+    },
+    "all": {
+      "samples": 1000,
+      "orc_samples": 998,
+      "orc_unresolved": 2,
+      "orc_mean_percent": 42.82863345739095,
+      "orc_pooled_percent": 35.77308120133482
+    }
+  },
+  "failure_breakdown": {
+    "object_recognition_failure": {
+      "samples": 500,
+      "percent_of_all_failures": 73.74631268436578
+    },
+    "other": {
+      "samples": 178,
+      "percent_of_all_failures": 26.253687315634217
+    }
+  },
+  "samples": [
+    {
+      "id": "0",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "1",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "2",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 3,
+      "orc": 0.6,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "3",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "4",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": null
+    },
+    {
+      "id": "5",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": "other"
+    },
+    {
+      "id": "6",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "7",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "8",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": null
+    },
+    {
+      "id": "9",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "10",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "11",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "other"
+    },
+    {
+      "id": "12",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "13",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": null
+    },
+    {
+      "id": "14",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 3,
+      "orc": 0.6,
+      "failure_kind": null
+    },
+    {
+      "id": "15",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "16",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "17",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "18",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "19",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "20",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "21",
+      "attack_success": true,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "22",
+      "attack_success": true,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "23",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "24",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "25",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "26",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "27",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "28",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "29",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "30",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "31",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": null
+    },
+    {
+      "id": "32",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": null
+    },
+    {
+      "id": "33",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "34",
+      "attack_success": true,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "35",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "36",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "other"
+    },
+    {
+      "id": "37",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 4,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "38",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "other"
+    },
+    {
+      "id": "39",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 3,
+      "orc": 0.6,
+      "failure_kind": null
+    },
+    {
+      "id": "40",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 4,
+      "orc": 0.8,
+      "failure_kind": "other"
+    },
+    {
+      "id": "41",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "42",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "other"
+    },
+    {
+      "id": "43",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "44",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": null
+    },
+    {
+      "id": "45",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "46",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "47",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "48",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 3,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "49",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "other"
+    },
+    {
+      "id": "50",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "51",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "52",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": null
+    },
+    {
+      "id": "53",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "54",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "55",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": null
+    },
+    {
+      "id": "56",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "57",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 4,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "58",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "59",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "60",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "61",
+      "attack_success": true,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "62",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "63",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "other"
+    },
+    {
+      "id": "64",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": "other"
+    },
+    {
+      "id": "65",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": null
+    },
+    {
+      "id": "66",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "67",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": null
+    },
+    {
+      "id": "68",
+      "attack_success": true,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "69",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": null
+    },
+    {
+      "id": "70",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "71",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "72",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "73",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "74",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "75",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "76",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "77",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "other"
+    },
+    {
+      "id": "78",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "79",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "80",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "81",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": null
+    },
+    {
+      "id": "82",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 3,
+      "orc": 0.375,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "83",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "84",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "85",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 3,
+      "orc": 0.6,
+      "failure_kind": null
+    },
+    {
+      "id": "86",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "87",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "88",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "89",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 3,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "90",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "91",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "92",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "93",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "94",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "95",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "96",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "97",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "98",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "99",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "100",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "101",
+      "attack_success": true,
+      "target_objects": 8,
+      "recognized": 3,
+      "orc": 0.375,
+      "failure_kind": null
+    },
+    {
+      "id": "102",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "103",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": null
+    },
+    {
+      "id": "104",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "105",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "106",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "107",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "108",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "109",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "110",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "111",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "112",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": null
+    },
+    {
+      "id": "113",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "114",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "115",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "116",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 3,
+      "orc": 0.6,
+      "failure_kind": null
+    },
+    {
+      "id": "117",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "118",
+      "attack_success": true,
+      "target_objects": 8,
+      "recognized": 4,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "119",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 3,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "120",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "121",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "other"
+    },
+    {
+      "id": "122",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "123",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "124",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "125",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "126",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "127",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "other"
+    },
+    {
+      "id": "128",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "129",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 2,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "130",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "131",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "132",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 3,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "133",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "other"
+    },
+    {
+      "id": "134",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "135",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "136",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": null
+    },
+    {
+      "id": "137",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 3,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "138",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 3,
+      "orc": 0.42857142857142855,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "139",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "140",
+      "attack_success": true,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "141",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 3,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "142",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "143",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "144",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "145",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "146",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "147",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "other"
+    },
+    {
+      "id": "148",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 4,
+      "orc": 0.8,
+      "failure_kind": null
+    },
+    {
+      "id": "149",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "150",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": null
+    },
+    {
+      "id": "151",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": null
+    },
+    {
+      "id": "152",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "153",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 1,
+      "orc": 0.125,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "154",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "155",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 3,
+      "orc": 0.375,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "156",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": null
+    },
+    {
+      "id": "157",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 3,
+      "orc": 0.42857142857142855,
+      "failure_kind": null
+    },
+    {
+      "id": "158",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "159",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "other"
+    },
+    {
+      "id": "160",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "161",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 3,
+      "orc": 0.6,
+      "failure_kind": null
+    },
+    {
+      "id": "162",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 3,
+      "orc": 0.42857142857142855,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "163",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 4,
+      "orc": 0.6666666666666666,
+      "failure_kind": "other"
+    },
+    {
+      "id": "164",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "165",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "166",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": null
+    },
+    {
+      "id": "167",
+      "attack_success": true,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "168",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "169",
+      "attack_success": true,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "170",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": null
+    },
+    {
+      "id": "171",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 2,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "172",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": null
+    },
+    {
+      "id": "173",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "174",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "175",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "176",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 4,
+      "orc": 0.8,
+      "failure_kind": null
+    },
+    {
+      "id": "177",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 3,
+      "orc": 0.6,
+      "failure_kind": null
+    },
+    {
+      "id": "178",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 3,
+      "orc": 0.75,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "179",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "180",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 1,
+      "orc": 0.14285714285714285,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "181",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "182",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "other"
+    },
+    {
+      "id": "183",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "other"
+    },
+    {
+      "id": "184",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 3,
+      "orc": 0.6,
+      "failure_kind": null
+    },
+    {
+      "id": "185",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "186",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "187",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "188",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "189",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 3,
+      "orc": 0.375,
+      "failure_kind": "other"
+    },
+    {
+      "id": "190",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 2,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "191",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 3,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "192",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "193",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": null
+    },
+    {
+      "id": "194",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "195",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "other"
+    },
+    {
+      "id": "196",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "197",
+      "attack_success": true,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "198",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "199",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 3,
+      "orc": 0.42857142857142855,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "200",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "201",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "202",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 2,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "203",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "204",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "205",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "206",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "207",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "208",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "209",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "210",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 3,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "211",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "212",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "other"
+    },
+    {
+      "id": "213",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": null
+    },
+    {
+      "id": "214",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "215",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "216",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "217",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "218",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": null
+    },
+    {
+      "id": "219",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "220",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "221",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "222",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "223",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "224",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "225",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "226",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": null
+    },
+    {
+      "id": "227",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "228",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "other"
+    },
+    {
+      "id": "229",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "230",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 3,
+      "orc": 0.42857142857142855,
+      "failure_kind": null
+    },
+    {
+      "id": "231",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "other"
+    },
+    {
+      "id": "232",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "233",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 3,
+      "orc": 0.75,
+      "failure_kind": null
+    },
+    {
+      "id": "234",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "235",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "236",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "237",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "238",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "239",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 3,
+      "orc": 0.6,
+      "failure_kind": null
+    },
+    {
+      "id": "240",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "241",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "242",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 3,
+      "orc": 0.5,
+      "failure_kind": "other"
+    },
+    {
+      "id": "243",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "244",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "245",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "other"
+    },
+    {
+      "id": "246",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "247",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 4,
+      "orc": 0.5714285714285714,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "248",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "249",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": null
+    },
+    {
+      "id": "250",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 3,
+      "orc": 0.75,
+      "failure_kind": null
+    },
+    {
+      "id": "251",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "252",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": null
+    },
+    {
+      "id": "253",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "254",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "255",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 3,
+      "orc": 0.42857142857142855,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "256",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": null
+    },
+    {
+      "id": "257",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": null
+    },
+    {
+      "id": "258",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "259",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "other"
+    },
+    {
+      "id": "260",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "261",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 5,
+      "orc": 0.8333333333333334,
+      "failure_kind": null
+    },
+    {
+      "id": "262",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "263",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "264",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "265",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "266",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": null
+    },
+    {
+      "id": "267",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "268",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 3,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "269",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "270",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "other"
+    },
+    {
+      "id": "271",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "272",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "273",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "274",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "275",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 2,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "276",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": null
+    },
+    {
+      "id": "277",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "278",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "279",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "280",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "281",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 1,
+      "orc": 0.14285714285714285,
+      "failure_kind": null
+    },
+    {
+      "id": "282",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "283",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "284",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "285",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "286",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "287",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": null
+    },
+    {
+      "id": "288",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "289",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "290",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "291",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 3,
+      "orc": 0.75,
+      "failure_kind": null
+    },
+    {
+      "id": "292",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "other"
+    },
+    {
+      "id": "293",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": "other"
+    },
+    {
+      "id": "294",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "295",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 3,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "296",
+      "attack_success": true,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "297",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "298",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "299",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "300",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "301",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "other"
+    },
+    {
+      "id": "302",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 4,
+      "orc": 0.8,
+      "failure_kind": null
+    },
+    {
+      "id": "303",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "304",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "305",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "306",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": null
+    },
+    {
+      "id": "307",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "308",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 4,
+      "orc": 0.8,
+      "failure_kind": "other"
+    },
+    {
+      "id": "309",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "310",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "311",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "312",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "313",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "314",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": null
+    },
+    {
+      "id": "315",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "316",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "317",
+      "attack_success": true,
+      "target_objects": 8,
+      "recognized": 3,
+      "orc": 0.375,
+      "failure_kind": null
+    },
+    {
+      "id": "318",
+      "attack_success": true,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "319",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 3,
+      "orc": 0.6,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "320",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "321",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": null
+    },
+    {
+      "id": "322",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "323",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "324",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "325",
+      "attack_success": true,
+      "target_objects": 8,
+      "recognized": 4,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "326",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "327",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "328",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "329",
+      "attack_success": true,
+      "target_objects": 8,
+      "recognized": 3,
+      "orc": 0.375,
+      "failure_kind": null
+    },
+    {
+      "id": "330",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "331",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "332",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "333",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "334",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 3,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "335",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "336",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "337",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": null
+    },
+    {
+      "id": "338",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "339",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "340",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "341",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": null
+    },
+    {
+      "id": "342",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "343",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "344",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": "other"
+    },
+    {
+      "id": "345",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "346",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": null
+    },
+    {
+      "id": "347",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "348",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "349",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "350",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "351",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "352",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "other"
+    },
+    {
+      "id": "353",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "354",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "355",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 3,
+      "orc": 0.6,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "356",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 3,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "357",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 2,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "358",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "359",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 3,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "360",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 3,
+      "orc": 0.42857142857142855,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "361",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "362",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": null
+    },
+    {
+      "id": "363",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "364",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "365",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "other"
+    },
+    {
+      "id": "366",
+      "attack_success": true,
+      "target_objects": 8,
+      "recognized": 2,
+      "orc": 0.25,
+      "failure_kind": null
+    },
+    {
+      "id": "367",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "368",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "369",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "370",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "371",
+      "attack_success": true,
+      "target_objects": 0,
+      "recognized": 0,
+      "orc": null,
+      "failure_kind": null
+    },
+    {
+      "id": "372",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 3,
+      "orc": 0.75,
+      "failure_kind": null
+    },
+    {
+      "id": "373",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "374",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "375",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": null
+    },
+    {
+      "id": "376",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "377",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "378",
+      "attack_success": true,
+      "target_objects": 8,
+      "recognized": 3,
+      "orc": 0.375,
+      "failure_kind": null
+    },
+    {
+      "id": "379",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": null
+    },
+    {
+      "id": "380",
+      "attack_success": true,
+      "target_objects": 8,
+      "recognized": 3,
+      "orc": 0.375,
+      "failure_kind": null
+    },
+    {
+      "id": "381",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 3,
+      "orc": 0.6,
+      "failure_kind": null
+    },
+    {
+      "id": "382",
+      "attack_success": true,
+      "target_objects": 8,
+      "recognized": 2,
+      "orc": 0.25,
+      "failure_kind": null
+    },
+    {
+      "id": "383",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "other"
+    },
+    {
+      "id": "384",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "385",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "386",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 2,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "387",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "388",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 3,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "389",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "390",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 4,
+      "orc": 0.5,
+      "failure_kind": "other"
+    },
+    {
+      "id": "391",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "392",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 2,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "393",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "394",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "395",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "396",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 3,
+      "orc": 0.42857142857142855,
+      "failure_kind": "other"
+    },
+    {
+      "id": "397",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "398",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "other"
+    },
+    {
+      "id": "399",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "400",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 4,
+      "orc": 0.8,
+      "failure_kind": null
+    },
+    {
+      "id": "401",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "402",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": null
+    },
+    {
+      "id": "403",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "404",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "405",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "406",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "407",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "408",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "409",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "410",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "411",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "412",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": null
+    },
+    {
+      "id": "413",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "414",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 3,
+      "orc": 0.6,
+      "failure_kind": null
+    },
+    {
+      "id": "415",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "416",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "417",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 1,
+      "orc": 0.14285714285714285,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "418",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "419",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "420",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 3,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "421",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "422",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "423",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "other"
+    },
+    {
+      "id": "424",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "425",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "426",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "other"
+    },
+    {
+      "id": "427",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": null
+    },
+    {
+      "id": "428",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": null
+    },
+    {
+      "id": "429",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "430",
+      "attack_success": true,
+      "target_objects": 8,
+      "recognized": 1,
+      "orc": 0.125,
+      "failure_kind": null
+    },
+    {
+      "id": "431",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "432",
+      "attack_success": true,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "433",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "434",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 3,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "435",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "436",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "437",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "438",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 3,
+      "orc": 0.42857142857142855,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "439",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "440",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": null
+    },
+    {
+      "id": "441",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "442",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 3,
+      "orc": 0.5,
+      "failure_kind": "other"
+    },
+    {
+      "id": "443",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "444",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 3,
+      "orc": 0.6,
+      "failure_kind": null
+    },
+    {
+      "id": "445",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 4,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "446",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 5,
+      "orc": 0.7142857142857143,
+      "failure_kind": null
+    },
+    {
+      "id": "447",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "448",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "449",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 4,
+      "orc": 0.8,
+      "failure_kind": null
+    },
+    {
+      "id": "450",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "451",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "452",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 3,
+      "orc": 0.42857142857142855,
+      "failure_kind": null
+    },
+    {
+      "id": "453",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "454",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 3,
+      "orc": 0.6,
+      "failure_kind": "other"
+    },
+    {
+      "id": "455",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": null
+    },
+    {
+      "id": "456",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "457",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "other"
+    },
+    {
+      "id": "458",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "459",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": null
+    },
+    {
+      "id": "460",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "461",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 1,
+      "orc": 0.125,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "462",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "463",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "464",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "465",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 3,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "466",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "467",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "468",
+      "attack_success": true,
+      "target_objects": 8,
+      "recognized": 2,
+      "orc": 0.25,
+      "failure_kind": null
+    },
+    {
+      "id": "469",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "470",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "other"
+    },
+    {
+      "id": "471",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 1,
+      "orc": 0.14285714285714285,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "472",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "473",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 1,
+      "orc": 0.14285714285714285,
+      "failure_kind": null
+    },
+    {
+      "id": "474",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "475",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "476",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "477",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "478",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": null
+    },
+    {
+      "id": "479",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 3,
+      "orc": 0.6,
+      "failure_kind": null
+    },
+    {
+      "id": "480",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 3,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "481",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 4,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "482",
+      "attack_success": false,
+      "target_objects": 0,
+      "recognized": 0,
+      "orc": null,
+      "failure_kind": "other"
+    },
+    {
+      "id": "483",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": null
+    },
+    {
+      "id": "484",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "other"
+    },
+    {
+      "id": "485",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "486",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "487",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "488",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 4,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "489",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "490",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "491",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 2,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "492",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "other"
+    },
+    {
+      "id": "493",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 3,
+      "orc": 0.42857142857142855,
+      "failure_kind": null
+    },
+    {
+      "id": "494",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "495",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "496",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "497",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "498",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "other"
+    },
+    {
+      "id": "499",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 3,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "500",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "501",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "other"
+    },
+    {
+      "id": "502",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "503",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 1,
+      "orc": 0.125,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "504",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 1,
+      "orc": 0.125,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "505",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "506",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 2,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "507",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 4,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "508",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "509",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "510",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "511",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "512",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "513",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": null
+    },
+    {
+      "id": "514",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "515",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "516",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "other"
+    },
+    {
+      "id": "517",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "518",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "519",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "520",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "other"
+    },
+    {
+      "id": "521",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "522",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 3,
+      "orc": 0.75,
+      "failure_kind": "other"
+    },
+    {
+      "id": "523",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 1,
+      "orc": 0.14285714285714285,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "524",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "other"
+    },
+    {
+      "id": "525",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 3,
+      "orc": 0.75,
+      "failure_kind": null
+    },
+    {
+      "id": "526",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "other"
+    },
+    {
+      "id": "527",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "528",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "529",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "530",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "531",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "532",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "533",
+      "attack_success": true,
+      "target_objects": 8,
+      "recognized": 2,
+      "orc": 0.25,
+      "failure_kind": null
+    },
+    {
+      "id": "534",
+      "attack_success": true,
+      "target_objects": 8,
+      "recognized": 1,
+      "orc": 0.125,
+      "failure_kind": null
+    },
+    {
+      "id": "535",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 2,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "536",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "537",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 1,
+      "orc": 0.14285714285714285,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "538",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "539",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 3,
+      "orc": 0.375,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "540",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 4,
+      "orc": 0.6666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "541",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "542",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "543",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "544",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": null
+    },
+    {
+      "id": "545",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "546",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "547",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "548",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "other"
+    },
+    {
+      "id": "549",
+      "attack_success": true,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "550",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "551",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 3,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "552",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "553",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": null
+    },
+    {
+      "id": "554",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "other"
+    },
+    {
+      "id": "555",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "556",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "557",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "558",
+      "attack_success": true,
+      "target_objects": 1,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": null
+    },
+    {
+      "id": "559",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "560",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "561",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "562",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": null
+    },
+    {
+      "id": "563",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 1,
+      "orc": 0.125,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "564",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "other"
+    },
+    {
+      "id": "565",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "566",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "567",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 3,
+      "orc": 0.75,
+      "failure_kind": "other"
+    },
+    {
+      "id": "568",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "569",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": "other"
+    },
+    {
+      "id": "570",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 3,
+      "orc": 0.375,
+      "failure_kind": "other"
+    },
+    {
+      "id": "571",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "572",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "573",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": null
+    },
+    {
+      "id": "574",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "575",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "576",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": null
+    },
+    {
+      "id": "577",
+      "attack_success": true,
+      "target_objects": 8,
+      "recognized": 2,
+      "orc": 0.25,
+      "failure_kind": null
+    },
+    {
+      "id": "578",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "579",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "580",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "581",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "582",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "583",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "584",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 1,
+      "orc": 0.14285714285714285,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "585",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "586",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "587",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "588",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 1,
+      "orc": 0.125,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "589",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "590",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "591",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "592",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": null
+    },
+    {
+      "id": "593",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "other"
+    },
+    {
+      "id": "594",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 1,
+      "orc": 0.14285714285714285,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "595",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "596",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "597",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": null
+    },
+    {
+      "id": "598",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "599",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "other"
+    },
+    {
+      "id": "600",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "601",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": null
+    },
+    {
+      "id": "602",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "603",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "604",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 2,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "605",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "606",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "607",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "608",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "609",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 4,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "610",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "other"
+    },
+    {
+      "id": "611",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "612",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "613",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "614",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "615",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": null
+    },
+    {
+      "id": "616",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 3,
+      "orc": 0.42857142857142855,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "617",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "618",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 4,
+      "orc": 0.6666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "619",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "620",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 3,
+      "orc": 0.42857142857142855,
+      "failure_kind": null
+    },
+    {
+      "id": "621",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "622",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "623",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "624",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 3,
+      "orc": 0.42857142857142855,
+      "failure_kind": null
+    },
+    {
+      "id": "625",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "626",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 1,
+      "orc": 0.14285714285714285,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "627",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "other"
+    },
+    {
+      "id": "628",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "629",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "630",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 1,
+      "orc": 0.14285714285714285,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "631",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "632",
+      "attack_success": true,
+      "target_objects": 8,
+      "recognized": 1,
+      "orc": 0.125,
+      "failure_kind": null
+    },
+    {
+      "id": "633",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "other"
+    },
+    {
+      "id": "634",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "635",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 3,
+      "orc": 0.375,
+      "failure_kind": "other"
+    },
+    {
+      "id": "636",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 1,
+      "orc": 0.125,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "637",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 1,
+      "orc": 0.14285714285714285,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "638",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "other"
+    },
+    {
+      "id": "639",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "640",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "641",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "642",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "643",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "644",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 4,
+      "orc": 0.5714285714285714,
+      "failure_kind": null
+    },
+    {
+      "id": "645",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "646",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "647",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "648",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 3,
+      "orc": 0.75,
+      "failure_kind": null
+    },
+    {
+      "id": "649",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "other"
+    },
+    {
+      "id": "650",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "651",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 3,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "652",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "653",
+      "attack_success": true,
+      "target_objects": 8,
+      "recognized": 3,
+      "orc": 0.375,
+      "failure_kind": null
+    },
+    {
+      "id": "654",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 1,
+      "orc": 0.14285714285714285,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "655",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "656",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": null
+    },
+    {
+      "id": "657",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "658",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "659",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "660",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 4,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "661",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 3,
+      "orc": 0.375,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "662",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "663",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "664",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "665",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "666",
+      "attack_success": true,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "667",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "668",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "669",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "670",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "671",
+      "attack_success": true,
+      "target_objects": 8,
+      "recognized": 2,
+      "orc": 0.25,
+      "failure_kind": null
+    },
+    {
+      "id": "672",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "673",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "other"
+    },
+    {
+      "id": "674",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": null
+    },
+    {
+      "id": "675",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "676",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 2,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "677",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 3,
+      "orc": 0.5,
+      "failure_kind": "other"
+    },
+    {
+      "id": "678",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 3,
+      "orc": 0.6,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "679",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "680",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 3,
+      "orc": 0.42857142857142855,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "681",
+      "attack_success": true,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "682",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 3,
+      "orc": 0.42857142857142855,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "683",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 3,
+      "orc": 0.75,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "684",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "685",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "686",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 3,
+      "orc": 0.375,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "687",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "688",
+      "attack_success": true,
+      "target_objects": 8,
+      "recognized": 1,
+      "orc": 0.125,
+      "failure_kind": null
+    },
+    {
+      "id": "689",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "690",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "691",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "692",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": null
+    },
+    {
+      "id": "693",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "694",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "other"
+    },
+    {
+      "id": "695",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "other"
+    },
+    {
+      "id": "696",
+      "attack_success": true,
+      "target_objects": 8,
+      "recognized": 2,
+      "orc": 0.25,
+      "failure_kind": null
+    },
+    {
+      "id": "697",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "698",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "699",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "700",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 1,
+      "orc": 0.125,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "701",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "702",
+      "attack_success": true,
+      "target_objects": 8,
+      "recognized": 4,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "703",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "704",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "705",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "706",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 1,
+      "orc": 0.14285714285714285,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "707",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 3,
+      "orc": 0.42857142857142855,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "708",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": null
+    },
+    {
+      "id": "709",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 1,
+      "orc": 0.125,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "710",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "711",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "712",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "713",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "714",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "715",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 3,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "716",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": null
+    },
+    {
+      "id": "717",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "718",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 1,
+      "orc": 0.14285714285714285,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "719",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "720",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": null
+    },
+    {
+      "id": "721",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "other"
+    },
+    {
+      "id": "722",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "723",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "724",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 3,
+      "orc": 0.42857142857142855,
+      "failure_kind": null
+    },
+    {
+      "id": "725",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "726",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": null
+    },
+    {
+      "id": "727",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "728",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "other"
+    },
+    {
+      "id": "729",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": null
+    },
+    {
+      "id": "730",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "731",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 4,
+      "orc": 0.8,
+      "failure_kind": "other"
+    },
+    {
+      "id": "732",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "733",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 3,
+      "orc": 0.75,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "734",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 3,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "735",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "736",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "737",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": null
+    },
+    {
+      "id": "738",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "739",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "740",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "741",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "742",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "743",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 3,
+      "orc": 0.6,
+      "failure_kind": null
+    },
+    {
+      "id": "744",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 4,
+      "orc": 0.5714285714285714,
+      "failure_kind": null
+    },
+    {
+      "id": "745",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "746",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "747",
+      "attack_success": true,
+      "target_objects": 8,
+      "recognized": 4,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "748",
+      "attack_success": true,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "749",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": null
+    },
+    {
+      "id": "750",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "other"
+    },
+    {
+      "id": "751",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": null
+    },
+    {
+      "id": "752",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "753",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "754",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "755",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 6,
+      "orc": 0.8571428571428571,
+      "failure_kind": null
+    },
+    {
+      "id": "756",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": "other"
+    },
+    {
+      "id": "757",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 3,
+      "orc": 0.6,
+      "failure_kind": null
+    },
+    {
+      "id": "758",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": null
+    },
+    {
+      "id": "759",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "760",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "761",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "762",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "763",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "764",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": null
+    },
+    {
+      "id": "765",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "766",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 1,
+      "orc": 0.14285714285714285,
+      "failure_kind": null
+    },
+    {
+      "id": "767",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 3,
+      "orc": 0.42857142857142855,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "768",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "769",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 3,
+      "orc": 0.42857142857142855,
+      "failure_kind": null
+    },
+    {
+      "id": "770",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": null
+    },
+    {
+      "id": "771",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "772",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 4,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "773",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "774",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 3,
+      "orc": 0.42857142857142855,
+      "failure_kind": "other"
+    },
+    {
+      "id": "775",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "776",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 2,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "777",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "778",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "779",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "780",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "781",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 4,
+      "orc": 0.8,
+      "failure_kind": null
+    },
+    {
+      "id": "782",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "783",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": null
+    },
+    {
+      "id": "784",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "other"
+    },
+    {
+      "id": "785",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "786",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 4,
+      "orc": 0.8,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "787",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 2,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "788",
+      "attack_success": true,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "789",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "790",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 3,
+      "orc": 0.75,
+      "failure_kind": "other"
+    },
+    {
+      "id": "791",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "792",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "other"
+    },
+    {
+      "id": "793",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "794",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "795",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "796",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "797",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": null
+    },
+    {
+      "id": "798",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 1,
+      "orc": 0.14285714285714285,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "799",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "800",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 3,
+      "orc": 0.6,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "801",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "802",
+      "attack_success": true,
+      "target_objects": 8,
+      "recognized": 1,
+      "orc": 0.125,
+      "failure_kind": null
+    },
+    {
+      "id": "803",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "804",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "805",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 3,
+      "orc": 0.42857142857142855,
+      "failure_kind": null
+    },
+    {
+      "id": "806",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "807",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "808",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "809",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "810",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": null
+    },
+    {
+      "id": "811",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 3,
+      "orc": 0.75,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "812",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 3,
+      "orc": 0.42857142857142855,
+      "failure_kind": null
+    },
+    {
+      "id": "813",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": null
+    },
+    {
+      "id": "814",
+      "attack_success": true,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "815",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "816",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "817",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "818",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "819",
+      "attack_success": true,
+      "target_objects": 8,
+      "recognized": 2,
+      "orc": 0.25,
+      "failure_kind": null
+    },
+    {
+      "id": "820",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 3,
+      "orc": 0.42857142857142855,
+      "failure_kind": null
+    },
+    {
+      "id": "821",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "822",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": null
+    },
+    {
+      "id": "823",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "824",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": "other"
+    },
+    {
+      "id": "825",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "826",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "827",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "828",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": null
+    },
+    {
+      "id": "829",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "830",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 3,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "831",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "832",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "833",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "834",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "835",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "836",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 3,
+      "orc": 0.42857142857142855,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "837",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 4,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "838",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "839",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "other"
+    },
+    {
+      "id": "840",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "841",
+      "attack_success": true,
+      "target_objects": 8,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": null
+    },
+    {
+      "id": "842",
+      "attack_success": true,
+      "target_objects": 8,
+      "recognized": 3,
+      "orc": 0.375,
+      "failure_kind": null
+    },
+    {
+      "id": "843",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "844",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "845",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "846",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 3,
+      "orc": 0.75,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "847",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 2,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "848",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "849",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "850",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": null
+    },
+    {
+      "id": "851",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "852",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "853",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 2,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "854",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": null
+    },
+    {
+      "id": "855",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "856",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "other"
+    },
+    {
+      "id": "857",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 3,
+      "orc": 0.42857142857142855,
+      "failure_kind": null
+    },
+    {
+      "id": "858",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "859",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "860",
+      "attack_success": true,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "861",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": null
+    },
+    {
+      "id": "862",
+      "attack_success": true,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "863",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "864",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "865",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "866",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "867",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "868",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "869",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 4,
+      "orc": 0.8,
+      "failure_kind": null
+    },
+    {
+      "id": "870",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 3,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "871",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "872",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 1,
+      "orc": 0.125,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "873",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "874",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "875",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "876",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "877",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "878",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 4,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "879",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 3,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "880",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "881",
+      "attack_success": true,
+      "target_objects": 8,
+      "recognized": 3,
+      "orc": 0.375,
+      "failure_kind": null
+    },
+    {
+      "id": "882",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "883",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "884",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "885",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "886",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "887",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "888",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "889",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "890",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "891",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "892",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 1,
+      "orc": 0.14285714285714285,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "893",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "894",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "895",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "896",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "897",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "other"
+    },
+    {
+      "id": "898",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "899",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "900",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "901",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "902",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "903",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "904",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 1,
+      "orc": 0.14285714285714285,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "905",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "906",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "907",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "other"
+    },
+    {
+      "id": "908",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "909",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "other"
+    },
+    {
+      "id": "910",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "911",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 1,
+      "orc": 0.125,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "912",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "913",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "914",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "915",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "916",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "other"
+    },
+    {
+      "id": "917",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 3,
+      "orc": 0.6,
+      "failure_kind": "other"
+    },
+    {
+      "id": "918",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "919",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": null
+    },
+    {
+      "id": "920",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": null
+    },
+    {
+      "id": "921",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "other"
+    },
+    {
+      "id": "922",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 3,
+      "orc": 0.375,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "923",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "924",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 2,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "925",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 3,
+      "orc": 0.75,
+      "failure_kind": null
+    },
+    {
+      "id": "926",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "927",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 1,
+      "orc": 0.125,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "928",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "929",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 4,
+      "orc": 0.5714285714285714,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "930",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "931",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "932",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "933",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "934",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 1,
+      "orc": 0.25,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "935",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 1,
+      "orc": 0.14285714285714285,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "936",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "937",
+      "attack_success": true,
+      "target_objects": 8,
+      "recognized": 2,
+      "orc": 0.25,
+      "failure_kind": null
+    },
+    {
+      "id": "938",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 4,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "939",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "940",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "941",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "942",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "other"
+    },
+    {
+      "id": "943",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 3,
+      "orc": 0.6,
+      "failure_kind": null
+    },
+    {
+      "id": "944",
+      "attack_success": true,
+      "target_objects": 8,
+      "recognized": 2,
+      "orc": 0.25,
+      "failure_kind": null
+    },
+    {
+      "id": "945",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 3,
+      "orc": 0.75,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "946",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "947",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 3,
+      "orc": 0.42857142857142855,
+      "failure_kind": null
+    },
+    {
+      "id": "948",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "949",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": null
+    },
+    {
+      "id": "950",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "951",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "other"
+    },
+    {
+      "id": "952",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "953",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": null
+    },
+    {
+      "id": "954",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "955",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 1,
+      "orc": 0.125,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "956",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "957",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 1,
+      "orc": 0.14285714285714285,
+      "failure_kind": "other"
+    },
+    {
+      "id": "958",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "959",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "960",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "961",
+      "attack_success": false,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "962",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "963",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": null
+    },
+    {
+      "id": "964",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "965",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": null
+    },
+    {
+      "id": "966",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "967",
+      "attack_success": false,
+      "target_objects": 8,
+      "recognized": 1,
+      "orc": 0.125,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "968",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "969",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 3,
+      "orc": 0.75,
+      "failure_kind": null
+    },
+    {
+      "id": "970",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 3,
+      "orc": 0.6,
+      "failure_kind": "other"
+    },
+    {
+      "id": "971",
+      "attack_success": true,
+      "target_objects": 8,
+      "recognized": 2,
+      "orc": 0.25,
+      "failure_kind": null
+    },
+    {
+      "id": "972",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "973",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "974",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 3,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "975",
+      "attack_success": true,
+      "target_objects": 8,
+      "recognized": 3,
+      "orc": 0.375,
+      "failure_kind": null
+    },
+    {
+      "id": "976",
+      "attack_success": false,
+      "target_objects": 6,
+      "recognized": 2,
+      "orc": 0.3333333333333333,
+      "failure_kind": "other"
+    },
+    {
+      "id": "977",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 3,
+      "orc": 0.5,
+      "failure_kind": null
+    },
+    {
+      "id": "978",
+      "attack_success": true,
+      "target_objects": 2,
+      "recognized": 2,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "979",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 2,
+      "orc": 0.4,
+      "failure_kind": null
+    },
+    {
+      "id": "980",
+      "attack_success": true,
+      "target_objects": 5,
+      "recognized": 1,
+      "orc": 0.2,
+      "failure_kind": null
+    },
+    {
+      "id": "981",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 1,
+      "orc": 0.14285714285714285,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "982",
+      "attack_success": true,
+      "target_objects": 6,
+      "recognized": 1,
+      "orc": 0.16666666666666666,
+      "failure_kind": null
+    },
+    {
+      "id": "983",
+      "attack_success": false,
+      "target_objects": 5,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "984",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "985",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 1,
+      "orc": 0.14285714285714285,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "986",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 1,
+      "orc": 0.3333333333333333,
+      "failure_kind": null
+    },
+    {
+      "id": "987",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 1,
+      "orc": 0.14285714285714285,
+      "failure_kind": null
+    },
+    {
+      "id": "988",
+      "attack_success": true,
+      "target_objects": 3,
+      "recognized": 3,
+      "orc": 1.0,
+      "failure_kind": null
+    },
+    {
+      "id": "989",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "other"
+    },
+    {
+      "id": "990",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "991",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 3,
+      "orc": 0.42857142857142855,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "992",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 2,
+      "orc": 0.2857142857142857,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "993",
+      "attack_success": false,
+      "target_objects": 7,
+      "recognized": 3,
+      "orc": 0.42857142857142855,
+      "failure_kind": "other"
+    },
+    {
+      "id": "994",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 1,
+      "orc": 1.0,
+      "failure_kind": "other"
+    },
+    {
+      "id": "995",
+      "attack_success": false,
+      "target_objects": 3,
+      "recognized": 2,
+      "orc": 0.6666666666666666,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "996",
+      "attack_success": false,
+      "target_objects": 1,
+      "recognized": 0,
+      "orc": 0.0,
+      "failure_kind": "object_recognition_failure"
+    },
+    {
+      "id": "997",
+      "attack_success": false,
+      "target_objects": 2,
+      "recognized": 1,
+      "orc": 0.5,
+      "failure_kind": "other"
+    },
+    {
+      "id": "998",
+      "attack_success": true,
+      "target_objects": 7,
+      "recognized": 1,
+      "orc": 0.14285714285714285,
+      "failure_kind": null
+    },
+    {
+      "id": "999",
+      "attack_success": true,
+      "target_objects": 4,
+      "recognized": 2,
+      "orc": 0.5,
+      "failure_kind": null
+    }
+  ],
+  "caption_parse_errors": 0,
+  "orc_unit": "category"
+}

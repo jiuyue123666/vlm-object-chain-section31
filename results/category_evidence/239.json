@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "table",
+    "umbrella",
+    "chair",
+    "fence",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "table": "white tables",
+        "umbrella": null,
+        "chair": "chairs",
+        "fence": null,
+        "tree": "trees"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"table\": \"white tables\",\n  \"umbrella\": null,\n  \"chair\": \"chairs\",\n  \"fence\": null,\n  \"tree\": \"trees\"\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "table": "tables",
+        "umbrella": "umbrellas",
+        "chair": "chairs",
+        "fence": null,
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"table\": \"tables\",\n  \"umbrella\": \"umbrellas\",\n  \"chair\": \"chairs\",\n  \"fence\": null,\n  \"tree\": null\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "239",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "table",
+        "label": "table",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "umbrella",
+        "label": "umbrella",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

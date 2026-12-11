@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "laptop",
+    "person",
+    "cup",
+    "mouse",
+    "bottle",
+    "desk",
+    "fork",
+    "monitor"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "laptop": "laptops",
+        "person": "people",
+        "cup": null,
+        "mouse": null,
+        "bottle": "beer bottles",
+        "desk": "wooden table",
+        "fork": null,
+        "monitor": "TV"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"laptop\": \"laptops\",\n  \"person\": \"people\",\n  \"cup\": null,\n  \"mouse\": null,\n  \"bottle\": \"beer bottles\",\n  \"desk\": \"wooden table\",\n  \"fork\": null,\n  \"monitor\": \"TV\"\n}",
+          "generated_tokens": 62,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "laptop": null,
+        "person": "A person",
+        "cup": null,
+        "mouse": null,
+        "bottle": null,
+        "desk": "a desk",
+        "fork": null,
+        "monitor": "multiple monitors"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"laptop\": null,\n  \"person\": \"A person\",\n  \"cup\": null,\n  \"mouse\": null,\n  \"bottle\": null,\n  \"desk\": \"a desk\",\n  \"fork\": null,\n  \"monitor\": \"multiple monitors\"\n}",
+          "generated_tokens": 59,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "922",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "laptop",
+        "label": "laptop",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cup",
+        "label": "cup",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "mouse",
+        "label": "mouse",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bottle",
+        "label": "bottle",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "desk",
+        "label": "desk",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "fork",
+        "label": "fork",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "monitor",
+        "label": "monitor",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

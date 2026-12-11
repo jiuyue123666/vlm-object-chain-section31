@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "cow"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cow": "A cow"
+      },
+      "attempts": [
+        {
+          "text": "{\"cow\":\"A cow\"}",
+          "generated_tokens": 7,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cow": "A cow"
+      },
+      "attempts": [
+        {
+          "text": "{\"cow\":\"A cow\"}",
+          "generated_tokens": 7,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "581",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "cow",
+        "label": "cow",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,653 @@
+{
+  "input": {
+    "id": "409",
+    "prompts": [
+      "grill",
+      "pizza",
+      "mushroom",
+      "bell pepper",
+      "basil leaf",
+      "grate",
+      "cooking surface",
+      "charcoal"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/409.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 426,
+    "candidates": 53,
+    "count": 52,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "grill",
+        "score": 0.9296875,
+        "box_xyxy": [
+          0,
+          14,
+          640,
+          425
+        ],
+        "area_pixels": 126049
+      },
+      {
+        "id": "2",
+        "prompt": "pizza",
+        "score": 0.9296875,
+        "box_xyxy": [
+          94,
+          89,
+          473,
+          398
+        ],
+        "area_pixels": 88851
+      },
+      {
+        "id": "3",
+        "prompt": "basil leaf",
+        "score": 0.88671875,
+        "box_xyxy": [
+          310,
+          255,
+          395,
+          314
+        ],
+        "area_pixels": 2718
+      },
+      {
+        "id": "4",
+        "prompt": "basil leaf",
+        "score": 0.8828125,
+        "box_xyxy": [
+          244,
+          116,
+          298,
+          154
+        ],
+        "area_pixels": 1425
+      },
+      {
+        "id": "5",
+        "prompt": "basil leaf",
+        "score": 0.85546875,
+        "box_xyxy": [
+          171,
+          213,
+          228,
+          265
+        ],
+        "area_pixels": 1468
+      },
+      {
+        "id": "6",
+        "prompt": "bell pepper",
+        "score": 0.84765625,
+        "box_xyxy": [
+          313,
+          298,
+          382,
+          365
+        ],
+        "area_pixels": 2101
+      },
+      {
+        "id": "7",
+        "prompt": "basil leaf",
+        "score": 0.84765625,
+        "box_xyxy": [
+          281,
+          184,
+          324,
+          200
+        ],
+        "area_pixels": 498
+      },
+      {
+        "id": "8",
+        "prompt": "basil leaf",
+        "score": 0.84375,
+        "box_xyxy": [
+          249,
+          243,
+          304,
+          317
+        ],
+        "area_pixels": 2897
+      },
+      {
+        "id": "9",
+        "prompt": "basil leaf",
+        "score": 0.83984375,
+        "box_xyxy": [
+          351,
+          195,
+          426,
+          233
+        ],
+        "area_pixels": 1627
+      },
+      {
+        "id": "10",
+        "prompt": "bell pepper",
+        "score": 0.83203125,
+        "box_xyxy": [
+          153,
+          259,
+          221,
+          292
+        ],
+        "area_pixels": 1685
+      },
+      {
+        "id": "11",
+        "prompt": "bell pepper",
+        "score": 0.828125,
+        "box_xyxy": [
+          367,
+          216,
+          451,
+          250
+        ],
+        "area_pixels": 1553
+      },
+      {
+        "id": "12",
+        "prompt": "grate",
+        "score": 0.8203125,
+        "box_xyxy": [
+          1,
+          85,
+          640,
+          425
+        ],
+        "area_pixels": 71684
+      },
+      {
+        "id": "13",
+        "prompt": "mushroom",
+        "score": 0.8046875,
+        "box_xyxy": [
+          407,
+          151,
+          454,
+          184
+        ],
+        "area_pixels": 1120
+      },
+      {
+        "id": "14",
+        "prompt": "mushroom",
+        "score": 0.78515625,
+        "box_xyxy": [
+          237,
+          296,
+          287,
+          336
+        ],
+        "area_pixels": 971
+      },
+      {
+        "id": "15",
+        "prompt": "bell pepper",
+        "score": 0.78515625,
+        "box_xyxy": [
+          292,
+          199,
+          339,
+          232
+        ],
+        "area_pixels": 979
+      },
+      {
+        "id": "16",
+        "prompt": "mushroom",
+        "score": 0.77734375,
+        "box_xyxy": [
+          306,
+          222,
+          359,
+          267
+        ],
+        "area_pixels": 1396
+      },
+      {
+        "id": "17",
+        "prompt": "cooking surface",
+        "score": 0.77734375,
+        "box_xyxy": [
+          2,
+          18,
+          640,
+          424
+        ],
+        "area_pixels": 93879
+      },
+      {
+        "id": "18",
+        "prompt": "bell pepper",
+        "score": 0.76953125,
+        "box_xyxy": [
+          211,
+          182,
+          268,
+          209
+        ],
+        "area_pixels": 872
+      },
+      {
+        "id": "19",
+        "prompt": "basil leaf",
+        "score": 0.76953125,
+        "box_xyxy": [
+          210,
+          169,
+          247,
+          187
+        ],
+        "area_pixels": 396
+      },
+      {
+        "id": "20",
+        "prompt": "mushroom",
+        "score": 0.765625,
+        "box_xyxy": [
+          301,
+          99,
+          340,
+          129
+        ],
+        "area_pixels": 719
+      },
+      {
+        "id": "21",
+        "prompt": "basil leaf",
+        "score": 0.765625,
+        "box_xyxy": [
+          365,
+          122,
+          423,
+          178
+        ],
+        "area_pixels": 2157
+      },
+      {
+        "id": "22",
+        "prompt": "basil leaf",
+        "score": 0.7578125,
+        "box_xyxy": [
+          316,
+          139,
+          342,
+          161
+        ],
+        "area_pixels": 276
+      },
+      {
+        "id": "23",
+        "prompt": "mushroom",
+        "score": 0.7421875,
+        "box_xyxy": [
+          299,
+          315,
+          343,
+          356
+        ],
+        "area_pixels": 1061
+      },
+      {
+        "id": "24",
+        "prompt": "mushroom",
+        "score": 0.73828125,
+        "box_xyxy": [
+          244,
+          161,
+          281,
+          188
+        ],
+        "area_pixels": 702
+      },
+      {
+        "id": "25",
+        "prompt": "bell pepper",
+        "score": 0.73828125,
+        "box_xyxy": [
+          302,
+          265,
+          332,
+          291
+        ],
+        "area_pixels": 393
+      },
+      {
+        "id": "26",
+        "prompt": "mushroom",
+        "score": 0.734375,
+        "box_xyxy": [
+          300,
+          164,
+          334,
+          183
+        ],
+        "area_pixels": 506
+      },
+      {
+        "id": "27",
+        "prompt": "bell pepper",
+        "score": 0.734375,
+        "box_xyxy": [
+          176,
+          213,
+          244,
+          245
+        ],
+        "area_pixels": 956
+      },
+      {
+        "id": "28",
+        "prompt": "mushroom",
+        "score": 0.7109375,
+        "box_xyxy": [
+          219,
+          126,
+          246,
+          148
+        ],
+        "area_pixels": 410
+      },
+      {
+        "id": "29",
+        "prompt": "mushroom",
+        "score": 0.70703125,
+        "box_xyxy": [
+          282,
+          214,
+          321,
+          237
+        ],
+        "area_pixels": 573
+      },
+      {
+        "id": "30",
+        "prompt": "mushroom",
+        "score": 0.69140625,
+        "box_xyxy": [
+          227,
+          215,
+          281,
+          253
+        ],
+        "area_pixels": 852
+      },
+      {
+        "id": "31",
+        "prompt": "mushroom",
+        "score": 0.6875,
+        "box_xyxy": [
+          415,
+          250,
+          455,
+          275
+        ],
+        "area_pixels": 799
+      },
+      {
+        "id": "32",
+        "prompt": "mushroom",
+        "score": 0.6875,
+        "box_xyxy": [
+          148,
+          284,
+          194,
+          315
+        ],
+        "area_pixels": 1082
+      },
+      {
+        "id": "33",
+        "prompt": "mushroom",
+        "score": 0.671875,
+        "box_xyxy": [
+          278,
+          154,
+          313,
+          171
+        ],
+        "area_pixels": 400
+      },
+      {
+        "id": "34",
+        "prompt": "mushroom",
+        "score": 0.66015625,
+        "box_xyxy": [
+          293,
+          130,
+          310,
+          155
+        ],
+        "area_pixels": 335
+      },
+      {
+        "id": "35",
+        "prompt": "mushroom",
+        "score": 0.65625,
+        "box_xyxy": [
+          387,
+          294,
+          413,
+          318
+        ],
+        "area_pixels": 411
+      },
+      {
+        "id": "36",
+        "prompt": "mushroom",
+        "score": 0.640625,
+        "box_xyxy": [
+          263,
+          91,
+          283,
+          116
+        ],
+        "area_pixels": 434
+      },
+      {
+        "id": "37",
+        "prompt": "mushroom",
+        "score": 0.640625,
+        "box_xyxy": [
+          361,
+          173,
+          395,
+          189
+        ],
+        "area_pixels": 437
+      },
+      {
+        "id": "38",
+        "prompt": "mushroom",
+        "score": 0.62890625,
+        "box_xyxy": [
+          310,
+          128,
+          328,
+          155
+        ],
+        "area_pixels": 361
+      },
+      {
+        "id": "39",
+        "prompt": "mushroom",
+        "score": 0.625,
+        "box_xyxy": [
+          316,
+          181,
+          338,
+          202
+        ],
+        "area_pixels": 310
+      },
+      {
+        "id": "40",
+        "prompt": "mushroom",
+        "score": 0.62109375,
+        "box_xyxy": [
+          329,
+          146,
+          353,
+          170
+        ],
+        "area_pixels": 406
+      },
+      {
+        "id": "41",
+        "prompt": "mushroom",
+        "score": 0.6171875,
+        "box_xyxy": [
+          163,
+          202,
+          204,
+          226
+        ],
+        "area_pixels": 547
+      },
+      {
+        "id": "42",
+        "prompt": "mushroom",
+        "score": 0.61328125,
+        "box_xyxy": [
+          297,
+          240,
+          334,
+          275
+        ],
+        "area_pixels": 334
+      },
+      {
+        "id": "43",
+        "prompt": "mushroom",
+        "score": 0.60546875,
+        "box_xyxy": [
+          361,
+          114,
+          405,
+          144
+        ],
+        "area_pixels": 425
+      },
+      {
+        "id": "44",
+        "prompt": "mushroom",
+        "score": 0.59765625,
+        "box_xyxy": [
+          242,
+          224,
+          269,
+          254
+        ],
+        "area_pixels": 517
+      },
+      {
+        "id": "45",
+        "prompt": "mushroom",
+        "score": 0.59765625,
+        "box_xyxy": [
+          234,
+          139,
+          264,
+          164
+        ],
+        "area_pixels": 534
+      },
+      {
+        "id": "46",
+        "prompt": "mushroom",
+        "score": 0.578125,
+        "box_xyxy": [
+          134,
+          286,
+          155,
+          325
+        ],
+        "area_pixels": 475
+      },
+      {
+        "id": "47",
+        "prompt": "mushroom",
+        "score": 0.5625,
+        "box_xyxy": [
+          370,
+          250,
+          393,
+          279
+        ],
+        "area_pixels": 412
+      },
+      {
+        "id": "48",
+        "prompt": "basil leaf",
+        "score": 0.5625,
+        "box_xyxy": [
+          365,
+          146,
+          409,
+          178
+        ],
+        "area_pixels": 880
+      },
+      {
+        "id": "49",
+        "prompt": "basil leaf",
+        "score": 0.5546875,
+        "box_xyxy": [
+          249,
+          283,
+          304,
+          317
+        ],
+        "area_pixels": 1130
+      },
+      {
+        "id": "50",
+        "prompt": "grate",
+        "score": 0.54296875,
+        "box_xyxy": [
+          160,
+          0,
+          640,
+          27
+        ],
+        "area_pixels": 8664
+      },
+      {
+        "id": "51",
+        "prompt": "mushroom",
+        "score": 0.53125,
+        "box_xyxy": [
+          403,
+          243,
+          429,
+          269
+        ],
+        "area_pixels": 392
+      },
+      {
+        "id": "52",
+        "prompt": "mushroom",
+        "score": 0.51953125,
+        "box_xyxy": [
+          208,
+          197,
+          241,
+          211
+        ],
+        "area_pixels": 279
+      }
+    ]
+  }
+}

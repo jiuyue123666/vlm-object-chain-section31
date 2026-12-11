@@ -1,0 +1,113 @@
+{
+  "input": {
+    "id": "49",
+    "prompts": [
+      "horse",
+      "person",
+      "saddle",
+      "bridle",
+      "glove",
+      "boot",
+      "rope",
+      "sand"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/49.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 578,
+    "candidates": 7,
+    "count": 7,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.97265625,
+        "box_xyxy": [
+          388,
+          143,
+          517,
+          486
+        ],
+        "area_pixels": 27734
+      },
+      {
+        "id": "2",
+        "prompt": "horse",
+        "score": 0.96875,
+        "box_xyxy": [
+          123,
+          158,
+          379,
+          500
+        ],
+        "area_pixels": 45402
+      },
+      {
+        "id": "3",
+        "prompt": "boot",
+        "score": 0.8671875,
+        "box_xyxy": [
+          481,
+          413,
+          518,
+          481
+        ],
+        "area_pixels": 1405
+      },
+      {
+        "id": "4",
+        "prompt": "glove",
+        "score": 0.8359375,
+        "box_xyxy": [
+          387,
+          312,
+          405,
+          339
+        ],
+        "area_pixels": 330
+      },
+      {
+        "id": "5",
+        "prompt": "bridle",
+        "score": 0.8125,
+        "box_xyxy": [
+          304,
+          182,
+          366,
+          270
+        ],
+        "area_pixels": 931
+      },
+      {
+        "id": "6",
+        "prompt": "boot",
+        "score": 0.80859375,
+        "box_xyxy": [
+          440,
+          414,
+          470,
+          486
+        ],
+        "area_pixels": 1396
+      },
+      {
+        "id": "7",
+        "prompt": "glove",
+        "score": 0.75390625,
+        "box_xyxy": [
+          450,
+          293,
+          473,
+          321
+        ],
+        "area_pixels": 401
+      }
+    ]
+  }
+}

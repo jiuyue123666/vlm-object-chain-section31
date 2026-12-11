@@ -1,0 +1,58 @@
+{
+  "input": {
+    "id": "374",
+    "prompts": [
+      "refrigerator"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/374.jpg"
+  },
+  "target": {
+    "width": 500,
+    "height": 332,
+    "candidates": 3,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "refrigerator",
+        "score": 0.84765625,
+        "box_xyxy": [
+          6,
+          90,
+          145,
+          332
+        ],
+        "area_pixels": 31216
+      },
+      {
+        "id": "2",
+        "prompt": "refrigerator",
+        "score": 0.83203125,
+        "box_xyxy": [
+          143,
+          75,
+          363,
+          332
+        ],
+        "area_pixels": 53516
+      },
+      {
+        "id": "3",
+        "prompt": "refrigerator",
+        "score": 0.6171875,
+        "box_xyxy": [
+          7,
+          75,
+          363,
+          332
+        ],
+        "area_pixels": 85144
+      }
+    ]
+  }
+}

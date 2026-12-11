@@ -1,0 +1,49 @@
+{
+  "input": {
+    "id": "839",
+    "prompts": [
+      "toilet",
+      "trash can",
+      "plunger",
+      "toilet paper holder"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/839.jpg"
+  },
+  "target": {
+    "width": 500,
+    "height": 375,
+    "candidates": 2,
+    "count": 2,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "toilet",
+        "score": 0.9453125,
+        "box_xyxy": [
+          167,
+          39,
+          361,
+          353
+        ],
+        "area_pixels": 43153
+      },
+      {
+        "id": "2",
+        "prompt": "trash can",
+        "score": 0.5234375,
+        "box_xyxy": [
+          150,
+          137,
+          217,
+          232
+        ],
+        "area_pixels": 4067
+      }
+    ]
+  }
+}

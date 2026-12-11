@@ -1,0 +1,113 @@
+{
+  "status": "complete",
+  "categories": [
+    "frisbee",
+    "dog",
+    "grass",
+    "house",
+    "plant",
+    "fence"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "frisbee": "purple frisbee",
+        "dog": "small dog",
+        "house": null,
+        "plant": null,
+        "fence": null,
+        "grass": "frisbee"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"frisbee\": \"purple frisbee\",\n  \"dog\": \"small dog\",\n  \"grass\": \"grass\",\n  \"house\": null,\n  \"plant\": null,\n  \"fence\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false,
+          "parse_error": "grass: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"frisbee\": \"purple frisbee\",\n  \"dog\": \"small dog\",\n  \"grass\": \"grass\",\n  \"house\": null,\n  \"plant\": null,\n  \"fence\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false,
+          "parse_error": "grass: evidence must be copied from the description"
+        }
+      ],
+      "category_attempts": {
+        "grass": [
+          {
+            "text": "\"grass\"",
+            "generated_tokens": 4,
+            "hit_token_limit": false,
+            "instruction": "Does the description explicitly refer to the requested object category? Accept clear synonyms and subtypes. Ignore quantities. Do not infer the object from a setting, activity, or negated mention. If present, copy one short contiguous phrase from the description that names the object. Return it as a JSON string. If absent, return JSON null. Examples: dog in 'Two puppies play' -> \"puppies\"; dog in 'A park at noon' -> null. Return only the string or null.",
+            "parse_error": "grass: evidence must be copied from the description"
+          },
+          {
+            "text": "\"frisbee\"",
+            "generated_tokens": 6,
+            "hit_token_limit": false,
+            "instruction": "Does the description explicitly refer to the requested object category? Accept clear synonyms and subtypes. Ignore quantities. Do not infer the object from a setting, activity, or negated mention. If present, copy one short contiguous phrase from the description that names the object. Return it as a JSON string. If absent, return JSON null. Examples: dog in 'Two puppies play' -> \"puppies\"; dog in 'A park at noon' -> null. Return only the string or null. Do not rephrase, combine separate words, or echo the category or input JSON. Copy a single phrase verbatim, or return null if no phrase names the object."
+          }
+        ]
+      }
+    },
+    "generated": {
+      "mentions": {
+        "frisbee": null,
+        "dog": "A small dog",
+        "grass": null,
+        "house": null,
+        "plant": null,
+        "fence": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"frisbee\": null,\n  \"dog\": \"A small dog\",\n  \"grass\": null,\n  \"house\": null,\n  \"plant\": null,\n  \"fence\": null\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "826",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "frisbee",
+        "label": "frisbee",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "dog",
+        "label": "dog",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "house",
+        "label": "house",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "plant",
+        "label": "plant",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

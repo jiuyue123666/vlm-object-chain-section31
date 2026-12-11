@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "surfboard",
+    "wave"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "surfer",
+        "surfboard": null,
+        "wave": "curling water"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"surfer\",\n  \"surfboard\": null,\n  \"wave\": \"curling water\"\n}",
+          "generated_tokens": 27,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "surfer",
+        "surfboard": null,
+        "wave": "wave"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"surfer\", \"surfboard\":null, \"wave\":\"wave\"}",
+          "generated_tokens": 18,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "439",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "surfboard",
+        "label": "surfboard",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wave",
+        "label": "wave",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

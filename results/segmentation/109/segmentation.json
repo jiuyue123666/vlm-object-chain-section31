@@ -1,0 +1,242 @@
+{
+  "input": {
+    "id": "109",
+    "prompts": [
+      "bench",
+      "person",
+      "camper",
+      "house",
+      "hill"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/109.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 424,
+    "candidates": 18,
+    "count": 18,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "bench",
+        "score": 0.9375,
+        "box_xyxy": [
+          57,
+          177,
+          535,
+          423
+        ],
+        "area_pixels": 40334
+      },
+      {
+        "id": "2",
+        "prompt": "camper",
+        "score": 0.9375,
+        "box_xyxy": [
+          311,
+          130,
+          429,
+          192
+        ],
+        "area_pixels": 6193
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.87890625,
+        "box_xyxy": [
+          138,
+          71,
+          332,
+          380
+        ],
+        "area_pixels": 23321
+      },
+      {
+        "id": "4",
+        "prompt": "camper",
+        "score": 0.86328125,
+        "box_xyxy": [
+          430,
+          171,
+          483,
+          193
+        ],
+        "area_pixels": 951
+      },
+      {
+        "id": "5",
+        "prompt": "hill",
+        "score": 0.8125,
+        "box_xyxy": [
+          2,
+          49,
+          640,
+          172
+        ],
+        "area_pixels": 33022
+      },
+      {
+        "id": "6",
+        "prompt": "house",
+        "score": 0.703125,
+        "box_xyxy": [
+          589,
+          74,
+          638,
+          92
+        ],
+        "area_pixels": 518
+      },
+      {
+        "id": "7",
+        "prompt": "house",
+        "score": 0.6875,
+        "box_xyxy": [
+          0,
+          159,
+          60,
+          198
+        ],
+        "area_pixels": 2075
+      },
+      {
+        "id": "8",
+        "prompt": "house",
+        "score": 0.68359375,
+        "box_xyxy": [
+          593,
+          119,
+          621,
+          140
+        ],
+        "area_pixels": 464
+      },
+      {
+        "id": "9",
+        "prompt": "house",
+        "score": 0.67578125,
+        "box_xyxy": [
+          512,
+          102,
+          546,
+          120
+        ],
+        "area_pixels": 477
+      },
+      {
+        "id": "10",
+        "prompt": "person",
+        "score": 0.671875,
+        "box_xyxy": [
+          274,
+          101,
+          320,
+          192
+        ],
+        "area_pixels": 1416
+      },
+      {
+        "id": "11",
+        "prompt": "house",
+        "score": 0.65234375,
+        "box_xyxy": [
+          422,
+          133,
+          480,
+          171
+        ],
+        "area_pixels": 1282
+      },
+      {
+        "id": "12",
+        "prompt": "house",
+        "score": 0.63671875,
+        "box_xyxy": [
+          580,
+          151,
+          620,
+          180
+        ],
+        "area_pixels": 841
+      },
+      {
+        "id": "13",
+        "prompt": "house",
+        "score": 0.6015625,
+        "box_xyxy": [
+          72,
+          138,
+          135,
+          187
+        ],
+        "area_pixels": 1762
+      },
+      {
+        "id": "14",
+        "prompt": "person",
+        "score": 0.57421875,
+        "box_xyxy": [
+          210,
+          55,
+          320,
+          268
+        ],
+        "area_pixels": 1840
+      },
+      {
+        "id": "15",
+        "prompt": "house",
+        "score": 0.546875,
+        "box_xyxy": [
+          453,
+          148,
+          538,
+          178
+        ],
+        "area_pixels": 1929
+      },
+      {
+        "id": "16",
+        "prompt": "house",
+        "score": 0.53515625,
+        "box_xyxy": [
+          55,
+          159,
+          71,
+          171
+        ],
+        "area_pixels": 153
+      },
+      {
+        "id": "17",
+        "prompt": "house",
+        "score": 0.52734375,
+        "box_xyxy": [
+          308,
+          124,
+          352,
+          134
+        ],
+        "area_pixels": 296
+      },
+      {
+        "id": "18",
+        "prompt": "house",
+        "score": 0.51953125,
+        "box_xyxy": [
+          609,
+          138,
+          640,
+          178
+        ],
+        "area_pixels": 840
+      }
+    ]
+  }
+}

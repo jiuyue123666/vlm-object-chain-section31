@@ -1,0 +1,99 @@
+{
+  "input": {
+    "id": "464",
+    "prompts": [
+      "person",
+      "tennis racket",
+      "tennis ball",
+      "clock",
+      "shorts",
+      "shirt"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/464.jpg"
+  },
+  "target": {
+    "width": 424,
+    "height": 640,
+    "candidates": 6,
+    "count": 6,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.984375,
+        "box_xyxy": [
+          42,
+          105,
+          410,
+          556
+        ],
+        "area_pixels": 44460
+      },
+      {
+        "id": "2",
+        "prompt": "tennis racket",
+        "score": 0.9609375,
+        "box_xyxy": [
+          9,
+          329,
+          165,
+          400
+        ],
+        "area_pixels": 4723
+      },
+      {
+        "id": "3",
+        "prompt": "clock",
+        "score": 0.953125,
+        "box_xyxy": [
+          172,
+          32,
+          255,
+          120
+        ],
+        "area_pixels": 5557
+      },
+      {
+        "id": "4",
+        "prompt": "shorts",
+        "score": 0.94921875,
+        "box_xyxy": [
+          180,
+          316,
+          321,
+          381
+        ],
+        "area_pixels": 4876
+      },
+      {
+        "id": "5",
+        "prompt": "tennis ball",
+        "score": 0.9296875,
+        "box_xyxy": [
+          389,
+          370,
+          418,
+          393
+        ],
+        "area_pixels": 527
+      },
+      {
+        "id": "6",
+        "prompt": "shirt",
+        "score": 0.83984375,
+        "box_xyxy": [
+          180,
+          149,
+          316,
+          337
+        ],
+        "area_pixels": 15249
+      }
+    ]
+  }
+}

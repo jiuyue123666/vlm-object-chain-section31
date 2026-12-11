@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "cell phone",
+    "nail",
+    "toe",
+    "sandals"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cell phone": "three old cell phones",
+        "nail": null,
+        "toe": null,
+        "sandals": "flip-flops"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cell phone\": \"three old cell phones\",\n  \"nail\": null,\n  \"toe\": null,\n  \"sandals\": \"flip-flops\"\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cell phone": "broken cell phone",
+        "nail": null,
+        "toe": null,
+        "sandals": "shoes"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cell phone\": \"broken cell phone\",\n  \"nail\": null,\n  \"toe\": null,\n  \"sandals\": \"shoes\"\n}",
+          "generated_tokens": 36,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "756",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "cell phone",
+        "label": "cell phone",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "nail",
+        "label": "nail",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "toe",
+        "label": "toe",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sandals",
+        "label": "sandals",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

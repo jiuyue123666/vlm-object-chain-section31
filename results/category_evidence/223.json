@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "bottle",
+    "table",
+    "fence"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A man",
+        "bottle": "beer bottle",
+        "table": null,
+        "fence": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A man\",\n  \"bottle\": \"beer bottle\",\n  \"table\": null,\n  \"fence\": null\n}",
+          "generated_tokens": 33,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "bottle": null,
+        "table": null,
+        "fence": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A person\", \"bottle\":null, \"table\":null, \"fence\":null}",
+          "generated_tokens": 24,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "223",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bottle",
+        "label": "bottle",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

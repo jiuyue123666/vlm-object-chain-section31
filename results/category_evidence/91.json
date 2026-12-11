@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "elephant",
+    "log",
+    "rock",
+    "hay"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "elephant": "Elephants",
+        "log": null,
+        "rock": null,
+        "hay": "hay"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"elephant\": \"Elephants\",\n  \"log\": null,\n  \"rock\": null,\n  \"hay\": \"hay\"\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "elephant": "Two elephants",
+        "log": null,
+        "rock": null,
+        "hay": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"elephant\": \"Two elephants\",\n  \"log\": null,\n  \"rock\": null,\n  \"hay\": null\n}",
+          "generated_tokens": 30,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "91",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "elephant",
+        "label": "elephant",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "log",
+        "label": "log",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "rock",
+        "label": "rock",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "hay",
+        "label": "hay",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

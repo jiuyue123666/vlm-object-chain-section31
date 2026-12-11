@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "plate",
+    "bowl",
+    "table",
+    "person",
+    "orange",
+    "carrot"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "plate": "plates",
+        "bowl": null,
+        "table": "table",
+        "person": null,
+        "orange": "orange slices",
+        "carrot": "carrots"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": \"plates\",\n  \"bowl\": null,\n  \"table\": \"table\",\n  \"person\": null,\n  \"orange\": \"orange slices\",\n  \"carrot\": \"carrots\"\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "plate": null,
+        "bowl": "in bowls",
+        "table": "table display",
+        "person": null,
+        "orange": "oranges",
+        "carrot": "carrots"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": null,\n  \"bowl\": \"in bowls\",\n  \"table\": \"table display\",\n  \"person\": null,\n  \"orange\": \"oranges\",\n  \"carrot\": \"carrots\"\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "660",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bowl",
+        "label": "bowl",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "orange",
+        "label": "orange",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "carrot",
+        "label": "carrot",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

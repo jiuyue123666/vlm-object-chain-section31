@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "dog",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "dog": "A dog",
+        "tree": "a tree"
+      },
+      "attempts": [
+        {
+          "text": "{\"dog\":\"A dog\",\"tree\":\"a tree\"}",
+          "generated_tokens": 12,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "dog": "A dog",
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\"dog\":\"A dog\",\"tree\":null}",
+          "generated_tokens": 11,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "290",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "dog",
+        "label": "dog",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

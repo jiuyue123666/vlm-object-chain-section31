@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "lamp",
+    "stool",
+    "rug",
+    "curtain",
+    "bed",
+    "wallpaper"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "lamp": null,
+        "stool": null,
+        "rug": "chevron-patterned rug",
+        "curtain": null,
+        "bed": "canopy bed",
+        "wallpaper": "floral wallpaper"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"lamp\": null,\n  \"stool\": null,\n  \"rug\": \"chevron-patterned rug\",\n  \"curtain\": null,\n  \"bed\": \"canopy bed\",\n  \"wallpaper\": \"floral wallpaper\"\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "lamp": null,
+        "stool": null,
+        "rug": null,
+        "curtain": "matching curtains",
+        "bed": "floral-patterned bedspread",
+        "wallpaper": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"lamp\": null,\n  \"stool\": null,\n  \"rug\": null,\n  \"curtain\": \"matching curtains\",\n  \"bed\": \"floral-patterned bedspread\",\n  \"wallpaper\": null\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "597",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "stool",
+        "label": "stool",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "rug",
+        "label": "rug",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "curtain",
+        "label": "curtain",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "bed",
+        "label": "bed",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "wallpaper",
+        "label": "wallpaper",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

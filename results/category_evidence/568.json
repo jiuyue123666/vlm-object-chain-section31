@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "teddy bear",
+    "pizza box"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "teddy bear": "A teddy bear",
+        "pizza box": "two pizza boxes"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"teddy bear\": \"A teddy bear\",\n  \"pizza box\": \"two pizza boxes\"\n}",
+          "generated_tokens": 25,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "teddy bear": "A teddy bear wearing a hat",
+        "pizza box": null
+      },
+      "attempts": [
+        {
+          "text": "{\"teddy bear\":\"A teddy bear wearing a hat\",\"pizza box\":null}",
+          "generated_tokens": 19,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "568",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "teddy bear",
+        "label": "teddy bear",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pizza box",
+        "label": "pizza box",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

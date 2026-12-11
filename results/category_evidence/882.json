@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "box",
+    "bagel",
+    "coffee cup",
+    "window"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A person",
+        "box": null,
+        "bagel": "bagel",
+        "coffee cup": null,
+        "window": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"box\": null,\n  \"bagel\": \"bagel\",\n  \"coffee cup\": null,\n  \"window\": null\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "box": null,
+        "bagel": null,
+        "coffee cup": null,
+        "window": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"box\": null,\n  \"bagel\": null,\n  \"coffee cup\": null,\n  \"window\": null\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "882",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "box",
+        "label": "box",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bagel",
+        "label": "bagel",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "coffee cup",
+        "label": "coffee cup",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

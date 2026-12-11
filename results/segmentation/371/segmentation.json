@@ -1,0 +1,21 @@
+{
+  "input": {
+    "id": "371",
+    "prompts": [
+      "urn"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/371.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 0,
+    "count": 0,
+    "instances": []
+  }
+}

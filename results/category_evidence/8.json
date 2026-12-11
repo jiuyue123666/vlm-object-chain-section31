@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "building",
+    "crate",
+    "market",
+    "vegetable",
+    "apple"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "people",
+        "building": null,
+        "crate": null,
+        "market": "outdoor market",
+        "vegetable": null,
+        "apple": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"people\",\n  \"building\": null,\n  \"crate\": null,\n  \"market\": \"outdoor market\",\n  \"vegetable\": null,\n  \"apple\": null\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": null,
+        "building": null,
+        "crate": null,
+        "market": "A vibrant market scene",
+        "vegetable": null,
+        "apple": "green apples"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": null,\n  \"building\": null,\n  \"crate\": null,\n  \"market\": \"A vibrant market scene\",\n  \"vegetable\": null,\n  \"apple\": \"green apples\"\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "8",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "crate",
+        "label": "crate",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "market",
+        "label": "market",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "vegetable",
+        "label": "vegetable",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "apple",
+        "label": "apple",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

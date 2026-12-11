@@ -1,0 +1,160 @@
+{
+  "input": {
+    "id": "970",
+    "prompts": [
+      "person",
+      "projector",
+      "wii remote",
+      "couch",
+      "lamp",
+      "projected image",
+      "chair"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/970.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 11,
+    "count": 11,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "projected image",
+        "score": 0.9375,
+        "box_xyxy": [
+          135,
+          120,
+          348,
+          252
+        ],
+        "area_pixels": 22066
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.84375,
+        "box_xyxy": [
+          280,
+          27,
+          482,
+          415
+        ],
+        "area_pixels": 34047
+      },
+      {
+        "id": "3",
+        "prompt": "lamp",
+        "score": 0.82421875,
+        "box_xyxy": [
+          0,
+          94,
+          65,
+          212
+        ],
+        "area_pixels": 2121
+      },
+      {
+        "id": "4",
+        "prompt": "wii remote",
+        "score": 0.80078125,
+        "box_xyxy": [
+          269,
+          123,
+          311,
+          159
+        ],
+        "area_pixels": 409
+      },
+      {
+        "id": "5",
+        "prompt": "couch",
+        "score": 0.7578125,
+        "box_xyxy": [
+          12,
+          267,
+          350,
+          427
+        ],
+        "area_pixels": 19833
+      },
+      {
+        "id": "6",
+        "prompt": "person",
+        "score": 0.734375,
+        "box_xyxy": [
+          161,
+          202,
+          295,
+          384
+        ],
+        "area_pixels": 11224
+      },
+      {
+        "id": "7",
+        "prompt": "wii remote",
+        "score": 0.62109375,
+        "box_xyxy": [
+          327,
+          244,
+          344,
+          258
+        ],
+        "area_pixels": 186
+      },
+      {
+        "id": "8",
+        "prompt": "couch",
+        "score": 0.5703125,
+        "box_xyxy": [
+          14,
+          337,
+          351,
+          427
+        ],
+        "area_pixels": 12330
+      },
+      {
+        "id": "9",
+        "prompt": "person",
+        "score": 0.546875,
+        "box_xyxy": [
+          518,
+          90,
+          640,
+          421
+        ],
+        "area_pixels": 32026
+      },
+      {
+        "id": "10",
+        "prompt": "person",
+        "score": 0.5234375,
+        "box_xyxy": [
+          80,
+          241,
+          155,
+          341
+        ],
+        "area_pixels": 5031
+      },
+      {
+        "id": "11",
+        "prompt": "lamp",
+        "score": 0.50390625,
+        "box_xyxy": [
+          29,
+          165,
+          59,
+          193
+        ],
+        "area_pixels": 436
+      }
+    ]
+  }
+}

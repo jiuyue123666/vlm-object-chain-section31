@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "airplane",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "airplane": "A large airplane",
+        "tree": "lush green foliage"
+      },
+      "attempts": [
+        {
+          "text": "{\"airplane\":\"A large airplane\",\"tree\":\"lush green foliage\"}",
+          "generated_tokens": 15,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "airplane": "airplane wing and fuselage",
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\"airplane\": \"airplane wing and fuselage\", \"tree\": null}",
+          "generated_tokens": 18,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "66",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "airplane",
+        "label": "airplane",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "input": {
+    "id": "929",
+    "prompts": [
+      "bench",
+      "table",
+      "fence",
+      "brick",
+      "beach",
+      "ocean",
+      "sky",
+      "land"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/929.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 547,
+    "candidates": 10,
+    "count": 9,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "sky",
+        "score": 0.98046875,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          157
+        ],
+        "area_pixels": 91613
+      },
+      {
+        "id": "2",
+        "prompt": "bench",
+        "score": 0.90625,
+        "box_xyxy": [
+          192,
+          246,
+          382,
+          333
+        ],
+        "area_pixels": 9283
+      },
+      {
+        "id": "3",
+        "prompt": "ocean",
+        "score": 0.90625,
+        "box_xyxy": [
+          0,
+          152,
+          609,
+          292
+        ],
+        "area_pixels": 47293
+      },
+      {
+        "id": "4",
+        "prompt": "beach",
+        "score": 0.8515625,
+        "box_xyxy": [
+          279,
+          159,
+          638,
+          215
+        ],
+        "area_pixels": 5255
+      },
+      {
+        "id": "5",
+        "prompt": "fence",
+        "score": 0.7734375,
+        "box_xyxy": [
+          0,
+          214,
+          640,
+          299
+        ],
+        "area_pixels": 4783
+      },
+      {
+        "id": "6",
+        "prompt": "table",
+        "score": 0.76953125,
+        "box_xyxy": [
+          183,
+          295,
+          417,
+          532
+        ],
+        "area_pixels": 23417
+      },
+      {
+        "id": "7",
+        "prompt": "bench",
+        "score": 0.7109375,
+        "box_xyxy": [
+          397,
+          350,
+          511,
+          456
+        ],
+        "area_pixels": 6207
+      },
+      {
+        "id": "8",
+        "prompt": "bench",
+        "score": 0.69140625,
+        "box_xyxy": [
+          99,
+          349,
+          197,
+          455
+        ],
+        "area_pixels": 6732
+      },
+      {
+        "id": "9",
+        "prompt": "land",
+        "score": 0.6171875,
+        "box_xyxy": [
+          289,
+          129,
+          640,
+          215
+        ],
+        "area_pixels": 20354
+      }
+    ]
+  }
+}

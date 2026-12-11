@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "scissors",
+    "pencil",
+    "thread",
+    "needle"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "scissors": "scissors",
+        "pencil": "pencil",
+        "thread": "spool of thread",
+        "needle": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"scissors\": \"scissors\",\n  \"pencil\": \"pencil\",\n  \"thread\": \"spool of thread\",\n  \"needle\": null\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "scissors": "scissors",
+        "pencil": "pencil",
+        "thread": null,
+        "needle": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"scissors\": \"scissors\",\n  \"pencil\": \"pencil\",\n  \"thread\": null,\n  \"needle\": null\n}",
+          "generated_tokens": 33,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "24",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "scissors",
+        "label": "scissors",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pencil",
+        "label": "pencil",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "thread",
+        "label": "thread",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "needle",
+        "label": "needle",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

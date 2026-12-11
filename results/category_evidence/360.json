@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "trash can",
+    "stool",
+    "fridge",
+    "bottle",
+    "wine glass",
+    "cabinet"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A man",
+        "trash can": null,
+        "stool": "a stool",
+        "fridge": null,
+        "bottle": null,
+        "wine glass": null,
+        "cabinet": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A man\",\n  \"trash can\": null,\n  \"stool\": \"a stool\",\n  \"fridge\": null,\n  \"bottle\": null,\n  \"wine glass\": null,\n  \"cabinet\": null\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "trash can": null,
+        "stool": null,
+        "fridge": null,
+        "bottle": "a bottle",
+        "wine glass": "a glass of wine",
+        "cabinet": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"trash can\": null,\n  \"stool\": null,\n  \"fridge\": null,\n  \"bottle\": \"a bottle\",\n  \"wine glass\": \"a glass of wine\",\n  \"cabinet\": null\n}",
+          "generated_tokens": 59,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "360",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "trash can",
+        "label": "trash can",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "stool",
+        "label": "stool",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "fridge",
+        "label": "fridge",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bottle",
+        "label": "bottle",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "wine glass",
+        "label": "wine glass",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "cabinet",
+        "label": "cabinet",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

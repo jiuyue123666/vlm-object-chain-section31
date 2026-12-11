@@ -1,0 +1,149 @@
+{
+  "input": {
+    "id": "610",
+    "prompts": [
+      "person",
+      "couch",
+      "remote",
+      "cup",
+      "glass",
+      "controller",
+      "shelf",
+      "plant"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/610.jpg"
+  },
+  "target": {
+    "width": 500,
+    "height": 375,
+    "candidates": 12,
+    "count": 10,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.9609375,
+        "box_xyxy": [
+          190,
+          0,
+          493,
+          375
+        ],
+        "area_pixels": 37494
+      },
+      {
+        "id": "2",
+        "prompt": "cup",
+        "score": 0.9609375,
+        "box_xyxy": [
+          384,
+          218,
+          429,
+          282
+        ],
+        "area_pixels": 2488
+      },
+      {
+        "id": "3",
+        "prompt": "controller",
+        "score": 0.91015625,
+        "box_xyxy": [
+          57,
+          236,
+          110,
+          274
+        ],
+        "area_pixels": 697
+      },
+      {
+        "id": "4",
+        "prompt": "person",
+        "score": 0.90234375,
+        "box_xyxy": [
+          0,
+          52,
+          287,
+          326
+        ],
+        "area_pixels": 18490
+      },
+      {
+        "id": "5",
+        "prompt": "person",
+        "score": 0.88671875,
+        "box_xyxy": [
+          65,
+          77,
+          291,
+          374
+        ],
+        "area_pixels": 28419
+      },
+      {
+        "id": "6",
+        "prompt": "couch",
+        "score": 0.8359375,
+        "box_xyxy": [
+          217,
+          98,
+          392,
+          375
+        ],
+        "area_pixels": 7514
+      },
+      {
+        "id": "7",
+        "prompt": "glass",
+        "score": 0.7734375,
+        "box_xyxy": [
+          132,
+          113,
+          184,
+          128
+        ],
+        "area_pixels": 254
+      },
+      {
+        "id": "8",
+        "prompt": "glass",
+        "score": 0.7578125,
+        "box_xyxy": [
+          237,
+          74,
+          273,
+          89
+        ],
+        "area_pixels": 228
+      },
+      {
+        "id": "9",
+        "prompt": "glass",
+        "score": 0.7421875,
+        "box_xyxy": [
+          387,
+          22,
+          439,
+          39
+        ],
+        "area_pixels": 289
+      },
+      {
+        "id": "10",
+        "prompt": "plant",
+        "score": 0.70703125,
+        "box_xyxy": [
+          216,
+          0,
+          283,
+          56
+        ],
+        "area_pixels": 1785
+      }
+    ]
+  }
+}

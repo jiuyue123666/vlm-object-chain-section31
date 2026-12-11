@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "bottle",
+    "door",
+    "toilet",
+    "wall",
+    "tile",
+    "handle"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bottle": null,
+        "door": null,
+        "toilet": "toilet",
+        "wall": "white tiles",
+        "tile": "white tiles",
+        "handle": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bottle\": null,\n  \"door\": null,\n  \"toilet\": \"toilet\",\n  \"wall\": \"white tiles\",\n  \"tile\": \"white tiles\",\n  \"handle\": null\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bottle": null,
+        "door": null,
+        "toilet": null,
+        "wall": "brown tiled",
+        "tile": "tiled",
+        "handle": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bottle\": null,\n  \"door\": null,\n  \"toilet\": null,\n  \"wall\": \"brown tiled\",\n  \"tile\": \"tiled\",\n  \"handle\": null\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "114",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bottle",
+        "label": "bottle",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "toilet",
+        "label": "toilet",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tile",
+        "label": "tile",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "handle",
+        "label": "handle",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

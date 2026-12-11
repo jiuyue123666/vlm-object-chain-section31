@@ -1,0 +1,56 @@
+{
+  "status": "complete",
+  "categories": [
+    "bird"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bird": "A bird"
+      },
+      "attempts": [
+        {
+          "text": "{\"categories\": [\"bird\"], \"description\": \"A bird stands on snow-covered ground near scattered green objects.\"}",
+          "generated_tokens": 24,
+          "hit_token_limit": false,
+          "parse_error": "Expected a JSON object with exactly the supplied category keys"
+        },
+        {
+          "text": "{\"bird\":\"A bird\"}",
+          "generated_tokens": 7,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bird": "A bird"
+      },
+      "attempts": [
+        {
+          "text": "{\"categories\": [\"bird\"], \"description\": \"A bird perches on a railing at night, illuminated by artificial light, near hanging ornaments.\"}",
+          "generated_tokens": 31,
+          "hit_token_limit": false,
+          "parse_error": "Expected a JSON object with exactly the supplied category keys"
+        },
+        {
+          "text": "{\"bird\":\"A bird\"}",
+          "generated_tokens": 7,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "219",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bird",
+        "label": "bird",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "toilet",
+    "bathtub",
+    "sink"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "toilet": "toilet",
+        "bathtub": "bathtub",
+        "sink": "sink"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"toilet\": \"toilet\",\n  \"bathtub\": \"bathtub\",\n  \"sink\": \"sink\"\n}",
+          "generated_tokens": 28,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "toilet": "A modern bathroom with a toilet and bidet",
+        "bathtub": null,
+        "sink": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"toilet\": \"A modern bathroom with a toilet and bidet\",\n  \"bathtub\": null,\n  \"sink\": null\n}",
+          "generated_tokens": 32,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "283",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "toilet",
+        "label": "toilet",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bathtub",
+        "label": "bathtub",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

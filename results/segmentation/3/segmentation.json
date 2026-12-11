@@ -1,0 +1,279 @@
+{
+  "input": {
+    "id": "3",
+    "prompts": [
+      "scissors",
+      "bolt",
+      "nut",
+      "rusty metal block",
+      "plant",
+      "leaf"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/3.jpg"
+  },
+  "target": {
+    "width": 427,
+    "height": 640,
+    "candidates": 21,
+    "count": 21,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "scissors",
+        "score": 0.984375,
+        "box_xyxy": [
+          147,
+          38,
+          347,
+          539
+        ],
+        "area_pixels": 32145
+      },
+      {
+        "id": "2",
+        "prompt": "bolt",
+        "score": 0.93359375,
+        "box_xyxy": [
+          5,
+          309,
+          116,
+          492
+        ],
+        "area_pixels": 10856
+      },
+      {
+        "id": "3",
+        "prompt": "leaf",
+        "score": 0.77734375,
+        "box_xyxy": [
+          301,
+          530,
+          359,
+          629
+        ],
+        "area_pixels": 3510
+      },
+      {
+        "id": "4",
+        "prompt": "leaf",
+        "score": 0.765625,
+        "box_xyxy": [
+          107,
+          279,
+          201,
+          397
+        ],
+        "area_pixels": 5911
+      },
+      {
+        "id": "5",
+        "prompt": "leaf",
+        "score": 0.7578125,
+        "box_xyxy": [
+          348,
+          86,
+          426,
+          327
+        ],
+        "area_pixels": 14263
+      },
+      {
+        "id": "6",
+        "prompt": "bolt",
+        "score": 0.7421875,
+        "box_xyxy": [
+          243,
+          594,
+          286,
+          640
+        ],
+        "area_pixels": 1565
+      },
+      {
+        "id": "7",
+        "prompt": "leaf",
+        "score": 0.73046875,
+        "box_xyxy": [
+          333,
+          300,
+          391,
+          409
+        ],
+        "area_pixels": 2798
+      },
+      {
+        "id": "8",
+        "prompt": "leaf",
+        "score": 0.7265625,
+        "box_xyxy": [
+          97,
+          396,
+          160,
+          453
+        ],
+        "area_pixels": 1629
+      },
+      {
+        "id": "9",
+        "prompt": "rusty metal block",
+        "score": 0.70703125,
+        "box_xyxy": [
+          7,
+          455,
+          308,
+          640
+        ],
+        "area_pixels": 33667
+      },
+      {
+        "id": "10",
+        "prompt": "leaf",
+        "score": 0.6484375,
+        "box_xyxy": [
+          101,
+          196,
+          164,
+          370
+        ],
+        "area_pixels": 4920
+      },
+      {
+        "id": "11",
+        "prompt": "leaf",
+        "score": 0.64453125,
+        "box_xyxy": [
+          394,
+          63,
+          427,
+          123
+        ],
+        "area_pixels": 1190
+      },
+      {
+        "id": "12",
+        "prompt": "leaf",
+        "score": 0.63671875,
+        "box_xyxy": [
+          83,
+          135,
+          116,
+          221
+        ],
+        "area_pixels": 1220
+      },
+      {
+        "id": "13",
+        "prompt": "leaf",
+        "score": 0.625,
+        "box_xyxy": [
+          0,
+          104,
+          23,
+          216
+        ],
+        "area_pixels": 1777
+      },
+      {
+        "id": "14",
+        "prompt": "leaf",
+        "score": 0.609375,
+        "box_xyxy": [
+          0,
+          415,
+          19,
+          471
+        ],
+        "area_pixels": 736
+      },
+      {
+        "id": "15",
+        "prompt": "leaf",
+        "score": 0.6015625,
+        "box_xyxy": [
+          120,
+          417,
+          182,
+          469
+        ],
+        "area_pixels": 1969
+      },
+      {
+        "id": "16",
+        "prompt": "leaf",
+        "score": 0.59765625,
+        "box_xyxy": [
+          200,
+          7,
+          286,
+          46
+        ],
+        "area_pixels": 1499
+      },
+      {
+        "id": "17",
+        "prompt": "leaf",
+        "score": 0.59765625,
+        "box_xyxy": [
+          0,
+          351,
+          33,
+          428
+        ],
+        "area_pixels": 1634
+      },
+      {
+        "id": "18",
+        "prompt": "leaf",
+        "score": 0.53515625,
+        "box_xyxy": [
+          339,
+          444,
+          381,
+          482
+        ],
+        "area_pixels": 849
+      },
+      {
+        "id": "19",
+        "prompt": "leaf",
+        "score": 0.5234375,
+        "box_xyxy": [
+          126,
+          365,
+          191,
+          432
+        ],
+        "area_pixels": 2255
+      },
+      {
+        "id": "20",
+        "prompt": "leaf",
+        "score": 0.51171875,
+        "box_xyxy": [
+          398,
+          300,
+          427,
+          386
+        ],
+        "area_pixels": 1527
+      },
+      {
+        "id": "21",
+        "prompt": "leaf",
+        "score": 0.50390625,
+        "box_xyxy": [
+          387,
+          301,
+          427,
+          443
+        ],
+        "area_pixels": 1977
+      }
+    ]
+  }
+}

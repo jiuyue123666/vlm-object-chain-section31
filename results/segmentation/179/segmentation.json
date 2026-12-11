@@ -1,0 +1,73 @@
+{
+  "input": {
+    "id": "179",
+    "prompts": [
+      "mouse",
+      "keyboard",
+      "camera lens cap",
+      "remote control"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/179.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 463,
+    "candidates": 4,
+    "count": 4,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "mouse",
+        "score": 0.953125,
+        "box_xyxy": [
+          0,
+          65,
+          149,
+          400
+        ],
+        "area_pixels": 45506
+      },
+      {
+        "id": "2",
+        "prompt": "remote control",
+        "score": 0.93359375,
+        "box_xyxy": [
+          486,
+          0,
+          640,
+          463
+        ],
+        "area_pixels": 70652
+      },
+      {
+        "id": "3",
+        "prompt": "keyboard",
+        "score": 0.92578125,
+        "box_xyxy": [
+          149,
+          0,
+          285,
+          463
+        ],
+        "area_pixels": 61883
+      },
+      {
+        "id": "4",
+        "prompt": "camera lens cap",
+        "score": 0.89453125,
+        "box_xyxy": [
+          286,
+          161,
+          485,
+          404
+        ],
+        "area_pixels": 44759
+      }
+    ]
+  }
+}

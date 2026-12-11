@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "kite"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "kite": "colorful kites"
+      },
+      "attempts": [
+        {
+          "text": "{\"kite\":\"colorful kites\"}",
+          "generated_tokens": 10,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "kite": "Kites"
+      },
+      "attempts": [
+        {
+          "text": "{\"kite\":\"Kites\"}",
+          "generated_tokens": 8,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "549",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "kite",
+        "label": "kite",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "zebra",
+    "person",
+    "camera",
+    "baby carriage",
+    "fence",
+    "tree",
+    "rock"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "zebra": "Zebras",
+        "person": "people",
+        "camera": null,
+        "baby carriage": null,
+        "fence": "fence",
+        "tree": null,
+        "rock": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"zebra\": \"Zebras\",\n  \"person\": \"people\",\n  \"camera\": null,\n  \"baby carriage\": null,\n  \"fence\": \"fence\",\n  \"tree\": null,\n  \"rock\": null\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "zebra": "Two zebras",
+        "person": "people",
+        "camera": null,
+        "baby carriage": null,
+        "fence": "a fence",
+        "tree": null,
+        "rock": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"zebra\": \"Two zebras\",\n  \"person\": \"people\",\n  \"camera\": null,\n  \"baby carriage\": null,\n  \"fence\": \"a fence\",\n  \"tree\": null,\n  \"rock\": null\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "947",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "zebra",
+        "label": "zebra",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "camera",
+        "label": "camera",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "baby carriage",
+        "label": "baby carriage",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "rock",
+        "label": "rock",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

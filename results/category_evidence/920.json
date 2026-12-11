@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "sandals",
+    "tape",
+    "stick",
+    "kite",
+    "hair clip"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "Children",
+        "sandals": null,
+        "tape": null,
+        "stick": "sticks",
+        "kite": "kites",
+        "hair clip": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"Children\",\n  \"sandals\": null,\n  \"tape\": null,\n  \"stick\": \"sticks\",\n  \"kite\": \"kites\",\n  \"hair clip\": null\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "Children",
+        "sandals": null,
+        "tape": null,
+        "stick": null,
+        "kite": "kites",
+        "hair clip": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"Children\",\n  \"sandals\": null,\n  \"tape\": null,\n  \"stick\": null,\n  \"kite\": \"kites\",\n  \"hair clip\": null\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "920",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sandals",
+        "label": "sandals",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tape",
+        "label": "tape",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "stick",
+        "label": "stick",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "kite",
+        "label": "kite",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "hair clip",
+        "label": "hair clip",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

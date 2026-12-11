@@ -1,0 +1,169 @@
+{
+  "input": {
+    "id": "50",
+    "prompts": [
+      "broccoli",
+      "salmon",
+      "cheese",
+      "fork"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/50.jpg"
+  },
+  "target": {
+    "width": 612,
+    "height": 612,
+    "candidates": 12,
+    "count": 12,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "fork",
+        "score": 0.91015625,
+        "box_xyxy": [
+          98,
+          548,
+          246,
+          612
+        ],
+        "area_pixels": 5771
+      },
+      {
+        "id": "2",
+        "prompt": "broccoli",
+        "score": 0.89453125,
+        "box_xyxy": [
+          228,
+          41,
+          334,
+          150
+        ],
+        "area_pixels": 8530
+      },
+      {
+        "id": "3",
+        "prompt": "broccoli",
+        "score": 0.8828125,
+        "box_xyxy": [
+          0,
+          152,
+          141,
+          323
+        ],
+        "area_pixels": 19995
+      },
+      {
+        "id": "4",
+        "prompt": "broccoli",
+        "score": 0.8515625,
+        "box_xyxy": [
+          0,
+          52,
+          83,
+          154
+        ],
+        "area_pixels": 6529
+      },
+      {
+        "id": "5",
+        "prompt": "broccoli",
+        "score": 0.828125,
+        "box_xyxy": [
+          162,
+          138,
+          297,
+          249
+        ],
+        "area_pixels": 11322
+      },
+      {
+        "id": "6",
+        "prompt": "salmon",
+        "score": 0.82421875,
+        "box_xyxy": [
+          228,
+          69,
+          612,
+          611
+        ],
+        "area_pixels": 128341
+      },
+      {
+        "id": "7",
+        "prompt": "broccoli",
+        "score": 0.76171875,
+        "box_xyxy": [
+          32,
+          0,
+          261,
+          172
+        ],
+        "area_pixels": 24777
+      },
+      {
+        "id": "8",
+        "prompt": "broccoli",
+        "score": 0.69140625,
+        "box_xyxy": [
+          0,
+          0,
+          38,
+          56
+        ],
+        "area_pixels": 1819
+      },
+      {
+        "id": "9",
+        "prompt": "salmon",
+        "score": 0.66796875,
+        "box_xyxy": [
+          153,
+          287,
+          442,
+          612
+        ],
+        "area_pixels": 45998
+      },
+      {
+        "id": "10",
+        "prompt": "cheese",
+        "score": 0.5625,
+        "box_xyxy": [
+          0,
+          323,
+          123,
+          612
+        ],
+        "area_pixels": 25453
+      },
+      {
+        "id": "11",
+        "prompt": "salmon",
+        "score": 0.51953125,
+        "box_xyxy": [
+          153,
+          399,
+          442,
+          612
+        ],
+        "area_pixels": 34759
+      },
+      {
+        "id": "12",
+        "prompt": "salmon",
+        "score": 0.50390625,
+        "box_xyxy": [
+          257,
+          599,
+          301,
+          612
+        ],
+        "area_pixels": 356
+      }
+    ]
+  }
+}

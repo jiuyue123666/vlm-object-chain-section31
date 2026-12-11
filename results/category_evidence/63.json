@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "suitcase",
+    "person",
+    "pillar"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "suitcase": "suitcase with polka dots",
+        "person": "A woman and child",
+        "pillar": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"suitcase\": \"suitcase with polka dots\",\n  \"person\": \"A woman and child\",\n  \"pillar\": null\n}",
+          "generated_tokens": 32,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "suitcase": "decorated suitcases",
+        "person": "child",
+        "pillar": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"suitcase\": \"decorated suitcases\",\n  \"person\": \"child\",\n  \"pillar\": null\n}",
+          "generated_tokens": 27,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "63",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "suitcase",
+        "label": "suitcase",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pillar",
+        "label": "pillar",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

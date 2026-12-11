@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "swan",
+    "boat"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "swan": "Swans",
+        "boat": "boats"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"swan\": \"Swans\",\n  \"boat\": \"boats\"\n}",
+          "generated_tokens": 19,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "swan": "Swans",
+        "boat": null
+      },
+      "attempts": [
+        {
+          "text": "{\"swan\":\"Swans\",\"boat\":null}",
+          "generated_tokens": 12,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "353",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "swan",
+        "label": "swan",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "boat",
+        "label": "boat",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

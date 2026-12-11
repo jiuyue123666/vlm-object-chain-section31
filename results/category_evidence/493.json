@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "truck",
+    "car",
+    "bus",
+    "sidewalk",
+    "street",
+    "house",
+    "grass"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "truck": "A blue truck",
+        "car": null,
+        "bus": null,
+        "sidewalk": null,
+        "street": "wet road",
+        "house": "lined with houses",
+        "grass": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"truck\": \"A blue truck\",\n  \"car\": null,\n  \"bus\": null,\n  \"sidewalk\": null,\n  \"street\": \"wet road\",\n  \"house\": \"lined with houses\",\n  \"grass\": null\n}",
+          "generated_tokens": 56,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "truck": "yellow and blue truck",
+        "car": null,
+        "bus": null,
+        "sidewalk": null,
+        "street": "road",
+        "house": "houses",
+        "grass": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"truck\": \"yellow and blue truck\",\n  \"car\": null,\n  \"bus\": null,\n  \"sidewalk\": null,\n  \"street\": \"road\",\n  \"house\": \"houses\",\n  \"grass\": null\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "493",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "truck",
+        "label": "truck",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bus",
+        "label": "bus",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "street",
+        "label": "street",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "house",
+        "label": "house",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

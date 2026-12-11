@@ -1,0 +1,86 @@
+{
+  "input": {
+    "id": "783",
+    "prompts": [
+      "sidewalk",
+      "motorcycle",
+      "car",
+      "sign",
+      "curb"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/783.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 5,
+    "count": 5,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "motorcycle",
+        "score": 0.97265625,
+        "box_xyxy": [
+          157,
+          87,
+          630,
+          376
+        ],
+        "area_pixels": 84796
+      },
+      {
+        "id": "2",
+        "prompt": "car",
+        "score": 0.9609375,
+        "box_xyxy": [
+          351,
+          2,
+          621,
+          220
+        ],
+        "area_pixels": 30082
+      },
+      {
+        "id": "3",
+        "prompt": "sign",
+        "score": 0.953125,
+        "box_xyxy": [
+          41,
+          41,
+          138,
+          102
+        ],
+        "area_pixels": 5184
+      },
+      {
+        "id": "4",
+        "prompt": "sidewalk",
+        "score": 0.796875,
+        "box_xyxy": [
+          0,
+          73,
+          349,
+          425
+        ],
+        "area_pixels": 46560
+      },
+      {
+        "id": "5",
+        "prompt": "curb",
+        "score": 0.6640625,
+        "box_xyxy": [
+          0,
+          124,
+          349,
+          426
+        ],
+        "area_pixels": 13776
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "screen",
+    "button",
+    "cord"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "screen": null,
+        "button": null,
+        "cord": "charger"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"screen\": null,\n  \"button\": null,\n  \"cord\": \"charger\"\n}",
+          "generated_tokens": 22,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "screen": null,
+        "button": null,
+        "cord": "cordless phone"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"screen\": null,\n  \"button\": null,\n  \"cord\": \"cordless phone\"\n}",
+          "generated_tokens": 24,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "292",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "screen",
+        "label": "screen",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "button",
+        "label": "button",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cord",
+        "label": "cord",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

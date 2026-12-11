@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "suitcase",
+    "plaque"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A couple",
+        "suitcase": "large suitcase sculpture",
+        "plaque": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A couple\",\n  \"suitcase\": \"large suitcase sculpture\",\n  \"plaque\": null\n}",
+          "generated_tokens": 28,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "man",
+        "suitcase": "A large suitcase made of green grass",
+        "plaque": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"man\",\n  \"suitcase\": \"A large suitcase made of green grass\",\n  \"plaque\": null\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "564",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "suitcase",
+        "label": "suitcase",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "plaque",
+        "label": "plaque",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

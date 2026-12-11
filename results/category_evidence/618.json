@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "towel rack",
+    "towel",
+    "bottle",
+    "mirror",
+    "window",
+    "sink"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "towel rack": "towel rack",
+        "towel": null,
+        "bottle": null,
+        "mirror": "mirror cabinet",
+        "window": "frosted window",
+        "sink": "white sink"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"towel rack\": \"towel rack\",\n  \"towel\": null,\n  \"bottle\": null,\n  \"mirror\": \"mirror cabinet\",\n  \"window\": \"frosted window\",\n  \"sink\": \"white sink\"\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "towel rack": "side",
+        "towel": "hanging",
+        "bottle": "hand soap",
+        "mirror": null,
+        "window": null,
+        "sink": "bathroom"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"towel rack\": \"side\",\n  \"towel\": \"hanging\",\n  \"bottle\": \"hand soap\",\n  \"mirror\": null,\n  \"window\": null,\n  \"sink\": \"bathroom\"\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "618",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "towel rack",
+        "label": "towel rack",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "towel",
+        "label": "towel",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "bottle",
+        "label": "bottle",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "mirror",
+        "label": "mirror",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

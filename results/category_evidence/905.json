@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "rug",
+    "television",
+    "mirror",
+    "lamp",
+    "wall",
+    "drawer",
+    "fireplace"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "rug": "patterned rugs",
+        "television": "TV",
+        "mirror": null,
+        "lamp": null,
+        "wall": null,
+        "drawer": null,
+        "fireplace": "fireplace"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"rug\": \"patterned rugs\",\n  \"television\": \"TV\",\n  \"mirror\": null,\n  \"lamp\": null,\n  \"wall\": null,\n  \"drawer\": null,\n  \"fireplace\": \"fireplace\"\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "rug": "patterned rug",
+        "television": "vintage television",
+        "mirror": null,
+        "lamp": null,
+        "wall": null,
+        "drawer": null,
+        "fireplace": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"rug\": \"patterned rug\",\n  \"television\": \"vintage television\",\n  \"mirror\": null,\n  \"lamp\": null,\n  \"wall\": null,\n  \"drawer\": null,\n  \"fireplace\": null\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "905",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "rug",
+        "label": "rug",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "television",
+        "label": "television",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "mirror",
+        "label": "mirror",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "drawer",
+        "label": "drawer",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "fireplace",
+        "label": "fireplace",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

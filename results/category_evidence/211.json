@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "dog",
+    "fence",
+    "shadow",
+    "lemon",
+    "tree",
+    "concrete"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "dog": "brown dog",
+        "fence": null,
+        "shadow": null,
+        "lemon": "lemon tree",
+        "tree": "lemon tree",
+        "concrete": "concrete ledge"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"dog\": \"brown dog\",\n  \"fence\": null,\n  \"shadow\": null,\n  \"lemon\": \"lemon tree\",\n  \"tree\": \"lemon tree\",\n  \"concrete\": \"concrete ledge\"\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "dog": "A dog",
+        "fence": null,
+        "shadow": null,
+        "lemon": null,
+        "tree": null,
+        "concrete": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"dog\": \"A dog\",\n  \"fence\": null,\n  \"shadow\": null,\n  \"lemon\": null,\n  \"tree\": null,\n  \"concrete\": null\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "211",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "dog",
+        "label": "dog",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "shadow",
+        "label": "shadow",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "lemon",
+        "label": "lemon",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "concrete",
+        "label": "concrete",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

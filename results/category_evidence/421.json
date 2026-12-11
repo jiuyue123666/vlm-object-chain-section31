@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "motorcycle",
+    "camper",
+    "car",
+    "grass"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "motorcycle": "A vintage motorcycle",
+        "camper": "a camper",
+        "car": "Mitsubishi vehicle",
+        "grass": "on grass"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"motorcycle\": \"A vintage motorcycle\",\n  \"camper\": \"a camper\",\n  \"car\": \"Mitsubishi vehicle\",\n  \"grass\": \"on grass\"\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "motorcycle": "An old, rusty motorcycle",
+        "camper": null,
+        "car": null,
+        "grass": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"motorcycle\": \"An old, rusty motorcycle\",\n  \"camper\": null,\n  \"car\": null,\n  \"grass\": null\n}",
+          "generated_tokens": 34,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "421",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "motorcycle",
+        "label": "motorcycle",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "camper",
+        "label": "camper",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

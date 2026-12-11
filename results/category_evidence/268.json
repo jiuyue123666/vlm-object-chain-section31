@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "toilet",
+    "door",
+    "wall",
+    "floor",
+    "tile",
+    "pipe"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "toilet": null,
+        "door": null,
+        "wall": null,
+        "floor": "flooring",
+        "tile": null,
+        "pipe": "pipes"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"toilet\": null,\n  \"door\": null,\n  \"wall\": null,\n  \"floor\": \"flooring\",\n  \"tile\": null,\n  \"pipe\": \"pipes\"\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "toilet": "a toilet",
+        "door": null,
+        "wall": "exposed walls",
+        "floor": null,
+        "tile": null,
+        "pipe": "plumbing"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"toilet\": \"a toilet\",\n  \"door\": null,\n  \"wall\": \"exposed walls\",\n  \"floor\": null,\n  \"tile\": null,\n  \"pipe\": \"plumbing\"\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "268",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "toilet",
+        "label": "toilet",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "floor",
+        "label": "floor",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tile",
+        "label": "tile",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pipe",
+        "label": "pipe",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

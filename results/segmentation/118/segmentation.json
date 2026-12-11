@@ -1,0 +1,269 @@
+{
+  "input": {
+    "id": "118",
+    "prompts": [
+      "bus",
+      "person",
+      "bicycle",
+      "tree",
+      "sign",
+      "sidewalk",
+      "building",
+      "street"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/118.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 358,
+    "candidates": 21,
+    "count": 20,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "bus",
+        "score": 0.9609375,
+        "box_xyxy": [
+          89,
+          93,
+          572,
+          314
+        ],
+        "area_pixels": 88316
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.88671875,
+        "box_xyxy": [
+          0,
+          183,
+          27,
+          312
+        ],
+        "area_pixels": 1293
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.8828125,
+        "box_xyxy": [
+          591,
+          190,
+          623,
+          250
+        ],
+        "area_pixels": 772
+      },
+      {
+        "id": "4",
+        "prompt": "sidewalk",
+        "score": 0.875,
+        "box_xyxy": [
+          0,
+          213,
+          640,
+          343
+        ],
+        "area_pixels": 6367
+      },
+      {
+        "id": "5",
+        "prompt": "bicycle",
+        "score": 0.8671875,
+        "box_xyxy": [
+          595,
+          220,
+          617,
+          273
+        ],
+        "area_pixels": 758
+      },
+      {
+        "id": "6",
+        "prompt": "street",
+        "score": 0.86328125,
+        "box_xyxy": [
+          2,
+          244,
+          640,
+          358
+        ],
+        "area_pixels": 36261
+      },
+      {
+        "id": "7",
+        "prompt": "person",
+        "score": 0.796875,
+        "box_xyxy": [
+          6,
+          163,
+          33,
+          257
+        ],
+        "area_pixels": 1412
+      },
+      {
+        "id": "8",
+        "prompt": "person",
+        "score": 0.78515625,
+        "box_xyxy": [
+          60,
+          238,
+          82,
+          287
+        ],
+        "area_pixels": 566
+      },
+      {
+        "id": "9",
+        "prompt": "tree",
+        "score": 0.75390625,
+        "box_xyxy": [
+          4,
+          0,
+          214,
+          93
+        ],
+        "area_pixels": 9767
+      },
+      {
+        "id": "10",
+        "prompt": "person",
+        "score": 0.70703125,
+        "box_xyxy": [
+          633,
+          185,
+          640,
+          214
+        ],
+        "area_pixels": 165
+      },
+      {
+        "id": "11",
+        "prompt": "sign",
+        "score": 0.703125,
+        "box_xyxy": [
+          0,
+          112,
+          38,
+          128
+        ],
+        "area_pixels": 521
+      },
+      {
+        "id": "12",
+        "prompt": "person",
+        "score": 0.6640625,
+        "box_xyxy": [
+          507,
+          195,
+          525,
+          211
+        ],
+        "area_pixels": 180
+      },
+      {
+        "id": "13",
+        "prompt": "sign",
+        "score": 0.6640625,
+        "box_xyxy": [
+          97,
+          97,
+          257,
+          138
+        ],
+        "area_pixels": 5286
+      },
+      {
+        "id": "14",
+        "prompt": "person",
+        "score": 0.6484375,
+        "box_xyxy": [
+          125,
+          183,
+          135,
+          213
+        ],
+        "area_pixels": 209
+      },
+      {
+        "id": "15",
+        "prompt": "tree",
+        "score": 0.64453125,
+        "box_xyxy": [
+          221,
+          0,
+          463,
+          102
+        ],
+        "area_pixels": 10159
+      },
+      {
+        "id": "16",
+        "prompt": "tree",
+        "score": 0.58984375,
+        "box_xyxy": [
+          413,
+          0,
+          640,
+          185
+        ],
+        "area_pixels": 24245
+      },
+      {
+        "id": "17",
+        "prompt": "person",
+        "score": 0.57421875,
+        "box_xyxy": [
+          248,
+          173,
+          295,
+          213
+        ],
+        "area_pixels": 658
+      },
+      {
+        "id": "18",
+        "prompt": "person",
+        "score": 0.5546875,
+        "box_xyxy": [
+          209,
+          175,
+          227,
+          210
+        ],
+        "area_pixels": 442
+      },
+      {
+        "id": "19",
+        "prompt": "sign",
+        "score": 0.54296875,
+        "box_xyxy": [
+          0,
+          143,
+          53,
+          276
+        ],
+        "area_pixels": 4794
+      },
+      {
+        "id": "20",
+        "prompt": "building",
+        "score": 0.515625,
+        "box_xyxy": [
+          0,
+          0,
+          396,
+          230
+        ],
+        "area_pixels": 20201
+      }
+    ]
+  }
+}

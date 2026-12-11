@@ -1,0 +1,233 @@
+{
+  "input": {
+    "id": "657",
+    "prompts": [
+      "spice rack",
+      "stove",
+      "cutting board",
+      "knife block",
+      "oven",
+      "tile",
+      "apron",
+      "hanger"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/657.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 19,
+    "count": 17,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "stove",
+        "score": 0.90625,
+        "box_xyxy": [
+          114,
+          316,
+          526,
+          438
+        ],
+        "area_pixels": 38621
+      },
+      {
+        "id": "2",
+        "prompt": "spice rack",
+        "score": 0.8828125,
+        "box_xyxy": [
+          86,
+          183,
+          187,
+          339
+        ],
+        "area_pixels": 8356
+      },
+      {
+        "id": "3",
+        "prompt": "tile",
+        "score": 0.8125,
+        "box_xyxy": [
+          158,
+          68,
+          287,
+          187
+        ],
+        "area_pixels": 14650
+      },
+      {
+        "id": "4",
+        "prompt": "tile",
+        "score": 0.8046875,
+        "box_xyxy": [
+          289,
+          189,
+          419,
+          315
+        ],
+        "area_pixels": 15771
+      },
+      {
+        "id": "5",
+        "prompt": "tile",
+        "score": 0.8046875,
+        "box_xyxy": [
+          287,
+          67,
+          424,
+          189
+        ],
+        "area_pixels": 16040
+      },
+      {
+        "id": "6",
+        "prompt": "tile",
+        "score": 0.78125,
+        "box_xyxy": [
+          38,
+          92,
+          160,
+          184
+        ],
+        "area_pixels": 10216
+      },
+      {
+        "id": "7",
+        "prompt": "tile",
+        "score": 0.77734375,
+        "box_xyxy": [
+          176,
+          186,
+          288,
+          311
+        ],
+        "area_pixels": 12402
+      },
+      {
+        "id": "8",
+        "prompt": "tile",
+        "score": 0.7734375,
+        "box_xyxy": [
+          0,
+          98,
+          43,
+          183
+        ],
+        "area_pixels": 3365
+      },
+      {
+        "id": "9",
+        "prompt": "tile",
+        "score": 0.765625,
+        "box_xyxy": [
+          418,
+          191,
+          549,
+          319
+        ],
+        "area_pixels": 15660
+      },
+      {
+        "id": "10",
+        "prompt": "hanger",
+        "score": 0.65625,
+        "box_xyxy": [
+          570,
+          92,
+          640,
+          166
+        ],
+        "area_pixels": 1307
+      },
+      {
+        "id": "11",
+        "prompt": "tile",
+        "score": 0.61328125,
+        "box_xyxy": [
+          0,
+          183,
+          47,
+          297
+        ],
+        "area_pixels": 1877
+      },
+      {
+        "id": "12",
+        "prompt": "tile",
+        "score": 0.609375,
+        "box_xyxy": [
+          422,
+          69,
+          563,
+          192
+        ],
+        "area_pixels": 14462
+      },
+      {
+        "id": "13",
+        "prompt": "knife block",
+        "score": 0.59765625,
+        "box_xyxy": [
+          10,
+          247,
+          94,
+          322
+        ],
+        "area_pixels": 4856
+      },
+      {
+        "id": "14",
+        "prompt": "tile",
+        "score": 0.58984375,
+        "box_xyxy": [
+          447,
+          84,
+          564,
+          192
+        ],
+        "area_pixels": 8729
+      },
+      {
+        "id": "15",
+        "prompt": "tile",
+        "score": 0.58984375,
+        "box_xyxy": [
+          422,
+          68,
+          495,
+          189
+        ],
+        "area_pixels": 5930
+      },
+      {
+        "id": "16",
+        "prompt": "oven",
+        "score": 0.53125,
+        "box_xyxy": [
+          100,
+          452,
+          407,
+          480
+        ],
+        "area_pixels": 4723
+      },
+      {
+        "id": "17",
+        "prompt": "tile",
+        "score": 0.5078125,
+        "box_xyxy": [
+          45,
+          184,
+          99,
+          300
+        ],
+        "area_pixels": 1978
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "input": {
+    "id": "658",
+    "prompts": [
+      "staircase",
+      "railing",
+      "crosswalk",
+      "bus",
+      "building",
+      "street",
+      "pedestrian"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/658.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 433,
+    "candidates": 5,
+    "count": 5,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "bus",
+        "score": 0.95703125,
+        "box_xyxy": [
+          501,
+          114,
+          630,
+          201
+        ],
+        "area_pixels": 5982
+      },
+      {
+        "id": "2",
+        "prompt": "crosswalk",
+        "score": 0.86328125,
+        "box_xyxy": [
+          223,
+          178,
+          597,
+          283
+        ],
+        "area_pixels": 10536
+      },
+      {
+        "id": "3",
+        "prompt": "staircase",
+        "score": 0.75390625,
+        "box_xyxy": [
+          68,
+          263,
+          640,
+          432
+        ],
+        "area_pixels": 55782
+      },
+      {
+        "id": "4",
+        "prompt": "building",
+        "score": 0.69921875,
+        "box_xyxy": [
+          282,
+          0,
+          640,
+          141
+        ],
+        "area_pixels": 31554
+      },
+      {
+        "id": "5",
+        "prompt": "railing",
+        "score": 0.60546875,
+        "box_xyxy": [
+          0,
+          29,
+          640,
+          431
+        ],
+        "area_pixels": 31812
+      }
+    ]
+  }
+}

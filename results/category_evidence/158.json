@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "tv",
+    "wall",
+    "cabinet",
+    "remote"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A family",
+        "tv": "a large TV",
+        "wall": null,
+        "cabinet": null,
+        "remote": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A family\",\n  \"tv\": \"a large TV\",\n  \"wall\": null,\n  \"cabinet\": null,\n  \"remote\": null\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": null,
+        "tv": null,
+        "wall": null,
+        "cabinet": null,
+        "remote": "video game controllers"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": null,\n  \"tv\": null,\n  \"wall\": null,\n  \"cabinet\": null,\n  \"remote\": \"video game controllers\"\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "158",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tv",
+        "label": "tv",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cabinet",
+        "label": "cabinet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "remote",
+        "label": "remote",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "input": {
+    "id": "549",
+    "prompts": [
+      "kite"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/549.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 209,
+    "candidates": 9,
+    "count": 9,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "kite",
+        "score": 0.9140625,
+        "box_xyxy": [
+          225,
+          28,
+          320,
+          69
+        ],
+        "area_pixels": 526
+      },
+      {
+        "id": "2",
+        "prompt": "kite",
+        "score": 0.90234375,
+        "box_xyxy": [
+          502,
+          49,
+          553,
+          91
+        ],
+        "area_pixels": 916
+      },
+      {
+        "id": "3",
+        "prompt": "kite",
+        "score": 0.88671875,
+        "box_xyxy": [
+          181,
+          92,
+          249,
+          120
+        ],
+        "area_pixels": 503
+      },
+      {
+        "id": "4",
+        "prompt": "kite",
+        "score": 0.8828125,
+        "box_xyxy": [
+          265,
+          91,
+          342,
+          127
+        ],
+        "area_pixels": 504
+      },
+      {
+        "id": "5",
+        "prompt": "kite",
+        "score": 0.8203125,
+        "box_xyxy": [
+          335,
+          101,
+          404,
+          152
+        ],
+        "area_pixels": 1494
+      },
+      {
+        "id": "6",
+        "prompt": "kite",
+        "score": 0.81640625,
+        "box_xyxy": [
+          261,
+          117,
+          277,
+          130
+        ],
+        "area_pixels": 97
+      },
+      {
+        "id": "7",
+        "prompt": "kite",
+        "score": 0.8125,
+        "box_xyxy": [
+          341,
+          39,
+          413,
+          74
+        ],
+        "area_pixels": 1212
+      },
+      {
+        "id": "8",
+        "prompt": "kite",
+        "score": 0.76953125,
+        "box_xyxy": [
+          400,
+          23,
+          418,
+          31
+        ],
+        "area_pixels": 84
+      },
+      {
+        "id": "9",
+        "prompt": "kite",
+        "score": 0.6953125,
+        "box_xyxy": [
+          140,
+          126,
+          173,
+          139
+        ],
+        "area_pixels": 203
+      }
+    ]
+  }
+}

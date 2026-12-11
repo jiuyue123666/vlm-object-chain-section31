@@ -1,0 +1,133 @@
+{
+  "input": {
+    "id": "725",
+    "prompts": [
+      "person",
+      "surfboard",
+      "wetsuit",
+      "ocean"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/725.jpg"
+  },
+  "target": {
+    "width": 612,
+    "height": 612,
+    "candidates": 12,
+    "count": 9,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.9765625,
+        "box_xyxy": [
+          293,
+          335,
+          466,
+          536
+        ],
+        "area_pixels": 15581
+      },
+      {
+        "id": "2",
+        "prompt": "ocean",
+        "score": 0.94921875,
+        "box_xyxy": [
+          0,
+          33,
+          612,
+          612
+        ],
+        "area_pixels": 310405
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.9453125,
+        "box_xyxy": [
+          143,
+          132,
+          185,
+          264
+        ],
+        "area_pixels": 3227
+      },
+      {
+        "id": "4",
+        "prompt": "person",
+        "score": 0.9296875,
+        "box_xyxy": [
+          228,
+          127,
+          268,
+          162
+        ],
+        "area_pixels": 672
+      },
+      {
+        "id": "5",
+        "prompt": "wetsuit",
+        "score": 0.9296875,
+        "box_xyxy": [
+          293,
+          379,
+          458,
+          536
+        ],
+        "area_pixels": 11303
+      },
+      {
+        "id": "6",
+        "prompt": "surfboard",
+        "score": 0.91796875,
+        "box_xyxy": [
+          279,
+          376,
+          520,
+          468
+        ],
+        "area_pixels": 7336
+      },
+      {
+        "id": "7",
+        "prompt": "person",
+        "score": 0.8515625,
+        "box_xyxy": [
+          0,
+          121,
+          13,
+          144
+        ],
+        "area_pixels": 170
+      },
+      {
+        "id": "8",
+        "prompt": "surfboard",
+        "score": 0.78125,
+        "box_xyxy": [
+          131,
+          261,
+          256,
+          278
+        ],
+        "area_pixels": 1500
+      },
+      {
+        "id": "9",
+        "prompt": "person",
+        "score": 0.515625,
+        "box_xyxy": [
+          121,
+          147,
+          134,
+          159
+        ],
+        "area_pixels": 128
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "forest",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "forest": "sunlit forest path",
+        "tree": "tall trees"
+      },
+      "attempts": [
+        {
+          "text": "{\"forest\":\"sunlit forest path\",\"tree\":\"tall trees\"}",
+          "generated_tokens": 15,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "forest": null,
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\"forest\":null,\"tree\":null}",
+          "generated_tokens": 10,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "703",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "forest",
+        "label": "forest",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

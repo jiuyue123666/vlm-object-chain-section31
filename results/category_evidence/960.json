@@ -1,0 +1,87 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "wall",
+    "brush",
+    "sink",
+    "tile"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "toddlers",
+        "wall": null,
+        "brush": "brush",
+        "sink": null,
+        "tile": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"Toddlers\",\n  \"wall\": null,\n  \"brush\": \"brush\",\n  \"sink\": null,\n  \"tile\": null\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false,
+          "parse_error": "person: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"person\": \"Toddlers\",\n  \"wall\": null,\n  \"brush\": \"brush\",\n  \"sink\": null,\n  \"tile\": null\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false,
+          "parse_error": "person: evidence must be copied from the description"
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "children",
+        "wall": null,
+        "brush": null,
+        "sink": null,
+        "tile": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"children\",\n  \"wall\": null,\n  \"brush\": null,\n  \"sink\": null,\n  \"tile\": null\n}",
+          "generated_tokens": 34,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "960",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "brush",
+        "label": "brush",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tile",
+        "label": "tile",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

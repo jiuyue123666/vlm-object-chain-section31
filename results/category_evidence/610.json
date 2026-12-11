@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "cup",
+    "controller",
+    "couch",
+    "glass",
+    "plant"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "people",
+        "cup": null,
+        "controller": null,
+        "couch": null,
+        "glass": null,
+        "plant": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"people\",\n  \"cup\": null,\n  \"controller\": null,\n  \"couch\": null,\n  \"glass\": null,\n  \"plant\": null\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "Two people",
+        "cup": null,
+        "controller": null,
+        "couch": null,
+        "glass": null,
+        "plant": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"Two people\",\n  \"cup\": null,\n  \"controller\": null,\n  \"couch\": null,\n  \"glass\": null,\n  \"plant\": null\n}",
+          "generated_tokens": 42,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "610",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cup",
+        "label": "cup",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "controller",
+        "label": "controller",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "couch",
+        "label": "couch",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "glass",
+        "label": "glass",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "plant",
+        "label": "plant",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

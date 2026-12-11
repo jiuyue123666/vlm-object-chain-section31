@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "sky",
+    "bench",
+    "ocean",
+    "beach",
+    "fence",
+    "table",
+    "land"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sky": "clear blue sky",
+        "bench": null,
+        "ocean": null,
+        "beach": "scenic beach",
+        "fence": null,
+        "table": "picnic table",
+        "land": "coastal town"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": \"clear blue sky\",\n  \"bench\": null,\n  \"ocean\": null,\n  \"beach\": \"scenic beach\",\n  \"fence\": null,\n  \"table\": \"picnic table\",\n  \"land\": \"coastal town\"\n}",
+          "generated_tokens": 61,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sky": "serene sunset",
+        "bench": "bench",
+        "ocean": "ocean",
+        "beach": null,
+        "fence": null,
+        "table": null,
+        "land": "cityscape"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": \"serene sunset\",\n  \"bench\": \"bench\",\n  \"ocean\": \"ocean\",\n  \"beach\": null,\n  \"fence\": null,\n  \"table\": null,\n  \"land\": \"cityscape\"\n}",
+          "generated_tokens": 56,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "929",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bench",
+        "label": "bench",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "ocean",
+        "label": "ocean",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "beach",
+        "label": "beach",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "land",
+        "label": "land",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

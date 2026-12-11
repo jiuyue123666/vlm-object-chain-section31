@@ -1,0 +1,86 @@
+{
+  "status": "complete",
+  "categories": [
+    "grass",
+    "person",
+    "kite"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "people",
+        "kite": "kite",
+        "grass": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"grass\": \"grass\",\n  \"person\": \"people\",\n  \"kite\": \"kite\"\n}",
+          "generated_tokens": 26,
+          "hit_token_limit": false,
+          "parse_error": "grass: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"grass\": \"grass\",\n  \"person\": \"Two people\",\n  \"kite\": \"fly a kite\"\n}",
+          "generated_tokens": 28,
+          "hit_token_limit": false,
+          "parse_error": "grass: evidence must be copied from the description"
+        }
+      ],
+      "category_attempts": {
+        "grass": [
+          {
+            "text": "\"grass\"",
+            "generated_tokens": 4,
+            "hit_token_limit": false,
+            "instruction": "Does the description explicitly refer to the requested object category? Accept clear synonyms and subtypes. Ignore quantities. Do not infer the object from a setting, activity, or negated mention. If present, copy one short contiguous phrase from the description that names the object. Return it as a JSON string. If absent, return JSON null. Examples: dog in 'Two puppies play' -> \"puppies\"; dog in 'A park at noon' -> null. Return only the string or null.",
+            "parse_error": "grass: evidence must be copied from the description"
+          },
+          {
+            "text": "null",
+            "generated_tokens": 2,
+            "hit_token_limit": false,
+            "instruction": "Does the description explicitly refer to the requested object category? Accept clear synonyms and subtypes. Ignore quantities. Do not infer the object from a setting, activity, or negated mention. If present, copy one short contiguous phrase from the description that names the object. Return it as a JSON string. If absent, return JSON null. Examples: dog in 'Two puppies play' -> \"puppies\"; dog in 'A park at noon' -> null. Return only the string or null. Do not rephrase, combine separate words, or echo the category or input JSON. Copy a single phrase verbatim, or return null if no phrase names the object."
+          }
+        ]
+      }
+    },
+    "generated": {
+      "mentions": {
+        "grass": null,
+        "person": "A person",
+        "kite": "holding a kite string"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"grass\": null,\n  \"person\": \"A person\",\n  \"kite\": \"holding a kite string\"\n}",
+          "generated_tokens": 28,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "526",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "kite",
+        "label": "kite",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

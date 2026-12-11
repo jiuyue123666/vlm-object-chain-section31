@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "teddy bear",
+    "pillow"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A man",
+        "teddy bear": "white teddy bear",
+        "pillow": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A man\",\"teddy bear\":\"white teddy bear\",\"pillow\":null}",
+          "generated_tokens": 21,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "teddy bear": "stuffed animal",
+        "pillow": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"teddy bear\": \"stuffed animal\",\n  \"pillow\": null\n}",
+          "generated_tokens": 29,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "273",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "teddy bear",
+        "label": "teddy bear",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pillow",
+        "label": "pillow",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

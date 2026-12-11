@@ -1,0 +1,60 @@
+{
+  "input": {
+    "id": "721",
+    "prompts": [
+      "aircraft",
+      "person",
+      "tarmac"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/721.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 457,
+    "candidates": 3,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "aircraft",
+        "score": 0.96875,
+        "box_xyxy": [
+          11,
+          141,
+          631,
+          362
+        ],
+        "area_pixels": 36871
+      },
+      {
+        "id": "2",
+        "prompt": "tarmac",
+        "score": 0.9375,
+        "box_xyxy": [
+          0,
+          294,
+          640,
+          457
+        ],
+        "area_pixels": 92177
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.9140625,
+        "box_xyxy": [
+          148,
+          279,
+          164,
+          324
+        ],
+        "area_pixels": 470
+      }
+    ]
+  }
+}

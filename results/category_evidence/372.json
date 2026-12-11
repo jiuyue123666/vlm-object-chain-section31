@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "boat",
+    "water",
+    "buoy",
+    "concrete"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "boat": "Rowboats",
+        "water": null,
+        "buoy": "buoys",
+        "concrete": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"boat\": \"Rowboats\",\n  \"water\": null,\n  \"buoy\": \"buoys\",\n  \"concrete\": null\n}",
+          "generated_tokens": 34,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "boat": "colorful boats",
+        "water": "serene harbor",
+        "buoy": null,
+        "concrete": "stone pier"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"boat\": \"colorful boats\",\n  \"water\": \"serene harbor\",\n  \"buoy\": null,\n  \"concrete\": \"stone pier\"\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "372",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "boat",
+        "label": "boat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "water",
+        "label": "water",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "buoy",
+        "label": "buoy",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "concrete",
+        "label": "concrete",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

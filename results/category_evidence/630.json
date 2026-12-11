@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "traffic light",
+    "fire hydrant",
+    "road",
+    "manhole cover",
+    "sidewalk",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A man",
+        "traffic light": "red traffic light",
+        "fire hydrant": null,
+        "road": null,
+        "manhole cover": null,
+        "sidewalk": null,
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A man\",\n  \"traffic light\": \"red traffic light\",\n  \"fire hydrant\": null,\n  \"road\": null,\n  \"manhole cover\": null,\n  \"sidewalk\": null,\n  \"tree\": null\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "traffic light": null,
+        "fire hydrant": null,
+        "road": null,
+        "manhole cover": null,
+        "sidewalk": null,
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"traffic light\": null,\n  \"fire hydrant\": null,\n  \"road\": null,\n  \"manhole cover\": null,\n  \"sidewalk\": null,\n  \"tree\": null\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "630",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "traffic light",
+        "label": "traffic light",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "fire hydrant",
+        "label": "fire hydrant",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "road",
+        "label": "road",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "manhole cover",
+        "label": "manhole cover",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "giraffe",
+    "building",
+    "rock"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "giraffe": "Two giraffes",
+        "building": "a building",
+        "rock": "rocks"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"giraffe\": \"Two giraffes\",\n  \"building\": \"a building\",\n  \"rock\": \"rocks\"\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "giraffe": "A giraffe",
+        "building": "a building designed to resemble a giraffe's face",
+        "rock": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"giraffe\": \"A giraffe\",\n  \"building\": \"a building designed to resemble a giraffe's face\",\n  \"rock\": null\n}",
+          "generated_tokens": 36,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "528",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "giraffe",
+        "label": "giraffe",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "rock",
+        "label": "rock",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

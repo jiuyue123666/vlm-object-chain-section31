@@ -1,0 +1,185 @@
+{
+  "input": {
+    "id": "171",
+    "prompts": [
+      "bed",
+      "lamp",
+      "curtain",
+      "door",
+      "table",
+      "floor",
+      "wall",
+      "picture"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/171.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 13,
+    "count": 13,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "floor",
+        "score": 0.96875,
+        "box_xyxy": [
+          0,
+          307,
+          480,
+          640
+        ],
+        "area_pixels": 84412
+      },
+      {
+        "id": "2",
+        "prompt": "bed",
+        "score": 0.953125,
+        "box_xyxy": [
+          0,
+          156,
+          365,
+          540
+        ],
+        "area_pixels": 54998
+      },
+      {
+        "id": "3",
+        "prompt": "lamp",
+        "score": 0.94921875,
+        "box_xyxy": [
+          117,
+          187,
+          178,
+          256
+        ],
+        "area_pixels": 2026
+      },
+      {
+        "id": "4",
+        "prompt": "curtain",
+        "score": 0.93359375,
+        "box_xyxy": [
+          260,
+          83,
+          308,
+          277
+        ],
+        "area_pixels": 8918
+      },
+      {
+        "id": "5",
+        "prompt": "curtain",
+        "score": 0.921875,
+        "box_xyxy": [
+          426,
+          73,
+          480,
+          310
+        ],
+        "area_pixels": 9409
+      },
+      {
+        "id": "6",
+        "prompt": "curtain",
+        "score": 0.85546875,
+        "box_xyxy": [
+          205,
+          85,
+          261,
+          276
+        ],
+        "area_pixels": 9317
+      },
+      {
+        "id": "7",
+        "prompt": "wall",
+        "score": 0.8125,
+        "box_xyxy": [
+          0,
+          0,
+          210,
+          259
+        ],
+        "area_pixels": 30286
+      },
+      {
+        "id": "8",
+        "prompt": "table",
+        "score": 0.70703125,
+        "box_xyxy": [
+          347,
+          238,
+          403,
+          291
+        ],
+        "area_pixels": 1039
+      },
+      {
+        "id": "9",
+        "prompt": "picture",
+        "score": 0.703125,
+        "box_xyxy": [
+          144,
+          87,
+          176,
+          169
+        ],
+        "area_pixels": 2194
+      },
+      {
+        "id": "10",
+        "prompt": "wall",
+        "score": 0.6640625,
+        "box_xyxy": [
+          307,
+          203,
+          433,
+          264
+        ],
+        "area_pixels": 5452
+      },
+      {
+        "id": "11",
+        "prompt": "curtain",
+        "score": 0.64453125,
+        "box_xyxy": [
+          464,
+          167,
+          480,
+          315
+        ],
+        "area_pixels": 1319
+      },
+      {
+        "id": "12",
+        "prompt": "door",
+        "score": 0.61328125,
+        "box_xyxy": [
+          360,
+          81,
+          438,
+          307
+        ],
+        "area_pixels": 15474
+      },
+      {
+        "id": "13",
+        "prompt": "floor",
+        "score": 0.53125,
+        "box_xyxy": [
+          314,
+          257,
+          429,
+          305
+        ],
+        "area_pixels": 2758
+      }
+    ]
+  }
+}

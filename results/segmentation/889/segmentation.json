@@ -1,0 +1,34 @@
+{
+  "input": {
+    "id": "889",
+    "prompts": [
+      "person"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/889.jpg"
+  },
+  "target": {
+    "width": 427,
+    "height": 640,
+    "candidates": 1,
+    "count": 1,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.9765625,
+        "box_xyxy": [
+          43,
+          45,
+          402,
+          640
+        ],
+        "area_pixels": 160912
+      }
+    ]
+  }
+}

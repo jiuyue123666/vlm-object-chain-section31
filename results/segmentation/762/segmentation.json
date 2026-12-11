@@ -1,0 +1,100 @@
+{
+  "input": {
+    "id": "762",
+    "prompts": [
+      "horse",
+      "cart",
+      "person",
+      "beach",
+      "ocean",
+      "sky",
+      "clouds"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/762.jpg"
+  },
+  "target": {
+    "width": 500,
+    "height": 373,
+    "candidates": 7,
+    "count": 6,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "horse",
+        "score": 0.97265625,
+        "box_xyxy": [
+          210,
+          123,
+          358,
+          236
+        ],
+        "area_pixels": 6531
+      },
+      {
+        "id": "2",
+        "prompt": "sky",
+        "score": 0.97265625,
+        "box_xyxy": [
+          0,
+          0,
+          500,
+          130
+        ],
+        "area_pixels": 64184
+      },
+      {
+        "id": "3",
+        "prompt": "beach",
+        "score": 0.90234375,
+        "box_xyxy": [
+          0,
+          137,
+          500,
+          373
+        ],
+        "area_pixels": 92529
+      },
+      {
+        "id": "4",
+        "prompt": "person",
+        "score": 0.8203125,
+        "box_xyxy": [
+          127,
+          152,
+          171,
+          212
+        ],
+        "area_pixels": 1150
+      },
+      {
+        "id": "5",
+        "prompt": "ocean",
+        "score": 0.79296875,
+        "box_xyxy": [
+          0,
+          131,
+          401,
+          191
+        ],
+        "area_pixels": 9226
+      },
+      {
+        "id": "6",
+        "prompt": "cart",
+        "score": 0.66796875,
+        "box_xyxy": [
+          124,
+          177,
+          213,
+          238
+        ],
+        "area_pixels": 2120
+      }
+    ]
+  }
+}

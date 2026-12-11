@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "cell phone",
+    "bead"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cell phone": "A small black phone",
+        "bead": "blue and black patterned beads"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cell phone\": \"A small black phone\",\n  \"bead\": \"blue and black patterned beads\"\n}",
+          "generated_tokens": 27,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cell phone": "flip phone",
+        "bead": "blue and white beaded necklace"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cell phone\": \"flip phone\",\n  \"bead\": \"blue and white beaded necklace\"\n}",
+          "generated_tokens": 25,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "214",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "cell phone",
+        "label": "cell phone",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bead",
+        "label": "bead",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

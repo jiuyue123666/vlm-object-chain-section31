@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "teddy bear",
+    "chair",
+    "phone",
+    "person",
+    "plant",
+    "desk"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "teddy bear": "large teddy bear",
+        "chair": null,
+        "phone": null,
+        "person": "A person",
+        "plant": null,
+        "desk": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"teddy bear\": \"large teddy bear\",\n  \"chair\": null,\n  \"phone\": null,\n  \"person\": \"A person\",\n  \"plant\": null,\n  \"desk\": null\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "teddy bear": "A large brown teddy bear",
+        "chair": "office chair",
+        "phone": null,
+        "person": null,
+        "plant": null,
+        "desk": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"teddy bear\": \"A large brown teddy bear\",\n  \"chair\": \"office chair\",\n  \"phone\": null,\n  \"person\": null,\n  \"plant\": null,\n  \"desk\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "735",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "teddy bear",
+        "label": "teddy bear",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "phone",
+        "label": "phone",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "plant",
+        "label": "plant",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "desk",
+        "label": "desk",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

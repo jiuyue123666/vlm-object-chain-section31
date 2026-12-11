@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "dog",
+    "cat",
+    "pillow"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "dog": "dog",
+        "cat": "cat",
+        "pillow": "cushioned surface"
+      },
+      "attempts": [
+        {
+          "text": "{\"dog\":\"dog\",\"cat\":\"cat\",\"pillow\":\"cushioned surface\"}",
+          "generated_tokens": 18,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "dog": null,
+        "cat": "A cat",
+        "pillow": null
+      },
+      "attempts": [
+        {
+          "text": "{\"dog\":null,\"cat\":\"A cat\",\"pillow\":null}",
+          "generated_tokens": 16,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "450",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "dog",
+        "label": "dog",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pillow",
+        "label": "pillow",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

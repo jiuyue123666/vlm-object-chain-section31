@@ -1,0 +1,115 @@
+{
+  "status": "complete",
+  "categories": [
+    "laptop",
+    "book",
+    "phone",
+    "key",
+    "water bottle",
+    "badminton racket",
+    "camera"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "laptop": "a laptop",
+        "book": "books",
+        "phone": null,
+        "key": null,
+        "water bottle": null,
+        "badminton racket": null,
+        "camera": "camera"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"laptop\": \"A laptop\",\n  \"book\": \"books\",\n  \"phone\": null,\n  \"key\": null,\n  \"water bottle\": null,\n  \"badminton racket\": null,\n  \"camera\": \"a camera\"\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false,
+          "parse_error": "laptop: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"laptop\": \"A laptop\",\n  \"book\": \"books\",\n  \"phone\": null,\n  \"key\": null,\n  \"water bottle\": null,\n  \"badminton racket\": null,\n  \"camera\": \"a camera\"\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false,
+          "parse_error": "laptop: evidence must be copied from the description"
+        }
+      ],
+      "category_attempts": {
+        "camera": [
+          {
+            "text": "\"camera\"",
+            "generated_tokens": 4,
+            "hit_token_limit": false,
+            "instruction": "Does the description explicitly refer to the requested object category? Accept clear synonyms and subtypes. Ignore quantities. Do not infer the object from a setting, activity, or negated mention. If present, copy one short contiguous phrase from the description that names the object. Return it as a JSON string. If absent, return JSON null. Examples: dog in 'Two puppies play' -> \"puppies\"; dog in 'A park at noon' -> null. Return only the string or null."
+          }
+        ]
+      }
+    },
+    "generated": {
+      "mentions": {
+        "laptop": null,
+        "book": null,
+        "phone": "phone",
+        "key": null,
+        "water bottle": null,
+        "badminton racket": null,
+        "camera": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"laptop\": null,\n  \"book\": null,\n  \"phone\": \"phone\",\n  \"key\": null,\n  \"water bottle\": null,\n  \"badminton racket\": null,\n  \"camera\": null\n}",
+          "generated_tokens": 51,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "654",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "laptop",
+        "label": "laptop",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "book",
+        "label": "book",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "phone",
+        "label": "phone",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "key",
+        "label": "key",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "water bottle",
+        "label": "water bottle",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "badminton racket",
+        "label": "badminton racket",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "camera",
+        "label": "camera",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "arch"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "President Obama",
+        "arch": "ornate architecture"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"President Obama\",\n  \"arch\": \"ornate architecture\"\n}",
+          "generated_tokens": 20,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "arch": "ornate archway"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A person\",\"arch\":\"ornate archway\"}",
+          "generated_tokens": 14,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "227",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "arch",
+        "label": "arch",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

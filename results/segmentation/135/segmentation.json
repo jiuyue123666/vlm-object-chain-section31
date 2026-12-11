@@ -1,0 +1,60 @@
+{
+  "input": {
+    "id": "135",
+    "prompts": [
+      "dog",
+      "car",
+      "mirror"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/135.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 304,
+    "candidates": 3,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "dog",
+        "score": 0.9453125,
+        "box_xyxy": [
+          316,
+          25,
+          543,
+          265
+        ],
+        "area_pixels": 42103
+      },
+      {
+        "id": "2",
+        "prompt": "mirror",
+        "score": 0.9140625,
+        "box_xyxy": [
+          8,
+          0,
+          539,
+          266
+        ],
+        "area_pixels": 82619
+      },
+      {
+        "id": "3",
+        "prompt": "car",
+        "score": 0.76171875,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          303
+        ],
+        "area_pixels": 55062
+      }
+    ]
+  }
+}

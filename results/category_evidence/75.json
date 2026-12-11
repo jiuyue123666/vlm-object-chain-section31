@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "car",
+    "train",
+    "sign",
+    "barrier"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "car": "cars",
+        "train": "A train",
+        "sign": null,
+        "barrier": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"car\": \"cars\",\n  \"train\": \"A train\",\n  \"sign\": null,\n  \"barrier\": null\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "car": "A car",
+        "train": null,
+        "sign": null,
+        "barrier": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"car\": \"A car\",\n  \"train\": null,\n  \"sign\": null,\n  \"barrier\": null\n}",
+          "generated_tokens": 30,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "75",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "car",
+        "label": "car",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "train",
+        "label": "train",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "barrier",
+        "label": "barrier",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

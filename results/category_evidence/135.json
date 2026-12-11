@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "dog",
+    "mirror",
+    "car"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "dog": "fluffy white dog",
+        "mirror": null,
+        "car": "red car"
+      },
+      "attempts": [
+        {
+          "text": "{\"dog\":\"fluffy white dog\",\"mirror\":null,\"car\":\"red car\"}",
+          "generated_tokens": 18,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "dog": null,
+        "mirror": null,
+        "car": null
+      },
+      "attempts": [
+        {
+          "text": "{\"dog\":null,\"mirror\":null,\"car\":null}",
+          "generated_tokens": 14,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "135",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "dog",
+        "label": "dog",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "mirror",
+        "label": "mirror",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

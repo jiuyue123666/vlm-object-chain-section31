@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "watch",
+    "plate",
+    "knife",
+    "cake",
+    "glass dome"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "watch": null,
+        "plate": "glass plate",
+        "knife": "knife",
+        "cake": "bundt cake",
+        "glass dome": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"watch\": null,\n  \"plate\": \"glass plate\",\n  \"knife\": \"knife\",\n  \"cake\": \"bundt cake\",\n  \"glass dome\": null\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "watch": null,
+        "plate": "glass plate",
+        "knife": null,
+        "cake": "bundt cake",
+        "glass dome": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"watch\": null,\n  \"plate\": \"glass plate\",\n  \"knife\": null,\n  \"cake\": \"bundt cake\",\n  \"glass dome\": null\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "13",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "watch",
+        "label": "watch",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "knife",
+        "label": "knife",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "cake",
+        "label": "cake",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "glass dome",
+        "label": "glass dome",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

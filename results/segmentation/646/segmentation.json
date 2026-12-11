@@ -1,0 +1,193 @@
+{
+  "input": {
+    "id": "646",
+    "prompts": [
+      "food truck",
+      "menu board",
+      "backpack",
+      "person"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/646.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 15,
+    "count": 14,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.96875,
+        "box_xyxy": [
+          110,
+          253,
+          245,
+          480
+        ],
+        "area_pixels": 20357
+      },
+      {
+        "id": "2",
+        "prompt": "backpack",
+        "score": 0.95703125,
+        "box_xyxy": [
+          348,
+          257,
+          465,
+          450
+        ],
+        "area_pixels": 15788
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.95703125,
+        "box_xyxy": [
+          317,
+          183,
+          499,
+          480
+        ],
+        "area_pixels": 18754
+      },
+      {
+        "id": "4",
+        "prompt": "person",
+        "score": 0.953125,
+        "box_xyxy": [
+          493,
+          167,
+          640,
+          480
+        ],
+        "area_pixels": 29320
+      },
+      {
+        "id": "5",
+        "prompt": "person",
+        "score": 0.9296875,
+        "box_xyxy": [
+          477,
+          180,
+          549,
+          351
+        ],
+        "area_pixels": 7917
+      },
+      {
+        "id": "6",
+        "prompt": "person",
+        "score": 0.92578125,
+        "box_xyxy": [
+          182,
+          226,
+          255,
+          470
+        ],
+        "area_pixels": 6973
+      },
+      {
+        "id": "7",
+        "prompt": "person",
+        "score": 0.9140625,
+        "box_xyxy": [
+          547,
+          162,
+          605,
+          315
+        ],
+        "area_pixels": 4530
+      },
+      {
+        "id": "8",
+        "prompt": "person",
+        "score": 0.9140625,
+        "box_xyxy": [
+          445,
+          173,
+          494,
+          281
+        ],
+        "area_pixels": 3032
+      },
+      {
+        "id": "9",
+        "prompt": "person",
+        "score": 0.89453125,
+        "box_xyxy": [
+          261,
+          196,
+          341,
+          480
+        ],
+        "area_pixels": 11578
+      },
+      {
+        "id": "10",
+        "prompt": "menu board",
+        "score": 0.890625,
+        "box_xyxy": [
+          0,
+          123,
+          128,
+          320
+        ],
+        "area_pixels": 21951
+      },
+      {
+        "id": "11",
+        "prompt": "food truck",
+        "score": 0.8671875,
+        "box_xyxy": [
+          0,
+          0,
+          593,
+          425
+        ],
+        "area_pixels": 121911
+      },
+      {
+        "id": "12",
+        "prompt": "person",
+        "score": 0.86328125,
+        "box_xyxy": [
+          527,
+          185,
+          567,
+          263
+        ],
+        "area_pixels": 1453
+      },
+      {
+        "id": "13",
+        "prompt": "person",
+        "score": 0.625,
+        "box_xyxy": [
+          408,
+          223,
+          457,
+          262
+        ],
+        "area_pixels": 1119
+      },
+      {
+        "id": "14",
+        "prompt": "person",
+        "score": 0.57421875,
+        "box_xyxy": [
+          157,
+          165,
+          215,
+          202
+        ],
+        "area_pixels": 1795
+      }
+    ]
+  }
+}

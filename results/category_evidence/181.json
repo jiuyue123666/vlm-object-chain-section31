@@ -1,0 +1,96 @@
+{
+  "status": "complete",
+  "categories": [
+    "building",
+    "tree",
+    "street",
+    "fire hydrant",
+    "cityscape",
+    "sidewalk"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "building": "tall buildings",
+        "tree": null,
+        "street": "snowy city street",
+        "fire hydrant": "Rusty fire hydrants",
+        "cityscape": "snowy city street with tall buildings in the background",
+        "sidewalk": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"building\": \"tall buildings\",\n  \"tree\": null,\n  \"street\": \"snowy city street\",\n  \"fire hydrant\": \"rusty fire hydrants\",\n  \"cityscape\": \"snowy city street with tall buildings in the background\",\n  \"sidewalk\": null\n}",
+          "generated_tokens": 66,
+          "hit_token_limit": false,
+          "parse_error": "fire hydrant: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"building\": \"tall buildings\",\n  \"tree\": null,\n  \"street\": \"snowy city street\",\n  \"fire hydrant\": \"rusty fire hydrants\",\n  \"cityscape\": null,\n  \"sidewalk\": null\n}",
+          "generated_tokens": 56,
+          "hit_token_limit": false,
+          "parse_error": "fire hydrant: evidence must be copied from the description"
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "building": null,
+        "tree": null,
+        "street": "city street corner",
+        "fire hydrant": null,
+        "cityscape": null,
+        "sidewalk": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"building\": null,\n  \"tree\": null,\n  \"street\": \"city street corner\",\n  \"fire hydrant\": null,\n  \"cityscape\": null,\n  \"sidewalk\": null\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "181",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "street",
+        "label": "street",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "fire hydrant",
+        "label": "fire hydrant",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "cityscape",
+        "label": "cityscape",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

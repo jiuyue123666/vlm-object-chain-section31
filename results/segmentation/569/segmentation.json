@@ -1,0 +1,157 @@
+{
+  "input": {
+    "id": "569",
+    "prompts": [
+      "bear",
+      "mountain",
+      "sky",
+      "grass"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/569.jpg"
+  },
+  "target": {
+    "width": 612,
+    "height": 612,
+    "candidates": 11,
+    "count": 11,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "bear",
+        "score": 0.97265625,
+        "box_xyxy": [
+          255,
+          312,
+          503,
+          531
+        ],
+        "area_pixels": 33795
+      },
+      {
+        "id": "2",
+        "prompt": "bear",
+        "score": 0.96875,
+        "box_xyxy": [
+          64,
+          108,
+          215,
+          400
+        ],
+        "area_pixels": 32805
+      },
+      {
+        "id": "3",
+        "prompt": "sky",
+        "score": 0.8359375,
+        "box_xyxy": [
+          0,
+          0,
+          612,
+          246
+        ],
+        "area_pixels": 83700
+      },
+      {
+        "id": "4",
+        "prompt": "grass",
+        "score": 0.6328125,
+        "box_xyxy": [
+          0,
+          313,
+          612,
+          546
+        ],
+        "area_pixels": 55069
+      },
+      {
+        "id": "5",
+        "prompt": "mountain",
+        "score": 0.6015625,
+        "box_xyxy": [
+          435,
+          268,
+          612,
+          326
+        ],
+        "area_pixels": 5492
+      },
+      {
+        "id": "6",
+        "prompt": "mountain",
+        "score": 0.59765625,
+        "box_xyxy": [
+          342,
+          264,
+          484,
+          314
+        ],
+        "area_pixels": 4269
+      },
+      {
+        "id": "7",
+        "prompt": "mountain",
+        "score": 0.59375,
+        "box_xyxy": [
+          0,
+          198,
+          63,
+          303
+        ],
+        "area_pixels": 5082
+      },
+      {
+        "id": "8",
+        "prompt": "grass",
+        "score": 0.5546875,
+        "box_xyxy": [
+          0,
+          374,
+          325,
+          548
+        ],
+        "area_pixels": 37820
+      },
+      {
+        "id": "9",
+        "prompt": "mountain",
+        "score": 0.55078125,
+        "box_xyxy": [
+          262,
+          80,
+          612,
+          290
+        ],
+        "area_pixels": 39128
+      },
+      {
+        "id": "10",
+        "prompt": "mountain",
+        "score": 0.54296875,
+        "box_xyxy": [
+          0,
+          79,
+          612,
+          333
+        ],
+        "area_pixels": 72430
+      },
+      {
+        "id": "11",
+        "prompt": "mountain",
+        "score": 0.5390625,
+        "box_xyxy": [
+          492,
+          147,
+          612,
+          288
+        ],
+        "area_pixels": 9182
+      }
+    ]
+  }
+}

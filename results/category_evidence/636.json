@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "laptop",
+    "person",
+    "camera",
+    "chair",
+    "table",
+    "curtain",
+    "sink",
+    "window"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "laptop": "laptop",
+        "person": "man",
+        "camera": null,
+        "chair": null,
+        "table": null,
+        "curtain": null,
+        "sink": null,
+        "window": "window"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"laptop\": \"laptop\",\n  \"person\": \"man\",\n  \"camera\": null,\n  \"chair\": null,\n  \"table\": null,\n  \"curtain\": null,\n  \"sink\": null,\n  \"window\": \"window\"\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "laptop": null,
+        "person": "A person",
+        "camera": null,
+        "chair": null,
+        "table": null,
+        "curtain": null,
+        "sink": null,
+        "window": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"laptop\": null,\n  \"person\": \"A person\",\n  \"camera\": null,\n  \"chair\": null,\n  \"table\": null,\n  \"curtain\": null,\n  \"sink\": null,\n  \"window\": null\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "636",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "laptop",
+        "label": "laptop",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "camera",
+        "label": "camera",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "curtain",
+        "label": "curtain",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

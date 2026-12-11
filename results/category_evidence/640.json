@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "cat",
+    "oven",
+    "tray"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cat": "A cat",
+        "oven": "open oven",
+        "tray": "baking sheet"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": \"A cat\",\n  \"oven\": \"open oven\",\n  \"tray\": \"baking sheet\"\n}",
+          "generated_tokens": 29,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cat": "A cat",
+        "oven": null,
+        "tray": null
+      },
+      "attempts": [
+        {
+          "text": "{\"cat\":\"A cat\",\"oven\":null,\"tray\":null}",
+          "generated_tokens": 16,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "640",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "oven",
+        "label": "oven",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tray",
+        "label": "tray",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

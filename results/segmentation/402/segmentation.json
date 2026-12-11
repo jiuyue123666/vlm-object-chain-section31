@@ -1,0 +1,85 @@
+{
+  "input": {
+    "id": "402",
+    "prompts": [
+      "pizza",
+      "plate",
+      "glass",
+      "table"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/402.jpg"
+  },
+  "target": {
+    "width": 500,
+    "height": 333,
+    "candidates": 5,
+    "count": 5,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "pizza",
+        "score": 0.98046875,
+        "box_xyxy": [
+          0,
+          6,
+          496,
+          332
+        ],
+        "area_pixels": 122851
+      },
+      {
+        "id": "2",
+        "prompt": "table",
+        "score": 0.953125,
+        "box_xyxy": [
+          0,
+          0,
+          500,
+          286
+        ],
+        "area_pixels": 15905
+      },
+      {
+        "id": "3",
+        "prompt": "plate",
+        "score": 0.91015625,
+        "box_xyxy": [
+          0,
+          22,
+          207,
+          332
+        ],
+        "area_pixels": 5517
+      },
+      {
+        "id": "4",
+        "prompt": "glass",
+        "score": 0.8046875,
+        "box_xyxy": [
+          407,
+          0,
+          494,
+          75
+        ],
+        "area_pixels": 4642
+      },
+      {
+        "id": "5",
+        "prompt": "glass",
+        "score": 0.6484375,
+        "box_xyxy": [
+          271,
+          0,
+          336,
+          19
+        ],
+        "area_pixels": 674
+      }
+    ]
+  }
+}

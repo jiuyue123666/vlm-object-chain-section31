@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "sheep",
+    "fence",
+    "path"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sheep": "A sheep",
+        "fence": "wooden fences",
+        "path": "a gravel path"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sheep\": \"A sheep\",\n  \"fence\": \"wooden fences\",\n  \"path\": \"a gravel path\"\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sheep": null,
+        "fence": null,
+        "path": null
+      },
+      "attempts": [
+        {
+          "text": "{\"sheep\":null,\"fence\":null,\"path\":null}",
+          "generated_tokens": 16,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "793",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "sheep",
+        "label": "sheep",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "path",
+        "label": "path",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

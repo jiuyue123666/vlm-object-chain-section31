@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "cat",
+    "door",
+    "tv",
+    "cabinet",
+    "wall",
+    "picture frame"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cat": "A black and white cat",
+        "door": null,
+        "tv": "TV",
+        "cabinet": null,
+        "wall": null,
+        "picture frame": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": \"A black and white cat\",\n  \"door\": null,\n  \"tv\": \"TV\",\n  \"cabinet\": null,\n  \"wall\": null,\n  \"picture frame\": null\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cat": "A cat",
+        "door": null,
+        "tv": "computer monitor",
+        "cabinet": null,
+        "wall": "American flag",
+        "picture frame": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": \"A cat\",\n  \"door\": null,\n  \"tv\": \"computer monitor\",\n  \"cabinet\": null,\n  \"wall\": \"American flag\",\n  \"picture frame\": null\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "442",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tv",
+        "label": "tv",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cabinet",
+        "label": "cabinet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "picture frame",
+        "label": "picture frame",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "basket",
+    "trash can",
+    "table",
+    "box",
+    "door",
+    "wall",
+    "flower"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "basket": null,
+        "trash can": "trash can",
+        "table": "A table",
+        "box": null,
+        "door": null,
+        "wall": null,
+        "flower": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"basket\": null,\n  \"trash can\": \"trash can\",\n  \"table\": \"A table\",\n  \"box\": null,\n  \"door\": null,\n  \"wall\": null,\n  \"flower\": null\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "basket": "A white bag",
+        "trash can": null,
+        "table": "blue surface",
+        "box": null,
+        "door": null,
+        "wall": null,
+        "flower": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"basket\": \"A white bag\",\n  \"trash can\": null,\n  \"table\": \"blue surface\",\n  \"box\": null,\n  \"door\": null,\n  \"wall\": null,\n  \"flower\": null\n}",
+          "generated_tokens": 51,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "759",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "basket",
+        "label": "basket",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "trash can",
+        "label": "trash can",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "box",
+        "label": "box",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "flower",
+        "label": "flower",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

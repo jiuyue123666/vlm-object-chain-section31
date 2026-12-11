@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "car",
+    "christmas tree",
+    "clock tower",
+    "building"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": null,
+        "car": null,
+        "christmas tree": "illuminated Christmas tree",
+        "clock tower": "clock tower",
+        "building": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": null,\n  \"car\": null,\n  \"christmas tree\": \"illuminated Christmas tree\",\n  \"clock tower\": \"clock tower\",\n  \"building\": null\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": null,
+        "car": null,
+        "christmas tree": null,
+        "clock tower": null,
+        "building": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": null,\n  \"car\": null,\n  \"christmas tree\": null,\n  \"clock tower\": null,\n  \"building\": null\n}",
+          "generated_tokens": 36,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "337",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "christmas tree",
+        "label": "christmas tree",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "clock tower",
+        "label": "clock tower",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

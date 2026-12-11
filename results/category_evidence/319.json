@@ -1,0 +1,87 @@
+{
+  "status": "complete",
+  "categories": [
+    "spoon",
+    "bowl",
+    "table",
+    "vegetable",
+    "meat"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "spoon": "a spoon",
+        "bowl": "a bowl",
+        "table": null,
+        "vegetable": "stir-fried vegetables",
+        "meat": "meat"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"spoon\": \"a spoon\",\n  \"bowl\": \"a bowl\",\n  \"table\": null,\n  \"vegetable\": \"stir-fried vegetables\",\n  \"meat\": \"meat\"\n}",
+          "generated_tokens": 48,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "spoon": null,
+        "bowl": "a bowl",
+        "table": null,
+        "vegetable": "vegetables",
+        "meat": "meat"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"spoon\": null,\n  \"bowl\": \"A bowl\",\n  \"table\": null,\n  \"vegetable\": \"vegetables\",\n  \"meat\": \"meat\"\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false,
+          "parse_error": "bowl: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"spoon\": null,\n  \"bowl\": \"A bowl\",\n  \"table\": null,\n  \"vegetable\": \"vegetables\",\n  \"meat\": \"meat\"\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false,
+          "parse_error": "bowl: evidence must be copied from the description"
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "319",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "spoon",
+        "label": "spoon",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bowl",
+        "label": "bowl",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "vegetable",
+        "label": "vegetable",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "meat",
+        "label": "meat",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

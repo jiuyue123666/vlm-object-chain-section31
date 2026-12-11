@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "water",
+    "boat",
+    "building",
+    "bridge"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "water": null,
+        "boat": "A small boat",
+        "building": "modern buildings",
+        "bridge": "a bridge"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"water\": null,\n  \"boat\": \"A small boat\",\n  \"building\": \"modern buildings\",\n  \"bridge\": \"a bridge\"\n}",
+          "generated_tokens": 34,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "water": "riverside",
+        "boat": "red boat",
+        "building": "modern building",
+        "bridge": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"water\": \"riverside\",\n  \"boat\": \"red boat\",\n  \"building\": \"modern building\",\n  \"bridge\": null\n}",
+          "generated_tokens": 34,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "846",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "water",
+        "label": "water",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "boat",
+        "label": "boat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bridge",
+        "label": "bridge",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

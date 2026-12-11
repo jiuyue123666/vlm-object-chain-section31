@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "boat",
+    "truck",
+    "cone",
+    "pole",
+    "barrier"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "boat": "A large blue boat",
+        "truck": "flatbed truck",
+        "cone": null,
+        "pole": null,
+        "barrier": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"boat\": \"A large blue boat\",\n  \"truck\": \"flatbed truck\",\n  \"cone\": null,\n  \"pole\": null,\n  \"barrier\": null\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "boat": "A large blue and white boat",
+        "truck": "flatbed truck",
+        "cone": null,
+        "pole": null,
+        "barrier": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"boat\": \"A large blue and white boat\",\n  \"truck\": \"flatbed truck\",\n  \"cone\": null,\n  \"pole\": null,\n  \"barrier\": null\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "513",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "boat",
+        "label": "boat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "truck",
+        "label": "truck",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cone",
+        "label": "cone",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "barrier",
+        "label": "barrier",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "bench"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bench": "mossy bench"
+      },
+      "attempts": [
+        {
+          "text": "{\"bench\":\"mossy bench\"}",
+          "generated_tokens": 9,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bench": "weathered wooden bench"
+      },
+      "attempts": [
+        {
+          "text": "{\"bench\":\"weathered wooden bench\"}",
+          "generated_tokens": 9,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "666",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "bench",
+        "label": "bench",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

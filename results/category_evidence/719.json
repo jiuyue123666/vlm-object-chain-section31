@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "cat",
+    "potted plant",
+    "curb",
+    "car",
+    "sidewalk",
+    "driveway"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cat": "A ginger and white cat",
+        "potted plant": null,
+        "curb": null,
+        "car": "under a vehicle",
+        "sidewalk": null,
+        "driveway": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": \"A ginger and white cat\",\n  \"potted plant\": null,\n  \"curb\": null,\n  \"car\": \"under a vehicle\",\n  \"sidewalk\": null,\n  \"driveway\": null\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cat": "A cat",
+        "potted plant": null,
+        "curb": null,
+        "car": null,
+        "sidewalk": null,
+        "driveway": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": \"A cat\",\n  \"potted plant\": null,\n  \"curb\": null,\n  \"car\": null,\n  \"sidewalk\": null,\n  \"driveway\": null\n}",
+          "generated_tokens": 48,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "719",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "potted plant",
+        "label": "potted plant",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "curb",
+        "label": "curb",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "driveway",
+        "label": "driveway",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

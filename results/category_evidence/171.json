@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "floor",
+    "bed",
+    "lamp",
+    "curtain",
+    "wall",
+    "table",
+    "picture",
+    "door"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "floor": "tiled floor",
+        "bed": "large bed",
+        "lamp": null,
+        "curtain": null,
+        "wall": null,
+        "table": null,
+        "picture": null,
+        "door": "sliding glass door"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"floor\": \"tiled floor\",\n  \"bed\": \"large bed\",\n  \"lamp\": null,\n  \"curtain\": null,\n  \"wall\": null,\n  \"table\": null,\n  \"picture\": null,\n  \"door\": \"sliding glass door\"\n}",
+          "generated_tokens": 61,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "floor": null,
+        "bed": "yellow bedspread",
+        "lamp": null,
+        "curtain": "patterned curtains",
+        "wall": null,
+        "table": null,
+        "picture": null,
+        "door": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"floor\": null,\n  \"bed\": \"yellow bedspread\",\n  \"lamp\": null,\n  \"curtain\": \"patterned curtains\",\n  \"wall\": null,\n  \"table\": null,\n  \"picture\": null,\n  \"door\": null\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "171",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "floor",
+        "label": "floor",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bed",
+        "label": "bed",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "curtain",
+        "label": "curtain",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "picture",
+        "label": "picture",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

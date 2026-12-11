@@ -1,0 +1,60 @@
+{
+  "input": {
+    "id": "437",
+    "prompts": [
+      "person",
+      "cow",
+      "hay"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/437.jpg"
+  },
+  "target": {
+    "width": 427,
+    "height": 640,
+    "candidates": 3,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.984375,
+        "box_xyxy": [
+          91,
+          24,
+          383,
+          640
+        ],
+        "area_pixels": 82314
+      },
+      {
+        "id": "2",
+        "prompt": "cow",
+        "score": 0.97265625,
+        "box_xyxy": [
+          0,
+          259,
+          281,
+          640
+        ],
+        "area_pixels": 67689
+      },
+      {
+        "id": "3",
+        "prompt": "hay",
+        "score": 0.8515625,
+        "box_xyxy": [
+          0,
+          1,
+          174,
+          311
+        ],
+        "area_pixels": 34783
+      }
+    ]
+  }
+}

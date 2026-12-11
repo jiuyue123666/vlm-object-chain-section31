@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "plate",
+    "fork",
+    "muffin",
+    "napkin",
+    "starbucks logo"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "plate": "A muffin with nuts and a starbucks logo on the plate.",
+        "fork": null,
+        "muffin": "A muffin with nuts and a starbucks logo on the plate.",
+        "napkin": null,
+        "starbucks logo": "A muffin with nuts and a starbucks logo on the plate."
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": \"A muffin with nuts and a starbucks logo on the plate.\",\n  \"fork\": null,\n  \"muffin\": \"A muffin with nuts and a starbucks logo on the plate.\",\n  \"napkin\": null,\n  \"starbucks logo\": \"A muffin with nuts and a starbucks logo on the plate.\"\n}",
+          "generated_tokens": 77,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "plate": null,
+        "fork": null,
+        "muffin": null,
+        "napkin": null,
+        "starbucks logo": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": null,\n  \"fork\": null,\n  \"muffin\": null,\n  \"napkin\": null,\n  \"starbucks logo\": null\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "650",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "fork",
+        "label": "fork",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "muffin",
+        "label": "muffin",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "napkin",
+        "label": "napkin",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "starbucks logo",
+        "label": "starbucks logo",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

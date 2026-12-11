@@ -1,0 +1,84 @@
+{
+  "input": {
+    "id": "806",
+    "prompts": [
+      "horse",
+      "church",
+      "fence"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/806.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 415,
+    "candidates": 5,
+    "count": 5,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "horse",
+        "score": 0.97265625,
+        "box_xyxy": [
+          83,
+          205,
+          181,
+          386
+        ],
+        "area_pixels": 12442
+      },
+      {
+        "id": "2",
+        "prompt": "horse",
+        "score": 0.96484375,
+        "box_xyxy": [
+          390,
+          292,
+          440,
+          360
+        ],
+        "area_pixels": 2782
+      },
+      {
+        "id": "3",
+        "prompt": "church",
+        "score": 0.83984375,
+        "box_xyxy": [
+          228,
+          140,
+          557,
+          324
+        ],
+        "area_pixels": 30322
+      },
+      {
+        "id": "4",
+        "prompt": "fence",
+        "score": 0.65625,
+        "box_xyxy": [
+          438,
+          310,
+          640,
+          353
+        ],
+        "area_pixels": 3391
+      },
+      {
+        "id": "5",
+        "prompt": "fence",
+        "score": 0.5078125,
+        "box_xyxy": [
+          47,
+          310,
+          640,
+          354
+        ],
+        "area_pixels": 6233
+      }
+    ]
+  }
+}

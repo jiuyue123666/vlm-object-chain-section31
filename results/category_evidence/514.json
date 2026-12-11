@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "clock",
+    "streetlight"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "clock": "A vintage-style clock with ornate details and the brand \"Carroll's\" against a clear blue sky.",
+        "streetlight": null
+      },
+      "attempts": [
+        {
+          "text": "{\"clock\":\"A vintage-style clock with ornate details and the brand \\\"Carroll's\\\" against a clear blue sky.\",\"streetlight\":null}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "clock": "A decorative clock with ornate details",
+        "streetlight": null
+      },
+      "attempts": [
+        {
+          "text": "{\"clock\":\"A decorative clock with ornate details\",\"streetlight\":null}",
+          "generated_tokens": 17,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "514",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "clock",
+        "label": "clock",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "streetlight",
+        "label": "streetlight",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

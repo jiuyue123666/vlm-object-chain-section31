@@ -1,0 +1,133 @@
+{
+  "input": {
+    "id": "749",
+    "prompts": [
+      "person",
+      "ski pole",
+      "ski",
+      "snowboard"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/749.jpg"
+  },
+  "target": {
+    "width": 427,
+    "height": 640,
+    "candidates": 10,
+    "count": 9,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.9765625,
+        "box_xyxy": [
+          173,
+          297,
+          259,
+          534
+        ],
+        "area_pixels": 12719
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.96484375,
+        "box_xyxy": [
+          73,
+          355,
+          128,
+          457
+        ],
+        "area_pixels": 2785
+      },
+      {
+        "id": "3",
+        "prompt": "ski pole",
+        "score": 0.8125,
+        "box_xyxy": [
+          2,
+          413,
+          49,
+          436
+        ],
+        "area_pixels": 173
+      },
+      {
+        "id": "4",
+        "prompt": "ski pole",
+        "score": 0.75390625,
+        "box_xyxy": [
+          345,
+          399,
+          363,
+          441
+        ],
+        "area_pixels": 225
+      },
+      {
+        "id": "5",
+        "prompt": "ski",
+        "score": 0.69140625,
+        "box_xyxy": [
+          135,
+          514,
+          304,
+          544
+        ],
+        "area_pixels": 1137
+      },
+      {
+        "id": "6",
+        "prompt": "ski pole",
+        "score": 0.671875,
+        "box_xyxy": [
+          254,
+          444,
+          284,
+          460
+        ],
+        "area_pixels": 146
+      },
+      {
+        "id": "7",
+        "prompt": "ski",
+        "score": 0.6484375,
+        "box_xyxy": [
+          239,
+          456,
+          311,
+          466
+        ],
+        "area_pixels": 328
+      },
+      {
+        "id": "8",
+        "prompt": "ski",
+        "score": 0.60546875,
+        "box_xyxy": [
+          118,
+          436,
+          154,
+          451
+        ],
+        "area_pixels": 337
+      },
+      {
+        "id": "9",
+        "prompt": "ski",
+        "score": 0.53125,
+        "box_xyxy": [
+          241,
+          465,
+          288,
+          478
+        ],
+        "area_pixels": 230
+      }
+    ]
+  }
+}

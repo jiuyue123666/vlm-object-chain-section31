@@ -1,0 +1,113 @@
+{
+  "input": {
+    "id": "173",
+    "prompts": [
+      "horse",
+      "saddle",
+      "bridle",
+      "reins",
+      "door",
+      "hay",
+      "person",
+      "stable"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/173.jpg"
+  },
+  "target": {
+    "width": 427,
+    "height": 640,
+    "candidates": 7,
+    "count": 7,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "horse",
+        "score": 0.9765625,
+        "box_xyxy": [
+          69,
+          136,
+          275,
+          606
+        ],
+        "area_pixels": 47491
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.83203125,
+        "box_xyxy": [
+          371,
+          262,
+          427,
+          640
+        ],
+        "area_pixels": 4986
+      },
+      {
+        "id": "3",
+        "prompt": "bridle",
+        "score": 0.7578125,
+        "box_xyxy": [
+          162,
+          192,
+          273,
+          352
+        ],
+        "area_pixels": 3903
+      },
+      {
+        "id": "4",
+        "prompt": "door",
+        "score": 0.64453125,
+        "box_xyxy": [
+          254,
+          0,
+          427,
+          567
+        ],
+        "area_pixels": 70622
+      },
+      {
+        "id": "5",
+        "prompt": "bridle",
+        "score": 0.57421875,
+        "box_xyxy": [
+          75,
+          166,
+          273,
+          352
+        ],
+        "area_pixels": 5726
+      },
+      {
+        "id": "6",
+        "prompt": "hay",
+        "score": 0.5390625,
+        "box_xyxy": [
+          0,
+          362,
+          257,
+          622
+        ],
+        "area_pixels": 43357
+      },
+      {
+        "id": "7",
+        "prompt": "reins",
+        "score": 0.5078125,
+        "box_xyxy": [
+          271,
+          314,
+          427,
+          580
+        ],
+        "area_pixels": 3628
+      }
+    ]
+  }
+}

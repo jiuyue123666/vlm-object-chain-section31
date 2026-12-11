@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+resources/
+models/
+.foa_eval_deps/
+runs/
+logs/
+*.pt
+*.pth
+*.safetensors
+*.tar.gz
+*.zip
+*.log
+.lock

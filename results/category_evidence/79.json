@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "elephant"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "elephant": "A large elephant"
+      },
+      "attempts": [
+        {
+          "text": "{\"elephant\":\"A large elephant\"}",
+          "generated_tokens": 9,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "elephant": "Elephants"
+      },
+      "attempts": [
+        {
+          "text": "{\"elephant\":\"Elephants\"}",
+          "generated_tokens": 8,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "79",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "elephant",
+        "label": "elephant",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

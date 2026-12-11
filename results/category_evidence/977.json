@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "wheel",
+    "man",
+    "horse",
+    "wagon",
+    "building",
+    "porch"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "wheel": null,
+        "man": "men",
+        "horse": "horses",
+        "wagon": "carriage",
+        "building": "post office",
+        "porch": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"wheel\": null,\n  \"man\": \"men\",\n  \"horse\": \"horses\",\n  \"wagon\": \"carriage\",\n  \"building\": \"post office\",\n  \"porch\": null\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "wheel": null,
+        "man": null,
+        "horse": "horse",
+        "wagon": "carriage",
+        "building": "building",
+        "porch": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"wheel\": null,\n  \"man\": null,\n  \"horse\": \"horse\",\n  \"wagon\": \"carriage\",\n  \"building\": \"building\",\n  \"porch\": null\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "977",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "wheel",
+        "label": "wheel",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "man",
+        "label": "man",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "horse",
+        "label": "horse",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "wagon",
+        "label": "wagon",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "porch",
+        "label": "porch",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

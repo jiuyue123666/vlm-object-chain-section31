@@ -1,0 +1,96 @@
+{
+  "status": "complete",
+  "categories": [
+    "mouse",
+    "cat",
+    "desk",
+    "pen",
+    "monitor",
+    "keyboard"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "mouse": "mouse",
+        "cat": "cat",
+        "desk": "desk",
+        "pen": null,
+        "monitor": "computer monitor",
+        "keyboard": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"mouse\": \"\\\"mouse\\\"\",\n  \"cat\": \"\\\"cat\\\"\",\n  \"desk\": \"\\\"desk\\\"\",\n  \"pen\": \"null\",\n  \"monitor\": \"\\\"computer monitor\\\"\",\n  \"keyboard\": \"null\"\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false,
+          "parse_error": "mouse: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"mouse\": \"\\\"mouse\\\"\",\n  \"cat\": \"\\\"cat\\\"\",\n  \"desk\": \"\\\"desk\\\"\",\n  \"pen\": \"null\",\n  \"monitor\": \"\\\"computer monitor\\\"\",\n  \"keyboard\": \"null\"\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false,
+          "parse_error": "mouse: evidence must be copied from the description"
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "mouse": null,
+        "cat": "A cat",
+        "desk": null,
+        "pen": null,
+        "monitor": null,
+        "keyboard": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"mouse\": null,\n  \"cat\": \"A cat\",\n  \"desk\": null,\n  \"pen\": null,\n  \"monitor\": null,\n  \"keyboard\": null\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "741",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "mouse",
+        "label": "mouse",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "desk",
+        "label": "desk",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "pen",
+        "label": "pen",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "monitor",
+        "label": "monitor",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "keyboard",
+        "label": "keyboard",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

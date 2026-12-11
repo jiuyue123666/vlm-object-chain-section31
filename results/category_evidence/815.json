@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "plate",
+    "cake"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "plate": "black plate",
+        "cake": "layered dessert"
+      },
+      "attempts": [
+        {
+          "text": "{\"plate\":\"black plate\",\"cake\":\"layered dessert\"}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "plate": null,
+        "cake": null
+      },
+      "attempts": [
+        {
+          "text": "{\"plate\":null,\"cake\":null}",
+          "generated_tokens": 10,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "815",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "cake",
+        "label": "cake",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

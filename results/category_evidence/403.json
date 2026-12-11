@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "cake",
+    "plate"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "woman",
+        "cake": "cake",
+        "plate": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\": \"woman\", \"cake\": \"cake\", \"plate\": null}",
+          "generated_tokens": 18,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "cake": null,
+        "plate": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"cake\": null,\n  \"plate\": null\n}",
+          "generated_tokens": 23,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "403",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cake",
+        "label": "cake",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

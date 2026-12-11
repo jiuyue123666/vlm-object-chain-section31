@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "skateboard",
+    "motorcycle",
+    "street sign",
+    "trash can",
+    "sidewalk",
+    "bus stop"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "nun",
+        "skateboard": "skateboards",
+        "motorcycle": null,
+        "street sign": null,
+        "trash can": null,
+        "sidewalk": null,
+        "bus stop": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"nun\",\n  \"skateboard\": \"skateboards\",\n  \"motorcycle\": null,\n  \"street sign\": null,\n  \"trash can\": null,\n  \"sidewalk\": null,\n  \"bus stop\": null\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "skateboard": null,
+        "motorcycle": null,
+        "street sign": null,
+        "trash can": null,
+        "sidewalk": null,
+        "bus stop": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"skateboard\": null,\n  \"motorcycle\": null,\n  \"street sign\": null,\n  \"trash can\": null,\n  \"sidewalk\": null,\n  \"bus stop\": null\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "981",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "skateboard",
+        "label": "skateboard",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "motorcycle",
+        "label": "motorcycle",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "street sign",
+        "label": "street sign",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "trash can",
+        "label": "trash can",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bus stop",
+        "label": "bus stop",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

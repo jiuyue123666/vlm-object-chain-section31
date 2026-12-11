@@ -1,0 +1,125 @@
+{
+  "input": {
+    "id": "878",
+    "prompts": [
+      "toilet",
+      "bucket",
+      "mop",
+      "wall",
+      "door",
+      "floor",
+      "pipe",
+      "plumbing"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/878.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 8,
+    "count": 8,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "bucket",
+        "score": 0.95703125,
+        "box_xyxy": [
+          415,
+          353,
+          480,
+          433
+        ],
+        "area_pixels": 4082
+      },
+      {
+        "id": "2",
+        "prompt": "mop",
+        "score": 0.95703125,
+        "box_xyxy": [
+          273,
+          210,
+          324,
+          387
+        ],
+        "area_pixels": 1358
+      },
+      {
+        "id": "3",
+        "prompt": "floor",
+        "score": 0.9453125,
+        "box_xyxy": [
+          57,
+          350,
+          640,
+          480
+        ],
+        "area_pixels": 36282
+      },
+      {
+        "id": "4",
+        "prompt": "toilet",
+        "score": 0.93359375,
+        "box_xyxy": [
+          522,
+          242,
+          640,
+          480
+        ],
+        "area_pixels": 20285
+      },
+      {
+        "id": "5",
+        "prompt": "door",
+        "score": 0.91796875,
+        "box_xyxy": [
+          0,
+          112,
+          135,
+          479
+        ],
+        "area_pixels": 40493
+      },
+      {
+        "id": "6",
+        "prompt": "wall",
+        "score": 0.828125,
+        "box_xyxy": [
+          281,
+          0,
+          640,
+          450
+        ],
+        "area_pixels": 110833
+      },
+      {
+        "id": "7",
+        "prompt": "wall",
+        "score": 0.765625,
+        "box_xyxy": [
+          0,
+          0,
+          289,
+          424
+        ],
+        "area_pixels": 69185
+      },
+      {
+        "id": "8",
+        "prompt": "bucket",
+        "score": 0.5703125,
+        "box_xyxy": [
+          327,
+          254,
+          357,
+          280
+        ],
+        "area_pixels": 562
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "giraffe",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "giraffe": "giraffes",
+        "tree": "trees"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"giraffe\": \"giraffes\",\n  \"tree\": \"trees\"\n}",
+          "generated_tokens": 22,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "giraffe": "A giraffe",
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\"giraffe\":\"A giraffe\",\"tree\":null}",
+          "generated_tokens": 14,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "145",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "giraffe",
+        "label": "giraffe",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

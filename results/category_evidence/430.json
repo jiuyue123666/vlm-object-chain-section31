@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "airconditioner",
+    "trashcan",
+    "sidewalk",
+    "pole",
+    "building",
+    "plant",
+    "door",
+    "signboard"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "airconditioner": null,
+        "trashcan": null,
+        "sidewalk": "sidewalk",
+        "pole": null,
+        "building": "storefront",
+        "plant": "potted plants",
+        "door": null,
+        "signboard": "colorful sign"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"airconditioner\": null,\n  \"trashcan\": null,\n  \"sidewalk\": \"sidewalk\",\n  \"pole\": null,\n  \"building\": \"storefront\",\n  \"plant\": \"potted plants\",\n  \"door\": null,\n  \"signboard\": \"colorful sign\"\n}",
+          "generated_tokens": 68,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "airconditioner": null,
+        "trashcan": null,
+        "sidewalk": null,
+        "pole": null,
+        "building": null,
+        "plant": null,
+        "door": null,
+        "signboard": "colorful signs"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"airconditioner\": null,\n  \"trashcan\": null,\n  \"sidewalk\": null,\n  \"pole\": null,\n  \"building\": null,\n  \"plant\": null,\n  \"door\": null,\n  \"signboard\": \"colorful signs\"\n}",
+          "generated_tokens": 60,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "430",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "airconditioner",
+        "label": "airconditioner",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "trashcan",
+        "label": "trashcan",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "plant",
+        "label": "plant",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "signboard",
+        "label": "signboard",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

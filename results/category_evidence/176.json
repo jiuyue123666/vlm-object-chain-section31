@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "giraffe",
+    "person",
+    "bag",
+    "tree",
+    "fence"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "giraffe": "A giraffe",
+        "person": "visitors",
+        "bag": null,
+        "tree": null,
+        "fence": "railing"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"giraffe\": \"A giraffe\",\n  \"person\": \"visitors\",\n  \"bag\": null,\n  \"tree\": null,\n  \"fence\": \"railing\"\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "giraffe": "A giraffe",
+        "person": "visitors",
+        "bag": null,
+        "tree": "behind a tree",
+        "fence": "a fence"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"giraffe\": \"A giraffe\",\n  \"person\": \"visitors\",\n  \"bag\": null,\n  \"tree\": \"behind a tree\",\n  \"fence\": \"a fence\"\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "176",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "giraffe",
+        "label": "giraffe",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bag",
+        "label": "bag",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

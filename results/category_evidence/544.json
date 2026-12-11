@@ -1,0 +1,121 @@
+{
+  "status": "complete",
+  "categories": [
+    "toilet",
+    "bathtub",
+    "shower curtain",
+    "faucet",
+    "tile",
+    "pipe"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "toilet": "A bathroom with a toilet",
+        "faucet": null,
+        "tile": null,
+        "pipe": null,
+        "bathtub": "bathtub",
+        "shower curtain": "shower curtain"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"toilet\": \"A bathroom with a toilet\",\n  \"bathtub\": \"A bathroom with a bathtub\",\n  \"shower curtain\": \"A bathroom with a shower curtain\",\n  \"faucet\": null,\n  \"tile\": null,\n  \"pipe\": null\n}",
+          "generated_tokens": 61,
+          "hit_token_limit": false,
+          "parse_error": "bathtub: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"toilet\": \"A bathroom with a toilet\",\n  \"bathtub\": \"A bathroom with a bathtub\",\n  \"shower curtain\": \"A bathroom with a shower curtain\",\n  \"faucet\": null,\n  \"tile\": null,\n  \"pipe\": null\n}",
+          "generated_tokens": 61,
+          "hit_token_limit": false,
+          "parse_error": "bathtub: evidence must be copied from the description"
+        }
+      ],
+      "category_attempts": {
+        "bathtub": [
+          {
+            "text": "{\"object\": \"bathtub\"}",
+            "generated_tokens": 8,
+            "hit_token_limit": false,
+            "instruction": "Does the description explicitly refer to the requested object category? Accept clear synonyms and subtypes. Ignore quantities. Do not infer the object from a setting, activity, or negated mention. If present, copy one short contiguous phrase from the description that names the object. Return it as a JSON string. If absent, return JSON null. Examples: dog in 'Two puppies play' -> \"puppies\"; dog in 'A park at noon' -> null. Return only the string or null.",
+            "parse_error": "bathtub: expected a nonempty evidence phrase or null"
+          },
+          {
+            "text": "\"bathtub\"",
+            "generated_tokens": 5,
+            "hit_token_limit": false,
+            "instruction": "Does the description explicitly refer to the requested object category? Accept clear synonyms and subtypes. Ignore quantities. Do not infer the object from a setting, activity, or negated mention. If present, copy one short contiguous phrase from the description that names the object. Return it as a JSON string. If absent, return JSON null. Examples: dog in 'Two puppies play' -> \"puppies\"; dog in 'A park at noon' -> null. Return only the string or null. Do not rephrase, combine separate words, or echo the category or input JSON. Copy a single phrase verbatim, or return null if no phrase names the object."
+          }
+        ],
+        "shower curtain": [
+          {
+            "text": "\"shower curtain\"",
+            "generated_tokens": 6,
+            "hit_token_limit": false,
+            "instruction": "Does the description explicitly refer to the requested object category? Accept clear synonyms and subtypes. Ignore quantities. Do not infer the object from a setting, activity, or negated mention. If present, copy one short contiguous phrase from the description that names the object. Return it as a JSON string. If absent, return JSON null. Examples: dog in 'Two puppies play' -> \"puppies\"; dog in 'A park at noon' -> null. Return only the string or null."
+          }
+        ]
+      }
+    },
+    "generated": {
+      "mentions": {
+        "toilet": "A bathroom scene",
+        "bathtub": null,
+        "shower curtain": null,
+        "faucet": null,
+        "tile": "tiled walls",
+        "pipe": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"toilet\": \"A bathroom scene\",\n  \"bathtub\": null,\n  \"shower curtain\": null,\n  \"faucet\": null,\n  \"tile\": \"tiled walls\",\n  \"pipe\": null\n}",
+          "generated_tokens": 51,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "544",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "toilet",
+        "label": "toilet",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bathtub",
+        "label": "bathtub",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "shower curtain",
+        "label": "shower curtain",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "faucet",
+        "label": "faucet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tile",
+        "label": "tile",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "pipe",
+        "label": "pipe",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

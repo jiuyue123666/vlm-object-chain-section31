@@ -1,0 +1,172 @@
+{
+  "input": {
+    "id": "813",
+    "prompts": [
+      "stop sign",
+      "street sign",
+      "building",
+      "concrete barrier",
+      "concrete wall",
+      "concrete post",
+      "concrete fence"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/813.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 17,
+    "count": 12,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "stop sign",
+        "score": 0.96484375,
+        "box_xyxy": [
+          306,
+          169,
+          374,
+          276
+        ],
+        "area_pixels": 5765
+      },
+      {
+        "id": "2",
+        "prompt": "street sign",
+        "score": 0.90234375,
+        "box_xyxy": [
+          304,
+          129,
+          381,
+          167
+        ],
+        "area_pixels": 1950
+      },
+      {
+        "id": "3",
+        "prompt": "street sign",
+        "score": 0.89453125,
+        "box_xyxy": [
+          295,
+          102,
+          377,
+          132
+        ],
+        "area_pixels": 1816
+      },
+      {
+        "id": "4",
+        "prompt": "street sign",
+        "score": 0.74609375,
+        "box_xyxy": [
+          407,
+          212,
+          427,
+          250
+        ],
+        "area_pixels": 704
+      },
+      {
+        "id": "5",
+        "prompt": "street sign",
+        "score": 0.734375,
+        "box_xyxy": [
+          125,
+          236,
+          141,
+          245
+        ],
+        "area_pixels": 136
+      },
+      {
+        "id": "6",
+        "prompt": "building",
+        "score": 0.7265625,
+        "box_xyxy": [
+          0,
+          168,
+          461,
+          306
+        ],
+        "area_pixels": 24075
+      },
+      {
+        "id": "7",
+        "prompt": "concrete wall",
+        "score": 0.71875,
+        "box_xyxy": [
+          0,
+          364,
+          519,
+          480
+        ],
+        "area_pixels": 41632
+      },
+      {
+        "id": "8",
+        "prompt": "concrete wall",
+        "score": 0.69140625,
+        "box_xyxy": [
+          473,
+          327,
+          640,
+          480
+        ],
+        "area_pixels": 19496
+      },
+      {
+        "id": "9",
+        "prompt": "concrete fence",
+        "score": 0.68359375,
+        "box_xyxy": [
+          0,
+          327,
+          640,
+          480
+        ],
+        "area_pixels": 61380
+      },
+      {
+        "id": "10",
+        "prompt": "street sign",
+        "score": 0.640625,
+        "box_xyxy": [
+          329,
+          276,
+          358,
+          308
+        ],
+        "area_pixels": 867
+      },
+      {
+        "id": "11",
+        "prompt": "concrete wall",
+        "score": 0.6171875,
+        "box_xyxy": [
+          0,
+          298,
+          461,
+          383
+        ],
+        "area_pixels": 17574
+      },
+      {
+        "id": "12",
+        "prompt": "building",
+        "score": 0.53515625,
+        "box_xyxy": [
+          184,
+          216,
+          607,
+          303
+        ],
+        "area_pixels": 23018
+      }
+    ]
+  }
+}

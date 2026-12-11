@@ -1,0 +1,209 @@
+{
+  "input": {
+    "id": "304",
+    "prompts": [
+      "motorcycle",
+      "car",
+      "gate",
+      "streetlight",
+      "sign",
+      "road",
+      "sidewalk",
+      "building"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/304.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 16,
+    "count": 15,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "streetlight",
+        "score": 0.93359375,
+        "box_xyxy": [
+          52,
+          82,
+          117,
+          260
+        ],
+        "area_pixels": 818
+      },
+      {
+        "id": "2",
+        "prompt": "motorcycle",
+        "score": 0.890625,
+        "box_xyxy": [
+          73,
+          302,
+          188,
+          418
+        ],
+        "area_pixels": 7051
+      },
+      {
+        "id": "3",
+        "prompt": "streetlight",
+        "score": 0.85546875,
+        "box_xyxy": [
+          445,
+          70,
+          483,
+          191
+        ],
+        "area_pixels": 1708
+      },
+      {
+        "id": "4",
+        "prompt": "gate",
+        "score": 0.84375,
+        "box_xyxy": [
+          234,
+          169,
+          493,
+          374
+        ],
+        "area_pixels": 43760
+      },
+      {
+        "id": "5",
+        "prompt": "streetlight",
+        "score": 0.83984375,
+        "box_xyxy": [
+          610,
+          129,
+          635,
+          209
+        ],
+        "area_pixels": 776
+      },
+      {
+        "id": "6",
+        "prompt": "streetlight",
+        "score": 0.83984375,
+        "box_xyxy": [
+          395,
+          51,
+          439,
+          176
+        ],
+        "area_pixels": 1856
+      },
+      {
+        "id": "7",
+        "prompt": "sign",
+        "score": 0.8359375,
+        "box_xyxy": [
+          444,
+          197,
+          478,
+          304
+        ],
+        "area_pixels": 3262
+      },
+      {
+        "id": "8",
+        "prompt": "car",
+        "score": 0.82421875,
+        "box_xyxy": [
+          166,
+          255,
+          309,
+          318
+        ],
+        "area_pixels": 5562
+      },
+      {
+        "id": "9",
+        "prompt": "car",
+        "score": 0.796875,
+        "box_xyxy": [
+          330,
+          267,
+          575,
+          357
+        ],
+        "area_pixels": 7657
+      },
+      {
+        "id": "10",
+        "prompt": "sidewalk",
+        "score": 0.75,
+        "box_xyxy": [
+          0,
+          314,
+          538,
+          385
+        ],
+        "area_pixels": 4388
+      },
+      {
+        "id": "11",
+        "prompt": "gate",
+        "score": 0.67578125,
+        "box_xyxy": [
+          492,
+          201,
+          640,
+          331
+        ],
+        "area_pixels": 14355
+      },
+      {
+        "id": "12",
+        "prompt": "road",
+        "score": 0.671875,
+        "box_xyxy": [
+          0,
+          289,
+          640,
+          426
+        ],
+        "area_pixels": 36731
+      },
+      {
+        "id": "13",
+        "prompt": "car",
+        "score": 0.6171875,
+        "box_xyxy": [
+          491,
+          269,
+          555,
+          302
+        ],
+        "area_pixels": 692
+      },
+      {
+        "id": "14",
+        "prompt": "streetlight",
+        "score": 0.5390625,
+        "box_xyxy": [
+          395,
+          51,
+          438,
+          373
+        ],
+        "area_pixels": 2997
+      },
+      {
+        "id": "15",
+        "prompt": "sidewalk",
+        "score": 0.51171875,
+        "box_xyxy": [
+          0,
+          314,
+          239,
+          359
+        ],
+        "area_pixels": 2463
+      }
+    ]
+  }
+}

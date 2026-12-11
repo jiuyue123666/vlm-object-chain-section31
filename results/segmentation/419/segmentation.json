@@ -1,0 +1,95 @@
+{
+  "input": {
+    "id": "419",
+    "prompts": [
+      "motorcycle",
+      "person"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/419.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 430,
+    "candidates": 6,
+    "count": 6,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.95703125,
+        "box_xyxy": [
+          460,
+          213,
+          636,
+          416
+        ],
+        "area_pixels": 9737
+      },
+      {
+        "id": "2",
+        "prompt": "motorcycle",
+        "score": 0.94921875,
+        "box_xyxy": [
+          385,
+          263,
+          637,
+          426
+        ],
+        "area_pixels": 21050
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.94140625,
+        "box_xyxy": [
+          292,
+          138,
+          438,
+          293
+        ],
+        "area_pixels": 7330
+      },
+      {
+        "id": "4",
+        "prompt": "motorcycle",
+        "score": 0.90234375,
+        "box_xyxy": [
+          110,
+          216,
+          319,
+          365
+        ],
+        "area_pixels": 12010
+      },
+      {
+        "id": "5",
+        "prompt": "motorcycle",
+        "score": 0.8984375,
+        "box_xyxy": [
+          287,
+          181,
+          439,
+          310
+        ],
+        "area_pixels": 5595
+      },
+      {
+        "id": "6",
+        "prompt": "person",
+        "score": 0.8984375,
+        "box_xyxy": [
+          150,
+          140,
+          333,
+          327
+        ],
+        "area_pixels": 8901
+      }
+    ]
+  }
+}

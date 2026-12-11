@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "dog"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "lone figure",
+        "dog": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"lone figure\",\"dog\":null}",
+          "generated_tokens": 12,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "dog": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A person\",\"dog\":null}",
+          "generated_tokens": 11,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "916",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "dog",
+        "label": "dog",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

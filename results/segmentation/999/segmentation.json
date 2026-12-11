@@ -1,0 +1,137 @@
+{
+  "input": {
+    "id": "999",
+    "prompts": [
+      "person",
+      "steps",
+      "temple",
+      "statue",
+      "column",
+      "roof",
+      "wall",
+      "staircase"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/999.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 640,
+    "candidates": 9,
+    "count": 9,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.97265625,
+        "box_xyxy": [
+          23,
+          227,
+          393,
+          640
+        ],
+        "area_pixels": 91706
+      },
+      {
+        "id": "2",
+        "prompt": "roof",
+        "score": 0.76953125,
+        "box_xyxy": [
+          99,
+          114,
+          389,
+          179
+        ],
+        "area_pixels": 9092
+      },
+      {
+        "id": "3",
+        "prompt": "temple",
+        "score": 0.63671875,
+        "box_xyxy": [
+          0,
+          1,
+          640,
+          520
+        ],
+        "area_pixels": 211373
+      },
+      {
+        "id": "4",
+        "prompt": "roof",
+        "score": 0.62890625,
+        "box_xyxy": [
+          494,
+          44,
+          575,
+          161
+        ],
+        "area_pixels": 4761
+      },
+      {
+        "id": "5",
+        "prompt": "roof",
+        "score": 0.58203125,
+        "box_xyxy": [
+          570,
+          41,
+          640,
+          145
+        ],
+        "area_pixels": 2956
+      },
+      {
+        "id": "6",
+        "prompt": "column",
+        "score": 0.53125,
+        "box_xyxy": [
+          67,
+          164,
+          111,
+          327
+        ],
+        "area_pixels": 5257
+      },
+      {
+        "id": "7",
+        "prompt": "temple",
+        "score": 0.52734375,
+        "box_xyxy": [
+          273,
+          2,
+          640,
+          520
+        ],
+        "area_pixels": 115764
+      },
+      {
+        "id": "8",
+        "prompt": "temple",
+        "score": 0.52734375,
+        "box_xyxy": [
+          0,
+          0,
+          389,
+          327
+        ],
+        "area_pixels": 87060
+      },
+      {
+        "id": "9",
+        "prompt": "column",
+        "score": 0.5234375,
+        "box_xyxy": [
+          299,
+          187,
+          325,
+          272
+        ],
+        "area_pixels": 1582
+      }
+    ]
+  }
+}

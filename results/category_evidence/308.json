@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "plate",
+    "bowl",
+    "avocado spread",
+    "broccoli",
+    "spread"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "plate": "A plate",
+        "bowl": null,
+        "avocado spread": null,
+        "broccoli": "roasted broccoli",
+        "spread": "cream cheese"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": \"A plate\",\n  \"bowl\": null,\n  \"avocado spread\": null,\n  \"broccoli\": \"roasted broccoli\",\n  \"spread\": \"cream cheese\"\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "plate": "A close-up of a plate",
+        "bowl": "a bowl",
+        "avocado spread": null,
+        "broccoli": "broccoli",
+        "spread": "green dip"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": \"A close-up of a plate\",\n  \"bowl\": \"a bowl\",\n  \"avocado spread\": null,\n  \"broccoli\": \"broccoli\",\n  \"spread\": \"green dip\"\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "308",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bowl",
+        "label": "bowl",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "avocado spread",
+        "label": "avocado spread",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "broccoli",
+        "label": "broccoli",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "spread",
+        "label": "spread",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

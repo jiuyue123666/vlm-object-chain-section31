@@ -1,0 +1,123 @@
+{
+  "input": {
+    "id": "476",
+    "prompts": [
+      "person",
+      "toilet",
+      "sink",
+      "bidet",
+      "towel",
+      "rug"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/476.jpg"
+  },
+  "target": {
+    "width": 427,
+    "height": 640,
+    "candidates": 9,
+    "count": 8,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.98046875,
+        "box_xyxy": [
+          177,
+          136,
+          348,
+          569
+        ],
+        "area_pixels": 27232
+      },
+      {
+        "id": "2",
+        "prompt": "rug",
+        "score": 0.94921875,
+        "box_xyxy": [
+          130,
+          525,
+          247,
+          593
+        ],
+        "area_pixels": 5760
+      },
+      {
+        "id": "3",
+        "prompt": "rug",
+        "score": 0.94140625,
+        "box_xyxy": [
+          14,
+          593,
+          203,
+          640
+        ],
+        "area_pixels": 6518
+      },
+      {
+        "id": "4",
+        "prompt": "toilet",
+        "score": 0.92578125,
+        "box_xyxy": [
+          27,
+          253,
+          143,
+          553
+        ],
+        "area_pixels": 18601
+      },
+      {
+        "id": "5",
+        "prompt": "toilet",
+        "score": 0.87109375,
+        "box_xyxy": [
+          221,
+          476,
+          395,
+          623
+        ],
+        "area_pixels": 17224
+      },
+      {
+        "id": "6",
+        "prompt": "sink",
+        "score": 0.83984375,
+        "box_xyxy": [
+          165,
+          301,
+          258,
+          363
+        ],
+        "area_pixels": 4283
+      },
+      {
+        "id": "7",
+        "prompt": "sink",
+        "score": 0.76953125,
+        "box_xyxy": [
+          165,
+          299,
+          258,
+          522
+        ],
+        "area_pixels": 9312
+      },
+      {
+        "id": "8",
+        "prompt": "towel",
+        "score": 0.76171875,
+        "box_xyxy": [
+          344,
+          327,
+          373,
+          428
+        ],
+        "area_pixels": 2200
+      }
+    ]
+  }
+}

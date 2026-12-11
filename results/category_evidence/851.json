@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "refrigerator",
+    "sticker"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "refrigerator": "A stainless steel refrigerator",
+        "sticker": "Mario Kart and Link decals"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"refrigerator\": \"A stainless steel refrigerator\",\n  \"sticker\": \"Mario Kart and Link decals\"\n}",
+          "generated_tokens": 27,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "refrigerator": null,
+        "sticker": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"refrigerator\": null,\n  \"sticker\": null\n}",
+          "generated_tokens": 18,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "851",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "refrigerator",
+        "label": "refrigerator",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sticker",
+        "label": "sticker",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

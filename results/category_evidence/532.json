@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "fence",
+    "bat",
+    "baseball"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A young baseball player",
+        "fence": null,
+        "bat": "swings at a pitch",
+        "baseball": "pitch"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A young baseball player\",\n  \"fence\": null,\n  \"bat\": \"swings at a pitch\",\n  \"baseball\": \"pitch\"\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A young baseball player",
+        "fence": null,
+        "bat": null,
+        "baseball": "baseball glove"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A young baseball player\",\n  \"fence\": null,\n  \"bat\": null,\n  \"baseball\": \"baseball glove\"\n}",
+          "generated_tokens": 36,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "532",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bat",
+        "label": "bat",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "baseball",
+        "label": "baseball",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

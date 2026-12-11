@@ -1,0 +1,88 @@
+{
+  "status": "complete",
+  "categories": [
+    "sky",
+    "lighthouse",
+    "grass",
+    "boat"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sky": null,
+        "lighthouse": "lighthouse",
+        "boat": null,
+        "grass": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": null,\n  \"lighthouse\": \"lighthouse\",\n  \"grass\": \"grass\",\n  \"boat\": null\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false,
+          "parse_error": "grass: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"sky\": null,\n  \"lighthouse\": \"lighthouse\",\n  \"grass\": \"grass\",\n  \"boat\": null\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false,
+          "parse_error": "grass: evidence must be copied from the description"
+        }
+      ],
+      "category_attempts": {
+        "grass": [
+          {
+            "text": "null",
+            "generated_tokens": 2,
+            "hit_token_limit": false,
+            "instruction": "Does the description explicitly refer to the requested object category? Accept clear synonyms and subtypes. Ignore quantities. Do not infer the object from a setting, activity, or negated mention. If present, copy one short contiguous phrase from the description that names the object. Return it as a JSON string. If absent, return JSON null. Examples: dog in 'Two puppies play' -> \"puppies\"; dog in 'A park at noon' -> null. Return only the string or null."
+          }
+        ]
+      }
+    },
+    "generated": {
+      "mentions": {
+        "sky": null,
+        "lighthouse": null,
+        "grass": null,
+        "boat": "An old, rusted boat"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": null,\n  \"lighthouse\": null,\n  \"grass\": null,\n  \"boat\": \"An old, rusted boat\"\n}",
+          "generated_tokens": 34,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "934",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "lighthouse",
+        "label": "lighthouse",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "boat",
+        "label": "boat",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

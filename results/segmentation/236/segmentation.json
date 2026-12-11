@@ -1,0 +1,170 @@
+{
+  "input": {
+    "id": "236",
+    "prompts": [
+      "hot dog",
+      "bun",
+      "mustard",
+      "plate",
+      "book"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/236.jpg"
+  },
+  "target": {
+    "width": 478,
+    "height": 640,
+    "candidates": 14,
+    "count": 12,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "plate",
+        "score": 0.9765625,
+        "box_xyxy": [
+          0,
+          149,
+          478,
+          640
+        ],
+        "area_pixels": 72793
+      },
+      {
+        "id": "2",
+        "prompt": "hot dog",
+        "score": 0.91015625,
+        "box_xyxy": [
+          151,
+          346,
+          478,
+          637
+        ],
+        "area_pixels": 44173
+      },
+      {
+        "id": "3",
+        "prompt": "book",
+        "score": 0.91015625,
+        "box_xyxy": [
+          378,
+          11,
+          478,
+          180
+        ],
+        "area_pixels": 8989
+      },
+      {
+        "id": "4",
+        "prompt": "mustard",
+        "score": 0.90234375,
+        "box_xyxy": [
+          230,
+          400,
+          442,
+          553
+        ],
+        "area_pixels": 7620
+      },
+      {
+        "id": "5",
+        "prompt": "mustard",
+        "score": 0.890625,
+        "box_xyxy": [
+          95,
+          198,
+          290,
+          286
+        ],
+        "area_pixels": 5407
+      },
+      {
+        "id": "6",
+        "prompt": "mustard",
+        "score": 0.87109375,
+        "box_xyxy": [
+          147,
+          261,
+          353,
+          374
+        ],
+        "area_pixels": 5647
+      },
+      {
+        "id": "7",
+        "prompt": "hot dog",
+        "score": 0.828125,
+        "box_xyxy": [
+          31,
+          161,
+          332,
+          354
+        ],
+        "area_pixels": 27712
+      },
+      {
+        "id": "8",
+        "prompt": "hot dog",
+        "score": 0.82421875,
+        "box_xyxy": [
+          81,
+          230,
+          396,
+          473
+        ],
+        "area_pixels": 27982
+      },
+      {
+        "id": "9",
+        "prompt": "bun",
+        "score": 0.69921875,
+        "box_xyxy": [
+          31,
+          161,
+          332,
+          354
+        ],
+        "area_pixels": 14364
+      },
+      {
+        "id": "10",
+        "prompt": "hot dog",
+        "score": 0.56640625,
+        "box_xyxy": [
+          113,
+          258,
+          365,
+          410
+        ],
+        "area_pixels": 9299
+      },
+      {
+        "id": "11",
+        "prompt": "mustard",
+        "score": 0.5234375,
+        "box_xyxy": [
+          249,
+          348,
+          279,
+          369
+        ],
+        "area_pixels": 204
+      },
+      {
+        "id": "12",
+        "prompt": "hot dog",
+        "score": 0.5078125,
+        "box_xyxy": [
+          57,
+          194,
+          295,
+          321
+        ],
+        "area_pixels": 10359
+      }
+    ]
+  }
+}

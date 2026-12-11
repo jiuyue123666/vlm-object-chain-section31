@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "road",
+    "motorcycle",
+    "traffic light",
+    "street sign",
+    "building",
+    "pole",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "road": "street",
+        "motorcycle": "motorcyclist",
+        "traffic light": "traffic lights",
+        "street sign": null,
+        "building": "urban buildings",
+        "pole": "traffic lights",
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"road\": \"street\",\n  \"motorcycle\": \"motorcyclist\",\n  \"traffic light\": \"traffic lights\",\n  \"street sign\": null,\n  \"building\": \"urban buildings\",\n  \"pole\": \"traffic lights\",\n  \"tree\": null\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "road": null,
+        "motorcycle": "Motorcycle",
+        "traffic light": null,
+        "street sign": null,
+        "building": "large building",
+        "pole": null,
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"road\": null,\n  \"motorcycle\": \"Motorcycle\",\n  \"traffic light\": null,\n  \"street sign\": null,\n  \"building\": \"large building\",\n  \"pole\": null,\n  \"tree\": null\n}",
+          "generated_tokens": 52,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "574",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "road",
+        "label": "road",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "motorcycle",
+        "label": "motorcycle",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "traffic light",
+        "label": "traffic light",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "street sign",
+        "label": "street sign",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

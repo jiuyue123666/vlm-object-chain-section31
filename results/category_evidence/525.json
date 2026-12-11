@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "horse",
+    "helmet",
+    "fence",
+    "saddle"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "horse": "white horse",
+        "helmet": "a helmet",
+        "fence": null,
+        "saddle": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"horse\": \"white horse\",\n  \"helmet\": \"a helmet\",\n  \"fence\": null,\n  \"saddle\": null\n}",
+          "generated_tokens": 34,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "horse": "white horse",
+        "helmet": null,
+        "fence": "fence",
+        "saddle": "red saddle"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"horse\": \"white horse\",\n  \"helmet\": null,\n  \"fence\": \"fence\",\n  \"saddle\": \"red saddle\"\n}",
+          "generated_tokens": 36,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "525",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "horse",
+        "label": "horse",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "helmet",
+        "label": "helmet",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "saddle",
+        "label": "saddle",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

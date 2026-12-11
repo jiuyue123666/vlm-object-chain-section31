@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "surfboard",
+    "truck",
+    "car",
+    "house",
+    "palm tree",
+    "sidewalk",
+    "street sign"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "man",
+        "surfboard": "white surfboard",
+        "truck": "red truck",
+        "car": null,
+        "house": null,
+        "palm tree": null,
+        "sidewalk": null,
+        "street sign": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"man\",\n  \"surfboard\": \"white surfboard\",\n  \"truck\": \"red truck\",\n  \"car\": null,\n  \"house\": null,\n  \"palm tree\": null,\n  \"sidewalk\": null,\n  \"street sign\": null\n}",
+          "generated_tokens": 63,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "surfer",
+        "surfboard": "board",
+        "truck": null,
+        "car": null,
+        "house": null,
+        "palm tree": null,
+        "sidewalk": null,
+        "street sign": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"surfer\",\n  \"surfboard\": \"board\",\n  \"truck\": null,\n  \"car\": null,\n  \"house\": null,\n  \"palm tree\": null,\n  \"sidewalk\": null,\n  \"street sign\": null\n}",
+          "generated_tokens": 60,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "382",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "surfboard",
+        "label": "surfboard",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "truck",
+        "label": "truck",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "house",
+        "label": "house",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "palm tree",
+        "label": "palm tree",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "street sign",
+        "label": "street sign",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

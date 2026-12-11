@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "bus",
+    "car",
+    "lamp post",
+    "flag",
+    "person",
+    "motorcycle",
+    "sign",
+    "scaffolding"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bus": "red bus",
+        "car": "cars",
+        "lamp post": null,
+        "flag": null,
+        "person": null,
+        "motorcycle": "motorcycles",
+        "sign": null,
+        "scaffolding": "scaffolding"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": \"red bus\",\n  \"car\": \"cars\",\n  \"lamp post\": null,\n  \"flag\": null,\n  \"person\": null,\n  \"motorcycle\": \"motorcycles\",\n  \"sign\": null,\n  \"scaffolding\": \"scaffolding\"\n}",
+          "generated_tokens": 63,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bus": null,
+        "car": "vintage car",
+        "lamp post": null,
+        "flag": null,
+        "person": "individuals",
+        "motorcycle": "motorcycles",
+        "sign": null,
+        "scaffolding": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": null,\n  \"car\": \"vintage car\",\n  \"lamp post\": null,\n  \"flag\": null,\n  \"person\": \"individuals\",\n  \"motorcycle\": \"motorcycles\",\n  \"sign\": null,\n  \"scaffolding\": null\n}",
+          "generated_tokens": 62,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "539",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bus",
+        "label": "bus",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "lamp post",
+        "label": "lamp post",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "flag",
+        "label": "flag",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "motorcycle",
+        "label": "motorcycle",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "scaffolding",
+        "label": "scaffolding",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "sheep",
+    "fence"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sheep": "Sheep",
+        "fence": null
+      },
+      "attempts": [
+        {
+          "text": "{\"sheep\":\"Sheep\",\"fence\":null}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sheep": null,
+        "fence": null
+      },
+      "attempts": [
+        {
+          "text": "{\"sheep\":null,\"fence\":null}",
+          "generated_tokens": 12,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "387",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "sheep",
+        "label": "sheep",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

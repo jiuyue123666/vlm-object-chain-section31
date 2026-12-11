@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "baseball cap",
+    "baseball glove",
+    "pole"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "baseball cap": "cap",
+        "baseball glove": "glove",
+        "pole": "metal pole"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"baseball cap\": \"cap\",\n  \"baseball glove\": \"glove\",\n  \"pole\": \"metal pole\"\n}",
+          "generated_tokens": 30,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "baseball cap": "cap",
+        "baseball glove": "glove",
+        "pole": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"baseball cap\": \"cap\",\n  \"baseball glove\": \"glove\",\n  \"pole\": null\n}",
+          "generated_tokens": 28,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "106",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "baseball cap",
+        "label": "baseball cap",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "baseball glove",
+        "label": "baseball glove",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

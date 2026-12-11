@@ -1,0 +1,305 @@
+{
+  "input": {
+    "id": "46",
+    "prompts": [
+      "table",
+      "chair",
+      "bowl",
+      "plate",
+      "wine glass",
+      "salt shaker",
+      "pepper grinder",
+      "utensil"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/46.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 29,
+    "count": 23,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "plate",
+        "score": 0.96875,
+        "box_xyxy": [
+          382,
+          262,
+          553,
+          357
+        ],
+        "area_pixels": 12269
+      },
+      {
+        "id": "2",
+        "prompt": "chair",
+        "score": 0.96484375,
+        "box_xyxy": [
+          245,
+          29,
+          410,
+          141
+        ],
+        "area_pixels": 12903
+      },
+      {
+        "id": "3",
+        "prompt": "plate",
+        "score": 0.9609375,
+        "box_xyxy": [
+          42,
+          213,
+          193,
+          287
+        ],
+        "area_pixels": 8554
+      },
+      {
+        "id": "4",
+        "prompt": "wine glass",
+        "score": 0.95703125,
+        "box_xyxy": [
+          174,
+          171,
+          219,
+          268
+        ],
+        "area_pixels": 2602
+      },
+      {
+        "id": "5",
+        "prompt": "wine glass",
+        "score": 0.95703125,
+        "box_xyxy": [
+          300,
+          199,
+          362,
+          326
+        ],
+        "area_pixels": 4249
+      },
+      {
+        "id": "6",
+        "prompt": "wine glass",
+        "score": 0.953125,
+        "box_xyxy": [
+          421,
+          141,
+          465,
+          254
+        ],
+        "area_pixels": 2839
+      },
+      {
+        "id": "7",
+        "prompt": "table",
+        "score": 0.9375,
+        "box_xyxy": [
+          17,
+          185,
+          587,
+          472
+        ],
+        "area_pixels": 53764
+      },
+      {
+        "id": "8",
+        "prompt": "pepper grinder",
+        "score": 0.9375,
+        "box_xyxy": [
+          361,
+          128,
+          397,
+          238
+        ],
+        "area_pixels": 2795
+      },
+      {
+        "id": "9",
+        "prompt": "bowl",
+        "score": 0.93359375,
+        "box_xyxy": [
+          122,
+          268,
+          295,
+          401
+        ],
+        "area_pixels": 12000
+      },
+      {
+        "id": "10",
+        "prompt": "bowl",
+        "score": 0.93359375,
+        "box_xyxy": [
+          282,
+          324,
+          393,
+          404
+        ],
+        "area_pixels": 3015
+      },
+      {
+        "id": "11",
+        "prompt": "chair",
+        "score": 0.92578125,
+        "box_xyxy": [
+          15,
+          45,
+          96,
+          225
+        ],
+        "area_pixels": 9441
+      },
+      {
+        "id": "12",
+        "prompt": "pepper grinder",
+        "score": 0.921875,
+        "box_xyxy": [
+          234,
+          142,
+          273,
+          250
+        ],
+        "area_pixels": 2608
+      },
+      {
+        "id": "13",
+        "prompt": "utensil",
+        "score": 0.90234375,
+        "box_xyxy": [
+          462,
+          242,
+          562,
+          286
+        ],
+        "area_pixels": 622
+      },
+      {
+        "id": "14",
+        "prompt": "utensil",
+        "score": 0.8984375,
+        "box_xyxy": [
+          341,
+          313,
+          435,
+          383
+        ],
+        "area_pixels": 617
+      },
+      {
+        "id": "15",
+        "prompt": "utensil",
+        "score": 0.88671875,
+        "box_xyxy": [
+          361,
+          332,
+          445,
+          369
+        ],
+        "area_pixels": 578
+      },
+      {
+        "id": "16",
+        "prompt": "chair",
+        "score": 0.8671875,
+        "box_xyxy": [
+          0,
+          332,
+          112,
+          480
+        ],
+        "area_pixels": 7036
+      },
+      {
+        "id": "17",
+        "prompt": "plate",
+        "score": 0.82421875,
+        "box_xyxy": [
+          218,
+          132,
+          342,
+          222
+        ],
+        "area_pixels": 2162
+      },
+      {
+        "id": "18",
+        "prompt": "bowl",
+        "score": 0.8203125,
+        "box_xyxy": [
+          276,
+          181,
+          372,
+          258
+        ],
+        "area_pixels": 2768
+      },
+      {
+        "id": "19",
+        "prompt": "chair",
+        "score": 0.671875,
+        "box_xyxy": [
+          0,
+          61,
+          22,
+          121
+        ],
+        "area_pixels": 1006
+      },
+      {
+        "id": "20",
+        "prompt": "utensil",
+        "score": 0.58984375,
+        "box_xyxy": [
+          424,
+          108,
+          555,
+          218
+        ],
+        "area_pixels": 9159
+      },
+      {
+        "id": "21",
+        "prompt": "utensil",
+        "score": 0.58984375,
+        "box_xyxy": [
+          374,
+          101,
+          410,
+          143
+        ],
+        "area_pixels": 1181
+      },
+      {
+        "id": "22",
+        "prompt": "utensil",
+        "score": 0.53515625,
+        "box_xyxy": [
+          136,
+          79,
+          229,
+          194
+        ],
+        "area_pixels": 5047
+      },
+      {
+        "id": "23",
+        "prompt": "table",
+        "score": 0.51171875,
+        "box_xyxy": [
+          47,
+          29,
+          108,
+          64
+        ],
+        "area_pixels": 1063
+      }
+    ]
+  }
+}

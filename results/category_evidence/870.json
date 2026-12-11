@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "sidewalk",
+    "car",
+    "sign",
+    "trashcan",
+    "pole",
+    "building"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sidewalk": null,
+        "car": null,
+        "sign": "\"SHELTER\"",
+        "trashcan": null,
+        "pole": "a pole",
+        "building": "shops"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sidewalk\": null,\n  \"car\": null,\n  \"sign\": \"\\\"SHELTER\\\"\",\n  \"trashcan\": null,\n  \"pole\": \"a pole\",\n  \"building\": \"shops\"\n}",
+          "generated_tokens": 48,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sidewalk": "a person walking",
+        "car": null,
+        "sign": "Shelter",
+        "trashcan": null,
+        "pole": null,
+        "building": "a building"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sidewalk\": \"a person walking\",\n  \"car\": null,\n  \"sign\": \"Shelter\",\n  \"trashcan\": null,\n  \"pole\": null,\n  \"building\": \"a building\"\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "870",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "trashcan",
+        "label": "trashcan",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "train",
+    "platform",
+    "ceiling",
+    "man",
+    "sign",
+    "lighting"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "train": "steam locomotive",
+        "platform": null,
+        "ceiling": null,
+        "man": null,
+        "sign": null,
+        "lighting": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"steam locomotive\",\n  \"platform\": null,\n  \"ceiling\": null,\n  \"man\": null,\n  \"sign\": null,\n  \"lighting\": null\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "train": "vintage steam locomotive",
+        "platform": null,
+        "ceiling": null,
+        "man": null,
+        "sign": null,
+        "lighting": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"vintage steam locomotive\",\n  \"platform\": null,\n  \"ceiling\": null,\n  \"man\": null,\n  \"sign\": null,\n  \"lighting\": null\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "808",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "train",
+        "label": "train",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "platform",
+        "label": "platform",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "ceiling",
+        "label": "ceiling",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "man",
+        "label": "man",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "lighting",
+        "label": "lighting",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

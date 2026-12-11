@@ -1,0 +1,125 @@
+{
+  "input": {
+    "id": "527",
+    "prompts": [
+      "umbrella",
+      "backpack",
+      "boat",
+      "sand",
+      "water",
+      "shoreline",
+      "trees",
+      "sky"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/527.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 9,
+    "count": 8,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "sky",
+        "score": 0.96875,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          93
+        ],
+        "area_pixels": 55652
+      },
+      {
+        "id": "2",
+        "prompt": "sand",
+        "score": 0.94140625,
+        "box_xyxy": [
+          0,
+          262,
+          640,
+          426
+        ],
+        "area_pixels": 98716
+      },
+      {
+        "id": "3",
+        "prompt": "umbrella",
+        "score": 0.92578125,
+        "box_xyxy": [
+          82,
+          98,
+          333,
+          378
+        ],
+        "area_pixels": 11035
+      },
+      {
+        "id": "4",
+        "prompt": "water",
+        "score": 0.91796875,
+        "box_xyxy": [
+          0,
+          193,
+          640,
+          267
+        ],
+        "area_pixels": 37511
+      },
+      {
+        "id": "5",
+        "prompt": "backpack",
+        "score": 0.91015625,
+        "box_xyxy": [
+          175,
+          328,
+          218,
+          391
+        ],
+        "area_pixels": 2024
+      },
+      {
+        "id": "6",
+        "prompt": "boat",
+        "score": 0.90234375,
+        "box_xyxy": [
+          526,
+          186,
+          576,
+          208
+        ],
+        "area_pixels": 640
+      },
+      {
+        "id": "7",
+        "prompt": "boat",
+        "score": 0.8984375,
+        "box_xyxy": [
+          361,
+          184,
+          472,
+          218
+        ],
+        "area_pixels": 2165
+      },
+      {
+        "id": "8",
+        "prompt": "shoreline",
+        "score": 0.5390625,
+        "box_xyxy": [
+          0,
+          185,
+          640,
+          196
+        ],
+        "area_pixels": 3680
+      }
+    ]
+  }
+}

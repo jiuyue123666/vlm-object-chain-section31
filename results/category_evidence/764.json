@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "tennis racket",
+    "tennis ball",
+    "tennis player",
+    "umpire",
+    "tennis court"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "tennis racket": "tennis player",
+        "tennis ball": null,
+        "tennis player": "A tennis player",
+        "umpire": "officials",
+        "tennis court": "grass court"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"tennis racket\": \"tennis player\",\n  \"tennis ball\": null,\n  \"tennis player\": \"A tennis player\",\n  \"umpire\": \"officials\",\n  \"tennis court\": \"grass court\"\n}",
+          "generated_tokens": 52,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "tennis racket": null,
+        "tennis ball": null,
+        "tennis player": "A tennis player",
+        "umpire": null,
+        "tennis court": "a clay court"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"tennis racket\": null,\n  \"tennis ball\": null,\n  \"tennis player\": \"A tennis player\",\n  \"umpire\": null,\n  \"tennis court\": \"a clay court\"\n}",
+          "generated_tokens": 48,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "764",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "tennis racket",
+        "label": "tennis racket",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tennis ball",
+        "label": "tennis ball",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tennis player",
+        "label": "tennis player",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "umpire",
+        "label": "umpire",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tennis court",
+        "label": "tennis court",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

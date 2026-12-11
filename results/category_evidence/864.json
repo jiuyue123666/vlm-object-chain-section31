@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "rug",
+    "cat",
+    "shoe"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "rug": "patterned rug",
+        "cat": "fluffy cat",
+        "shoe": "pair of shoes"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"rug\": \"patterned rug\",\n  \"cat\": \"fluffy cat\",\n  \"shoe\": \"pair of shoes\"\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "rug": "patterned rugs",
+        "cat": "A cat",
+        "shoe": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"rug\": \"patterned rugs\",\n  \"cat\": \"A cat\",\n  \"shoe\": null\n}",
+          "generated_tokens": 27,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "864",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "rug",
+        "label": "rug",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "shoe",
+        "label": "shoe",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

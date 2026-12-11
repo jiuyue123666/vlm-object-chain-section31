@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "cat",
+    "person",
+    "bed",
+    "toothbrush"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cat": "a cat",
+        "person": "A person",
+        "bed": "a bed",
+        "toothbrush": "an electric toothbrush"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": \"a cat\",\n  \"person\": \"A person\",\n  \"bed\": \"a bed\",\n  \"toothbrush\": \"an electric toothbrush\"\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cat": "A cat",
+        "person": null,
+        "bed": null,
+        "toothbrush": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": \"A cat\",\n  \"person\": null,\n  \"bed\": null,\n  \"toothbrush\": null\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "545",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bed",
+        "label": "bed",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "toothbrush",
+        "label": "toothbrush",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

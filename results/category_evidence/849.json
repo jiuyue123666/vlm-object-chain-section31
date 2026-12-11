@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "spoon",
+    "baking sheet",
+    "kitchen counter",
+    "broccoli"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "spoon": null,
+        "baking sheet": "baking sheet",
+        "kitchen counter": null,
+        "broccoli": "broccoli"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"spoon\": null,\n  \"baking sheet\": \"baking sheet\",\n  \"kitchen counter\": null,\n  \"broccoli\": \"broccoli\"\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "spoon": null,
+        "baking sheet": null,
+        "kitchen counter": null,
+        "broccoli": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"spoon\": null,\n  \"baking sheet\": null,\n  \"kitchen counter\": null,\n  \"broccoli\": null\n}",
+          "generated_tokens": 33,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "849",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "spoon",
+        "label": "spoon",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "baking sheet",
+        "label": "baking sheet",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "kitchen counter",
+        "label": "kitchen counter",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "broccoli",
+        "label": "broccoli",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

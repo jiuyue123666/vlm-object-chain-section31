@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "bird",
+    "branch"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bird": "A small blue-gray bird with a black beak",
+        "branch": "tree branch"
+      },
+      "attempts": [
+        {
+          "text": "{\"bird\":\"A small blue-gray bird with a black beak\",\"branch\":\"tree branch\"}",
+          "generated_tokens": 20,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bird": "A bird perches on a wooden feeder, pecking at food inside.",
+        "branch": null
+      },
+      "attempts": [
+        {
+          "text": "{\"bird\":\"A bird perches on a wooden feeder, pecking at food inside.\",\"branch\":null}",
+          "generated_tokens": 24,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "711",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bird",
+        "label": "bird",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "branch",
+        "label": "branch",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

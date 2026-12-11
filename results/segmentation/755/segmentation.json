@@ -1,0 +1,197 @@
+{
+  "input": {
+    "id": "755",
+    "prompts": [
+      "person",
+      "pizza",
+      "plate",
+      "fork",
+      "glass",
+      "table",
+      "chair",
+      "food"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/755.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 17,
+    "count": 14,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "plate",
+        "score": 0.96875,
+        "box_xyxy": [
+          418,
+          58,
+          640,
+          163
+        ],
+        "area_pixels": 4386
+      },
+      {
+        "id": "2",
+        "prompt": "plate",
+        "score": 0.96875,
+        "box_xyxy": [
+          221,
+          212,
+          484,
+          402
+        ],
+        "area_pixels": 8940
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.96484375,
+        "box_xyxy": [
+          0,
+          99,
+          223,
+          480
+        ],
+        "area_pixels": 56725
+      },
+      {
+        "id": "4",
+        "prompt": "pizza",
+        "score": 0.93359375,
+        "box_xyxy": [
+          213,
+          211,
+          460,
+          364
+        ],
+        "area_pixels": 23613
+      },
+      {
+        "id": "5",
+        "prompt": "pizza",
+        "score": 0.9296875,
+        "box_xyxy": [
+          9,
+          123,
+          132,
+          175
+        ],
+        "area_pixels": 3134
+      },
+      {
+        "id": "6",
+        "prompt": "fork",
+        "score": 0.92578125,
+        "box_xyxy": [
+          224,
+          373,
+          391,
+          419
+        ],
+        "area_pixels": 3034
+      },
+      {
+        "id": "7",
+        "prompt": "person",
+        "score": 0.90625,
+        "box_xyxy": [
+          480,
+          0,
+          640,
+          76
+        ],
+        "area_pixels": 9872
+      },
+      {
+        "id": "8",
+        "prompt": "table",
+        "score": 0.80078125,
+        "box_xyxy": [
+          208,
+          99,
+          640,
+          480
+        ],
+        "area_pixels": 85700
+      },
+      {
+        "id": "9",
+        "prompt": "glass",
+        "score": 0.7734375,
+        "box_xyxy": [
+          310,
+          102,
+          405,
+          216
+        ],
+        "area_pixels": 6521
+      },
+      {
+        "id": "10",
+        "prompt": "glass",
+        "score": 0.72265625,
+        "box_xyxy": [
+          88,
+          217,
+          142,
+          341
+        ],
+        "area_pixels": 4172
+      },
+      {
+        "id": "11",
+        "prompt": "food",
+        "score": 0.71484375,
+        "box_xyxy": [
+          432,
+          69,
+          548,
+          146
+        ],
+        "area_pixels": 5989
+      },
+      {
+        "id": "12",
+        "prompt": "food",
+        "score": 0.6953125,
+        "box_xyxy": [
+          433,
+          68,
+          624,
+          147
+        ],
+        "area_pixels": 7141
+      },
+      {
+        "id": "13",
+        "prompt": "glass",
+        "score": 0.51953125,
+        "box_xyxy": [
+          0,
+          193,
+          95,
+          356
+        ],
+        "area_pixels": 3683
+      },
+      {
+        "id": "14",
+        "prompt": "food",
+        "score": 0.515625,
+        "box_xyxy": [
+          607,
+          439,
+          640,
+          480
+        ],
+        "area_pixels": 872
+      }
+    ]
+  }
+}

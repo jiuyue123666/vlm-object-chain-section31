@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "hat",
+    "bird",
+    "person"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "hat": null,
+        "bird": "A bird of prey",
+        "person": "a crowd of spectators"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"hat\": null,\n  \"bird\": \"A bird of prey\",\n  \"person\": \"a crowd of spectators\"\n}",
+          "generated_tokens": 29,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "hat": null,
+        "bird": "A bird",
+        "person": "people"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"hat\": null,\n  \"bird\": \"A bird\",\n  \"person\": \"people\"\n}",
+          "generated_tokens": 24,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "595",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "hat",
+        "label": "hat",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bird",
+        "label": "bird",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "coffee maker",
+    "pan",
+    "toaster",
+    "sink",
+    "window"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "coffee maker": null,
+        "pan": null,
+        "toaster": null,
+        "sink": null,
+        "window": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"coffee maker\": null,\n  \"pan\": null,\n  \"toaster\": null,\n  \"sink\": null,\n  \"window\": null\n}",
+          "generated_tokens": 35,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "coffee maker": null,
+        "pan": null,
+        "toaster": null,
+        "sink": null,
+        "window": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"coffee maker\": null,\n  \"pan\": null,\n  \"toaster\": null,\n  \"sink\": null,\n  \"window\": null\n}",
+          "generated_tokens": 35,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "144",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "coffee maker",
+        "label": "coffee maker",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pan",
+        "label": "pan",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "toaster",
+        "label": "toaster",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

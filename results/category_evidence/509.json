@@ -1,0 +1,69 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "dog",
+    "surfboard"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A man and woman",
+        "dog": "dogs",
+        "surfboard": "a surfboard"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A man and woman\",\n  \"dog\": \"dogs\",\n  \"surfboard\": \"a surfboard\"\n}",
+          "generated_tokens": 30,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "dog": "a dog",
+        "surfboard": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"dog\": \"A dog\",\n  \"surfboard\": null\n}",
+          "generated_tokens": 26,
+          "hit_token_limit": false,
+          "parse_error": "dog: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"dog\": \"A dog\",\n  \"surfboard\": null\n}",
+          "generated_tokens": 26,
+          "hit_token_limit": false,
+          "parse_error": "dog: evidence must be copied from the description"
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "509",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "dog",
+        "label": "dog",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "surfboard",
+        "label": "surfboard",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

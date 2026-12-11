@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "train",
+    "grass",
+    "building"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "train": "diesel locomotive",
+        "grass": null,
+        "building": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"diesel locomotive\",\n  \"grass\": null,\n  \"building\": null\n}",
+          "generated_tokens": 25,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "train": "train engine",
+        "grass": null,
+        "building": null
+      },
+      "attempts": [
+        {
+          "text": "{\"train\":\"train engine\",\"grass\":null,\"building\":null}",
+          "generated_tokens": 15,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "695",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "train",
+        "label": "train",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

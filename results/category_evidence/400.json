@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "motorcycle",
+    "road",
+    "helmet",
+    "tree",
+    "hillside"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "motorcycle": "Motorcyclists",
+        "road": "winding mountain road",
+        "helmet": null,
+        "tree": "trees",
+        "hillside": "mountain"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"motorcycle\": \"Motorcyclists\",\n  \"road\": \"winding mountain road\",\n  \"helmet\": null,\n  \"tree\": \"trees\",\n  \"hillside\": \"mountain\"\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "motorcycle": "motorcyclist",
+        "road": "mountain road",
+        "helmet": null,
+        "tree": "trees",
+        "hillside": "mountain"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"motorcycle\": \"motorcyclist\",\n  \"road\": \"mountain road\",\n  \"helmet\": null,\n  \"tree\": \"trees\",\n  \"hillside\": \"mountain\"\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "400",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "motorcycle",
+        "label": "motorcycle",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "road",
+        "label": "road",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "helmet",
+        "label": "helmet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "hillside",
+        "label": "hillside",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

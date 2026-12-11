@@ -1,0 +1,60 @@
+{
+  "input": {
+    "id": "674",
+    "prompts": [
+      "elephant",
+      "baby elephant",
+      "tree branch"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/674.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 4,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "baby elephant",
+        "score": 0.96875,
+        "box_xyxy": [
+          178,
+          276,
+          341,
+          419
+        ],
+        "area_pixels": 10146
+      },
+      {
+        "id": "2",
+        "prompt": "elephant",
+        "score": 0.95703125,
+        "box_xyxy": [
+          46,
+          3,
+          637,
+          424
+        ],
+        "area_pixels": 109843
+      },
+      {
+        "id": "3",
+        "prompt": "tree branch",
+        "score": 0.55859375,
+        "box_xyxy": [
+          0,
+          0,
+          15,
+          57
+        ],
+        "area_pixels": 371
+      }
+    ]
+  }
+}

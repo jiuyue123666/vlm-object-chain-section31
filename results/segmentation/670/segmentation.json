@@ -1,0 +1,195 @@
+{
+  "input": {
+    "id": "670",
+    "prompts": [
+      "person",
+      "lamp",
+      "plant",
+      "chair",
+      "door",
+      "wii remote"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/670.jpg"
+  },
+  "target": {
+    "width": 500,
+    "height": 359,
+    "candidates": 14,
+    "count": 14,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.97265625,
+        "box_xyxy": [
+          268,
+          14,
+          456,
+          359
+        ],
+        "area_pixels": 26698
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.96875,
+        "box_xyxy": [
+          0,
+          0,
+          350,
+          359
+        ],
+        "area_pixels": 65588
+      },
+      {
+        "id": "3",
+        "prompt": "chair",
+        "score": 0.9453125,
+        "box_xyxy": [
+          0,
+          320,
+          71,
+          359
+        ],
+        "area_pixels": 1652
+      },
+      {
+        "id": "4",
+        "prompt": "plant",
+        "score": 0.8046875,
+        "box_xyxy": [
+          360,
+          68,
+          436,
+          358
+        ],
+        "area_pixels": 10966
+      },
+      {
+        "id": "5",
+        "prompt": "wii remote",
+        "score": 0.7890625,
+        "box_xyxy": [
+          299,
+          265,
+          362,
+          303
+        ],
+        "area_pixels": 623
+      },
+      {
+        "id": "6",
+        "prompt": "lamp",
+        "score": 0.76171875,
+        "box_xyxy": [
+          235,
+          7,
+          277,
+          51
+        ],
+        "area_pixels": 1542
+      },
+      {
+        "id": "7",
+        "prompt": "lamp",
+        "score": 0.73828125,
+        "box_xyxy": [
+          437,
+          138,
+          496,
+          359
+        ],
+        "area_pixels": 1660
+      },
+      {
+        "id": "8",
+        "prompt": "lamp",
+        "score": 0.70703125,
+        "box_xyxy": [
+          297,
+          0,
+          343,
+          33
+        ],
+        "area_pixels": 1052
+      },
+      {
+        "id": "9",
+        "prompt": "lamp",
+        "score": 0.69140625,
+        "box_xyxy": [
+          456,
+          138,
+          496,
+          167
+        ],
+        "area_pixels": 683
+      },
+      {
+        "id": "10",
+        "prompt": "wii remote",
+        "score": 0.671875,
+        "box_xyxy": [
+          437,
+          157,
+          454,
+          181
+        ],
+        "area_pixels": 221
+      },
+      {
+        "id": "11",
+        "prompt": "door",
+        "score": 0.6328125,
+        "box_xyxy": [
+          0,
+          174,
+          84,
+          326
+        ],
+        "area_pixels": 10234
+      },
+      {
+        "id": "12",
+        "prompt": "wii remote",
+        "score": 0.6328125,
+        "box_xyxy": [
+          379,
+          127,
+          396,
+          137
+        ],
+        "area_pixels": 135
+      },
+      {
+        "id": "13",
+        "prompt": "chair",
+        "score": 0.59375,
+        "box_xyxy": [
+          254,
+          291,
+          285,
+          329
+        ],
+        "area_pixels": 494
+      },
+      {
+        "id": "14",
+        "prompt": "lamp",
+        "score": 0.52734375,
+        "box_xyxy": [
+          0,
+          0,
+          81,
+          54
+        ],
+        "area_pixels": 2855
+      }
+    ]
+  }
+}

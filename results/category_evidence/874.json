@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "glove",
+    "hat",
+    "tablecloth",
+    "cake"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "glove": "glove",
+        "hat": "fedora",
+        "tablecloth": null,
+        "cake": "birthday cake"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"glove\": \"glove\",\n  \"hat\": \"fedora\",\n  \"tablecloth\": null,\n  \"cake\": \"birthday cake\"\n}",
+          "generated_tokens": 35,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "glove": null,
+        "hat": null,
+        "tablecloth": null,
+        "cake": "\"Happy Birthday\""
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"glove\": null,\n  \"hat\": null,\n  \"tablecloth\": null,\n  \"cake\": \"\\\"Happy Birthday\\\"\"\n}",
+          "generated_tokens": 32,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "874",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "glove",
+        "label": "glove",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "hat",
+        "label": "hat",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tablecloth",
+        "label": "tablecloth",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cake",
+        "label": "cake",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

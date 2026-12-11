@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "bed",
+    "remote",
+    "paper"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bed": "A bed",
+        "remote": "a remote control",
+        "paper": "papers"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bed\": \"A bed\",\n  \"remote\": \"a remote control\",\n  \"paper\": \"papers\"\n}",
+          "generated_tokens": 27,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bed": null,
+        "remote": null,
+        "paper": "documents"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bed\": null,\n  \"remote\": null,\n  \"paper\": \"documents\"\n}",
+          "generated_tokens": 22,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "596",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bed",
+        "label": "bed",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "remote",
+        "label": "remote",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "paper",
+        "label": "paper",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

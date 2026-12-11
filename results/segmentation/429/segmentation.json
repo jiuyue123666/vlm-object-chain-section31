@@ -1,0 +1,59 @@
+{
+  "input": {
+    "id": "429",
+    "prompts": [
+      "teddy bear",
+      "pillow"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/429.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 416,
+    "candidates": 3,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "pillow",
+        "score": 0.97265625,
+        "box_xyxy": [
+          0,
+          47,
+          362,
+          352
+        ],
+        "area_pixels": 56767
+      },
+      {
+        "id": "2",
+        "prompt": "teddy bear",
+        "score": 0.9296875,
+        "box_xyxy": [
+          70,
+          112,
+          367,
+          370
+        ],
+        "area_pixels": 42415
+      },
+      {
+        "id": "3",
+        "prompt": "teddy bear",
+        "score": 0.90234375,
+        "box_xyxy": [
+          321,
+          13,
+          615,
+          406
+        ],
+        "area_pixels": 74672
+      }
+    ]
+  }
+}

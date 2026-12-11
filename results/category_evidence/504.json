@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "television",
+    "cabinet",
+    "sofa",
+    "mirror",
+    "shelf",
+    "picture",
+    "lantern",
+    "fireplace"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "television": null,
+        "cabinet": "red cabinet",
+        "sofa": "orange couch",
+        "mirror": null,
+        "shelf": null,
+        "picture": null,
+        "lantern": null,
+        "fireplace": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"television\": null,\n  \"cabinet\": \"red cabinet\",\n  \"sofa\": \"orange couch\",\n  \"mirror\": null,\n  \"shelf\": null,\n  \"picture\": null,\n  \"lantern\": null,\n  \"fireplace\": null\n}",
+          "generated_tokens": 60,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "television": null,
+        "cabinet": null,
+        "sofa": null,
+        "mirror": "large ornate mirror",
+        "shelf": null,
+        "picture": null,
+        "lantern": null,
+        "fireplace": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"television\": null,\n  \"cabinet\": null,\n  \"sofa\": null,\n  \"mirror\": \"large ornate mirror\",\n  \"shelf\": null,\n  \"picture\": null,\n  \"lantern\": null,\n  \"fireplace\": null\n}",
+          "generated_tokens": 60,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "504",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "television",
+        "label": "television",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cabinet",
+        "label": "cabinet",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sofa",
+        "label": "sofa",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "mirror",
+        "label": "mirror",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "shelf",
+        "label": "shelf",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "picture",
+        "label": "picture",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "lantern",
+        "label": "lantern",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "fireplace",
+        "label": "fireplace",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

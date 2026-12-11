@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "mirror",
+    "car",
+    "bus",
+    "window",
+    "street",
+    "building"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "mirror": null,
+        "car": "parked cars",
+        "bus": "a bus",
+        "window": "looking out",
+        "street": "lined with brick houses and parked cars",
+        "building": "brick houses"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"mirror\": null,\n  \"car\": \"parked cars\",\n  \"bus\": \"a bus\",\n  \"window\": \"looking out\",\n  \"street\": \"lined with brick houses and parked cars\",\n  \"building\": \"brick houses\"\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "mirror": null,
+        "car": null,
+        "bus": "bus",
+        "window": null,
+        "street": null,
+        "building": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"mirror\": null,\n  \"car\": null,\n  \"bus\": \"bus\",\n  \"window\": null,\n  \"street\": null,\n  \"building\": null\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "717",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "mirror",
+        "label": "mirror",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bus",
+        "label": "bus",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "street",
+        "label": "street",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

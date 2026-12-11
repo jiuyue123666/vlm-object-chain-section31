@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "chair",
+    "rug",
+    "fan",
+    "mirror",
+    "table",
+    "speaker",
+    "couch"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "chair": null,
+        "rug": null,
+        "fan": null,
+        "mirror": null,
+        "table": null,
+        "speaker": null,
+        "couch": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"chair\": null,\n  \"rug\": null,\n  \"fan\": null,\n  \"mirror\": null,\n  \"table\": null,\n  \"speaker\": null,\n  \"couch\": null\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "chair": null,
+        "rug": "patterned rug",
+        "fan": null,
+        "mirror": null,
+        "table": null,
+        "speaker": null,
+        "couch": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"chair\": null,\n  \"rug\": \"patterned rug\",\n  \"fan\": null,\n  \"mirror\": null,\n  \"table\": null,\n  \"speaker\": null,\n  \"couch\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "766",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "rug",
+        "label": "rug",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "fan",
+        "label": "fan",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "mirror",
+        "label": "mirror",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "speaker",
+        "label": "speaker",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "couch",
+        "label": "couch",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

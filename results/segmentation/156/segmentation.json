@@ -1,0 +1,217 @@
+{
+  "input": {
+    "id": "156",
+    "prompts": [
+      "person",
+      "frisbee",
+      "house",
+      "grass"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/156.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 428,
+    "candidates": 16,
+    "count": 16,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.9765625,
+        "box_xyxy": [
+          0,
+          161,
+          64,
+          353
+        ],
+        "area_pixels": 6553
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.97265625,
+        "box_xyxy": [
+          276,
+          131,
+          397,
+          377
+        ],
+        "area_pixels": 12506
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.95703125,
+        "box_xyxy": [
+          176,
+          103,
+          231,
+          310
+        ],
+        "area_pixels": 6606
+      },
+      {
+        "id": "4",
+        "prompt": "person",
+        "score": 0.92578125,
+        "box_xyxy": [
+          286,
+          223,
+          356,
+          344
+        ],
+        "area_pixels": 1108
+      },
+      {
+        "id": "5",
+        "prompt": "frisbee",
+        "score": 0.9140625,
+        "box_xyxy": [
+          202,
+          94,
+          231,
+          107
+        ],
+        "area_pixels": 269
+      },
+      {
+        "id": "6",
+        "prompt": "grass",
+        "score": 0.91015625,
+        "box_xyxy": [
+          0,
+          268,
+          640,
+          427
+        ],
+        "area_pixels": 84335
+      },
+      {
+        "id": "7",
+        "prompt": "house",
+        "score": 0.73828125,
+        "box_xyxy": [
+          514,
+          176,
+          606,
+          250
+        ],
+        "area_pixels": 3296
+      },
+      {
+        "id": "8",
+        "prompt": "house",
+        "score": 0.70703125,
+        "box_xyxy": [
+          605,
+          184,
+          640,
+          227
+        ],
+        "area_pixels": 1080
+      },
+      {
+        "id": "9",
+        "prompt": "house",
+        "score": 0.6796875,
+        "box_xyxy": [
+          147,
+          171,
+          299,
+          231
+        ],
+        "area_pixels": 3312
+      },
+      {
+        "id": "10",
+        "prompt": "house",
+        "score": 0.6484375,
+        "box_xyxy": [
+          363,
+          177,
+          440,
+          234
+        ],
+        "area_pixels": 2284
+      },
+      {
+        "id": "11",
+        "prompt": "house",
+        "score": 0.62109375,
+        "box_xyxy": [
+          0,
+          186,
+          189,
+          283
+        ],
+        "area_pixels": 12000
+      },
+      {
+        "id": "12",
+        "prompt": "house",
+        "score": 0.56640625,
+        "box_xyxy": [
+          401,
+          163,
+          496,
+          221
+        ],
+        "area_pixels": 3113
+      },
+      {
+        "id": "13",
+        "prompt": "house",
+        "score": 0.5546875,
+        "box_xyxy": [
+          401,
+          163,
+          548,
+          255
+        ],
+        "area_pixels": 5734
+      },
+      {
+        "id": "14",
+        "prompt": "house",
+        "score": 0.54296875,
+        "box_xyxy": [
+          413,
+          220,
+          479,
+          251
+        ],
+        "area_pixels": 1349
+      },
+      {
+        "id": "15",
+        "prompt": "house",
+        "score": 0.515625,
+        "box_xyxy": [
+          489,
+          187,
+          549,
+          256
+        ],
+        "area_pixels": 1598
+      },
+      {
+        "id": "16",
+        "prompt": "house",
+        "score": 0.50390625,
+        "box_xyxy": [
+          29,
+          167,
+          122,
+          189
+        ],
+        "area_pixels": 1295
+      }
+    ]
+  }
+}

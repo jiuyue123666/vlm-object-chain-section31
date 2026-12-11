@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "umbrella",
+    "boat"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A person",
+        "umbrella": "two umbrellas",
+        "boat": "a boat"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"umbrella\": \"two umbrellas\",\n  \"boat\": \"a boat\"\n}",
+          "generated_tokens": 29,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "umbrella": "colorful umbrella",
+        "boat": "boats"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"umbrella\": \"colorful umbrella\",\n  \"boat\": \"boats\"\n}",
+          "generated_tokens": 28,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "480",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "umbrella",
+        "label": "umbrella",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "boat",
+        "label": "boat",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

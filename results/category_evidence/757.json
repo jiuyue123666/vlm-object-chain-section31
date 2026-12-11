@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "bed",
+    "rug",
+    "lamp",
+    "picture frame",
+    "nightstand"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bed": "bed",
+        "rug": null,
+        "lamp": "lamp",
+        "picture frame": "framed pictures",
+        "nightstand": "nightstand"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bed\": \"bed\",\n  \"rug\": null,\n  \"lamp\": \"lamp\",\n  \"picture frame\": \"framed pictures\",\n  \"nightstand\": \"nightstand\"\n}",
+          "generated_tokens": 42,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bed": "bed",
+        "rug": null,
+        "lamp": null,
+        "picture frame": "wall art",
+        "nightstand": "nightstand"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bed\": \"bed\",\n  \"rug\": null,\n  \"lamp\": null,\n  \"picture frame\": \"wall art\",\n  \"nightstand\": \"nightstand\"\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "757",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "bed",
+        "label": "bed",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "rug",
+        "label": "rug",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "picture frame",
+        "label": "picture frame",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "nightstand",
+        "label": "nightstand",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

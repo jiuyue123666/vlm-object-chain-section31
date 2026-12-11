@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "soccer ball",
+    "goalpost",
+    "fence"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A soccer goalkeeper in green",
+        "soccer ball": "a ball in hand",
+        "goalpost": null,
+        "fence": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A soccer goalkeeper in green\",\n  \"soccer ball\": \"a ball in hand\",\n  \"goalpost\": null,\n  \"fence\": null\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "soccer ball": null,
+        "goalpost": null,
+        "fence": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"soccer ball\": null,\n  \"goalpost\": null,\n  \"fence\": null\n}",
+          "generated_tokens": 33,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "70",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "soccer ball",
+        "label": "soccer ball",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "goalpost",
+        "label": "goalpost",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

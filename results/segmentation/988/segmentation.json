@@ -1,0 +1,60 @@
+{
+  "input": {
+    "id": "988",
+    "prompts": [
+      "horse",
+      "jockey",
+      "fence"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/988.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 3,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "horse",
+        "score": 0.96484375,
+        "box_xyxy": [
+          162,
+          55,
+          582,
+          392
+        ],
+        "area_pixels": 41584
+      },
+      {
+        "id": "2",
+        "prompt": "jockey",
+        "score": 0.93359375,
+        "box_xyxy": [
+          307,
+          28,
+          411,
+          216
+        ],
+        "area_pixels": 8292
+      },
+      {
+        "id": "3",
+        "prompt": "fence",
+        "score": 0.7109375,
+        "box_xyxy": [
+          3,
+          301,
+          417,
+          424
+        ],
+        "area_pixels": 44419
+      }
+    ]
+  }
+}

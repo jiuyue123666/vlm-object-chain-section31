@@ -1,0 +1,85 @@
+{
+  "input": {
+    "id": "934",
+    "prompts": [
+      "boat",
+      "lighthouse",
+      "grass",
+      "sky"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/934.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 512,
+    "candidates": 5,
+    "count": 5,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "sky",
+        "score": 0.9453125,
+        "box_xyxy": [
+          168,
+          0,
+          640,
+          304
+        ],
+        "area_pixels": 76802
+      },
+      {
+        "id": "2",
+        "prompt": "lighthouse",
+        "score": 0.94140625,
+        "box_xyxy": [
+          418,
+          131,
+          454,
+          247
+        ],
+        "area_pixels": 2644
+      },
+      {
+        "id": "3",
+        "prompt": "grass",
+        "score": 0.8125,
+        "box_xyxy": [
+          0,
+          306,
+          640,
+          512
+        ],
+        "area_pixels": 44989
+      },
+      {
+        "id": "4",
+        "prompt": "grass",
+        "score": 0.78515625,
+        "box_xyxy": [
+          536,
+          304,
+          640,
+          510
+        ],
+        "area_pixels": 5241
+      },
+      {
+        "id": "5",
+        "prompt": "boat",
+        "score": 0.53515625,
+        "box_xyxy": [
+          9,
+          75,
+          552,
+          481
+        ],
+        "area_pixels": 138949
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "input": {
+    "id": "593",
+    "prompts": [
+      "person",
+      "ski",
+      "ski pole"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/593.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 424,
+    "candidates": 2,
+    "count": 2,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.9296875,
+        "box_xyxy": [
+          485,
+          122,
+          553,
+          233
+        ],
+        "area_pixels": 4757
+      },
+      {
+        "id": "2",
+        "prompt": "ski",
+        "score": 0.78125,
+        "box_xyxy": [
+          456,
+          228,
+          580,
+          237
+        ],
+        "area_pixels": 470
+      }
+    ]
+  }
+}

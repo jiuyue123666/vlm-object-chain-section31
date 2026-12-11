@@ -1,0 +1,240 @@
+{
+  "input": {
+    "id": "134",
+    "prompts": [
+      "donut",
+      "cup",
+      "napkin"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/134.jpg"
+  },
+  "target": {
+    "width": 409,
+    "height": 500,
+    "candidates": 18,
+    "count": 18,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "donut",
+        "score": 0.9609375,
+        "box_xyxy": [
+          139,
+          219,
+          317,
+          381
+        ],
+        "area_pixels": 21747
+      },
+      {
+        "id": "2",
+        "prompt": "cup",
+        "score": 0.91796875,
+        "box_xyxy": [
+          50,
+          80,
+          170,
+          242
+        ],
+        "area_pixels": 14088
+      },
+      {
+        "id": "3",
+        "prompt": "donut",
+        "score": 0.75,
+        "box_xyxy": [
+          141,
+          77,
+          204,
+          123
+        ],
+        "area_pixels": 1632
+      },
+      {
+        "id": "4",
+        "prompt": "donut",
+        "score": 0.7265625,
+        "box_xyxy": [
+          209,
+          93,
+          288,
+          140
+        ],
+        "area_pixels": 2905
+      },
+      {
+        "id": "5",
+        "prompt": "donut",
+        "score": 0.72265625,
+        "box_xyxy": [
+          98,
+          30,
+          161,
+          60
+        ],
+        "area_pixels": 1531
+      },
+      {
+        "id": "6",
+        "prompt": "donut",
+        "score": 0.7109375,
+        "box_xyxy": [
+          64,
+          59,
+          133,
+          90
+        ],
+        "area_pixels": 1201
+      },
+      {
+        "id": "7",
+        "prompt": "napkin",
+        "score": 0.70703125,
+        "box_xyxy": [
+          43,
+          169,
+          378,
+          396
+        ],
+        "area_pixels": 23729
+      },
+      {
+        "id": "8",
+        "prompt": "donut",
+        "score": 0.68359375,
+        "box_xyxy": [
+          324,
+          33,
+          384,
+          66
+        ],
+        "area_pixels": 1558
+      },
+      {
+        "id": "9",
+        "prompt": "donut",
+        "score": 0.68359375,
+        "box_xyxy": [
+          235,
+          53,
+          301,
+          93
+        ],
+        "area_pixels": 1945
+      },
+      {
+        "id": "10",
+        "prompt": "donut",
+        "score": 0.66015625,
+        "box_xyxy": [
+          161,
+          40,
+          231,
+          78
+        ],
+        "area_pixels": 2015
+      },
+      {
+        "id": "11",
+        "prompt": "donut",
+        "score": 0.66015625,
+        "box_xyxy": [
+          253,
+          31,
+          310,
+          52
+        ],
+        "area_pixels": 986
+      },
+      {
+        "id": "12",
+        "prompt": "donut",
+        "score": 0.65234375,
+        "box_xyxy": [
+          296,
+          108,
+          375,
+          156
+        ],
+        "area_pixels": 2905
+      },
+      {
+        "id": "13",
+        "prompt": "donut",
+        "score": 0.6484375,
+        "box_xyxy": [
+          186,
+          144,
+          268,
+          191
+        ],
+        "area_pixels": 2316
+      },
+      {
+        "id": "14",
+        "prompt": "donut",
+        "score": 0.59765625,
+        "box_xyxy": [
+          312,
+          65,
+          381,
+          106
+        ],
+        "area_pixels": 2158
+      },
+      {
+        "id": "15",
+        "prompt": "donut",
+        "score": 0.57421875,
+        "box_xyxy": [
+          280,
+          162,
+          361,
+          214
+        ],
+        "area_pixels": 2580
+      },
+      {
+        "id": "16",
+        "prompt": "donut",
+        "score": 0.56640625,
+        "box_xyxy": [
+          27,
+          249,
+          113,
+          322
+        ],
+        "area_pixels": 5022
+      },
+      {
+        "id": "17",
+        "prompt": "donut",
+        "score": 0.5625,
+        "box_xyxy": [
+          27,
+          169,
+          76,
+          229
+        ],
+        "area_pixels": 2387
+      },
+      {
+        "id": "18",
+        "prompt": "donut",
+        "score": 0.50390625,
+        "box_xyxy": [
+          196,
+          30,
+          242,
+          39
+        ],
+        "area_pixels": 303
+      }
+    ]
+  }
+}

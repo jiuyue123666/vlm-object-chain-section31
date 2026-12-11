@@ -1,0 +1,56 @@
+{
+  "status": "complete",
+  "categories": [
+    "orange"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "orange": "A peeled orange with a segment of peel and a slice of orange"
+      },
+      "attempts": [
+        {
+          "text": "{\"categories\": [\"orange\"], \"description\": \"A peeled orange with a segment of peel and a slice of orange on a textured surface.\"}",
+          "generated_tokens": 30,
+          "hit_token_limit": false,
+          "parse_error": "Expected a JSON object with exactly the supplied category keys"
+        },
+        {
+          "text": "{\"orange\":\"A peeled orange with a segment of peel and a slice of orange\"}",
+          "generated_tokens": 18,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "orange": null
+      },
+      "attempts": [
+        {
+          "text": "{\"categories\": [\"orange\"], \"description\": \"null\"}",
+          "generated_tokens": 13,
+          "hit_token_limit": false,
+          "parse_error": "Expected a JSON object with exactly the supplied category keys"
+        },
+        {
+          "text": "{\"orange\":null}",
+          "generated_tokens": 6,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "832",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "orange",
+        "label": "orange",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

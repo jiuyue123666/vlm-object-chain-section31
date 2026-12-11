@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "giraffe",
+    "man",
+    "scale",
+    "chain link fence",
+    "camera"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "giraffe": "baby giraffe",
+        "man": "A man",
+        "scale": "a scale",
+        "chain link fence": null,
+        "camera": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"giraffe\": \"baby giraffe\",\n  \"man\": \"A man\",\n  \"scale\": \"a scale\",\n  \"chain link fence\": null,\n  \"camera\": null\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "giraffe": "giraffe",
+        "man": "person",
+        "scale": null,
+        "chain link fence": null,
+        "camera": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"giraffe\": \"giraffe\",\n  \"man\": \"person\",\n  \"scale\": null,\n  \"chain link fence\": null,\n  \"camera\": null\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "603",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "giraffe",
+        "label": "giraffe",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "man",
+        "label": "man",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "scale",
+        "label": "scale",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "chain link fence",
+        "label": "chain link fence",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "camera",
+        "label": "camera",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "suitcase"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A person",
+        "suitcase": "a large suitcase"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A person\",\"suitcase\":\"a large suitcase\"}",
+          "generated_tokens": 14,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": null,
+        "suitcase": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":null,\"suitcase\":null}",
+          "generated_tokens": 11,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "416",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "suitcase",
+        "label": "suitcase",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

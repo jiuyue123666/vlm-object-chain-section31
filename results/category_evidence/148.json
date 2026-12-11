@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "surfboard",
+    "wetsuit",
+    "water",
+    "leash"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "surfer",
+        "surfboard": "surfboard",
+        "wetsuit": "wetsuit",
+        "water": "river",
+        "leash": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"surfer\",\n  \"surfboard\": \"surfboard\",\n  \"wetsuit\": \"wetsuit\",\n  \"water\": \"river\",\n  \"leash\": null\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "surfer",
+        "surfboard": "board",
+        "wetsuit": "wetsuit",
+        "water": "turbulent water",
+        "leash": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"surfer\",\n  \"surfboard\": \"board\",\n  \"wetsuit\": \"wetsuit\",\n  \"water\": \"turbulent water\",\n  \"leash\": null\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "148",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "surfboard",
+        "label": "surfboard",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "wetsuit",
+        "label": "wetsuit",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "water",
+        "label": "water",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "leash",
+        "label": "leash",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

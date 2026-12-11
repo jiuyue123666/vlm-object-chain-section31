@@ -1,0 +1,173 @@
+{
+  "input": {
+    "id": "392",
+    "prompts": [
+      "computer monitor",
+      "laptop",
+      "keyboard",
+      "mouse",
+      "desk",
+      "headphones",
+      "flower pot",
+      "curtain"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/392.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 12,
+    "count": 12,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "laptop",
+        "score": 0.97265625,
+        "box_xyxy": [
+          406,
+          154,
+          571,
+          315
+        ],
+        "area_pixels": 16583
+      },
+      {
+        "id": "2",
+        "prompt": "computer monitor",
+        "score": 0.94921875,
+        "box_xyxy": [
+          152,
+          97,
+          314,
+          238
+        ],
+        "area_pixels": 19103
+      },
+      {
+        "id": "3",
+        "prompt": "keyboard",
+        "score": 0.94140625,
+        "box_xyxy": [
+          158,
+          245,
+          351,
+          294
+        ],
+        "area_pixels": 7593
+      },
+      {
+        "id": "4",
+        "prompt": "curtain",
+        "score": 0.9375,
+        "box_xyxy": [
+          314,
+          0,
+          446,
+          196
+        ],
+        "area_pixels": 20336
+      },
+      {
+        "id": "5",
+        "prompt": "mouse",
+        "score": 0.921875,
+        "box_xyxy": [
+          328,
+          281,
+          361,
+          322
+        ],
+        "area_pixels": 1091
+      },
+      {
+        "id": "6",
+        "prompt": "headphones",
+        "score": 0.90234375,
+        "box_xyxy": [
+          14,
+          227,
+          106,
+          283
+        ],
+        "area_pixels": 3163
+      },
+      {
+        "id": "7",
+        "prompt": "desk",
+        "score": 0.8984375,
+        "box_xyxy": [
+          66,
+          199,
+          629,
+          412
+        ],
+        "area_pixels": 24145
+      },
+      {
+        "id": "8",
+        "prompt": "keyboard",
+        "score": 0.78515625,
+        "box_xyxy": [
+          421,
+          249,
+          538,
+          281
+        ],
+        "area_pixels": 2601
+      },
+      {
+        "id": "9",
+        "prompt": "flower pot",
+        "score": 0.73046875,
+        "box_xyxy": [
+          44,
+          163,
+          112,
+          215
+        ],
+        "area_pixels": 1791
+      },
+      {
+        "id": "10",
+        "prompt": "mouse",
+        "score": 0.5625,
+        "box_xyxy": [
+          324,
+          196,
+          358,
+          213
+        ],
+        "area_pixels": 495
+      },
+      {
+        "id": "11",
+        "prompt": "desk",
+        "score": 0.5390625,
+        "box_xyxy": [
+          0,
+          186,
+          122,
+          403
+        ],
+        "area_pixels": 9768
+      },
+      {
+        "id": "12",
+        "prompt": "flower pot",
+        "score": 0.53515625,
+        "box_xyxy": [
+          62,
+          182,
+          99,
+          215
+        ],
+        "area_pixels": 907
+      }
+    ]
+  }
+}

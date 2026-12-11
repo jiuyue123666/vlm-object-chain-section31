@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "bench",
+    "dog",
+    "person",
+    "leash"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bench": "a bench",
+        "dog": "A white dog",
+        "person": "man and woman",
+        "leash": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bench\": \"a bench\",\n  \"dog\": \"A white dog\",\n  \"person\": \"man and woman\",\n  \"leash\": null\n}",
+          "generated_tokens": 36,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bench": null,
+        "dog": "A white dog",
+        "person": "a person",
+        "leash": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bench\": null,\n  \"dog\": \"A white dog\",\n  \"person\": \"a person\",\n  \"leash\": null\n}",
+          "generated_tokens": 33,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "72",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bench",
+        "label": "bench",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "dog",
+        "label": "dog",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "leash",
+        "label": "leash",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

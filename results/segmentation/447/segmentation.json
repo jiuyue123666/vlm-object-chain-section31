@@ -1,0 +1,146 @@
+{
+  "input": {
+    "id": "447",
+    "prompts": [
+      "bus",
+      "signpost",
+      "road",
+      "trees",
+      "sky"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/447.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 10,
+    "count": 10,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "bus",
+        "score": 0.98046875,
+        "box_xyxy": [
+          49,
+          82,
+          570,
+          395
+        ],
+        "area_pixels": 120456
+      },
+      {
+        "id": "2",
+        "prompt": "sky",
+        "score": 0.97265625,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          133
+        ],
+        "area_pixels": 57084
+      },
+      {
+        "id": "3",
+        "prompt": "road",
+        "score": 0.9296875,
+        "box_xyxy": [
+          0,
+          257,
+          640,
+          480
+        ],
+        "area_pixels": 70838
+      },
+      {
+        "id": "4",
+        "prompt": "signpost",
+        "score": 0.8203125,
+        "box_xyxy": [
+          132,
+          151,
+          176,
+          392
+        ],
+        "area_pixels": 3833
+      },
+      {
+        "id": "5",
+        "prompt": "signpost",
+        "score": 0.75390625,
+        "box_xyxy": [
+          522,
+          325,
+          640,
+          480
+        ],
+        "area_pixels": 12401
+      },
+      {
+        "id": "6",
+        "prompt": "signpost",
+        "score": 0.5546875,
+        "box_xyxy": [
+          534,
+          389,
+          637,
+          448
+        ],
+        "area_pixels": 5248
+      },
+      {
+        "id": "7",
+        "prompt": "signpost",
+        "score": 0.5546875,
+        "box_xyxy": [
+          522,
+          325,
+          640,
+          383
+        ],
+        "area_pixels": 6179
+      },
+      {
+        "id": "8",
+        "prompt": "trees",
+        "score": 0.546875,
+        "box_xyxy": [
+          499,
+          5,
+          526,
+          93
+        ],
+        "area_pixels": 1507
+      },
+      {
+        "id": "9",
+        "prompt": "trees",
+        "score": 0.515625,
+        "box_xyxy": [
+          468,
+          43,
+          485,
+          82
+        ],
+        "area_pixels": 454
+      },
+      {
+        "id": "10",
+        "prompt": "trees",
+        "score": 0.50390625,
+        "box_xyxy": [
+          0,
+          93,
+          53,
+          240
+        ],
+        "area_pixels": 4852
+      }
+    ]
+  }
+}

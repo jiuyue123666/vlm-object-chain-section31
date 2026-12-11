@@ -1,0 +1,173 @@
+{
+  "input": {
+    "id": "317",
+    "prompts": [
+      "microwave",
+      "refrigerator",
+      "vase",
+      "picture",
+      "window",
+      "light",
+      "shelf",
+      "plant"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/317.jpg"
+  },
+  "target": {
+    "width": 330,
+    "height": 500,
+    "candidates": 12,
+    "count": 12,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "refrigerator",
+        "score": 0.9375,
+        "box_xyxy": [
+          284,
+          286,
+          330,
+          500
+        ],
+        "area_pixels": 7695
+      },
+      {
+        "id": "2",
+        "prompt": "vase",
+        "score": 0.92578125,
+        "box_xyxy": [
+          172,
+          258,
+          205,
+          314
+        ],
+        "area_pixels": 1334
+      },
+      {
+        "id": "3",
+        "prompt": "microwave",
+        "score": 0.91796875,
+        "box_xyxy": [
+          170,
+          382,
+          273,
+          438
+        ],
+        "area_pixels": 5515
+      },
+      {
+        "id": "4",
+        "prompt": "light",
+        "score": 0.8984375,
+        "box_xyxy": [
+          33,
+          0,
+          65,
+          42
+        ],
+        "area_pixels": 661
+      },
+      {
+        "id": "5",
+        "prompt": "light",
+        "score": 0.88671875,
+        "box_xyxy": [
+          207,
+          0,
+          240,
+          47
+        ],
+        "area_pixels": 651
+      },
+      {
+        "id": "6",
+        "prompt": "light",
+        "score": 0.8828125,
+        "box_xyxy": [
+          120,
+          0,
+          154,
+          44
+        ],
+        "area_pixels": 682
+      },
+      {
+        "id": "7",
+        "prompt": "window",
+        "score": 0.87109375,
+        "box_xyxy": [
+          0,
+          150,
+          136,
+          438
+        ],
+        "area_pixels": 35174
+      },
+      {
+        "id": "8",
+        "prompt": "microwave",
+        "score": 0.83984375,
+        "box_xyxy": [
+          148,
+          313,
+          222,
+          345
+        ],
+        "area_pixels": 2230
+      },
+      {
+        "id": "9",
+        "prompt": "plant",
+        "score": 0.8125,
+        "box_xyxy": [
+          156,
+          103,
+          254,
+          312
+        ],
+        "area_pixels": 5219
+      },
+      {
+        "id": "10",
+        "prompt": "shelf",
+        "score": 0.70703125,
+        "box_xyxy": [
+          161,
+          440,
+          292,
+          452
+        ],
+        "area_pixels": 1447
+      },
+      {
+        "id": "11",
+        "prompt": "shelf",
+        "score": 0.66796875,
+        "box_xyxy": [
+          162,
+          370,
+          293,
+          383
+        ],
+        "area_pixels": 1487
+      },
+      {
+        "id": "12",
+        "prompt": "picture",
+        "score": 0.64453125,
+        "box_xyxy": [
+          213,
+          77,
+          330,
+          247
+        ],
+        "area_pixels": 16732
+      }
+    ]
+  }
+}

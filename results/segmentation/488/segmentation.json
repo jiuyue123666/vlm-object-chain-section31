@@ -1,0 +1,73 @@
+{
+  "input": {
+    "id": "488",
+    "prompts": [
+      "person",
+      "beach",
+      "ocean",
+      "clouds"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/488.jpg"
+  },
+  "target": {
+    "width": 427,
+    "height": 640,
+    "candidates": 4,
+    "count": 4,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.96875,
+        "box_xyxy": [
+          170,
+          298,
+          395,
+          558
+        ],
+        "area_pixels": 13011
+      },
+      {
+        "id": "2",
+        "prompt": "ocean",
+        "score": 0.84375,
+        "box_xyxy": [
+          0,
+          397,
+          427,
+          535
+        ],
+        "area_pixels": 31181
+      },
+      {
+        "id": "3",
+        "prompt": "beach",
+        "score": 0.83203125,
+        "box_xyxy": [
+          0,
+          470,
+          427,
+          640
+        ],
+        "area_pixels": 54182
+      },
+      {
+        "id": "4",
+        "prompt": "clouds",
+        "score": 0.6953125,
+        "box_xyxy": [
+          0,
+          0,
+          427,
+          389
+        ],
+        "area_pixels": 146433
+      }
+    ]
+  }
+}

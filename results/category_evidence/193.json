@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "sky",
+    "clock tower",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sky": "clear blue sky",
+        "clock tower": "tall clock tower with a pointed roof",
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": \"clear blue sky\",\n  \"clock tower\": \"tall clock tower with a pointed roof\",\n  \"tree\": null\n}",
+          "generated_tokens": 33,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sky": null,
+        "clock tower": "A tall clock tower",
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": null,\n  \"clock tower\": \"A tall clock tower\",\n  \"tree\": null\n}",
+          "generated_tokens": 26,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "193",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "clock tower",
+        "label": "clock tower",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

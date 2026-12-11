@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "lamp",
+    "bed",
+    "chair",
+    "curtain",
+    "painting"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "lamp": "a lamp",
+        "bed": "patterned bedspread",
+        "chair": "orange chair",
+        "curtain": null,
+        "painting": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"lamp\": \"a lamp\",\n  \"bed\": \"patterned bedspread\",\n  \"chair\": \"orange chair\",\n  \"curtain\": null,\n  \"painting\": null\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "lamp": null,
+        "bed": null,
+        "chair": null,
+        "curtain": null,
+        "painting": "patterned background"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"lamp\": null,\n  \"bed\": null,\n  \"chair\": null,\n  \"curtain\": null,\n  \"painting\": \"patterned background\"\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "377",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bed",
+        "label": "bed",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "curtain",
+        "label": "curtain",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "painting",
+        "label": "painting",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

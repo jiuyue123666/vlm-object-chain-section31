@@ -1,0 +1,132 @@
+{
+  "input": {
+    "id": "248",
+    "prompts": [
+      "broccoli",
+      "leaves",
+      "fence"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/248.jpg"
+  },
+  "target": {
+    "width": 427,
+    "height": 640,
+    "candidates": 9,
+    "count": 9,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "leaves",
+        "score": 0.734375,
+        "box_xyxy": [
+          80,
+          188,
+          219,
+          342
+        ],
+        "area_pixels": 7150
+      },
+      {
+        "id": "2",
+        "prompt": "broccoli",
+        "score": 0.73046875,
+        "box_xyxy": [
+          90,
+          271,
+          349,
+          439
+        ],
+        "area_pixels": 30075
+      },
+      {
+        "id": "3",
+        "prompt": "broccoli",
+        "score": 0.6484375,
+        "box_xyxy": [
+          90,
+          270,
+          349,
+          640
+        ],
+        "area_pixels": 45453
+      },
+      {
+        "id": "4",
+        "prompt": "leaves",
+        "score": 0.625,
+        "box_xyxy": [
+          0,
+          502,
+          136,
+          640
+        ],
+        "area_pixels": 12242
+      },
+      {
+        "id": "5",
+        "prompt": "leaves",
+        "score": 0.58984375,
+        "box_xyxy": [
+          173,
+          571,
+          232,
+          628
+        ],
+        "area_pixels": 1259
+      },
+      {
+        "id": "6",
+        "prompt": "leaves",
+        "score": 0.578125,
+        "box_xyxy": [
+          318,
+          457,
+          427,
+          640
+        ],
+        "area_pixels": 11928
+      },
+      {
+        "id": "7",
+        "prompt": "leaves",
+        "score": 0.5546875,
+        "box_xyxy": [
+          356,
+          205,
+          427,
+          359
+        ],
+        "area_pixels": 4482
+      },
+      {
+        "id": "8",
+        "prompt": "leaves",
+        "score": 0.52734375,
+        "box_xyxy": [
+          366,
+          359,
+          427,
+          446
+        ],
+        "area_pixels": 3138
+      },
+      {
+        "id": "9",
+        "prompt": "broccoli",
+        "score": 0.50390625,
+        "box_xyxy": [
+          159,
+          485,
+          203,
+          541
+        ],
+        "area_pixels": 1385
+      }
+    ]
+  }
+}

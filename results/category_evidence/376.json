@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "box",
+    "label",
+    "doughnut",
+    "pastry",
+    "price tag"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "box": null,
+        "label": "\"Accidentally Vegan\"",
+        "doughnut": "donuts",
+        "pastry": "vegan pastries",
+        "price tag": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"box\": null,\n  \"label\": \"\\\"Accidentally Vegan\\\"\",\n  \"doughnut\": \"donuts\",\n  \"pastry\": \"vegan pastries\",\n  \"price tag\": null\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "box": "box",
+        "label": null,
+        "doughnut": "donuts",
+        "pastry": null,
+        "price tag": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"box\": \"box\",\n  \"label\": null,\n  \"doughnut\": \"donuts\",\n  \"pastry\": null,\n  \"price tag\": null\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "376",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "box",
+        "label": "box",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "label",
+        "label": "label",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "doughnut",
+        "label": "doughnut",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pastry",
+        "label": "pastry",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "price tag",
+        "label": "price tag",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

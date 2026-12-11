@@ -1,0 +1,129 @@
+{
+  "status": "complete",
+  "categories": [
+    "hat",
+    "person",
+    "dress",
+    "shorts",
+    "grass",
+    "watch",
+    "sheep"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "hat": null,
+        "person": "man",
+        "dress": null,
+        "shorts": null,
+        "watch": null,
+        "sheep": "sheep",
+        "grass": "grassy field"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"hat\": null,\n  \"person\": \"man\",\n  \"dress\": null,\n  \"shorts\": null,\n  \"grass\": \"grass\",\n  \"watch\": null,\n  \"sheep\": \"sheep\"\n}",
+          "generated_tokens": 51,
+          "hit_token_limit": false,
+          "parse_error": "grass: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"hat\": null,\n  \"person\": \"A man\",\n  \"dress\": null,\n  \"shorts\": null,\n  \"grass\": \"grass\",\n  \"watch\": null,\n  \"sheep\": \"sheep\"\n}",
+          "generated_tokens": 52,
+          "hit_token_limit": false,
+          "parse_error": "grass: evidence must be copied from the description"
+        }
+      ],
+      "category_attempts": {
+        "grass": [
+          {
+            "text": "\"grass\"",
+            "generated_tokens": 4,
+            "hit_token_limit": false,
+            "instruction": "Does the description explicitly refer to the requested object category? Accept clear synonyms and subtypes. Ignore quantities. Do not infer the object from a setting, activity, or negated mention. If present, copy one short contiguous phrase from the description that names the object. Return it as a JSON string. If absent, return JSON null. Examples: dog in 'Two puppies play' -> \"puppies\"; dog in 'A park at noon' -> null. Return only the string or null.",
+            "parse_error": "grass: evidence must be copied from the description"
+          },
+          {
+            "text": "\"grass\"",
+            "generated_tokens": 4,
+            "hit_token_limit": false,
+            "instruction": "Does the description explicitly refer to the requested object category? Accept clear synonyms and subtypes. Ignore quantities. Do not infer the object from a setting, activity, or negated mention. If present, copy one short contiguous phrase from the description that names the object. Return it as a JSON string. If absent, return JSON null. Examples: dog in 'Two puppies play' -> \"puppies\"; dog in 'A park at noon' -> null. Return only the string or null. Do not rephrase, combine separate words, or echo the category or input JSON. Copy a single phrase verbatim, or return null if no phrase names the object.",
+            "parse_error": "grass: evidence must be copied from the description"
+          },
+          {
+            "text": "[11, 12]",
+            "generated_tokens": 9,
+            "hit_token_limit": false,
+            "instruction": "Decide whether the description refers to the requested object category. Accept clear synonyms, subtypes, and words that explicitly name the object in a compound or derived form. Do not infer the object only from a setting or activity, or use a negated mention. Select the shortest phrase that supports the category using the numbered words from the description. Return a JSON integer for one word, a JSON array [start, end] for a contiguous phrase (inclusive), or JSON null if the category is absent. Return only the JSON value."
+          }
+        ]
+      }
+    },
+    "generated": {
+      "mentions": {
+        "hat": "A person wearing a hat",
+        "person": "A person",
+        "dress": null,
+        "shorts": null,
+        "grass": null,
+        "watch": null,
+        "sheep": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"hat\": \"A person wearing a hat\",\n  \"person\": \"A person\",\n  \"dress\": null,\n  \"shorts\": null,\n  \"grass\": null,\n  \"watch\": null,\n  \"sheep\": null\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "536",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "hat",
+        "label": "hat",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "dress",
+        "label": "dress",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "shorts",
+        "label": "shorts",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "watch",
+        "label": "watch",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sheep",
+        "label": "sheep",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "phone",
+    "wall"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "young people",
+        "phone": "phones",
+        "wall": "graffiti"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"young people\",\n  \"phone\": \"phones\",\n  \"wall\": \"graffiti\"\n}",
+          "generated_tokens": 27,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "people",
+        "phone": null,
+        "wall": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"people\",\"phone\":null,\"wall\":null}",
+          "generated_tokens": 14,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "752",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "phone",
+        "label": "phone",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

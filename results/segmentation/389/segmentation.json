@@ -1,0 +1,148 @@
+{
+  "input": {
+    "id": "389",
+    "prompts": [
+      "crane",
+      "dock",
+      "boat",
+      "flagpole",
+      "lifebuoy",
+      "door",
+      "anchor"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/389.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 11,
+    "count": 10,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "lifebuoy",
+        "score": 0.93359375,
+        "box_xyxy": [
+          180,
+          518,
+          216,
+          557
+        ],
+        "area_pixels": 807
+      },
+      {
+        "id": "2",
+        "prompt": "lifebuoy",
+        "score": 0.83203125,
+        "box_xyxy": [
+          61,
+          510,
+          81,
+          537
+        ],
+        "area_pixels": 358
+      },
+      {
+        "id": "3",
+        "prompt": "crane",
+        "score": 0.81640625,
+        "box_xyxy": [
+          4,
+          3,
+          124,
+          250
+        ],
+        "area_pixels": 4913
+      },
+      {
+        "id": "4",
+        "prompt": "boat",
+        "score": 0.76171875,
+        "box_xyxy": [
+          0,
+          340,
+          355,
+          640
+        ],
+        "area_pixels": 67577
+      },
+      {
+        "id": "5",
+        "prompt": "flagpole",
+        "score": 0.7578125,
+        "box_xyxy": [
+          232,
+          220,
+          249,
+          429
+        ],
+        "area_pixels": 1197
+      },
+      {
+        "id": "6",
+        "prompt": "crane",
+        "score": 0.72265625,
+        "box_xyxy": [
+          359,
+          31,
+          480,
+          268
+        ],
+        "area_pixels": 2936
+      },
+      {
+        "id": "7",
+        "prompt": "crane",
+        "score": 0.71484375,
+        "box_xyxy": [
+          173,
+          125,
+          274,
+          231
+        ],
+        "area_pixels": 2278
+      },
+      {
+        "id": "8",
+        "prompt": "crane",
+        "score": 0.6875,
+        "box_xyxy": [
+          247,
+          94,
+          405,
+          249
+        ],
+        "area_pixels": 5911
+      },
+      {
+        "id": "9",
+        "prompt": "door",
+        "score": 0.68359375,
+        "box_xyxy": [
+          228,
+          449,
+          243,
+          549
+        ],
+        "area_pixels": 1231
+      },
+      {
+        "id": "10",
+        "prompt": "crane",
+        "score": 0.515625,
+        "box_xyxy": [
+          415,
+          283,
+          432,
+          342
+        ],
+        "area_pixels": 515
+      }
+    ]
+  }
+}

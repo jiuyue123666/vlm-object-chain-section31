@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "people",
+    "frisbee",
+    "basketball hoop",
+    "court",
+    "court lines"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "people": "Two boys",
+        "frisbee": "frisbee",
+        "basketball hoop": "basketball hoop",
+        "court": "indoor basketball court",
+        "court lines": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"people\": \"Two boys\",\n  \"frisbee\": \"frisbee\",\n  \"basketball hoop\": \"basketball hoop\",\n  \"court\": \"indoor basketball court\",\n  \"court lines\": null\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "people": "A person",
+        "frisbee": "disc",
+        "basketball hoop": null,
+        "court": null,
+        "court lines": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"people\": \"A person\",\n  \"frisbee\": \"disc\",\n  \"basketball hoop\": null,\n  \"court\": null,\n  \"court lines\": null\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "579",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "people",
+        "label": "people",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "frisbee",
+        "label": "frisbee",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "basketball hoop",
+        "label": "basketball hoop",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "court",
+        "label": "court",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "court lines",
+        "label": "court lines",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

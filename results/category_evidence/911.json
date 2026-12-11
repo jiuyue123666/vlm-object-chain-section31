@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "plant",
+    "window",
+    "cabinet",
+    "sink",
+    "refrigerator",
+    "door",
+    "stove",
+    "utensils"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "plant": null,
+        "window": null,
+        "cabinet": null,
+        "sink": null,
+        "refrigerator": "white refrigerator",
+        "door": null,
+        "stove": "green stove",
+        "utensils": "various kitchen items"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plant\": null,\n  \"window\": null,\n  \"cabinet\": null,\n  \"sink\": null,\n  \"refrigerator\": \"white refrigerator\",\n  \"door\": null,\n  \"stove\": \"green stove\",\n  \"utensils\": \"various kitchen items\"\n}",
+          "generated_tokens": 65,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "plant": "plants",
+        "window": null,
+        "cabinet": null,
+        "sink": null,
+        "refrigerator": null,
+        "door": null,
+        "stove": null,
+        "utensils": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plant\": \"plants\",\n  \"window\": null,\n  \"cabinet\": null,\n  \"sink\": null,\n  \"refrigerator\": null,\n  \"door\": null,\n  \"stove\": null,\n  \"utensils\": null\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "911",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "plant",
+        "label": "plant",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cabinet",
+        "label": "cabinet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "refrigerator",
+        "label": "refrigerator",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "stove",
+        "label": "stove",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "utensils",
+        "label": "utensils",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

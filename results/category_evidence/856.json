@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "cable",
+    "wii remote"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A person",
+        "cable": null,
+        "wii remote": "Wii controllers"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"cable\": null,\n  \"wii remote\": \"Wii controllers\"\n}",
+          "generated_tokens": 29,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "cable": null,
+        "wii remote": "white object"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"cable\": null,\n  \"wii remote\": \"white object\"\n}",
+          "generated_tokens": 28,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "856",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cable",
+        "label": "cable",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wii remote",
+        "label": "wii remote",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

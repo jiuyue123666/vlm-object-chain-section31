@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "keyboard",
+    "mouse",
+    "monitor",
+    "phone",
+    "desk",
+    "drawer"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "keyboard": "keyboard",
+        "mouse": "mouse",
+        "monitor": "dual monitors",
+        "phone": "phone",
+        "desk": "office desk",
+        "drawer": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"keyboard\": \"keyboard\",\n  \"mouse\": \"mouse\",\n  \"monitor\": \"dual monitors\",\n  \"phone\": \"phone\",\n  \"desk\": \"office desk\",\n  \"drawer\": null\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "keyboard": "keyboard",
+        "mouse": "mouse",
+        "monitor": "monitors",
+        "phone": null,
+        "desk": "desk",
+        "drawer": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"keyboard\": \"keyboard\",\n  \"mouse\": \"mouse\",\n  \"monitor\": \"monitors\",\n  \"phone\": null,\n  \"desk\": \"desk\",\n  \"drawer\": null\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "938",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "keyboard",
+        "label": "keyboard",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "mouse",
+        "label": "mouse",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "monitor",
+        "label": "monitor",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "phone",
+        "label": "phone",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "desk",
+        "label": "desk",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "drawer",
+        "label": "drawer",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

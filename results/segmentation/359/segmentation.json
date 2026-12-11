@@ -1,0 +1,137 @@
+{
+  "input": {
+    "id": "359",
+    "prompts": [
+      "car",
+      "cat",
+      "dashboard",
+      "steering wheel",
+      "rearview mirror",
+      "headrest",
+      "windshield wiper",
+      "door handle"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/359.jpg"
+  },
+  "target": {
+    "width": 500,
+    "height": 378,
+    "candidates": 10,
+    "count": 9,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "cat",
+        "score": 0.9609375,
+        "box_xyxy": [
+          90,
+          158,
+          305,
+          253
+        ],
+        "area_pixels": 7961
+      },
+      {
+        "id": "2",
+        "prompt": "headrest",
+        "score": 0.9609375,
+        "box_xyxy": [
+          386,
+          51,
+          500,
+          254
+        ],
+        "area_pixels": 19563
+      },
+      {
+        "id": "3",
+        "prompt": "car",
+        "score": 0.90625,
+        "box_xyxy": [
+          0,
+          0,
+          500,
+          377
+        ],
+        "area_pixels": 120870
+      },
+      {
+        "id": "4",
+        "prompt": "rearview mirror",
+        "score": 0.90625,
+        "box_xyxy": [
+          12,
+          74,
+          132,
+          109
+        ],
+        "area_pixels": 3799
+      },
+      {
+        "id": "5",
+        "prompt": "rearview mirror",
+        "score": 0.83984375,
+        "box_xyxy": [
+          322,
+          196,
+          398,
+          243
+        ],
+        "area_pixels": 2975
+      },
+      {
+        "id": "6",
+        "prompt": "car",
+        "score": 0.765625,
+        "box_xyxy": [
+          0,
+          176,
+          10,
+          187
+        ],
+        "area_pixels": 95
+      },
+      {
+        "id": "7",
+        "prompt": "dashboard",
+        "score": 0.6796875,
+        "box_xyxy": [
+          0,
+          222,
+          320,
+          377
+        ],
+        "area_pixels": 30700
+      },
+      {
+        "id": "8",
+        "prompt": "windshield wiper",
+        "score": 0.65625,
+        "box_xyxy": [
+          0,
+          211,
+          170,
+          225
+        ],
+        "area_pixels": 1324
+      },
+      {
+        "id": "9",
+        "prompt": "windshield wiper",
+        "score": 0.51953125,
+        "box_xyxy": [
+          0,
+          211,
+          135,
+          224
+        ],
+        "area_pixels": 1039
+      }
+    ]
+  }
+}

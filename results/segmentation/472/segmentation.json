@@ -1,0 +1,142 @@
+{
+  "input": {
+    "id": "472",
+    "prompts": [
+      "cow"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/472.jpg"
+  },
+  "target": {
+    "width": 468,
+    "height": 640,
+    "candidates": 10,
+    "count": 10,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "cow",
+        "score": 0.86328125,
+        "box_xyxy": [
+          98,
+          110,
+          468,
+          227
+        ],
+        "area_pixels": 21050
+      },
+      {
+        "id": "2",
+        "prompt": "cow",
+        "score": 0.859375,
+        "box_xyxy": [
+          123,
+          29,
+          423,
+          120
+        ],
+        "area_pixels": 11704
+      },
+      {
+        "id": "3",
+        "prompt": "cow",
+        "score": 0.84765625,
+        "box_xyxy": [
+          172,
+          64,
+          468,
+          126
+        ],
+        "area_pixels": 13757
+      },
+      {
+        "id": "4",
+        "prompt": "cow",
+        "score": 0.84375,
+        "box_xyxy": [
+          152,
+          163,
+          468,
+          270
+        ],
+        "area_pixels": 24284
+      },
+      {
+        "id": "5",
+        "prompt": "cow",
+        "score": 0.82421875,
+        "box_xyxy": [
+          147,
+          0,
+          401,
+          43
+        ],
+        "area_pixels": 8449
+      },
+      {
+        "id": "6",
+        "prompt": "cow",
+        "score": 0.78515625,
+        "box_xyxy": [
+          53,
+          355,
+          468,
+          616
+        ],
+        "area_pixels": 63054
+      },
+      {
+        "id": "7",
+        "prompt": "cow",
+        "score": 0.7578125,
+        "box_xyxy": [
+          0,
+          406,
+          114,
+          640
+        ],
+        "area_pixels": 12573
+      },
+      {
+        "id": "8",
+        "prompt": "cow",
+        "score": 0.72265625,
+        "box_xyxy": [
+          5,
+          237,
+          468,
+          442
+        ],
+        "area_pixels": 37732
+      },
+      {
+        "id": "9",
+        "prompt": "cow",
+        "score": 0.61328125,
+        "box_xyxy": [
+          0,
+          73,
+          25,
+          186
+        ],
+        "area_pixels": 1412
+      },
+      {
+        "id": "10",
+        "prompt": "cow",
+        "score": 0.53515625,
+        "box_xyxy": [
+          0,
+          312,
+          105,
+          482
+        ],
+        "area_pixels": 10041
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "toilet",
+    "tile"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A person",
+        "toilet": "a toilet",
+        "tile": "blue tiles"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"toilet\": \"a toilet\",\n  \"tile\": \"blue tiles\"\n}",
+          "generated_tokens": 28,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "toilet": "a toilet",
+        "tile": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A person\",\"toilet\":\"a toilet\",\"tile\":null}",
+          "generated_tokens": 17,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "923",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "toilet",
+        "label": "toilet",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tile",
+        "label": "tile",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

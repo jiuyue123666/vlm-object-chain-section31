@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "frisbee"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "people",
+        "frisbee": "frisbee"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"people\",\"frisbee\":\"frisbee\"}",
+          "generated_tokens": 14,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person in a white shirt and khaki shorts is leaping to catch a frisbee during an outdoor event.",
+        "frisbee": "frisbee"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A person in a white shirt and khaki shorts is leaping to catch a frisbee during an outdoor event.\",\"frisbee\":\"frisbee\"}",
+          "generated_tokens": 36,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "845",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "frisbee",
+        "label": "frisbee",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

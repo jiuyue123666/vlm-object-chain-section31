@@ -1,0 +1,147 @@
+{
+  "input": {
+    "id": "93",
+    "prompts": [
+      "elephant",
+      "rhino",
+      "tree",
+      "grass",
+      "water",
+      "bush"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/93.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 428,
+    "candidates": 11,
+    "count": 10,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "elephant",
+        "score": 0.96484375,
+        "box_xyxy": [
+          263,
+          161,
+          383,
+          251
+        ],
+        "area_pixels": 6867
+      },
+      {
+        "id": "2",
+        "prompt": "rhino",
+        "score": 0.953125,
+        "box_xyxy": [
+          16,
+          199,
+          101,
+          243
+        ],
+        "area_pixels": 2458
+      },
+      {
+        "id": "3",
+        "prompt": "grass",
+        "score": 0.625,
+        "box_xyxy": [
+          0,
+          142,
+          640,
+          390
+        ],
+        "area_pixels": 83202
+      },
+      {
+        "id": "4",
+        "prompt": "tree",
+        "score": 0.6015625,
+        "box_xyxy": [
+          43,
+          0,
+          640,
+          136
+        ],
+        "area_pixels": 31568
+      },
+      {
+        "id": "5",
+        "prompt": "bush",
+        "score": 0.59765625,
+        "box_xyxy": [
+          266,
+          254,
+          320,
+          301
+        ],
+        "area_pixels": 1937
+      },
+      {
+        "id": "6",
+        "prompt": "tree",
+        "score": 0.58984375,
+        "box_xyxy": [
+          443,
+          0,
+          640,
+          136
+        ],
+        "area_pixels": 17252
+      },
+      {
+        "id": "7",
+        "prompt": "tree",
+        "score": 0.57421875,
+        "box_xyxy": [
+          118,
+          117,
+          159,
+          196
+        ],
+        "area_pixels": 2107
+      },
+      {
+        "id": "8",
+        "prompt": "bush",
+        "score": 0.55859375,
+        "box_xyxy": [
+          437,
+          261,
+          497,
+          300
+        ],
+        "area_pixels": 1705
+      },
+      {
+        "id": "9",
+        "prompt": "bush",
+        "score": 0.54296875,
+        "box_xyxy": [
+          118,
+          238,
+          254,
+          301
+        ],
+        "area_pixels": 5606
+      },
+      {
+        "id": "10",
+        "prompt": "bush",
+        "score": 0.515625,
+        "box_xyxy": [
+          0,
+          289,
+          75,
+          426
+        ],
+        "area_pixels": 7005
+      }
+    ]
+  }
+}

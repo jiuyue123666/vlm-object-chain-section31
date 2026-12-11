@@ -1,0 +1,112 @@
+{
+  "input": {
+    "id": "486",
+    "prompts": [
+      "person",
+      "ski",
+      "ski boot",
+      "ski pole",
+      "chair",
+      "table",
+      "snowboard"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/486.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 7,
+    "count": 7,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.97265625,
+        "box_xyxy": [
+          114,
+          145,
+          291,
+          539
+        ],
+        "area_pixels": 37530
+      },
+      {
+        "id": "2",
+        "prompt": "table",
+        "score": 0.90234375,
+        "box_xyxy": [
+          0,
+          200,
+          36,
+          255
+        ],
+        "area_pixels": 855
+      },
+      {
+        "id": "3",
+        "prompt": "chair",
+        "score": 0.83984375,
+        "box_xyxy": [
+          62,
+          188,
+          128,
+          257
+        ],
+        "area_pixels": 2421
+      },
+      {
+        "id": "4",
+        "prompt": "ski boot",
+        "score": 0.7265625,
+        "box_xyxy": [
+          201,
+          484,
+          280,
+          540
+        ],
+        "area_pixels": 2818
+      },
+      {
+        "id": "5",
+        "prompt": "ski boot",
+        "score": 0.7109375,
+        "box_xyxy": [
+          134,
+          462,
+          188,
+          512
+        ],
+        "area_pixels": 1602
+      },
+      {
+        "id": "6",
+        "prompt": "ski",
+        "score": 0.62890625,
+        "box_xyxy": [
+          110,
+          508,
+          312,
+          584
+        ],
+        "area_pixels": 3575
+      },
+      {
+        "id": "7",
+        "prompt": "chair",
+        "score": 0.625,
+        "box_xyxy": [
+          29,
+          198,
+          78,
+          256
+        ],
+        "area_pixels": 1595
+      }
+    ]
+  }
+}

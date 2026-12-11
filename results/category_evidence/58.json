@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "soccer ball",
+    "goalpost"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "soccer player",
+        "soccer ball": "ball",
+        "goalpost": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"soccer player\",\n  \"soccer ball\": \"ball\",\n  \"goalpost\": null\n}",
+          "generated_tokens": 28,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "soccer ball": null,
+        "goalpost": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"soccer ball\": null,\n  \"goalpost\": null\n}",
+          "generated_tokens": 26,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "58",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "soccer ball",
+        "label": "soccer ball",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "goalpost",
+        "label": "goalpost",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

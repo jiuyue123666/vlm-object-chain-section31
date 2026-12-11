@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "train",
+    "platform",
+    "sign",
+    "light",
+    "track"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "train": "A sleek red high-speed train",
+        "platform": "a modern train station platform",
+        "sign": null,
+        "light": null,
+        "track": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"A sleek red high-speed train\",\n  \"platform\": \"a modern train station platform\",\n  \"sign\": null,\n  \"light\": null,\n  \"track\": null\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "train": "train",
+        "platform": null,
+        "sign": null,
+        "light": null,
+        "track": "track"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"train\",\n  \"platform\": null,\n  \"sign\": null,\n  \"light\": null,\n  \"track\": \"track\"\n}",
+          "generated_tokens": 35,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "203",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "train",
+        "label": "train",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "platform",
+        "label": "platform",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "light",
+        "label": "light",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "track",
+        "label": "track",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

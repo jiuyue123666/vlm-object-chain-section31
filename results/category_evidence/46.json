@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "plate",
+    "chair",
+    "wine glass",
+    "table",
+    "pepper grinder",
+    "bowl",
+    "utensil"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "plate": null,
+        "chair": null,
+        "wine glass": null,
+        "table": "A table",
+        "pepper grinder": null,
+        "bowl": "a bowl of soup",
+        "utensil": "various dishes"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": null,\n  \"chair\": null,\n  \"wine glass\": null,\n  \"table\": \"A table\",\n  \"pepper grinder\": null,\n  \"bowl\": \"a bowl of soup\",\n  \"utensil\": \"various dishes\"\n}",
+          "generated_tokens": 60,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "plate": null,
+        "chair": null,
+        "wine glass": null,
+        "table": null,
+        "pepper grinder": null,
+        "bowl": null,
+        "utensil": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": null,\n  \"chair\": null,\n  \"wine glass\": null,\n  \"table\": null,\n  \"pepper grinder\": null,\n  \"bowl\": null,\n  \"utensil\": null\n}",
+          "generated_tokens": 51,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "46",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wine glass",
+        "label": "wine glass",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "pepper grinder",
+        "label": "pepper grinder",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bowl",
+        "label": "bowl",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "utensil",
+        "label": "utensil",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

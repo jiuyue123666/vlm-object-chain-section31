@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "horse",
+    "helmet",
+    "boot",
+    "polo mallet",
+    "ball",
+    "sand",
+    "polo shirt"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "horse": "horses",
+        "helmet": null,
+        "boot": null,
+        "polo mallet": null,
+        "ball": null,
+        "sand": "sandy",
+        "polo shirt": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"horse\": \"horses\",\n  \"helmet\": null,\n  \"boot\": null,\n  \"polo mallet\": null,\n  \"ball\": null,\n  \"sand\": \"sandy\",\n  \"polo shirt\": null\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "horse": null,
+        "helmet": null,
+        "boot": null,
+        "polo mallet": null,
+        "ball": null,
+        "sand": null,
+        "polo shirt": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"horse\": null,\n  \"helmet\": null,\n  \"boot\": null,\n  \"polo mallet\": null,\n  \"ball\": null,\n  \"sand\": null,\n  \"polo shirt\": null\n}",
+          "generated_tokens": 51,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "102",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "horse",
+        "label": "horse",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "helmet",
+        "label": "helmet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "boot",
+        "label": "boot",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "polo mallet",
+        "label": "polo mallet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "ball",
+        "label": "ball",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sand",
+        "label": "sand",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "polo shirt",
+        "label": "polo shirt",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

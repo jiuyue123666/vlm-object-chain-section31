@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "cell phone",
+    "person"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cell phone": "BlackBerry phone",
+        "person": "woman"
+      },
+      "attempts": [
+        {
+          "text": "{\"cell phone\": \"BlackBerry phone\", \"person\": \"woman\"}",
+          "generated_tokens": 16,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cell phone": "black smartphone with a keypad",
+        "person": "A person"
+      },
+      "attempts": [
+        {
+          "text": "{\"cell phone\": \"black smartphone with a keypad\", \"person\": \"A person\"}",
+          "generated_tokens": 19,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "254",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "cell phone",
+        "label": "cell phone",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

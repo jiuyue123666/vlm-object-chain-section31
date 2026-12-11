@@ -1,0 +1,95 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "toy",
+    "hand",
+    "bathroom",
+    "toilet",
+    "door"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A man",
+        "toy": "blue stuffed toy",
+        "hand": null,
+        "bathroom": null,
+        "toilet": "a toilet",
+        "door": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A man\",\n  \"toy\": \"blue stuffed toy\",\n  \"hand\": null,\n  \"bathroom\": null,\n  \"toilet\": \"a toilet\",\n  \"door\": null\n}",
+          "generated_tokens": 48,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "toy": "small blue stuffed animal",
+        "hand": "white object",
+        "bathroom": null,
+        "toilet": null,
+        "door": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"toy\": \"small blue stuffed animal\",\n  \"hand\": \"holding a white object\",\n  \"bathroom\": null,\n  \"toilet\": null,\n  \"door\": null\n}",
+          "generated_tokens": 51,
+          "hit_token_limit": false,
+          "parse_error": "hand: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"toy\": \"small blue stuffed animal\",\n  \"hand\": \"white object\",\n  \"bathroom\": null,\n  \"toilet\": null,\n  \"door\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "420",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "toy",
+        "label": "toy",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "hand",
+        "label": "hand",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "bathroom",
+        "label": "bathroom",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "toilet",
+        "label": "toilet",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

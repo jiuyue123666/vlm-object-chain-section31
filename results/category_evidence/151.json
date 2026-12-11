@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "train",
+    "platform",
+    "window",
+    "sign",
+    "roof"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": null,
+        "train": "A modern train with a yellow front",
+        "platform": "station platform",
+        "window": null,
+        "sign": null,
+        "roof": "glass roof"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": null,\n  \"train\": \"A modern train with a yellow front\",\n  \"platform\": \"station platform\",\n  \"window\": null,\n  \"sign\": null,\n  \"roof\": \"glass roof\"\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": null,
+        "train": "A sleek, modern train",
+        "platform": "station platform",
+        "window": null,
+        "sign": null,
+        "roof": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": null,\n  \"train\": \"A sleek, modern train\",\n  \"platform\": \"station platform\",\n  \"window\": null,\n  \"sign\": null,\n  \"roof\": null\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "151",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "train",
+        "label": "train",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "platform",
+        "label": "platform",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "roof",
+        "label": "roof",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

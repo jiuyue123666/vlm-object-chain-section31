@@ -1,0 +1,113 @@
+{
+  "input": {
+    "id": "446",
+    "prompts": [
+      "child",
+      "teddy bear",
+      "table",
+      "drawer",
+      "chair",
+      "toy",
+      "shelf",
+      "stuffed animal"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/446.jpg"
+  },
+  "target": {
+    "width": 375,
+    "height": 500,
+    "candidates": 12,
+    "count": 7,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "child",
+        "score": 0.9609375,
+        "box_xyxy": [
+          0,
+          115,
+          164,
+          333
+        ],
+        "area_pixels": 16811
+      },
+      {
+        "id": "2",
+        "prompt": "drawer",
+        "score": 0.84765625,
+        "box_xyxy": [
+          284,
+          181,
+          375,
+          236
+        ],
+        "area_pixels": 3018
+      },
+      {
+        "id": "3",
+        "prompt": "table",
+        "score": 0.828125,
+        "box_xyxy": [
+          218,
+          143,
+          375,
+          389
+        ],
+        "area_pixels": 13433
+      },
+      {
+        "id": "4",
+        "prompt": "stuffed animal",
+        "score": 0.81640625,
+        "box_xyxy": [
+          129,
+          78,
+          251,
+          211
+        ],
+        "area_pixels": 11028
+      },
+      {
+        "id": "5",
+        "prompt": "teddy bear",
+        "score": 0.77734375,
+        "box_xyxy": [
+          129,
+          78,
+          251,
+          278
+        ],
+        "area_pixels": 16631
+      },
+      {
+        "id": "6",
+        "prompt": "toy",
+        "score": 0.5625,
+        "box_xyxy": [
+          149,
+          192,
+          242,
+          279
+        ],
+        "area_pixels": 5555
+      },
+      {
+        "id": "7",
+        "prompt": "shelf",
+        "score": 0.53515625,
+        "box_xyxy": [
+          12,
+          352,
+          168,
+          422
+        ],
+        "area_pixels": 2651
+      }
+    ]
+  }
+}

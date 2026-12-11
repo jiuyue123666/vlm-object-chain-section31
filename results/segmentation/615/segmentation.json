@@ -1,0 +1,75 @@
+{
+  "input": {
+    "id": "615",
+    "prompts": [
+      "dog",
+      "couch",
+      "lampshade",
+      "staircase",
+      "railing",
+      "window"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/615.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 4,
+    "count": 4,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "dog",
+        "score": 0.953125,
+        "box_xyxy": [
+          15,
+          194,
+          438,
+          494
+        ],
+        "area_pixels": 103296
+      },
+      {
+        "id": "2",
+        "prompt": "lampshade",
+        "score": 0.94921875,
+        "box_xyxy": [
+          350,
+          0,
+          445,
+          80
+        ],
+        "area_pixels": 4212
+      },
+      {
+        "id": "3",
+        "prompt": "couch",
+        "score": 0.875,
+        "box_xyxy": [
+          0,
+          26,
+          480,
+          640
+        ],
+        "area_pixels": 121339
+      },
+      {
+        "id": "4",
+        "prompt": "window",
+        "score": 0.58984375,
+        "box_xyxy": [
+          110,
+          65,
+          131,
+          160
+        ],
+        "area_pixels": 1772
+      }
+    ]
+  }
+}

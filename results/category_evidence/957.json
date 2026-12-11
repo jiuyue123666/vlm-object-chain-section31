@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "rug",
+    "tv",
+    "bag",
+    "cup",
+    "remote",
+    "fireplace"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A man",
+        "rug": null,
+        "tv": null,
+        "bag": null,
+        "cup": null,
+        "remote": null,
+        "fireplace": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A man\",\n  \"rug\": null,\n  \"tv\": null,\n  \"bag\": null,\n  \"cup\": null,\n  \"remote\": null,\n  \"fireplace\": null\n}",
+          "generated_tokens": 48,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "man",
+        "rug": null,
+        "tv": null,
+        "bag": null,
+        "cup": null,
+        "remote": null,
+        "fireplace": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"man\",\n  \"rug\": null,\n  \"tv\": null,\n  \"bag\": null,\n  \"cup\": null,\n  \"remote\": null,\n  \"fireplace\": null\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "957",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "rug",
+        "label": "rug",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tv",
+        "label": "tv",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bag",
+        "label": "bag",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cup",
+        "label": "cup",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "remote",
+        "label": "remote",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "fireplace",
+        "label": "fireplace",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

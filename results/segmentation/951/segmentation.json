@@ -1,0 +1,84 @@
+{
+  "input": {
+    "id": "951",
+    "prompts": [
+      "suitcase",
+      "leg",
+      "shoe"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/951.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 429,
+    "candidates": 5,
+    "count": 5,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "shoe",
+        "score": 0.9609375,
+        "box_xyxy": [
+          403,
+          297,
+          522,
+          395
+        ],
+        "area_pixels": 4992
+      },
+      {
+        "id": "2",
+        "prompt": "shoe",
+        "score": 0.9609375,
+        "box_xyxy": [
+          317,
+          295,
+          431,
+          390
+        ],
+        "area_pixels": 4759
+      },
+      {
+        "id": "3",
+        "prompt": "suitcase",
+        "score": 0.90625,
+        "box_xyxy": [
+          88,
+          51,
+          333,
+          403
+        ],
+        "area_pixels": 72197
+      },
+      {
+        "id": "4",
+        "prompt": "leg",
+        "score": 0.80078125,
+        "box_xyxy": [
+          367,
+          0,
+          501,
+          360
+        ],
+        "area_pixels": 20079
+      },
+      {
+        "id": "5",
+        "prompt": "leg",
+        "score": 0.765625,
+        "box_xyxy": [
+          327,
+          33,
+          432,
+          358
+        ],
+        "area_pixels": 11628
+      }
+    ]
+  }
+}

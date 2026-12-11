@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "bucket",
+    "person",
+    "boat",
+    "oar"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bucket": null,
+        "person": "people",
+        "boat": "fishing boats",
+        "oar": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bucket\": null,\n  \"person\": \"people\",\n  \"boat\": \"fishing boats\",\n  \"oar\": null\n}",
+          "generated_tokens": 32,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bucket": null,
+        "person": "Fishermen",
+        "boat": "traditional boats",
+        "oar": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bucket\": null,\n  \"person\": \"Fishermen\",\n  \"boat\": \"traditional boats\",\n  \"oar\": null\n}",
+          "generated_tokens": 32,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "736",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "bucket",
+        "label": "bucket",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "boat",
+        "label": "boat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "oar",
+        "label": "oar",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

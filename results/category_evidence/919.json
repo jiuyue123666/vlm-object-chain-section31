@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "artichoke",
+    "broccoli",
+    "spinach",
+    "lettuce",
+    "carrots",
+    "celery"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "artichoke": null,
+        "broccoli": null,
+        "spinach": null,
+        "lettuce": null,
+        "carrots": null,
+        "celery": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"artichoke\": null,\n  \"broccoli\": null,\n  \"spinach\": null,\n  \"lettuce\": null,\n  \"carrots\": null,\n  \"celery\": null\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "artichoke": null,
+        "broccoli": null,
+        "spinach": null,
+        "lettuce": null,
+        "carrots": null,
+        "celery": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"artichoke\": null,\n  \"broccoli\": null,\n  \"spinach\": null,\n  \"lettuce\": null,\n  \"carrots\": null,\n  \"celery\": null\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "919",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "artichoke",
+        "label": "artichoke",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "broccoli",
+        "label": "broccoli",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "spinach",
+        "label": "spinach",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "lettuce",
+        "label": "lettuce",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "carrots",
+        "label": "carrots",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "celery",
+        "label": "celery",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

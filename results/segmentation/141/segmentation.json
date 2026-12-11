@@ -1,0 +1,137 @@
+{
+  "input": {
+    "id": "141",
+    "prompts": [
+      "batter",
+      "catcher",
+      "umpire",
+      "home plate",
+      "baseball bat",
+      "helmet",
+      "mask",
+      "uniform"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/141.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 512,
+    "candidates": 12,
+    "count": 9,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "catcher",
+        "score": 0.9453125,
+        "box_xyxy": [
+          360,
+          260,
+          486,
+          427
+        ],
+        "area_pixels": 10400
+      },
+      {
+        "id": "2",
+        "prompt": "umpire",
+        "score": 0.9375,
+        "box_xyxy": [
+          516,
+          227,
+          628,
+          451
+        ],
+        "area_pixels": 10906
+      },
+      {
+        "id": "3",
+        "prompt": "home plate",
+        "score": 0.93359375,
+        "box_xyxy": [
+          133,
+          349,
+          196,
+          376
+        ],
+        "area_pixels": 1096
+      },
+      {
+        "id": "4",
+        "prompt": "helmet",
+        "score": 0.91796875,
+        "box_xyxy": [
+          238,
+          110,
+          278,
+          136
+        ],
+        "area_pixels": 769
+      },
+      {
+        "id": "5",
+        "prompt": "helmet",
+        "score": 0.85546875,
+        "box_xyxy": [
+          418,
+          260,
+          463,
+          295
+        ],
+        "area_pixels": 1062
+      },
+      {
+        "id": "6",
+        "prompt": "baseball bat",
+        "score": 0.8125,
+        "box_xyxy": [
+          277,
+          77,
+          286,
+          121
+        ],
+        "area_pixels": 315
+      },
+      {
+        "id": "7",
+        "prompt": "uniform",
+        "score": 0.671875,
+        "box_xyxy": [
+          180,
+          111,
+          334,
+          349
+        ],
+        "area_pixels": 12324
+      },
+      {
+        "id": "8",
+        "prompt": "uniform",
+        "score": 0.6015625,
+        "box_xyxy": [
+          532,
+          249,
+          628,
+          436
+        ],
+        "area_pixels": 8126
+      },
+      {
+        "id": "9",
+        "prompt": "helmet",
+        "score": 0.546875,
+        "box_xyxy": [
+          516,
+          227,
+          558,
+          286
+        ],
+        "area_pixels": 1050
+      }
+    ]
+  }
+}

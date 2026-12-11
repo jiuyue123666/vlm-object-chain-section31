@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "ski",
+    "ski pole"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A skier",
+        "ski": null,
+        "ski pole": "poles"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A skier\",\n  \"ski\": null,\n  \"ski pole\": \"poles\"\n}",
+          "generated_tokens": 27,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A skier",
+        "ski": null,
+        "ski pole": "ski poles"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A skier\",\n  \"ski\": null,\n  \"ski pole\": \"ski poles\"\n}",
+          "generated_tokens": 27,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "216",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "ski",
+        "label": "ski",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "ski pole",
+        "label": "ski pole",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

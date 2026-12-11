@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "fork",
+    "table",
+    "plate",
+    "bowl",
+    "food",
+    "book",
+    "glass",
+    "shelf"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "fork": "a fork",
+        "table": "a table",
+        "plate": null,
+        "bowl": null,
+        "food": "soup, pizza",
+        "book": null,
+        "glass": "a drink",
+        "shelf": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"fork\": \"a fork\",\n  \"table\": \"a table\",\n  \"plate\": null,\n  \"bowl\": null,\n  \"food\": \"soup, pizza\",\n  \"book\": null,\n  \"glass\": \"a drink\",\n  \"shelf\": null\n}",
+          "generated_tokens": 61,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "fork": null,
+        "table": "a table",
+        "plate": null,
+        "bowl": "a bowl",
+        "food": "food",
+        "book": null,
+        "glass": "coffee cup",
+        "shelf": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"fork\": null,\n  \"table\": \"a table\",\n  \"plate\": null,\n  \"bowl\": \"a bowl\",\n  \"food\": \"food\",\n  \"book\": null,\n  \"glass\": \"coffee cup\",\n  \"shelf\": null\n}",
+          "generated_tokens": 59,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "445",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "fork",
+        "label": "fork",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bowl",
+        "label": "bowl",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "food",
+        "label": "food",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "book",
+        "label": "book",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "glass",
+        "label": "glass",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "shelf",
+        "label": "shelf",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

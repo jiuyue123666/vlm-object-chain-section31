@@ -1,0 +1,122 @@
+{
+  "input": {
+    "id": "340",
+    "prompts": [
+      "person",
+      "horse",
+      "hat",
+      "saddle",
+      "fence"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/340.jpg"
+  },
+  "target": {
+    "width": 427,
+    "height": 640,
+    "candidates": 8,
+    "count": 8,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.9765625,
+        "box_xyxy": [
+          324,
+          143,
+          421,
+          465
+        ],
+        "area_pixels": 19704
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.9765625,
+        "box_xyxy": [
+          226,
+          150,
+          335,
+          464
+        ],
+        "area_pixels": 16330
+      },
+      {
+        "id": "3",
+        "prompt": "horse",
+        "score": 0.96875,
+        "box_xyxy": [
+          16,
+          120,
+          266,
+          282
+        ],
+        "area_pixels": 14910
+      },
+      {
+        "id": "4",
+        "prompt": "hat",
+        "score": 0.953125,
+        "box_xyxy": [
+          266,
+          150,
+          312,
+          192
+        ],
+        "area_pixels": 1393
+      },
+      {
+        "id": "5",
+        "prompt": "hat",
+        "score": 0.94921875,
+        "box_xyxy": [
+          333,
+          142,
+          396,
+          184
+        ],
+        "area_pixels": 1042
+      },
+      {
+        "id": "6",
+        "prompt": "person",
+        "score": 0.9296875,
+        "box_xyxy": [
+          102,
+          58,
+          166,
+          221
+        ],
+        "area_pixels": 3903
+      },
+      {
+        "id": "7",
+        "prompt": "hat",
+        "score": 0.91015625,
+        "box_xyxy": [
+          123,
+          58,
+          160,
+          74
+        ],
+        "area_pixels": 331
+      },
+      {
+        "id": "8",
+        "prompt": "saddle",
+        "score": 0.734375,
+        "box_xyxy": [
+          104,
+          136,
+          186,
+          220
+        ],
+        "area_pixels": 2322
+      }
+    ]
+  }
+}

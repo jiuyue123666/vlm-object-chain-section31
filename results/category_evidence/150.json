@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "tablecloth",
+    "radishes",
+    "kale"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "tablecloth": "patterned cloth",
+        "radishes": null,
+        "kale": "kale"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"tablecloth\": \"patterned cloth\",\n  \"radishes\": null,\n  \"kale\": \"kale\"\n}",
+          "generated_tokens": 29,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "tablecloth": null,
+        "radishes": null,
+        "kale": "kale"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"tablecloth\": null,\n  \"radishes\": null,\n  \"kale\": \"kale\"\n}",
+          "generated_tokens": 26,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "150",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "tablecloth",
+        "label": "tablecloth",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "radishes",
+        "label": "radishes",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "kale",
+        "label": "kale",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

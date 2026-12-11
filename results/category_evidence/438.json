@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "bus",
+    "suitcase",
+    "street",
+    "sign",
+    "building",
+    "pole"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A person",
+        "bus": "buses",
+        "suitcase": "a suitcase",
+        "street": "across a street",
+        "sign": null,
+        "building": "tall buildings",
+        "pole": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"bus\": \"buses\",\n  \"suitcase\": \"a suitcase\",\n  \"street\": \"across a street\",\n  \"sign\": null,\n  \"building\": \"tall buildings\",\n  \"pole\": null\n}",
+          "generated_tokens": 59,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "bus": "bus",
+        "suitcase": null,
+        "street": null,
+        "sign": null,
+        "building": "modern buildings",
+        "pole": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"bus\": \"bus\",\n  \"suitcase\": null,\n  \"street\": null,\n  \"sign\": null,\n  \"building\": \"modern buildings\",\n  \"pole\": null\n}",
+          "generated_tokens": 51,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "438",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bus",
+        "label": "bus",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "suitcase",
+        "label": "suitcase",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "street",
+        "label": "street",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

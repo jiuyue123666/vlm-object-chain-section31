@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "road",
+    "car",
+    "sign",
+    "building",
+    "traffic light",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "road": "A busy street",
+        "car": null,
+        "sign": "signs",
+        "building": "buildings",
+        "traffic light": "traffic lights",
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"road\": \"A busy street\",\n  \"car\": null,\n  \"sign\": \"signs\",\n  \"building\": \"buildings\",\n  \"traffic light\": \"traffic lights\",\n  \"tree\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "road": "two roads",
+        "car": null,
+        "sign": null,
+        "building": null,
+        "traffic light": "A traffic light with a green signal",
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"road\": \"two roads\",\n  \"car\": null,\n  \"sign\": null,\n  \"building\": null,\n  \"traffic light\": \"A traffic light with a green signal\",\n  \"tree\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "90",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "road",
+        "label": "road",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "traffic light",
+        "label": "traffic light",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

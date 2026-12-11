@@ -1,0 +1,146 @@
+{
+  "input": {
+    "id": "217",
+    "prompts": [
+      "frisbee",
+      "person",
+      "portable toilet",
+      "tree",
+      "grass"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/217.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 10,
+    "count": 10,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.984375,
+        "box_xyxy": [
+          30,
+          7,
+          506,
+          480
+        ],
+        "area_pixels": 128371
+      },
+      {
+        "id": "2",
+        "prompt": "frisbee",
+        "score": 0.96875,
+        "box_xyxy": [
+          53,
+          31,
+          195,
+          177
+        ],
+        "area_pixels": 15641
+      },
+      {
+        "id": "3",
+        "prompt": "portable toilet",
+        "score": 0.90625,
+        "box_xyxy": [
+          553,
+          180,
+          611,
+          293
+        ],
+        "area_pixels": 5560
+      },
+      {
+        "id": "4",
+        "prompt": "portable toilet",
+        "score": 0.90625,
+        "box_xyxy": [
+          601,
+          181,
+          640,
+          292
+        ],
+        "area_pixels": 3584
+      },
+      {
+        "id": "5",
+        "prompt": "portable toilet",
+        "score": 0.90625,
+        "box_xyxy": [
+          500,
+          174,
+          559,
+          290
+        ],
+        "area_pixels": 5786
+      },
+      {
+        "id": "6",
+        "prompt": "grass",
+        "score": 0.90234375,
+        "box_xyxy": [
+          0,
+          293,
+          640,
+          480
+        ],
+        "area_pixels": 45434
+      },
+      {
+        "id": "7",
+        "prompt": "portable toilet",
+        "score": 0.87890625,
+        "box_xyxy": [
+          439,
+          169,
+          506,
+          266
+        ],
+        "area_pixels": 2904
+      },
+      {
+        "id": "8",
+        "prompt": "tree",
+        "score": 0.7578125,
+        "box_xyxy": [
+          0,
+          0,
+          23,
+          397
+        ],
+        "area_pixels": 7807
+      },
+      {
+        "id": "9",
+        "prompt": "tree",
+        "score": 0.62109375,
+        "box_xyxy": [
+          422,
+          133,
+          462,
+          171
+        ],
+        "area_pixels": 1042
+      },
+      {
+        "id": "10",
+        "prompt": "tree",
+        "score": 0.546875,
+        "box_xyxy": [
+          439,
+          0,
+          640,
+          178
+        ],
+        "area_pixels": 23640
+      }
+    ]
+  }
+}

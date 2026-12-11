@@ -1,0 +1,87 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "dress",
+    "flower",
+    "suit",
+    "fence"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A couple",
+        "dress": "outdoor wedding ceremony",
+        "flower": "vineyard setting",
+        "suit": null,
+        "fence": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A couple\",\n  \"dress\": \"outdoor wedding ceremony\",\n  \"flower\": \"vineyard setting\",\n  \"suit\": \"null\",\n  \"fence\": \"null\"\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false,
+          "parse_error": "suit: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"person\": \"A couple\",\n  \"dress\": \"outdoor wedding ceremony\",\n  \"flower\": \"vineyard setting\",\n  \"suit\": \"null\",\n  \"fence\": \"null\"\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false,
+          "parse_error": "suit: evidence must be copied from the description"
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "dress": "white dress",
+        "flower": null,
+        "suit": null,
+        "fence": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"dress\": \"white dress\",\n  \"flower\": null,\n  \"suit\": null,\n  \"fence\": null\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "903",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "dress",
+        "label": "dress",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "flower",
+        "label": "flower",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "suit",
+        "label": "suit",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

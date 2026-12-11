@@ -1,0 +1,245 @@
+{
+  "input": {
+    "id": "637",
+    "prompts": [
+      "building",
+      "window",
+      "door",
+      "fire hydrant",
+      "sign",
+      "street",
+      "curb",
+      "sidewalk"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/637.jpg"
+  },
+  "target": {
+    "width": 639,
+    "height": 640,
+    "candidates": 19,
+    "count": 18,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "window",
+        "score": 0.92578125,
+        "box_xyxy": [
+          429,
+          120,
+          490,
+          234
+        ],
+        "area_pixels": 6315
+      },
+      {
+        "id": "2",
+        "prompt": "window",
+        "score": 0.921875,
+        "box_xyxy": [
+          153,
+          119,
+          211,
+          232
+        ],
+        "area_pixels": 6259
+      },
+      {
+        "id": "3",
+        "prompt": "window",
+        "score": 0.91796875,
+        "box_xyxy": [
+          560,
+          123,
+          620,
+          235
+        ],
+        "area_pixels": 5956
+      },
+      {
+        "id": "4",
+        "prompt": "window",
+        "score": 0.91796875,
+        "box_xyxy": [
+          290,
+          118,
+          350,
+          234
+        ],
+        "area_pixels": 6583
+      },
+      {
+        "id": "5",
+        "prompt": "fire hydrant",
+        "score": 0.875,
+        "box_xyxy": [
+          418,
+          475,
+          438,
+          545
+        ],
+        "area_pixels": 1047
+      },
+      {
+        "id": "6",
+        "prompt": "building",
+        "score": 0.859375,
+        "box_xyxy": [
+          76,
+          32,
+          639,
+          514
+        ],
+        "area_pixels": 231862
+      },
+      {
+        "id": "7",
+        "prompt": "sign",
+        "score": 0.83984375,
+        "box_xyxy": [
+          264,
+          303,
+          380,
+          361
+        ],
+        "area_pixels": 6512
+      },
+      {
+        "id": "8",
+        "prompt": "building",
+        "score": 0.7734375,
+        "box_xyxy": [
+          0,
+          288,
+          81,
+          484
+        ],
+        "area_pixels": 12359
+      },
+      {
+        "id": "9",
+        "prompt": "door",
+        "score": 0.76953125,
+        "box_xyxy": [
+          584,
+          379,
+          635,
+          480
+        ],
+        "area_pixels": 4622
+      },
+      {
+        "id": "10",
+        "prompt": "street",
+        "score": 0.76953125,
+        "box_xyxy": [
+          0,
+          544,
+          639,
+          640
+        ],
+        "area_pixels": 56699
+      },
+      {
+        "id": "11",
+        "prompt": "sign",
+        "score": 0.75,
+        "box_xyxy": [
+          272,
+          435,
+          314,
+          484
+        ],
+        "area_pixels": 1098
+      },
+      {
+        "id": "12",
+        "prompt": "door",
+        "score": 0.7421875,
+        "box_xyxy": [
+          301,
+          382,
+          344,
+          485
+        ],
+        "area_pixels": 3897
+      },
+      {
+        "id": "13",
+        "prompt": "sidewalk",
+        "score": 0.7109375,
+        "box_xyxy": [
+          0,
+          487,
+          639,
+          550
+        ],
+        "area_pixels": 15111
+      },
+      {
+        "id": "14",
+        "prompt": "window",
+        "score": 0.61328125,
+        "box_xyxy": [
+          111,
+          305,
+          257,
+          483
+        ],
+        "area_pixels": 24133
+      },
+      {
+        "id": "15",
+        "prompt": "window",
+        "score": 0.5859375,
+        "box_xyxy": [
+          387,
+          305,
+          530,
+          479
+        ],
+        "area_pixels": 23371
+      },
+      {
+        "id": "16",
+        "prompt": "window",
+        "score": 0.58203125,
+        "box_xyxy": [
+          596,
+          388,
+          625,
+          434
+        ],
+        "area_pixels": 1231
+      },
+      {
+        "id": "17",
+        "prompt": "window",
+        "score": 0.5546875,
+        "box_xyxy": [
+          0,
+          359,
+          74,
+          460
+        ],
+        "area_pixels": 5053
+      },
+      {
+        "id": "18",
+        "prompt": "door",
+        "score": 0.53125,
+        "box_xyxy": [
+          265,
+          363,
+          381,
+          486
+        ],
+        "area_pixels": 12091
+      }
+    ]
+  }
+}

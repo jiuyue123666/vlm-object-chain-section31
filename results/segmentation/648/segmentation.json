@@ -1,0 +1,134 @@
+{
+  "input": {
+    "id": "648",
+    "prompts": [
+      "skateboard",
+      "person",
+      "building",
+      "wall",
+      "shadow"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/648.jpg"
+  },
+  "target": {
+    "width": 429,
+    "height": 640,
+    "candidates": 9,
+    "count": 9,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.97265625,
+        "box_xyxy": [
+          28,
+          0,
+          263,
+          426
+        ],
+        "area_pixels": 44805
+      },
+      {
+        "id": "2",
+        "prompt": "skateboard",
+        "score": 0.9296875,
+        "box_xyxy": [
+          0,
+          350,
+          196,
+          451
+        ],
+        "area_pixels": 3643
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.92578125,
+        "box_xyxy": [
+          370,
+          239,
+          414,
+          320
+        ],
+        "area_pixels": 1316
+      },
+      {
+        "id": "4",
+        "prompt": "building",
+        "score": 0.82421875,
+        "box_xyxy": [
+          171,
+          185,
+          287,
+          261
+        ],
+        "area_pixels": 5672
+      },
+      {
+        "id": "5",
+        "prompt": "shadow",
+        "score": 0.81640625,
+        "box_xyxy": [
+          186,
+          481,
+          429,
+          603
+        ],
+        "area_pixels": 20533
+      },
+      {
+        "id": "6",
+        "prompt": "building",
+        "score": 0.70703125,
+        "box_xyxy": [
+          0,
+          121,
+          21,
+          185
+        ],
+        "area_pixels": 1142
+      },
+      {
+        "id": "7",
+        "prompt": "building",
+        "score": 0.57421875,
+        "box_xyxy": [
+          344,
+          249,
+          421,
+          283
+        ],
+        "area_pixels": 1463
+      },
+      {
+        "id": "8",
+        "prompt": "building",
+        "score": 0.5234375,
+        "box_xyxy": [
+          345,
+          234,
+          429,
+          283
+        ],
+        "area_pixels": 2300
+      },
+      {
+        "id": "9",
+        "prompt": "building",
+        "score": 0.50390625,
+        "box_xyxy": [
+          390,
+          234,
+          429,
+          252
+        ],
+        "area_pixels": 547
+      }
+    ]
+  }
+}

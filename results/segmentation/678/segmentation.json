@@ -1,0 +1,88 @@
+{
+  "input": {
+    "id": "678",
+    "prompts": [
+      "person",
+      "dog",
+      "bed",
+      "blanket",
+      "lamp",
+      "bookshelf",
+      "ball"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/678.jpg"
+  },
+  "target": {
+    "width": 500,
+    "height": 274,
+    "candidates": 6,
+    "count": 5,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.95703125,
+        "box_xyxy": [
+          0,
+          52,
+          500,
+          267
+        ],
+        "area_pixels": 27949
+      },
+      {
+        "id": "2",
+        "prompt": "dog",
+        "score": 0.9375,
+        "box_xyxy": [
+          212,
+          58,
+          500,
+          273
+        ],
+        "area_pixels": 28949
+      },
+      {
+        "id": "3",
+        "prompt": "bookshelf",
+        "score": 0.93359375,
+        "box_xyxy": [
+          104,
+          0,
+          225,
+          99
+        ],
+        "area_pixels": 4684
+      },
+      {
+        "id": "4",
+        "prompt": "blanket",
+        "score": 0.859375,
+        "box_xyxy": [
+          98,
+          80,
+          343,
+          222
+        ],
+        "area_pixels": 15973
+      },
+      {
+        "id": "5",
+        "prompt": "bed",
+        "score": 0.70703125,
+        "box_xyxy": [
+          0,
+          51,
+          255,
+          273
+        ],
+        "area_pixels": 12261
+      }
+    ]
+  }
+}

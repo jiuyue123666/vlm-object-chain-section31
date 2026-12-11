@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "globe",
+    "desk",
+    "chair",
+    "projector"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "people",
+        "globe": "globe",
+        "desk": null,
+        "chair": null,
+        "projector": "projector"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"people\",\n  \"globe\": \"globe\",\n  \"desk\": null,\n  \"chair\": null,\n  \"projector\": \"projector\"\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "people",
+        "globe": "globe",
+        "desk": null,
+        "chair": null,
+        "projector": "projector"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"people\",\n  \"globe\": \"globe\",\n  \"desk\": null,\n  \"chair\": null,\n  \"projector\": \"projector\"\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "917",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "globe",
+        "label": "globe",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "desk",
+        "label": "desk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "projector",
+        "label": "projector",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

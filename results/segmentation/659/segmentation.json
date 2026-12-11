@@ -1,0 +1,255 @@
+{
+  "input": {
+    "id": "659",
+    "prompts": [
+      "banana",
+      "pitcher",
+      "glass",
+      "lemon",
+      "kiwi",
+      "basket"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/659.jpg"
+  },
+  "target": {
+    "width": 612,
+    "height": 612,
+    "candidates": 19,
+    "count": 19,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "lemon",
+        "score": 0.94140625,
+        "box_xyxy": [
+          383,
+          486,
+          494,
+          596
+        ],
+        "area_pixels": 9351
+      },
+      {
+        "id": "2",
+        "prompt": "banana",
+        "score": 0.90234375,
+        "box_xyxy": [
+          412,
+          117,
+          559,
+          353
+        ],
+        "area_pixels": 11076
+      },
+      {
+        "id": "3",
+        "prompt": "basket",
+        "score": 0.89453125,
+        "box_xyxy": [
+          230,
+          432,
+          603,
+          609
+        ],
+        "area_pixels": 19717
+      },
+      {
+        "id": "4",
+        "prompt": "banana",
+        "score": 0.8828125,
+        "box_xyxy": [
+          397,
+          139,
+          513,
+          391
+        ],
+        "area_pixels": 13117
+      },
+      {
+        "id": "5",
+        "prompt": "banana",
+        "score": 0.875,
+        "box_xyxy": [
+          371,
+          152,
+          457,
+          410
+        ],
+        "area_pixels": 13079
+      },
+      {
+        "id": "6",
+        "prompt": "banana",
+        "score": 0.85546875,
+        "box_xyxy": [
+          334,
+          152,
+          403,
+          421
+        ],
+        "area_pixels": 12338
+      },
+      {
+        "id": "7",
+        "prompt": "banana",
+        "score": 0.8359375,
+        "box_xyxy": [
+          245,
+          416,
+          403,
+          514
+        ],
+        "area_pixels": 6094
+      },
+      {
+        "id": "8",
+        "prompt": "glass",
+        "score": 0.8359375,
+        "box_xyxy": [
+          0,
+          433,
+          120,
+          612
+        ],
+        "area_pixels": 20908
+      },
+      {
+        "id": "9",
+        "prompt": "kiwi",
+        "score": 0.8359375,
+        "box_xyxy": [
+          490,
+          494,
+          565,
+          582
+        ],
+        "area_pixels": 4598
+      },
+      {
+        "id": "10",
+        "prompt": "lemon",
+        "score": 0.8125,
+        "box_xyxy": [
+          497,
+          472,
+          538,
+          503
+        ],
+        "area_pixels": 755
+      },
+      {
+        "id": "11",
+        "prompt": "lemon",
+        "score": 0.80078125,
+        "box_xyxy": [
+          420,
+          435,
+          502,
+          508
+        ],
+        "area_pixels": 3254
+      },
+      {
+        "id": "12",
+        "prompt": "banana",
+        "score": 0.7890625,
+        "box_xyxy": [
+          306,
+          294,
+          355,
+          425
+        ],
+        "area_pixels": 3493
+      },
+      {
+        "id": "13",
+        "prompt": "kiwi",
+        "score": 0.76953125,
+        "box_xyxy": [
+          285,
+          483,
+          386,
+          584
+        ],
+        "area_pixels": 6027
+      },
+      {
+        "id": "14",
+        "prompt": "glass",
+        "score": 0.75,
+        "box_xyxy": [
+          114,
+          434,
+          153,
+          584
+        ],
+        "area_pixels": 4683
+      },
+      {
+        "id": "15",
+        "prompt": "glass",
+        "score": 0.6640625,
+        "box_xyxy": [
+          0,
+          295,
+          69,
+          368
+        ],
+        "area_pixels": 4712
+      },
+      {
+        "id": "16",
+        "prompt": "banana",
+        "score": 0.6484375,
+        "box_xyxy": [
+          329,
+          413,
+          420,
+          505
+        ],
+        "area_pixels": 3171
+      },
+      {
+        "id": "17",
+        "prompt": "glass",
+        "score": 0.6484375,
+        "box_xyxy": [
+          8,
+          416,
+          104,
+          435
+        ],
+        "area_pixels": 1503
+      },
+      {
+        "id": "18",
+        "prompt": "glass",
+        "score": 0.62109375,
+        "box_xyxy": [
+          0,
+          353,
+          68,
+          435
+        ],
+        "area_pixels": 3640
+      },
+      {
+        "id": "19",
+        "prompt": "pitcher",
+        "score": 0.53515625,
+        "box_xyxy": [
+          94,
+          325,
+          312,
+          547
+        ],
+        "area_pixels": 27846
+      }
+    ]
+  }
+}

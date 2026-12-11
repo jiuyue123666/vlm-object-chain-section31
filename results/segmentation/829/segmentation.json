@@ -1,0 +1,170 @@
+{
+  "input": {
+    "id": "829",
+    "prompts": [
+      "cell phone",
+      "pen",
+      "keychain",
+      "notebook",
+      "button"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/829.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 426,
+    "candidates": 12,
+    "count": 12,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "cell phone",
+        "score": 0.95703125,
+        "box_xyxy": [
+          167,
+          168,
+          296,
+          363
+        ],
+        "area_pixels": 17140
+      },
+      {
+        "id": "2",
+        "prompt": "pen",
+        "score": 0.921875,
+        "box_xyxy": [
+          301,
+          133,
+          417,
+          295
+        ],
+        "area_pixels": 3479
+      },
+      {
+        "id": "3",
+        "prompt": "button",
+        "score": 0.80859375,
+        "box_xyxy": [
+          301,
+          178,
+          357,
+          238
+        ],
+        "area_pixels": 2459
+      },
+      {
+        "id": "4",
+        "prompt": "button",
+        "score": 0.73046875,
+        "box_xyxy": [
+          390,
+          166,
+          451,
+          225
+        ],
+        "area_pixels": 2766
+      },
+      {
+        "id": "5",
+        "prompt": "button",
+        "score": 0.72265625,
+        "box_xyxy": [
+          354,
+          243,
+          401,
+          284
+        ],
+        "area_pixels": 1492
+      },
+      {
+        "id": "6",
+        "prompt": "notebook",
+        "score": 0.6171875,
+        "box_xyxy": [
+          318,
+          288,
+          608,
+          370
+        ],
+        "area_pixels": 12266
+      },
+      {
+        "id": "7",
+        "prompt": "button",
+        "score": 0.60546875,
+        "box_xyxy": [
+          194,
+          280,
+          207,
+          302
+        ],
+        "area_pixels": 253
+      },
+      {
+        "id": "8",
+        "prompt": "button",
+        "score": 0.55078125,
+        "box_xyxy": [
+          201,
+          343,
+          214,
+          353
+        ],
+        "area_pixels": 100
+      },
+      {
+        "id": "9",
+        "prompt": "button",
+        "score": 0.53125,
+        "box_xyxy": [
+          191,
+          306,
+          203,
+          316
+        ],
+        "area_pixels": 106
+      },
+      {
+        "id": "10",
+        "prompt": "button",
+        "score": 0.5234375,
+        "box_xyxy": [
+          274,
+          275,
+          289,
+          296
+        ],
+        "area_pixels": 211
+      },
+      {
+        "id": "11",
+        "prompt": "button",
+        "score": 0.515625,
+        "box_xyxy": [
+          206,
+          279,
+          222,
+          291
+        ],
+        "area_pixels": 177
+      },
+      {
+        "id": "12",
+        "prompt": "button",
+        "score": 0.51171875,
+        "box_xyxy": [
+          215,
+          344,
+          225,
+          355
+        ],
+        "area_pixels": 104
+      }
+    ]
+  }
+}

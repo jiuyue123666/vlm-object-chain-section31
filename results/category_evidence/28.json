@@ -1,0 +1,78 @@
+{
+  "status": "complete",
+  "categories": [
+    "toothbrush",
+    "button",
+    "overalls",
+    "baby"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "toothbrush": "a toothbrush",
+        "button": null,
+        "overalls": "overalls",
+        "baby": "A baby"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"toothbrush\": \"a toothbrush\",\n  \"button\": null,\n  \"overalls\": \"overalls\",\n  \"baby\": \"a baby\"\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false,
+          "parse_error": "baby: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"toothbrush\": \"\\\"holds a toothbrush\\\"\",\n  \"button\": null,\n  \"overalls\": \"\\\"wearing overalls\\\"\",\n  \"baby\": \"\\\"A baby\\\"\"\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false,
+          "parse_error": "toothbrush: evidence must be copied from the description"
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "toothbrush": null,
+        "button": null,
+        "overalls": null,
+        "baby": "A baby"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"toothbrush\": null,\n  \"button\": null,\n  \"overalls\": null,\n  \"baby\": \"A baby\"\n}",
+          "generated_tokens": 32,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "28",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "toothbrush",
+        "label": "toothbrush",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "button",
+        "label": "button",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "overalls",
+        "label": "overalls",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "baby",
+        "label": "baby",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

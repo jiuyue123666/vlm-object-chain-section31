@@ -1,0 +1,147 @@
+{
+  "input": {
+    "id": "505",
+    "prompts": [
+      "bench",
+      "suitcase",
+      "wall",
+      "sign",
+      "light",
+      "floor"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/505.jpg"
+  },
+  "target": {
+    "width": 500,
+    "height": 375,
+    "candidates": 10,
+    "count": 10,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "suitcase",
+        "score": 0.9296875,
+        "box_xyxy": [
+          282,
+          259,
+          332,
+          319
+        ],
+        "area_pixels": 2519
+      },
+      {
+        "id": "2",
+        "prompt": "bench",
+        "score": 0.921875,
+        "box_xyxy": [
+          148,
+          247,
+          341,
+          313
+        ],
+        "area_pixels": 1524
+      },
+      {
+        "id": "3",
+        "prompt": "wall",
+        "score": 0.84765625,
+        "box_xyxy": [
+          0,
+          74,
+          500,
+          285
+        ],
+        "area_pixels": 53173
+      },
+      {
+        "id": "4",
+        "prompt": "sign",
+        "score": 0.84765625,
+        "box_xyxy": [
+          18,
+          137,
+          486,
+          224
+        ],
+        "area_pixels": 35163
+      },
+      {
+        "id": "5",
+        "prompt": "suitcase",
+        "score": 0.83984375,
+        "box_xyxy": [
+          180,
+          238,
+          212,
+          317
+        ],
+        "area_pixels": 1466
+      },
+      {
+        "id": "6",
+        "prompt": "light",
+        "score": 0.671875,
+        "box_xyxy": [
+          123,
+          0,
+          153,
+          12
+        ],
+        "area_pixels": 262
+      },
+      {
+        "id": "7",
+        "prompt": "floor",
+        "score": 0.6171875,
+        "box_xyxy": [
+          0,
+          302,
+          500,
+          375
+        ],
+        "area_pixels": 33160
+      },
+      {
+        "id": "8",
+        "prompt": "sign",
+        "score": 0.6015625,
+        "box_xyxy": [
+          0,
+          155,
+          5,
+          202
+        ],
+        "area_pixels": 196
+      },
+      {
+        "id": "9",
+        "prompt": "light",
+        "score": 0.5859375,
+        "box_xyxy": [
+          122,
+          0,
+          170,
+          74
+        ],
+        "area_pixels": 2035
+      },
+      {
+        "id": "10",
+        "prompt": "light",
+        "score": 0.53125,
+        "box_xyxy": [
+          132,
+          35,
+          148,
+          42
+        ],
+        "area_pixels": 91
+      }
+    ]
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "input": {
+    "id": "474",
+    "prompts": [
+      "pole",
+      "sign",
+      "street",
+      "road",
+      "curb",
+      "sidewalk",
+      "traffic light",
+      "manhole"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/474.jpg"
+  },
+  "target": {
+    "width": 458,
+    "height": 640,
+    "candidates": 17,
+    "count": 16,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "traffic light",
+        "score": 0.87890625,
+        "box_xyxy": [
+          207,
+          125,
+          217,
+          157
+        ],
+        "area_pixels": 290
+      },
+      {
+        "id": "2",
+        "prompt": "pole",
+        "score": 0.87109375,
+        "box_xyxy": [
+          102,
+          0,
+          193,
+          523
+        ],
+        "area_pixels": 15702
+      },
+      {
+        "id": "3",
+        "prompt": "road",
+        "score": 0.8515625,
+        "box_xyxy": [
+          0,
+          208,
+          458,
+          640
+        ],
+        "area_pixels": 90787
+      },
+      {
+        "id": "4",
+        "prompt": "sign",
+        "score": 0.7265625,
+        "box_xyxy": [
+          189,
+          234,
+          266,
+          421
+        ],
+        "area_pixels": 11474
+      },
+      {
+        "id": "5",
+        "prompt": "traffic light",
+        "score": 0.7265625,
+        "box_xyxy": [
+          27,
+          156,
+          39,
+          179
+        ],
+        "area_pixels": 225
+      },
+      {
+        "id": "6",
+        "prompt": "sidewalk",
+        "score": 0.671875,
+        "box_xyxy": [
+          350,
+          205,
+          458,
+          237
+        ],
+        "area_pixels": 1390
+      },
+      {
+        "id": "7",
+        "prompt": "pole",
+        "score": 0.6484375,
+        "box_xyxy": [
+          409,
+          45,
+          415,
+          220
+        ],
+        "area_pixels": 672
+      },
+      {
+        "id": "8",
+        "prompt": "sidewalk",
+        "score": 0.6171875,
+        "box_xyxy": [
+          0,
+          208,
+          180,
+          246
+        ],
+        "area_pixels": 2263
+      },
+      {
+        "id": "9",
+        "prompt": "sign",
+        "score": 0.61328125,
+        "box_xyxy": [
+          62,
+          126,
+          73,
+          141
+        ],
+        "area_pixels": 142
+      },
+      {
+        "id": "10",
+        "prompt": "sign",
+        "score": 0.609375,
+        "box_xyxy": [
+          415,
+          94,
+          428,
+          128
+        ],
+        "area_pixels": 421
+      },
+      {
+        "id": "11",
+        "prompt": "curb",
+        "score": 0.60546875,
+        "box_xyxy": [
+          13,
+          434,
+          384,
+          621
+        ],
+        "area_pixels": 27836
+      },
+      {
+        "id": "12",
+        "prompt": "sidewalk",
+        "score": 0.578125,
+        "box_xyxy": [
+          0,
+          205,
+          458,
+          246
+        ],
+        "area_pixels": 3538
+      },
+      {
+        "id": "13",
+        "prompt": "sidewalk",
+        "score": 0.5625,
+        "box_xyxy": [
+          12,
+          434,
+          384,
+          621
+        ],
+        "area_pixels": 38213
+      },
+      {
+        "id": "14",
+        "prompt": "sign",
+        "score": 0.546875,
+        "box_xyxy": [
+          72,
+          155,
+          100,
+          176
+        ],
+        "area_pixels": 499
+      },
+      {
+        "id": "15",
+        "prompt": "sign",
+        "score": 0.53125,
+        "box_xyxy": [
+          205,
+          205,
+          217,
+          229
+        ],
+        "area_pixels": 260
+      },
+      {
+        "id": "16",
+        "prompt": "sign",
+        "score": 0.5234375,
+        "box_xyxy": [
+          29,
+          115,
+          44,
+          135
+        ],
+        "area_pixels": 244
+      }
+    ]
+  }
+}

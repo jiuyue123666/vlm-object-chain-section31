@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "tv",
+    "desk",
+    "drawer",
+    "wii remote"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "Two people",
+        "tv": "large screen",
+        "desk": null,
+        "drawer": null,
+        "wii remote": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"Two people\",\n  \"tv\": \"large screen\",\n  \"desk\": null,\n  \"drawer\": null,\n  \"wii remote\": null\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "tv": "large screen",
+        "desk": null,
+        "drawer": null,
+        "wii remote": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"tv\": \"large screen\",\n  \"desk\": null,\n  \"drawer\": null,\n  \"wii remote\": null\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "427",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tv",
+        "label": "tv",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "desk",
+        "label": "desk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "drawer",
+        "label": "drawer",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wii remote",
+        "label": "wii remote",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

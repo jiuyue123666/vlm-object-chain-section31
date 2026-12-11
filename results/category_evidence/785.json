@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "grass",
+    "street sign",
+    "road",
+    "pole"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "grass": "grassy area",
+        "street sign": "Street sign",
+        "road": "Gulley Dr and Wake Forest Rd",
+        "pole": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"grass\": \"grassy area\",\n  \"street sign\": \"Street sign\",\n  \"road\": \"Gulley Dr and Wake Forest Rd\",\n  \"pole\": null\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "grass": null,
+        "street sign": "\"Irwin Road\"",
+        "road": null,
+        "pole": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"grass\": null,\n  \"street sign\": \"\\\"Irwin Road\\\"\",\n  \"road\": null,\n  \"pole\": null\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "785",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "street sign",
+        "label": "street sign",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "road",
+        "label": "road",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

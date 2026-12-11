@@ -1,0 +1,159 @@
+{
+  "input": {
+    "id": "369",
+    "prompts": [
+      "elephant",
+      "zebra",
+      "buffalo",
+      "grass",
+      "tree",
+      "bush"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/369.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 11,
+    "count": 11,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "zebra",
+        "score": 0.97265625,
+        "box_xyxy": [
+          358,
+          250,
+          462,
+          429
+        ],
+        "area_pixels": 11401
+      },
+      {
+        "id": "2",
+        "prompt": "zebra",
+        "score": 0.96875,
+        "box_xyxy": [
+          140,
+          257,
+          289,
+          407
+        ],
+        "area_pixels": 13437
+      },
+      {
+        "id": "3",
+        "prompt": "elephant",
+        "score": 0.9296875,
+        "box_xyxy": [
+          192,
+          56,
+          474,
+          245
+        ],
+        "area_pixels": 28678
+      },
+      {
+        "id": "4",
+        "prompt": "grass",
+        "score": 0.82421875,
+        "box_xyxy": [
+          0,
+          212,
+          640,
+          479
+        ],
+        "area_pixels": 101342
+      },
+      {
+        "id": "5",
+        "prompt": "bush",
+        "score": 0.66796875,
+        "box_xyxy": [
+          458,
+          52,
+          640,
+          135
+        ],
+        "area_pixels": 9070
+      },
+      {
+        "id": "6",
+        "prompt": "buffalo",
+        "score": 0.65234375,
+        "box_xyxy": [
+          22,
+          158,
+          191,
+          235
+        ],
+        "area_pixels": 7939
+      },
+      {
+        "id": "7",
+        "prompt": "buffalo",
+        "score": 0.609375,
+        "box_xyxy": [
+          0,
+          157,
+          62,
+          224
+        ],
+        "area_pixels": 2514
+      },
+      {
+        "id": "8",
+        "prompt": "bush",
+        "score": 0.60546875,
+        "box_xyxy": [
+          251,
+          174,
+          402,
+          311
+        ],
+        "area_pixels": 12929
+      },
+      {
+        "id": "9",
+        "prompt": "elephant",
+        "score": 0.546875,
+        "box_xyxy": [
+          502,
+          141,
+          611,
+          207
+        ],
+        "area_pixels": 4124
+      },
+      {
+        "id": "10",
+        "prompt": "elephant",
+        "score": 0.53125,
+        "box_xyxy": [
+          607,
+          143,
+          640,
+          177
+        ],
+        "area_pixels": 876
+      },
+      {
+        "id": "11",
+        "prompt": "bush",
+        "score": 0.53125,
+        "box_xyxy": [
+          52,
+          0,
+          153,
+          34
+        ],
+        "area_pixels": 2483
+      }
+    ]
+  }
+}

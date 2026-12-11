@@ -1,0 +1,86 @@
+{
+  "input": {
+    "id": "650",
+    "prompts": [
+      "muffin",
+      "fork",
+      "plate",
+      "napkin",
+      "starbucks logo"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/650.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 425,
+    "candidates": 5,
+    "count": 5,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "plate",
+        "score": 0.9765625,
+        "box_xyxy": [
+          0,
+          119,
+          640,
+          425
+        ],
+        "area_pixels": 92224
+      },
+      {
+        "id": "2",
+        "prompt": "fork",
+        "score": 0.96875,
+        "box_xyxy": [
+          173,
+          288,
+          299,
+          425
+        ],
+        "area_pixels": 10891
+      },
+      {
+        "id": "3",
+        "prompt": "muffin",
+        "score": 0.9609375,
+        "box_xyxy": [
+          276,
+          51,
+          602,
+          370
+        ],
+        "area_pixels": 72668
+      },
+      {
+        "id": "4",
+        "prompt": "napkin",
+        "score": 0.92578125,
+        "box_xyxy": [
+          80,
+          0,
+          580,
+          168
+        ],
+        "area_pixels": 47021
+      },
+      {
+        "id": "5",
+        "prompt": "starbucks logo",
+        "score": 0.875,
+        "box_xyxy": [
+          224,
+          140,
+          282,
+          200
+        ],
+        "area_pixels": 2730
+      }
+    ]
+  }
+}

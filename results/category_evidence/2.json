@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "cat",
+    "bed",
+    "person",
+    "blanket",
+    "pillow"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cat": "cats",
+        "bed": "bed",
+        "person": "man",
+        "blanket": null,
+        "pillow": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": \"cats\",\n  \"bed\": \"bed\",\n  \"person\": \"man\",\n  \"blanket\": null,\n  \"pillow\": null\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cat": null,
+        "bed": "bed",
+        "person": "A person",
+        "blanket": null,
+        "pillow": "pillows"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": null,\n  \"bed\": \"bed\",\n  \"person\": \"A person\",\n  \"blanket\": null,\n  \"pillow\": \"pillows\"\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "2",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bed",
+        "label": "bed",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "blanket",
+        "label": "blanket",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pillow",
+        "label": "pillow",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

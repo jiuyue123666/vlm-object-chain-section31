@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "table",
+    "plate",
+    "bowl",
+    "spoon",
+    "dip",
+    "fork",
+    "vegetable",
+    "cracker"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "table": null,
+        "plate": "A plate",
+        "bowl": null,
+        "spoon": null,
+        "dip": "hummus",
+        "fork": null,
+        "vegetable": "fresh vegetables",
+        "cracker": "pita bread"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"table\": null,\n  \"plate\": \"A plate\",\n  \"bowl\": null,\n  \"spoon\": null,\n  \"dip\": \"hummus\",\n  \"fork\": null,\n  \"vegetable\": \"fresh vegetables\",\n  \"cracker\": \"pita bread\"\n}",
+          "generated_tokens": 66,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "table": null,
+        "plate": "A plate",
+        "bowl": null,
+        "spoon": null,
+        "dip": "hummus",
+        "fork": null,
+        "vegetable": "grilled vegetables",
+        "cracker": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"table\": null,\n  \"plate\": \"A plate\",\n  \"bowl\": null,\n  \"spoon\": null,\n  \"dip\": \"hummus\",\n  \"fork\": null,\n  \"vegetable\": \"grilled vegetables\",\n  \"cracker\": null\n}",
+          "generated_tokens": 64,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "378",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bowl",
+        "label": "bowl",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "spoon",
+        "label": "spoon",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "dip",
+        "label": "dip",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "fork",
+        "label": "fork",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "vegetable",
+        "label": "vegetable",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cracker",
+        "label": "cracker",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

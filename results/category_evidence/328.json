@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "chair",
+    "cake"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A couple",
+        "chair": null,
+        "cake": "wedding cake"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A couple\",\n  \"chair\": null,\n  \"cake\": \"wedding cake\"\n}",
+          "generated_tokens": 26,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A couple",
+        "chair": null,
+        "cake": "wedding cake"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A couple\",\n  \"chair\": null,\n  \"cake\": \"wedding cake\"\n}",
+          "generated_tokens": 26,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "328",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cake",
+        "label": "cake",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

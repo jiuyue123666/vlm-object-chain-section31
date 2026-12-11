@@ -1,0 +1,100 @@
+{
+  "input": {
+    "id": "785",
+    "prompts": [
+      "street sign",
+      "pole",
+      "grass",
+      "tree",
+      "road",
+      "sidewalk",
+      "mailbox"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/785.jpg"
+  },
+  "target": {
+    "width": 361,
+    "height": 640,
+    "candidates": 6,
+    "count": 6,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "grass",
+        "score": 0.91015625,
+        "box_xyxy": [
+          0,
+          400,
+          361,
+          640
+        ],
+        "area_pixels": 76298
+      },
+      {
+        "id": "2",
+        "prompt": "street sign",
+        "score": 0.88671875,
+        "box_xyxy": [
+          123,
+          133,
+          228,
+          174
+        ],
+        "area_pixels": 3128
+      },
+      {
+        "id": "3",
+        "prompt": "street sign",
+        "score": 0.88671875,
+        "box_xyxy": [
+          142,
+          92,
+          213,
+          137
+        ],
+        "area_pixels": 2166
+      },
+      {
+        "id": "4",
+        "prompt": "road",
+        "score": 0.8671875,
+        "box_xyxy": [
+          114,
+          331,
+          361,
+          460
+        ],
+        "area_pixels": 18647
+      },
+      {
+        "id": "5",
+        "prompt": "pole",
+        "score": 0.86328125,
+        "box_xyxy": [
+          167,
+          170,
+          196,
+          528
+        ],
+        "area_pixels": 3772
+      },
+      {
+        "id": "6",
+        "prompt": "street sign",
+        "score": 0.54296875,
+        "box_xyxy": [
+          18,
+          324,
+          68,
+          400
+        ],
+        "area_pixels": 3604
+      }
+    ]
+  }
+}

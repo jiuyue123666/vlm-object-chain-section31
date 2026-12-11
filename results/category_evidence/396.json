@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "cow",
+    "sign",
+    "brick path",
+    "grass",
+    "house",
+    "plant",
+    "bird"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cow": "cow statue",
+        "sign": "\"Susan's Sweets\"",
+        "brick path": null,
+        "grass": null,
+        "house": null,
+        "plant": null,
+        "bird": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cow\": \"cow statue\",\n  \"sign\": \"\\\"Susan's Sweets\\\"\",\n  \"brick path\": null,\n  \"grass\": null,\n  \"house\": null,\n  \"plant\": null,\n  \"bird\": null\n}",
+          "generated_tokens": 52,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cow": "two cows",
+        "sign": "\"Sweet's Sweet Shop\"",
+        "brick path": "brick pathway",
+        "grass": null,
+        "house": null,
+        "plant": null,
+        "bird": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cow\": \"two cows\",\n  \"sign\": \"\\\"Sweet's Sweet Shop\\\"\",\n  \"brick path\": \"brick pathway\",\n  \"grass\": null,\n  \"house\": null,\n  \"plant\": null,\n  \"bird\": null\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "396",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "cow",
+        "label": "cow",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "brick path",
+        "label": "brick path",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "house",
+        "label": "house",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "plant",
+        "label": "plant",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bird",
+        "label": "bird",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

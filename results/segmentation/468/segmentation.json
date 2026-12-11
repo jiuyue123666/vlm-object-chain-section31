@@ -1,0 +1,197 @@
+{
+  "input": {
+    "id": "468",
+    "prompts": [
+      "couch",
+      "coffee table",
+      "tv",
+      "speaker",
+      "lamp",
+      "rug",
+      "fireplace",
+      "curtain"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/468.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 425,
+    "candidates": 15,
+    "count": 14,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "tv",
+        "score": 0.9453125,
+        "box_xyxy": [
+          317,
+          58,
+          421,
+          119
+        ],
+        "area_pixels": 5978
+      },
+      {
+        "id": "2",
+        "prompt": "couch",
+        "score": 0.93359375,
+        "box_xyxy": [
+          452,
+          167,
+          635,
+          421
+        ],
+        "area_pixels": 29717
+      },
+      {
+        "id": "3",
+        "prompt": "coffee table",
+        "score": 0.92578125,
+        "box_xyxy": [
+          160,
+          223,
+          369,
+          294
+        ],
+        "area_pixels": 5091
+      },
+      {
+        "id": "4",
+        "prompt": "speaker",
+        "score": 0.8984375,
+        "box_xyxy": [
+          204,
+          171,
+          227,
+          197
+        ],
+        "area_pixels": 555
+      },
+      {
+        "id": "5",
+        "prompt": "speaker",
+        "score": 0.890625,
+        "box_xyxy": [
+          452,
+          183,
+          484,
+          213
+        ],
+        "area_pixels": 789
+      },
+      {
+        "id": "6",
+        "prompt": "lamp",
+        "score": 0.88671875,
+        "box_xyxy": [
+          94,
+          113,
+          126,
+          177
+        ],
+        "area_pixels": 1275
+      },
+      {
+        "id": "7",
+        "prompt": "curtain",
+        "score": 0.88671875,
+        "box_xyxy": [
+          221,
+          49,
+          302,
+          154
+        ],
+        "area_pixels": 7356
+      },
+      {
+        "id": "8",
+        "prompt": "couch",
+        "score": 0.8828125,
+        "box_xyxy": [
+          5,
+          255,
+          334,
+          420
+        ],
+        "area_pixels": 40666
+      },
+      {
+        "id": "9",
+        "prompt": "curtain",
+        "score": 0.85546875,
+        "box_xyxy": [
+          460,
+          43,
+          531,
+          166
+        ],
+        "area_pixels": 6651
+      },
+      {
+        "id": "10",
+        "prompt": "curtain",
+        "score": 0.84375,
+        "box_xyxy": [
+          331,
+          44,
+          441,
+          146
+        ],
+        "area_pixels": 2298
+      },
+      {
+        "id": "11",
+        "prompt": "fireplace",
+        "score": 0.81640625,
+        "box_xyxy": [
+          9,
+          124,
+          96,
+          258
+        ],
+        "area_pixels": 8475
+      },
+      {
+        "id": "12",
+        "prompt": "rug",
+        "score": 0.8125,
+        "box_xyxy": [
+          329,
+          252,
+          454,
+          382
+        ],
+        "area_pixels": 11152
+      },
+      {
+        "id": "13",
+        "prompt": "curtain",
+        "score": 0.71875,
+        "box_xyxy": [
+          606,
+          27,
+          631,
+          171
+        ],
+        "area_pixels": 2043
+      },
+      {
+        "id": "14",
+        "prompt": "speaker",
+        "score": 0.69921875,
+        "box_xyxy": [
+          314,
+          193,
+          358,
+          228
+        ],
+        "area_pixels": 1053
+      }
+    ]
+  }
+}

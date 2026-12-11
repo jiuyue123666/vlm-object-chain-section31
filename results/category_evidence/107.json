@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "flower pot",
+    "window"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "flower pot": "white buckets",
+        "window": "by a window"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"flower pot\": \"white buckets\",\n  \"window\": \"by a window\"\n}",
+          "generated_tokens": 21,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "flower pot": null,
+        "window": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"flower pot\": null,\n  \"window\": null\n}",
+          "generated_tokens": 16,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "107",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "flower pot",
+        "label": "flower pot",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

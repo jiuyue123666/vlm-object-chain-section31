@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "spoon",
+    "hot dog",
+    "beans",
+    "coleslaw",
+    "plate"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "spoon": null,
+        "hot dog": "hot dogs",
+        "beans": "baked beans",
+        "coleslaw": "coleslaw",
+        "plate": "plate"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"spoon\": null,\n  \"hot dog\": \"hot dogs\",\n  \"beans\": \"baked beans\",\n  \"coleslaw\": \"coleslaw\",\n  \"plate\": \"plate\"\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "spoon": null,
+        "hot dog": "hot dog with mustard and relish",
+        "beans": "baked beans",
+        "coleslaw": "small bowl of coleslaw",
+        "plate": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"spoon\": null,\n  \"hot dog\": \"hot dog with mustard and relish\",\n  \"beans\": \"baked beans\",\n  \"coleslaw\": \"small bowl of coleslaw\",\n  \"plate\": null\n}",
+          "generated_tokens": 52,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "479",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "spoon",
+        "label": "spoon",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "hot dog",
+        "label": "hot dog",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "beans",
+        "label": "beans",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "coleslaw",
+        "label": "coleslaw",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

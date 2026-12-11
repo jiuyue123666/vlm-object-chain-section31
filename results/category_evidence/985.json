@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "train",
+    "bench",
+    "light pole",
+    "platform",
+    "railway track",
+    "fence",
+    "sign"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "train": "purple and yellow train",
+        "bench": null,
+        "light pole": null,
+        "platform": null,
+        "railway track": null,
+        "fence": null,
+        "sign": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"purple and yellow train\",\n  \"bench\": null,\n  \"light pole\": null,\n  \"platform\": null,\n  \"railway track\": null,\n  \"fence\": null,\n  \"sign\": null\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "train": null,
+        "bench": null,
+        "light pole": null,
+        "platform": null,
+        "railway track": null,
+        "fence": null,
+        "sign": "signboard"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": null,\n  \"bench\": null,\n  \"light pole\": null,\n  \"platform\": null,\n  \"railway track\": null,\n  \"fence\": null,\n  \"sign\": \"signboard\"\n}",
+          "generated_tokens": 51,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "985",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "train",
+        "label": "train",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bench",
+        "label": "bench",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "light pole",
+        "label": "light pole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "platform",
+        "label": "platform",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "railway track",
+        "label": "railway track",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

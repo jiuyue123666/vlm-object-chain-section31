@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "tennis racket",
+    "clock",
+    "shorts",
+    "tennis ball",
+    "shirt"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A tennis player",
+        "tennis racket": null,
+        "clock": null,
+        "shorts": null,
+        "tennis ball": null,
+        "shirt": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A tennis player\",\n  \"tennis racket\": null,\n  \"clock\": null,\n  \"shorts\": null,\n  \"tennis ball\": null,\n  \"shirt\": null\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A tennis player",
+        "tennis racket": null,
+        "clock": null,
+        "shorts": null,
+        "tennis ball": null,
+        "shirt": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A tennis player\",\n  \"tennis racket\": null,\n  \"clock\": null,\n  \"shorts\": null,\n  \"tennis ball\": null,\n  \"shirt\": null\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "464",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tennis racket",
+        "label": "tennis racket",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "clock",
+        "label": "clock",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "shorts",
+        "label": "shorts",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tennis ball",
+        "label": "tennis ball",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "shirt",
+        "label": "shirt",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

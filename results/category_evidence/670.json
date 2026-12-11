@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "chair",
+    "plant",
+    "wii remote",
+    "lamp",
+    "door"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "Two people",
+        "chair": null,
+        "plant": null,
+        "wii remote": "controllers",
+        "lamp": null,
+        "door": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"Two people\",\n  \"chair\": null,\n  \"plant\": null,\n  \"wii remote\": \"controllers\",\n  \"lamp\": null,\n  \"door\": null\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "chair": null,
+        "plant": null,
+        "wii remote": null,
+        "lamp": null,
+        "door": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"chair\": null,\n  \"plant\": null,\n  \"wii remote\": null,\n  \"lamp\": null,\n  \"door\": null\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "670",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "plant",
+        "label": "plant",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wii remote",
+        "label": "wii remote",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

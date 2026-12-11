@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "laptop",
+    "chair",
+    "computer monitor",
+    "keyboard",
+    "speaker",
+    "book",
+    "mouse",
+    "desk"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "laptop": "laptop",
+        "chair": null,
+        "computer monitor": "computer monitor",
+        "keyboard": null,
+        "speaker": null,
+        "book": null,
+        "mouse": null,
+        "desk": "desk"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"laptop\": \"laptop\",\n  \"chair\": null,\n  \"computer monitor\": \"computer monitor\",\n  \"keyboard\": null,\n  \"speaker\": null,\n  \"book\": null,\n  \"mouse\": null,\n  \"desk\": \"desk\"\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "laptop": "laptop",
+        "chair": null,
+        "computer monitor": null,
+        "keyboard": null,
+        "speaker": null,
+        "book": null,
+        "mouse": null,
+        "desk": "desk"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"laptop\": \"laptop\",\n  \"chair\": null,\n  \"computer monitor\": null,\n  \"keyboard\": null,\n  \"speaker\": null,\n  \"book\": null,\n  \"mouse\": null,\n  \"desk\": \"desk\"\n}",
+          "generated_tokens": 56,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "971",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "laptop",
+        "label": "laptop",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "computer monitor",
+        "label": "computer monitor",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "keyboard",
+        "label": "keyboard",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "speaker",
+        "label": "speaker",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "book",
+        "label": "book",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "mouse",
+        "label": "mouse",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "desk",
+        "label": "desk",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

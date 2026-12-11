@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "cow"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cow": "black and white cow statues"
+      },
+      "attempts": [
+        {
+          "text": "{\"cow\":\"black and white cow statues\"}",
+          "generated_tokens": 10,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cow": "cows"
+      },
+      "attempts": [
+        {
+          "text": "{\"cow\":\"cows\"}",
+          "generated_tokens": 7,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "472",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "cow",
+        "label": "cow",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

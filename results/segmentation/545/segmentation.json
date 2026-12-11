@@ -1,0 +1,74 @@
+{
+  "input": {
+    "id": "545",
+    "prompts": [
+      "person",
+      "cat",
+      "bed",
+      "quilt",
+      "toothbrush"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/545.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 5,
+    "count": 4,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "cat",
+        "score": 0.97265625,
+        "box_xyxy": [
+          93,
+          43,
+          333,
+          235
+        ],
+        "area_pixels": 26651
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.9609375,
+        "box_xyxy": [
+          249,
+          358,
+          480,
+          640
+        ],
+        "area_pixels": 27036
+      },
+      {
+        "id": "3",
+        "prompt": "bed",
+        "score": 0.94140625,
+        "box_xyxy": [
+          0,
+          0,
+          480,
+          639
+        ],
+        "area_pixels": 221129
+      },
+      {
+        "id": "4",
+        "prompt": "toothbrush",
+        "score": 0.8984375,
+        "box_xyxy": [
+          191,
+          230,
+          329,
+          469
+        ],
+        "area_pixels": 5246
+      }
+    ]
+  }
+}

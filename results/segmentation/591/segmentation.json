@@ -1,0 +1,136 @@
+{
+  "input": {
+    "id": "591",
+    "prompts": [
+      "vase",
+      "tablecloth",
+      "table",
+      "wallpaper",
+      "flowers",
+      "bouquet",
+      "frame"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/591.jpg"
+  },
+  "target": {
+    "width": 330,
+    "height": 500,
+    "candidates": 11,
+    "count": 9,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "vase",
+        "score": 0.96484375,
+        "box_xyxy": [
+          123,
+          300,
+          193,
+          392
+        ],
+        "area_pixels": 5697
+      },
+      {
+        "id": "2",
+        "prompt": "bouquet",
+        "score": 0.80859375,
+        "box_xyxy": [
+          25,
+          85,
+          279,
+          313
+        ],
+        "area_pixels": 42412
+      },
+      {
+        "id": "3",
+        "prompt": "table",
+        "score": 0.77734375,
+        "box_xyxy": [
+          44,
+          377,
+          270,
+          500
+        ],
+        "area_pixels": 11051
+      },
+      {
+        "id": "4",
+        "prompt": "frame",
+        "score": 0.59765625,
+        "box_xyxy": [
+          0,
+          0,
+          328,
+          348
+        ],
+        "area_pixels": 11113
+      },
+      {
+        "id": "5",
+        "prompt": "flowers",
+        "score": 0.5703125,
+        "box_xyxy": [
+          109,
+          252,
+          164,
+          304
+        ],
+        "area_pixels": 1824
+      },
+      {
+        "id": "6",
+        "prompt": "flowers",
+        "score": 0.5625,
+        "box_xyxy": [
+          88,
+          182,
+          146,
+          231
+        ],
+        "area_pixels": 1745
+      },
+      {
+        "id": "7",
+        "prompt": "frame",
+        "score": 0.53125,
+        "box_xyxy": [
+          0,
+          391,
+          32,
+          441
+        ],
+        "area_pixels": 1098
+      },
+      {
+        "id": "8",
+        "prompt": "flowers",
+        "score": 0.515625,
+        "box_xyxy": [
+          157,
+          172,
+          202,
+          216
+        ],
+        "area_pixels": 1466
+      },
+      {
+        "id": "9",
+        "prompt": "flowers",
+        "score": 0.51171875,
+        "box_xyxy": [
+          228,
+          222,
+          268,
+          271
+        ],
+        "area_pixels": 1251
+      }
+    ]
+  }
+}

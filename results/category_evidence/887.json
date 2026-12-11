@@ -1,0 +1,68 @@
+{
+  "status": "complete",
+  "categories": [
+    "broccoli",
+    "radish",
+    "person"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "broccoli": "fresh broccoli",
+        "radish": null,
+        "person": "A person"
+      },
+      "attempts": [
+        {
+          "text": "{\"broccoli\":\"fresh broccoli\",\"radish\":null,\"person\":\"A person\"}",
+          "generated_tokens": 18,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "broccoli": "A close-up of a broccoli floret",
+        "radish": null,
+        "person": null
+      },
+      "attempts": [
+        {
+          "text": "{\"broccoli\":\"A broccoli floret\",\"radish\":null,\"person\":null}",
+          "generated_tokens": 19,
+          "hit_token_limit": false,
+          "parse_error": "broccoli: evidence must be copied from the description"
+        },
+        {
+          "text": "{\"broccoli\":\"A close-up of a broccoli floret\",\"radish\":null,\"person\":null}",
+          "generated_tokens": 23,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "887",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "broccoli",
+        "label": "broccoli",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "radish",
+        "label": "radish",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

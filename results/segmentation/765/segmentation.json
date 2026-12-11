@@ -1,0 +1,98 @@
+{
+  "input": {
+    "id": "765",
+    "prompts": [
+      "person",
+      "baseball bat",
+      "home plate",
+      "catcher's mitt",
+      "umpire's mask"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/765.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 6,
+    "count": 6,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.9765625,
+        "box_xyxy": [
+          323,
+          137,
+          432,
+          304
+        ],
+        "area_pixels": 5841
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.96484375,
+        "box_xyxy": [
+          118,
+          186,
+          195,
+          330
+        ],
+        "area_pixels": 5721
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.9140625,
+        "box_xyxy": [
+          185,
+          200,
+          288,
+          296
+        ],
+        "area_pixels": 4569
+      },
+      {
+        "id": "4",
+        "prompt": "catcher's mitt",
+        "score": 0.89453125,
+        "box_xyxy": [
+          274,
+          241,
+          296,
+          260
+        ],
+        "area_pixels": 310
+      },
+      {
+        "id": "5",
+        "prompt": "home plate",
+        "score": 0.82421875,
+        "box_xyxy": [
+          371,
+          252,
+          405,
+          270
+        ],
+        "area_pixels": 400
+      },
+      {
+        "id": "6",
+        "prompt": "baseball bat",
+        "score": 0.796875,
+        "box_xyxy": [
+          341,
+          136,
+          348,
+          162
+        ],
+        "area_pixels": 156
+      }
+    ]
+  }
+}

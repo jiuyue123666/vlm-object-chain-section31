@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "cat",
+    "toilet"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cat": "kitten",
+        "toilet": "toilet"
+      },
+      "attempts": [
+        {
+          "text": "{\"cat\":\"kitten\",\"toilet\":\"toilet\"}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cat": "A cat",
+        "toilet": null
+      },
+      "attempts": [
+        {
+          "text": "{\"cat\":\"A cat\",\"toilet\":null}",
+          "generated_tokens": 12,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "20",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "toilet",
+        "label": "toilet",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

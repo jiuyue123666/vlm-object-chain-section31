@@ -1,0 +1,35 @@
+{
+  "input": {
+    "id": "669",
+    "prompts": [
+      "hearing aid",
+      "key"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/669.jpg"
+  },
+  "target": {
+    "width": 500,
+    "height": 375,
+    "candidates": 1,
+    "count": 1,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "key",
+        "score": 0.8984375,
+        "box_xyxy": [
+          180,
+          229,
+          310,
+          331
+        ],
+        "area_pixels": 4712
+      }
+    ]
+  }
+}

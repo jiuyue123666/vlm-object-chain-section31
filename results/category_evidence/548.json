@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "helmet",
+    "person",
+    "ski"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "helmet": null,
+        "person": "A skier",
+        "ski": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"helmet\": null,\n  \"person\": \"A skier\",\n  \"ski\": null\n}",
+          "generated_tokens": 25,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "helmet": null,
+        "person": "snowboarder",
+        "ski": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"helmet\": null,\n  \"person\": \"snowboarder\",\n  \"ski\": null\n}",
+          "generated_tokens": 25,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "548",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "helmet",
+        "label": "helmet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "ski",
+        "label": "ski",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "status": "complete",
+  "categories": [
+    "teddy bear"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "teddy bear": "A light brown teddy bear with a bow"
+      },
+      "attempts": [
+        {
+          "text": "{\"categories\": [\"teddy bear\"], \"description\": \"A light brown teddy bear with a bow sits on a blue and white lace background.\"}",
+          "generated_tokens": 32,
+          "hit_token_limit": false,
+          "parse_error": "Expected a JSON object with exactly the supplied category keys"
+        },
+        {
+          "text": "{\"teddy bear\":\"A light brown teddy bear with a bow\"}",
+          "generated_tokens": 16,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "teddy bear": "A brown teddy bear"
+      },
+      "attempts": [
+        {
+          "text": "{\"teddy bear\":\"A brown teddy bear\"}",
+          "generated_tokens": 12,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "51",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "teddy bear",
+        "label": "teddy bear",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

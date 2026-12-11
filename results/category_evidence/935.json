@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "pillow",
+    "sewing machine",
+    "curtain",
+    "plant",
+    "couch",
+    "television",
+    "rug"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "pillow": null,
+        "sewing machine": null,
+        "curtain": null,
+        "plant": "plants",
+        "couch": "sofa",
+        "television": null,
+        "rug": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"pillow\": null,\n  \"sewing machine\": null,\n  \"curtain\": null,\n  \"plant\": \"plants\",\n  \"couch\": \"sofa\",\n  \"television\": null,\n  \"rug\": null\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "pillow": null,
+        "sewing machine": null,
+        "curtain": null,
+        "plant": "plants",
+        "couch": null,
+        "television": null,
+        "rug": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"pillow\": null,\n  \"sewing machine\": null,\n  \"curtain\": null,\n  \"plant\": \"plants\",\n  \"couch\": null,\n  \"television\": null,\n  \"rug\": null\n}",
+          "generated_tokens": 52,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "935",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "pillow",
+        "label": "pillow",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sewing machine",
+        "label": "sewing machine",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "curtain",
+        "label": "curtain",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "plant",
+        "label": "plant",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "couch",
+        "label": "couch",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "television",
+        "label": "television",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "rug",
+        "label": "rug",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

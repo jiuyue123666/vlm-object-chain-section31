@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "bed",
+    "pillow",
+    "plant",
+    "lamp",
+    "nightstand",
+    "skateboard",
+    "alarm clock"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bed": null,
+        "pillow": "pillows",
+        "plant": null,
+        "lamp": "a lamp",
+        "nightstand": null,
+        "skateboard": "a skateboard",
+        "alarm clock": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bed\": null,\n  \"pillow\": \"pillows\",\n  \"plant\": null,\n  \"lamp\": \"a lamp\",\n  \"nightstand\": null,\n  \"skateboard\": \"a skateboard\",\n  \"alarm clock\": null\n}",
+          "generated_tokens": 56,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bed": "bedroom",
+        "pillow": "baseball-themed pillow",
+        "plant": null,
+        "lamp": null,
+        "nightstand": null,
+        "skateboard": null,
+        "alarm clock": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bed\": \"bedroom\",\n  \"pillow\": \"baseball-themed pillow\",\n  \"plant\": null,\n  \"lamp\": null,\n  \"nightstand\": null,\n  \"skateboard\": null,\n  \"alarm clock\": null\n}",
+          "generated_tokens": 56,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "314",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "bed",
+        "label": "bed",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "pillow",
+        "label": "pillow",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "plant",
+        "label": "plant",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "nightstand",
+        "label": "nightstand",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "skateboard",
+        "label": "skateboard",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "alarm clock",
+        "label": "alarm clock",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

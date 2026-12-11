@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "child",
+    "table",
+    "person",
+    "hot dog",
+    "condiment",
+    "chair"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "child": "children",
+        "table": "diner table",
+        "person": "woman",
+        "hot dog": "hot dogs",
+        "condiment": null,
+        "chair": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"child\": \"children\",\n  \"table\": \"diner table\",\n  \"person\": \"woman\",\n  \"hot dog\": \"hot dogs\",\n  \"condiment\": null,\n  \"chair\": null\n}",
+          "generated_tokens": 48,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "child": "A child",
+        "table": "a table",
+        "person": "A child",
+        "hot dog": "a hot dog",
+        "condiment": null,
+        "chair": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"child\": \"A child\",\n  \"table\": \"a table\",\n  \"person\": \"A child\",\n  \"hot dog\": \"a hot dog\",\n  \"condiment\": null,\n  \"chair\": null\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "163",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "child",
+        "label": "child",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "hot dog",
+        "label": "hot dog",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "condiment",
+        "label": "condiment",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

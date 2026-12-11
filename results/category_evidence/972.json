@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "surfboard"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "shirtless surfers",
+        "surfboard": "surfboards"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\": \"shirtless surfers\", \"surfboard\": \"surfboards\"}",
+          "generated_tokens": 18,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": null,
+        "surfboard": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":null,\"surfboard\":null}",
+          "generated_tokens": 11,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "972",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "surfboard",
+        "label": "surfboard",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

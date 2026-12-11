@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "sign",
+    "orange",
+    "apple",
+    "price",
+    "fruit",
+    "label"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sign": "price tags",
+        "orange": "oranges",
+        "apple": "apples",
+        "price": "price tags",
+        "fruit": "apples",
+        "label": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sign\": \"price tags\",\n  \"orange\": \"oranges\",\n  \"apple\": \"apples\",\n  \"price\": \"price tags\",\n  \"fruit\": \"apples\",\n  \"label\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sign": null,
+        "orange": null,
+        "apple": null,
+        "price": null,
+        "fruit": "fresh produce",
+        "label": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sign\": null,\n  \"orange\": null,\n  \"apple\": null,\n  \"price\": null,\n  \"fruit\": \"fresh produce\",\n  \"label\": null\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "801",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "orange",
+        "label": "orange",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "apple",
+        "label": "apple",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "price",
+        "label": "price",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "fruit",
+        "label": "fruit",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "label",
+        "label": "label",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "input": {
+    "id": "73",
+    "prompts": [
+      "person",
+      "water",
+      "jet ski"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/73.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 3,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.84765625,
+        "box_xyxy": [
+          429,
+          202,
+          470,
+          243
+        ],
+        "area_pixels": 815
+      },
+      {
+        "id": "2",
+        "prompt": "water",
+        "score": 0.84375,
+        "box_xyxy": [
+          0,
+          1,
+          640,
+          425
+        ],
+        "area_pixels": 259345
+      },
+      {
+        "id": "3",
+        "prompt": "jet ski",
+        "score": 0.7421875,
+        "box_xyxy": [
+          418,
+          230,
+          470,
+          263
+        ],
+        "area_pixels": 1060
+      }
+    ]
+  }
+}

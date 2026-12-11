@@ -1,0 +1,125 @@
+{
+  "input": {
+    "id": "397",
+    "prompts": [
+      "microwave",
+      "refrigerator",
+      "coffee maker",
+      "file cabinet",
+      "stapler",
+      "box",
+      "spoon",
+      "fork"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/397.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 479,
+    "candidates": 8,
+    "count": 8,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "microwave",
+        "score": 0.95703125,
+        "box_xyxy": [
+          149,
+          109,
+          377,
+          235
+        ],
+        "area_pixels": 26022
+      },
+      {
+        "id": "2",
+        "prompt": "refrigerator",
+        "score": 0.9140625,
+        "box_xyxy": [
+          127,
+          228,
+          364,
+          430
+        ],
+        "area_pixels": 34688
+      },
+      {
+        "id": "3",
+        "prompt": "coffee maker",
+        "score": 0.91015625,
+        "box_xyxy": [
+          406,
+          94,
+          506,
+          272
+        ],
+        "area_pixels": 17039
+      },
+      {
+        "id": "4",
+        "prompt": "box",
+        "score": 0.8671875,
+        "box_xyxy": [
+          503,
+          193,
+          545,
+          259
+        ],
+        "area_pixels": 2133
+      },
+      {
+        "id": "5",
+        "prompt": "box",
+        "score": 0.84375,
+        "box_xyxy": [
+          505,
+          110,
+          532,
+          205
+        ],
+        "area_pixels": 2263
+      },
+      {
+        "id": "6",
+        "prompt": "box",
+        "score": 0.83984375,
+        "box_xyxy": [
+          377,
+          107,
+          407,
+          198
+        ],
+        "area_pixels": 2247
+      },
+      {
+        "id": "7",
+        "prompt": "box",
+        "score": 0.61328125,
+        "box_xyxy": [
+          365,
+          196,
+          388,
+          246
+        ],
+        "area_pixels": 1041
+      },
+      {
+        "id": "8",
+        "prompt": "box",
+        "score": 0.54296875,
+        "box_xyxy": [
+          376,
+          108,
+          532,
+          205
+        ],
+        "area_pixels": 4520
+      }
+    ]
+  }
+}

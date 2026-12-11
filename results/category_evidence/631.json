@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "book",
+    "bench"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "book": "\"California\"",
+        "bench": "wooden bench"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"book\": \"\\\"California\\\"\",\n  \"bench\": \"wooden bench\"\n}",
+          "generated_tokens": 19,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "book": null,
+        "bench": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"book\": null,\n  \"bench\": null\n}",
+          "generated_tokens": 15,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "631",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "book",
+        "label": "book",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bench",
+        "label": "bench",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

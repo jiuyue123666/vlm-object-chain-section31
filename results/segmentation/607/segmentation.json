@@ -1,0 +1,47 @@
+{
+  "input": {
+    "id": "607",
+    "prompts": [
+      "toothbrush",
+      "toothbrush holder"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/607.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 2,
+    "count": 2,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "toothbrush",
+        "score": 0.96484375,
+        "box_xyxy": [
+          220,
+          30,
+          302,
+          185
+        ],
+        "area_pixels": 3481
+      },
+      {
+        "id": "2",
+        "prompt": "toothbrush holder",
+        "score": 0.796875,
+        "box_xyxy": [
+          246,
+          183,
+          424,
+          413
+        ],
+        "area_pixels": 31478
+      }
+    ]
+  }
+}

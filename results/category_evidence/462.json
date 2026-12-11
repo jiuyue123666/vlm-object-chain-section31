@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "bathtub",
+    "ceiling",
+    "floor",
+    "lamp",
+    "door",
+    "bed",
+    "nightstand",
+    "bathroom"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bathtub": "freestanding tub",
+        "ceiling": null,
+        "floor": null,
+        "lamp": null,
+        "door": "sliding barn door",
+        "bed": null,
+        "nightstand": null,
+        "bathroom": "bathroom"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bathtub\": \"freestanding tub\",\n  \"ceiling\": null,\n  \"floor\": null,\n  \"lamp\": null,\n  \"door\": \"sliding barn door\",\n  \"bed\": null,\n  \"nightstand\": null,\n  \"bathroom\": \"bathroom\"\n}",
+          "generated_tokens": 65,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bathtub": null,
+        "ceiling": null,
+        "floor": null,
+        "lamp": null,
+        "door": null,
+        "bed": null,
+        "nightstand": null,
+        "bathroom": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bathtub\": null,\n  \"ceiling\": null,\n  \"floor\": null,\n  \"lamp\": null,\n  \"door\": null,\n  \"bed\": null,\n  \"nightstand\": null,\n  \"bathroom\": null\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "462",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bathtub",
+        "label": "bathtub",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "ceiling",
+        "label": "ceiling",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "floor",
+        "label": "floor",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bed",
+        "label": "bed",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "nightstand",
+        "label": "nightstand",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bathroom",
+        "label": "bathroom",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

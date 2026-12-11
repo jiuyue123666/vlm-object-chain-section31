@@ -1,0 +1,207 @@
+{
+  "input": {
+    "id": "638",
+    "prompts": [
+      "person",
+      "baseball bat",
+      "baseball glove",
+      "baseball",
+      "helmet",
+      "baseball cap"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/638.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 15,
+    "count": 15,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.94921875,
+        "box_xyxy": [
+          121,
+          0,
+          240,
+          427
+        ],
+        "area_pixels": 33066
+      },
+      {
+        "id": "2",
+        "prompt": "baseball cap",
+        "score": 0.9453125,
+        "box_xyxy": [
+          242,
+          177,
+          329,
+          254
+        ],
+        "area_pixels": 3044
+      },
+      {
+        "id": "3",
+        "prompt": "baseball bat",
+        "score": 0.9375,
+        "box_xyxy": [
+          101,
+          267,
+          142,
+          427
+        ],
+        "area_pixels": 1519
+      },
+      {
+        "id": "4",
+        "prompt": "baseball cap",
+        "score": 0.91796875,
+        "box_xyxy": [
+          416,
+          63,
+          528,
+          120
+        ],
+        "area_pixels": 3763
+      },
+      {
+        "id": "5",
+        "prompt": "helmet",
+        "score": 0.90625,
+        "box_xyxy": [
+          141,
+          0,
+          222,
+          62
+        ],
+        "area_pixels": 2603
+      },
+      {
+        "id": "6",
+        "prompt": "baseball cap",
+        "score": 0.90234375,
+        "box_xyxy": [
+          339,
+          125,
+          449,
+          196
+        ],
+        "area_pixels": 4078
+      },
+      {
+        "id": "7",
+        "prompt": "person",
+        "score": 0.89453125,
+        "box_xyxy": [
+          208,
+          177,
+          400,
+          426
+        ],
+        "area_pixels": 18401
+      },
+      {
+        "id": "8",
+        "prompt": "person",
+        "score": 0.8828125,
+        "box_xyxy": [
+          376,
+          56,
+          640,
+          426
+        ],
+        "area_pixels": 47638
+      },
+      {
+        "id": "9",
+        "prompt": "baseball",
+        "score": 0.85546875,
+        "box_xyxy": [
+          385,
+          235,
+          420,
+          268
+        ],
+        "area_pixels": 766
+      },
+      {
+        "id": "10",
+        "prompt": "baseball",
+        "score": 0.84375,
+        "box_xyxy": [
+          312,
+          387,
+          346,
+          414
+        ],
+        "area_pixels": 689
+      },
+      {
+        "id": "11",
+        "prompt": "person",
+        "score": 0.8125,
+        "box_xyxy": [
+          315,
+          63,
+          554,
+          426
+        ],
+        "area_pixels": 22719
+      },
+      {
+        "id": "12",
+        "prompt": "baseball cap",
+        "score": 0.80859375,
+        "box_xyxy": [
+          140,
+          24,
+          201,
+          41
+        ],
+        "area_pixels": 655
+      },
+      {
+        "id": "13",
+        "prompt": "baseball cap",
+        "score": 0.796875,
+        "box_xyxy": [
+          501,
+          56,
+          618,
+          154
+        ],
+        "area_pixels": 5323
+      },
+      {
+        "id": "14",
+        "prompt": "person",
+        "score": 0.68359375,
+        "box_xyxy": [
+          288,
+          126,
+          470,
+          425
+        ],
+        "area_pixels": 12205
+      },
+      {
+        "id": "15",
+        "prompt": "person",
+        "score": 0.5703125,
+        "box_xyxy": [
+          341,
+          126,
+          481,
+          348
+        ],
+        "area_pixels": 11932
+      }
+    ]
+  }
+}

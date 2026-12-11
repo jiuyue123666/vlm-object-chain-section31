@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "crate",
+    "carrot",
+    "basket",
+    "cabbage",
+    "shelf",
+    "garlic",
+    "vegetable"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "crate": null,
+        "carrot": "carrots",
+        "basket": "baskets",
+        "cabbage": null,
+        "shelf": null,
+        "garlic": "garlic",
+        "vegetable": "vegetables"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"crate\": null,\n  \"carrot\": \"carrots\",\n  \"basket\": \"baskets\",\n  \"cabbage\": null,\n  \"shelf\": null,\n  \"garlic\": \"garlic\",\n  \"vegetable\": \"vegetables\"\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "crate": null,
+        "carrot": null,
+        "basket": "baskets",
+        "cabbage": null,
+        "shelf": null,
+        "garlic": null,
+        "vegetable": "vegetables"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"crate\": null,\n  \"carrot\": null,\n  \"basket\": \"baskets\",\n  \"cabbage\": null,\n  \"shelf\": null,\n  \"garlic\": null,\n  \"vegetable\": \"vegetables\"\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "576",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "crate",
+        "label": "crate",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "carrot",
+        "label": "carrot",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "basket",
+        "label": "basket",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cabbage",
+        "label": "cabbage",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "shelf",
+        "label": "shelf",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "garlic",
+        "label": "garlic",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "vegetable",
+        "label": "vegetable",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

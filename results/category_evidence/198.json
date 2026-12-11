@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "horse",
+    "umbrella",
+    "post"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "horse": "A horse",
+        "umbrella": "thatched umbrellas",
+        "post": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"horse\": \"A horse\",\n  \"umbrella\": \"thatched umbrellas\",\n  \"post\": null\n}",
+          "generated_tokens": 28,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "horse": null,
+        "umbrella": "umbrellas",
+        "post": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"horse\": null,\n  \"umbrella\": \"umbrellas\",\n  \"post\": null\n}",
+          "generated_tokens": 24,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "198",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "horse",
+        "label": "horse",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "umbrella",
+        "label": "umbrella",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "post",
+        "label": "post",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

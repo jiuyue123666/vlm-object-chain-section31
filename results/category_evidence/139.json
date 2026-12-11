@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "elephant"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "elephant": "A herd of elephants"
+      },
+      "attempts": [
+        {
+          "text": "{\"elephant\":\"A herd of elephants\"}",
+          "generated_tokens": 10,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "elephant": "A baby elephant"
+      },
+      "attempts": [
+        {
+          "text": "{\"elephant\":\"A baby elephant\"}",
+          "generated_tokens": 9,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "139",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "elephant",
+        "label": "elephant",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

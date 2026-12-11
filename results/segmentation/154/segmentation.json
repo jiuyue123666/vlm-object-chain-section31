@@ -1,0 +1,112 @@
+{
+  "input": {
+    "id": "154",
+    "prompts": [
+      "person",
+      "plate",
+      "candle",
+      "lighter",
+      "glass",
+      "hot dog bun",
+      "table"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/154.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 7,
+    "count": 7,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.98046875,
+        "box_xyxy": [
+          0,
+          9,
+          480,
+          503
+        ],
+        "area_pixels": 119032
+      },
+      {
+        "id": "2",
+        "prompt": "plate",
+        "score": 0.9453125,
+        "box_xyxy": [
+          286,
+          479,
+          480,
+          520
+        ],
+        "area_pixels": 3270
+      },
+      {
+        "id": "3",
+        "prompt": "table",
+        "score": 0.921875,
+        "box_xyxy": [
+          0,
+          489,
+          480,
+          640
+        ],
+        "area_pixels": 44900
+      },
+      {
+        "id": "4",
+        "prompt": "hot dog bun",
+        "score": 0.72265625,
+        "box_xyxy": [
+          322,
+          438,
+          480,
+          505
+        ],
+        "area_pixels": 8328
+      },
+      {
+        "id": "5",
+        "prompt": "hot dog bun",
+        "score": 0.71484375,
+        "box_xyxy": [
+          322,
+          438,
+          400,
+          506
+        ],
+        "area_pixels": 3317
+      },
+      {
+        "id": "6",
+        "prompt": "hot dog bun",
+        "score": 0.67578125,
+        "box_xyxy": [
+          374,
+          440,
+          480,
+          505
+        ],
+        "area_pixels": 4976
+      },
+      {
+        "id": "7",
+        "prompt": "lighter",
+        "score": 0.59765625,
+        "box_xyxy": [
+          49,
+          439,
+          146,
+          491
+        ],
+        "area_pixels": 2075
+      }
+    ]
+  }
+}

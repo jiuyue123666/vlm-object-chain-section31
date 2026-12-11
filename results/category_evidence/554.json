@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "pizza",
+    "rolling pin",
+    "kitchen counter",
+    "paper plate",
+    "refrigerator",
+    "cabinet"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A man",
+        "pizza": "pizza",
+        "rolling pin": null,
+        "kitchen counter": null,
+        "paper plate": null,
+        "refrigerator": null,
+        "cabinet": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A man\",\n  \"pizza\": \"pizza\",\n  \"rolling pin\": null,\n  \"kitchen counter\": null,\n  \"paper plate\": null,\n  \"refrigerator\": null,\n  \"cabinet\": null\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "pizza": "pizza",
+        "rolling pin": null,
+        "kitchen counter": null,
+        "paper plate": null,
+        "refrigerator": null,
+        "cabinet": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"pizza\": \"pizza\",\n  \"rolling pin\": null,\n  \"kitchen counter\": null,\n  \"paper plate\": null,\n  \"refrigerator\": null,\n  \"cabinet\": null\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "554",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pizza",
+        "label": "pizza",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "rolling pin",
+        "label": "rolling pin",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "kitchen counter",
+        "label": "kitchen counter",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "paper plate",
+        "label": "paper plate",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "refrigerator",
+        "label": "refrigerator",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cabinet",
+        "label": "cabinet",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

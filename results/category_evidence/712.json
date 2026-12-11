@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "bus"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bus": "vintage red double-decker buses"
+      },
+      "attempts": [
+        {
+          "text": "{\"bus\":\"vintage red double-decker buses\"}",
+          "generated_tokens": 12,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bus": "bus"
+      },
+      "attempts": [
+        {
+          "text": "{\"bus\":\"bus\"}",
+          "generated_tokens": 6,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "712",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bus",
+        "label": "bus",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

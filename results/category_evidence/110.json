@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "surfboard"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "surfer",
+        "surfboard": "vibrant yellow surfboard"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\": \"surfer\", \"surfboard\": \"vibrant yellow surfboard\"}",
+          "generated_tokens": 20,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "surfer",
+        "surfboard": "surfboard"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\": \"surfer\", \"surfboard\": \"surfboard\"}",
+          "generated_tokens": 16,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "110",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "surfboard",
+        "label": "surfboard",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

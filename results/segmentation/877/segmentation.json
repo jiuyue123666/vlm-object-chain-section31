@@ -1,0 +1,48 @@
+{
+  "input": {
+    "id": "877",
+    "prompts": [
+      "skateboard",
+      "ramp",
+      "skatepark"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/877.jpg"
+  },
+  "target": {
+    "width": 429,
+    "height": 640,
+    "candidates": 3,
+    "count": 2,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "skateboard",
+        "score": 0.95703125,
+        "box_xyxy": [
+          131,
+          279,
+          221,
+          424
+        ],
+        "area_pixels": 2456
+      },
+      {
+        "id": "2",
+        "prompt": "ramp",
+        "score": 0.91015625,
+        "box_xyxy": [
+          0,
+          399,
+          429,
+          640
+        ],
+        "area_pixels": 75266
+      }
+    ]
+  }
+}

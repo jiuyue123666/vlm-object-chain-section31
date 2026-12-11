@@ -1,0 +1,233 @@
+{
+  "input": {
+    "id": "267",
+    "prompts": [
+      "door",
+      "suitcase",
+      "painting",
+      "hallway",
+      "carpet",
+      "wall",
+      "furniture",
+      "luggage"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/267.jpg"
+  },
+  "target": {
+    "width": 478,
+    "height": 640,
+    "candidates": 29,
+    "count": 17,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "suitcase",
+        "score": 0.8984375,
+        "box_xyxy": [
+          125,
+          430,
+          265,
+          640
+        ],
+        "area_pixels": 21179
+      },
+      {
+        "id": "2",
+        "prompt": "luggage",
+        "score": 0.88671875,
+        "box_xyxy": [
+          366,
+          218,
+          400,
+          279
+        ],
+        "area_pixels": 1783
+      },
+      {
+        "id": "3",
+        "prompt": "painting",
+        "score": 0.87109375,
+        "box_xyxy": [
+          30,
+          0,
+          159,
+          247
+        ],
+        "area_pixels": 25014
+      },
+      {
+        "id": "4",
+        "prompt": "suitcase",
+        "score": 0.86328125,
+        "box_xyxy": [
+          216,
+          390,
+          291,
+          546
+        ],
+        "area_pixels": 5575
+      },
+      {
+        "id": "5",
+        "prompt": "suitcase",
+        "score": 0.82421875,
+        "box_xyxy": [
+          84,
+          321,
+          193,
+          513
+        ],
+        "area_pixels": 9948
+      },
+      {
+        "id": "6",
+        "prompt": "door",
+        "score": 0.8203125,
+        "box_xyxy": [
+          198,
+          40,
+          254,
+          390
+        ],
+        "area_pixels": 15397
+      },
+      {
+        "id": "7",
+        "prompt": "wall",
+        "score": 0.77734375,
+        "box_xyxy": [
+          0,
+          0,
+          277,
+          640
+        ],
+        "area_pixels": 68118
+      },
+      {
+        "id": "8",
+        "prompt": "suitcase",
+        "score": 0.76171875,
+        "box_xyxy": [
+          265,
+          357,
+          359,
+          429
+        ],
+        "area_pixels": 4366
+      },
+      {
+        "id": "9",
+        "prompt": "luggage",
+        "score": 0.76171875,
+        "box_xyxy": [
+          423,
+          169,
+          437,
+          198
+        ],
+        "area_pixels": 340
+      },
+      {
+        "id": "10",
+        "prompt": "suitcase",
+        "score": 0.71875,
+        "box_xyxy": [
+          266,
+          298,
+          359,
+          393
+        ],
+        "area_pixels": 5658
+      },
+      {
+        "id": "11",
+        "prompt": "painting",
+        "score": 0.703125,
+        "box_xyxy": [
+          364,
+          110,
+          376,
+          169
+        ],
+        "area_pixels": 528
+      },
+      {
+        "id": "12",
+        "prompt": "luggage",
+        "score": 0.703125,
+        "box_xyxy": [
+          264,
+          298,
+          359,
+          428
+        ],
+        "area_pixels": 9874
+      },
+      {
+        "id": "13",
+        "prompt": "hallway",
+        "score": 0.6640625,
+        "box_xyxy": [
+          119,
+          190,
+          478,
+          640
+        ],
+        "area_pixels": 62836
+      },
+      {
+        "id": "14",
+        "prompt": "luggage",
+        "score": 0.6484375,
+        "box_xyxy": [
+          136,
+          349,
+          216,
+          506
+        ],
+        "area_pixels": 8628
+      },
+      {
+        "id": "15",
+        "prompt": "luggage",
+        "score": 0.625,
+        "box_xyxy": [
+          453,
+          171,
+          465,
+          192
+        ],
+        "area_pixels": 216
+      },
+      {
+        "id": "16",
+        "prompt": "door",
+        "score": 0.54296875,
+        "box_xyxy": [
+          344,
+          102,
+          363,
+          300
+        ],
+        "area_pixels": 2245
+      },
+      {
+        "id": "17",
+        "prompt": "wall",
+        "score": 0.54296875,
+        "box_xyxy": [
+          300,
+          66,
+          351,
+          303
+        ],
+        "area_pixels": 10095
+      }
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "status": "complete",
+  "categories": [
+    "giraffe",
+    "zebra",
+    "fence"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "giraffe": "A giraffe",
+        "fence": "a fenced",
+        "zebra": "zebra"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"giraffe\": \"A giraffe\",\n  \"zebra\": \"A zebra\",\n  \"fence\": \"a fenced\"\n}",
+          "generated_tokens": 33,
+          "hit_token_limit": false,
+          "parse_error": "zebra: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"giraffe\": \"A giraffe\",\n  \"zebra\": \"A zebra\",\n  \"fence\": \"a fenced\"\n}",
+          "generated_tokens": 33,
+          "hit_token_limit": false,
+          "parse_error": "zebra: evidence must be copied from the description"
+        }
+      ],
+      "category_attempts": {
+        "zebra": [
+          {
+            "text": "\"zebra\"",
+            "generated_tokens": 5,
+            "hit_token_limit": false,
+            "instruction": "Does the description explicitly refer to the requested object category? Accept clear synonyms and subtypes. Ignore quantities. Do not infer the object from a setting, activity, or negated mention. If present, copy one short contiguous phrase from the description that names the object. Return it as a JSON string. If absent, return JSON null. Examples: dog in 'Two puppies play' -> \"puppies\"; dog in 'A park at noon' -> null. Return only the string or null."
+          }
+        ]
+      }
+    },
+    "generated": {
+      "mentions": {
+        "giraffe": "A giraffe",
+        "zebra": null,
+        "fence": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"giraffe\": \"A giraffe\",\n  \"zebra\": null,\n  \"fence\": null\n}",
+          "generated_tokens": 28,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "165",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "giraffe",
+        "label": "giraffe",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "zebra",
+        "label": "zebra",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "bed",
+    "pillow"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bed": "a bed",
+        "pillow": null
+      },
+      "attempts": [
+        {
+          "text": "{\"bed\": \"a bed\", \"pillow\": null}",
+          "generated_tokens": 14,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bed": null,
+        "pillow": null
+      },
+      "attempts": [
+        {
+          "text": "{\"bed\": null, \"pillow\": null}",
+          "generated_tokens": 12,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "639",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bed",
+        "label": "bed",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "pillow",
+        "label": "pillow",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

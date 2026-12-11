@@ -1,0 +1,376 @@
+{
+  "input": {
+    "id": "375",
+    "prompts": [
+      "person",
+      "cake",
+      "tablecloth",
+      "chair",
+      "guitar",
+      "speaker",
+      "bunting"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/375.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 29,
+    "count": 29,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.97265625,
+        "box_xyxy": [
+          187,
+          238,
+          381,
+          434
+        ],
+        "area_pixels": 9909
+      },
+      {
+        "id": "2",
+        "prompt": "speaker",
+        "score": 0.953125,
+        "box_xyxy": [
+          266,
+          211,
+          295,
+          251
+        ],
+        "area_pixels": 1094
+      },
+      {
+        "id": "3",
+        "prompt": "chair",
+        "score": 0.9453125,
+        "box_xyxy": [
+          407,
+          443,
+          479,
+          640
+        ],
+        "area_pixels": 7609
+      },
+      {
+        "id": "4",
+        "prompt": "person",
+        "score": 0.9140625,
+        "box_xyxy": [
+          26,
+          250,
+          85,
+          387
+        ],
+        "area_pixels": 4492
+      },
+      {
+        "id": "5",
+        "prompt": "person",
+        "score": 0.90234375,
+        "box_xyxy": [
+          186,
+          224,
+          270,
+          330
+        ],
+        "area_pixels": 2863
+      },
+      {
+        "id": "6",
+        "prompt": "person",
+        "score": 0.86328125,
+        "box_xyxy": [
+          0,
+          286,
+          29,
+          354
+        ],
+        "area_pixels": 1061
+      },
+      {
+        "id": "7",
+        "prompt": "person",
+        "score": 0.859375,
+        "box_xyxy": [
+          419,
+          346,
+          480,
+          621
+        ],
+        "area_pixels": 8696
+      },
+      {
+        "id": "8",
+        "prompt": "chair",
+        "score": 0.8203125,
+        "box_xyxy": [
+          0,
+          316,
+          17,
+          394
+        ],
+        "area_pixels": 636
+      },
+      {
+        "id": "9",
+        "prompt": "cake",
+        "score": 0.796875,
+        "box_xyxy": [
+          148,
+          299,
+          188,
+          330
+        ],
+        "area_pixels": 953
+      },
+      {
+        "id": "10",
+        "prompt": "guitar",
+        "score": 0.7578125,
+        "box_xyxy": [
+          291,
+          307,
+          315,
+          348
+        ],
+        "area_pixels": 619
+      },
+      {
+        "id": "11",
+        "prompt": "bunting",
+        "score": 0.609375,
+        "box_xyxy": [
+          317,
+          26,
+          342,
+          58
+        ],
+        "area_pixels": 458
+      },
+      {
+        "id": "12",
+        "prompt": "bunting",
+        "score": 0.60546875,
+        "box_xyxy": [
+          0,
+          25,
+          11,
+          56
+        ],
+        "area_pixels": 271
+      },
+      {
+        "id": "13",
+        "prompt": "bunting",
+        "score": 0.59765625,
+        "box_xyxy": [
+          20,
+          0,
+          40,
+          31
+        ],
+        "area_pixels": 330
+      },
+      {
+        "id": "14",
+        "prompt": "bunting",
+        "score": 0.59375,
+        "box_xyxy": [
+          436,
+          70,
+          456,
+          99
+        ],
+        "area_pixels": 372
+      },
+      {
+        "id": "15",
+        "prompt": "tablecloth",
+        "score": 0.58984375,
+        "box_xyxy": [
+          111,
+          332,
+          258,
+          404
+        ],
+        "area_pixels": 8523
+      },
+      {
+        "id": "16",
+        "prompt": "bunting",
+        "score": 0.58984375,
+        "box_xyxy": [
+          278,
+          10,
+          301,
+          42
+        ],
+        "area_pixels": 453
+      },
+      {
+        "id": "17",
+        "prompt": "bunting",
+        "score": 0.58984375,
+        "box_xyxy": [
+          398,
+          56,
+          420,
+          89
+        ],
+        "area_pixels": 395
+      },
+      {
+        "id": "18",
+        "prompt": "chair",
+        "score": 0.5859375,
+        "box_xyxy": [
+          379,
+          289,
+          438,
+          367
+        ],
+        "area_pixels": 1103
+      },
+      {
+        "id": "19",
+        "prompt": "bunting",
+        "score": 0.5859375,
+        "box_xyxy": [
+          357,
+          40,
+          380,
+          75
+        ],
+        "area_pixels": 471
+      },
+      {
+        "id": "20",
+        "prompt": "bunting",
+        "score": 0.578125,
+        "box_xyxy": [
+          240,
+          0,
+          263,
+          26
+        ],
+        "area_pixels": 379
+      },
+      {
+        "id": "21",
+        "prompt": "bunting",
+        "score": 0.57421875,
+        "box_xyxy": [
+          385,
+          33,
+          403,
+          53
+        ],
+        "area_pixels": 221
+      },
+      {
+        "id": "22",
+        "prompt": "tablecloth",
+        "score": 0.56640625,
+        "box_xyxy": [
+          307,
+          292,
+          473,
+          362
+        ],
+        "area_pixels": 7345
+      },
+      {
+        "id": "23",
+        "prompt": "tablecloth",
+        "score": 0.54296875,
+        "box_xyxy": [
+          77,
+          308,
+          116,
+          348
+        ],
+        "area_pixels": 1173
+      },
+      {
+        "id": "24",
+        "prompt": "bunting",
+        "score": 0.5390625,
+        "box_xyxy": [
+          357,
+          21,
+          375,
+          40
+        ],
+        "area_pixels": 215
+      },
+      {
+        "id": "25",
+        "prompt": "bunting",
+        "score": 0.52734375,
+        "box_xyxy": [
+          440,
+          53,
+          457,
+          71
+        ],
+        "area_pixels": 222
+      },
+      {
+        "id": "26",
+        "prompt": "bunting",
+        "score": 0.5234375,
+        "box_xyxy": [
+          411,
+          43,
+          429,
+          62
+        ],
+        "area_pixels": 225
+      },
+      {
+        "id": "27",
+        "prompt": "bunting",
+        "score": 0.51953125,
+        "box_xyxy": [
+          467,
+          63,
+          480,
+          84
+        ],
+        "area_pixels": 202
+      },
+      {
+        "id": "28",
+        "prompt": "bunting",
+        "score": 0.51953125,
+        "box_xyxy": [
+          473,
+          82,
+          480,
+          113
+        ],
+        "area_pixels": 147
+      },
+      {
+        "id": "29",
+        "prompt": "bunting",
+        "score": 0.5078125,
+        "box_xyxy": [
+          279,
+          122,
+          288,
+          140
+        ],
+        "area_pixels": 122
+      }
+    ]
+  }
+}

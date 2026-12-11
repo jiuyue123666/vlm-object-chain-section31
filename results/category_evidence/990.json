@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "cat",
+    "slipper",
+    "towel"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cat": "A cat",
+        "slipper": null,
+        "towel": "blue towel"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": \"A cat\",\n  \"slipper\": null,\n  \"towel\": \"blue towel\"\n}",
+          "generated_tokens": 28,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cat": "A cat",
+        "slipper": "black shoes",
+        "towel": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": \"A cat\",\n  \"slipper\": \"black shoes\",\n  \"towel\": null\n}",
+          "generated_tokens": 28,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "990",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "slipper",
+        "label": "slipper",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "towel",
+        "label": "towel",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

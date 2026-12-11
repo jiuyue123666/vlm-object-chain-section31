@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "stool",
+    "sink",
+    "ceiling",
+    "floor",
+    "mirror",
+    "towel",
+    "wall",
+    "faucet"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "stool": "stool",
+        "sink": "sinks",
+        "ceiling": null,
+        "floor": null,
+        "mirror": "mirrors",
+        "towel": null,
+        "wall": null,
+        "faucet": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"stool\": \"stool\",\n  \"sink\": \"sinks\",\n  \"ceiling\": null,\n  \"floor\": null,\n  \"mirror\": \"mirrors\",\n  \"towel\": null,\n  \"wall\": null,\n  \"faucet\": null\n}",
+          "generated_tokens": 62,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "stool": null,
+        "sink": "double sink",
+        "ceiling": null,
+        "floor": null,
+        "mirror": "mirror",
+        "towel": null,
+        "wall": "patterned wallpaper",
+        "faucet": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"stool\": null,\n  \"sink\": \"double sink\",\n  \"ceiling\": null,\n  \"floor\": null,\n  \"mirror\": \"mirror\",\n  \"towel\": null,\n  \"wall\": \"patterned wallpaper\",\n  \"faucet\": null\n}",
+          "generated_tokens": 62,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "101",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "stool",
+        "label": "stool",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "ceiling",
+        "label": "ceiling",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "floor",
+        "label": "floor",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "mirror",
+        "label": "mirror",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "towel",
+        "label": "towel",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "faucet",
+        "label": "faucet",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

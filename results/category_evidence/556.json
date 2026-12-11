@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "scissors",
+    "coin"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "scissors": "A pair of small blue-handled scissors",
+        "coin": "a coin"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"scissors\": \"A pair of small blue-handled scissors\",\n  \"coin\": \"a coin\"\n}",
+          "generated_tokens": 26,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "scissors": "A pair of scissors",
+        "coin": "a small coin"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"scissors\": \"A pair of scissors\",\n  \"coin\": \"a small coin\"\n}",
+          "generated_tokens": 23,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "556",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "scissors",
+        "label": "scissors",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "coin",
+        "label": "coin",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "cat",
+    "donut box",
+    "bookshelf",
+    "plastic bag",
+    "box",
+    "book"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cat": "A black cat with striking green eyes",
+        "donut box": null,
+        "bookshelf": null,
+        "plastic bag": null,
+        "box": "a box",
+        "book": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": \"A black cat with striking green eyes\",\n  \"donut box\": null,\n  \"bookshelf\": null,\n  \"plastic bag\": null,\n  \"box\": \"a box\",\n  \"book\": null\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cat": "A cat",
+        "donut box": null,
+        "bookshelf": null,
+        "plastic bag": null,
+        "box": null,
+        "book": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": \"A cat\",\n  \"donut box\": null,\n  \"bookshelf\": null,\n  \"plastic bag\": null,\n  \"box\": null,\n  \"book\": null\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "946",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "donut box",
+        "label": "donut box",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bookshelf",
+        "label": "bookshelf",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "plastic bag",
+        "label": "plastic bag",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "box",
+        "label": "box",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "book",
+        "label": "book",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

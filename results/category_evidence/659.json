@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "lemon",
+    "banana",
+    "basket",
+    "glass",
+    "kiwi",
+    "pitcher"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "lemon": null,
+        "banana": "Bananas",
+        "basket": "fruit basket",
+        "glass": null,
+        "kiwi": null,
+        "pitcher": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"lemon\": null,\n  \"banana\": \"Bananas\",\n  \"basket\": \"fruit basket\",\n  \"glass\": null,\n  \"kiwi\": null,\n  \"pitcher\": null\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "lemon": null,
+        "banana": null,
+        "basket": null,
+        "glass": "stained glass",
+        "kiwi": null,
+        "pitcher": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"lemon\": null,\n  \"banana\": null,\n  \"basket\": null,\n  \"glass\": \"stained glass\",\n  \"kiwi\": null,\n  \"pitcher\": null\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "659",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "lemon",
+        "label": "lemon",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "banana",
+        "label": "banana",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "basket",
+        "label": "basket",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "glass",
+        "label": "glass",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "kiwi",
+        "label": "kiwi",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pitcher",
+        "label": "pitcher",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "bottle",
+    "trash can",
+    "faucet",
+    "sink",
+    "shower",
+    "tile"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bottle": null,
+        "trash can": null,
+        "faucet": null,
+        "sink": "sink",
+        "shower": "shower",
+        "tile": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bottle\": null,\n  \"trash can\": null,\n  \"faucet\": null,\n  \"sink\": \"sink\",\n  \"shower\": \"shower\",\n  \"tile\": null\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bottle": null,
+        "trash can": null,
+        "faucet": null,
+        "sink": "sink",
+        "shower": null,
+        "tile": "green tiles"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bottle\": null,\n  \"trash can\": null,\n  \"faucet\": null,\n  \"sink\": \"sink\",\n  \"shower\": null,\n  \"tile\": \"green tiles\"\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "716",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "bottle",
+        "label": "bottle",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "trash can",
+        "label": "trash can",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "faucet",
+        "label": "faucet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "shower",
+        "label": "shower",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tile",
+        "label": "tile",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

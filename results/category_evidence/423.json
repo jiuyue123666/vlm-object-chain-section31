@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "baseball glove",
+    "baseball",
+    "home plate"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A young baseball player",
+        "baseball glove": null,
+        "baseball": null,
+        "home plate": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A young baseball player\",\n  \"baseball glove\": null,\n  \"baseball\": null,\n  \"home plate\": null\n}",
+          "generated_tokens": 35,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "Children",
+        "baseball glove": null,
+        "baseball": null,
+        "home plate": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"Children\",\n  \"baseball glove\": null,\n  \"baseball\": null,\n  \"home plate\": null\n}",
+          "generated_tokens": 32,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "423",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "baseball glove",
+        "label": "baseball glove",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "baseball",
+        "label": "baseball",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "home plate",
+        "label": "home plate",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

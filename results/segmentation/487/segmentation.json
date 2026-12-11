@@ -1,0 +1,221 @@
+{
+  "input": {
+    "id": "487",
+    "prompts": [
+      "fireplace",
+      "cabinet",
+      "sofa",
+      "coffee table",
+      "vase",
+      "picture frame",
+      "lamp",
+      "rug"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/487.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 16,
+    "count": 16,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "picture frame",
+        "score": 0.96484375,
+        "box_xyxy": [
+          114,
+          85,
+          179,
+          140
+        ],
+        "area_pixels": 3383
+      },
+      {
+        "id": "2",
+        "prompt": "picture frame",
+        "score": 0.953125,
+        "box_xyxy": [
+          563,
+          88,
+          640,
+          247
+        ],
+        "area_pixels": 10745
+      },
+      {
+        "id": "3",
+        "prompt": "coffee table",
+        "score": 0.94140625,
+        "box_xyxy": [
+          37,
+          333,
+          182,
+          427
+        ],
+        "area_pixels": 7170
+      },
+      {
+        "id": "4",
+        "prompt": "cabinet",
+        "score": 0.93359375,
+        "box_xyxy": [
+          345,
+          69,
+          436,
+          186
+        ],
+        "area_pixels": 9805
+      },
+      {
+        "id": "5",
+        "prompt": "vase",
+        "score": 0.93359375,
+        "box_xyxy": [
+          37,
+          40,
+          69,
+          96
+        ],
+        "area_pixels": 1331
+      },
+      {
+        "id": "6",
+        "prompt": "vase",
+        "score": 0.9296875,
+        "box_xyxy": [
+          210,
+          101,
+          237,
+          142
+        ],
+        "area_pixels": 799
+      },
+      {
+        "id": "7",
+        "prompt": "picture frame",
+        "score": 0.9296875,
+        "box_xyxy": [
+          0,
+          99,
+          27,
+          137
+        ],
+        "area_pixels": 978
+      },
+      {
+        "id": "8",
+        "prompt": "lamp",
+        "score": 0.92578125,
+        "box_xyxy": [
+          526,
+          200,
+          581,
+          310
+        ],
+        "area_pixels": 2515
+      },
+      {
+        "id": "9",
+        "prompt": "cabinet",
+        "score": 0.91796875,
+        "box_xyxy": [
+          341,
+          227,
+          441,
+          317
+        ],
+        "area_pixels": 5502
+      },
+      {
+        "id": "10",
+        "prompt": "sofa",
+        "score": 0.89453125,
+        "box_xyxy": [
+          288,
+          360,
+          640,
+          427
+        ],
+        "area_pixels": 16568
+      },
+      {
+        "id": "11",
+        "prompt": "vase",
+        "score": 0.88671875,
+        "box_xyxy": [
+          143,
+          347,
+          167,
+          383
+        ],
+        "area_pixels": 623
+      },
+      {
+        "id": "12",
+        "prompt": "sofa",
+        "score": 0.84375,
+        "box_xyxy": [
+          384,
+          234,
+          545,
+          367
+        ],
+        "area_pixels": 10757
+      },
+      {
+        "id": "13",
+        "prompt": "fireplace",
+        "score": 0.73046875,
+        "box_xyxy": [
+          64,
+          200,
+          224,
+          302
+        ],
+        "area_pixels": 15416
+      },
+      {
+        "id": "14",
+        "prompt": "coffee table",
+        "score": 0.73046875,
+        "box_xyxy": [
+          478,
+          303,
+          599,
+          370
+        ],
+        "area_pixels": 1193
+      },
+      {
+        "id": "15",
+        "prompt": "sofa",
+        "score": 0.67578125,
+        "box_xyxy": [
+          506,
+          270,
+          640,
+          381
+        ],
+        "area_pixels": 7122
+      },
+      {
+        "id": "16",
+        "prompt": "fireplace",
+        "score": 0.640625,
+        "box_xyxy": [
+          78,
+          214,
+          211,
+          301
+        ],
+        "area_pixels": 11139
+      }
+    ]
+  }
+}

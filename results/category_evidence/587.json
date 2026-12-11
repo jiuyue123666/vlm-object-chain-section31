@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "surfboard"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "people",
+        "surfboard": "red surfboard"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"people\",\"surfboard\":\"red surfboard\"}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "surfboard": "surfboard"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\": \"A person\", \"surfboard\": \"surfboard\"}",
+          "generated_tokens": 16,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "587",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "surfboard",
+        "label": "surfboard",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "plate",
+    "lid",
+    "stove",
+    "pot",
+    "pan",
+    "lettuce",
+    "sandwiches"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "plate": null,
+        "lid": null,
+        "stove": "stove",
+        "pot": null,
+        "pan": null,
+        "lettuce": null,
+        "sandwiches": "decorated sandwich"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": null,\n  \"lid\": null,\n  \"stove\": \"stove\",\n  \"pot\": null,\n  \"pan\": null,\n  \"lettuce\": null,\n  \"sandwiches\": \"decorated sandwich\"\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "plate": "A colorful plate",
+        "lid": null,
+        "stove": null,
+        "pot": null,
+        "pan": null,
+        "lettuce": null,
+        "sandwiches": "a sandwich"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": \"A colorful plate\",\n  \"lid\": null,\n  \"stove\": null,\n  \"pot\": null,\n  \"pan\": null,\n  \"lettuce\": null,\n  \"sandwiches\": \"a sandwich\"\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "601",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "lid",
+        "label": "lid",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "stove",
+        "label": "stove",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "pot",
+        "label": "pot",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pan",
+        "label": "pan",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "lettuce",
+        "label": "lettuce",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sandwiches",
+        "label": "sandwiches",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

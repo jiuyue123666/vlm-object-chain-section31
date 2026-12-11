@@ -1,0 +1,59 @@
+{
+  "status": "complete",
+  "categories": [
+    "surfboard",
+    "wave"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "surfboard": "A surfer rides a wave",
+        "wave": "A surfer rides a wave"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"surfboard\": \"surfboard\",\n  \"wave\": \"wave\"\n}",
+          "generated_tokens": 19,
+          "hit_token_limit": false,
+          "parse_error": "surfboard: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"surfboard\": \"A surfer rides a wave\",\n  \"wave\": \"A surfer rides a wave\"\n}",
+          "generated_tokens": 28,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "surfboard": "surfing",
+        "wave": "wave"
+      },
+      "attempts": [
+        {
+          "text": "{\"surfboard\": \"surfing\", \"wave\": \"wave\"}",
+          "generated_tokens": 15,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "30",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "surfboard",
+        "label": "surfboard",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "wave",
+        "label": "wave",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

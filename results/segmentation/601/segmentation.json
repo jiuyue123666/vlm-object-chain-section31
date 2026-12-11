@@ -1,0 +1,149 @@
+{
+  "input": {
+    "id": "601",
+    "prompts": [
+      "pot",
+      "lid",
+      "plate",
+      "sandwiches",
+      "lettuce",
+      "puff pastries",
+      "stove",
+      "pan"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/601.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 11,
+    "count": 10,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "plate",
+        "score": 0.953125,
+        "box_xyxy": [
+          280,
+          190,
+          640,
+          350
+        ],
+        "area_pixels": 13681
+      },
+      {
+        "id": "2",
+        "prompt": "lid",
+        "score": 0.93359375,
+        "box_xyxy": [
+          25,
+          49,
+          267,
+          162
+        ],
+        "area_pixels": 20097
+      },
+      {
+        "id": "3",
+        "prompt": "plate",
+        "score": 0.890625,
+        "box_xyxy": [
+          290,
+          88,
+          537,
+          175
+        ],
+        "area_pixels": 2041
+      },
+      {
+        "id": "4",
+        "prompt": "stove",
+        "score": 0.87890625,
+        "box_xyxy": [
+          58,
+          52,
+          640,
+          480
+        ],
+        "area_pixels": 60822
+      },
+      {
+        "id": "5",
+        "prompt": "pot",
+        "score": 0.859375,
+        "box_xyxy": [
+          25,
+          50,
+          299,
+          206
+        ],
+        "area_pixels": 29988
+      },
+      {
+        "id": "6",
+        "prompt": "pan",
+        "score": 0.75,
+        "box_xyxy": [
+          0,
+          0,
+          255,
+          71
+        ],
+        "area_pixels": 10679
+      },
+      {
+        "id": "7",
+        "prompt": "lettuce",
+        "score": 0.73828125,
+        "box_xyxy": [
+          285,
+          196,
+          459,
+          319
+        ],
+        "area_pixels": 8147
+      },
+      {
+        "id": "8",
+        "prompt": "lettuce",
+        "score": 0.6875,
+        "box_xyxy": [
+          520,
+          173,
+          621,
+          268
+        ],
+        "area_pixels": 3096
+      },
+      {
+        "id": "9",
+        "prompt": "sandwiches",
+        "score": 0.6328125,
+        "box_xyxy": [
+          535,
+          270,
+          637,
+          329
+        ],
+        "area_pixels": 4089
+      },
+      {
+        "id": "10",
+        "prompt": "sandwiches",
+        "score": 0.53125,
+        "box_xyxy": [
+          520,
+          217,
+          601,
+          287
+        ],
+        "area_pixels": 3680
+      }
+    ]
+  }
+}

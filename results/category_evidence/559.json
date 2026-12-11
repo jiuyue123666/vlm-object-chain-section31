@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "microwave",
+    "door",
+    "wall"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "microwave": "white microwave",
+        "door": "door",
+        "wall": "red walls"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"microwave\": \"white microwave\",\n  \"door\": \"door\",\n  \"wall\": \"red walls\"\n}",
+          "generated_tokens": 27,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "microwave": null,
+        "door": null,
+        "wall": "A vibrant, textured wall"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"microwave\": null,\n  \"door\": null,\n  \"wall\": \"A vibrant, textured wall\"\n}",
+          "generated_tokens": 27,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "559",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "microwave",
+        "label": "microwave",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

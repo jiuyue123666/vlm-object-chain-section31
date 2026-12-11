@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "grill",
+    "pizza",
+    "basil leaf",
+    "bell pepper",
+    "grate",
+    "mushroom",
+    "cooking surface"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "grill": "a grill",
+        "pizza": null,
+        "basil leaf": "basil",
+        "bell pepper": "peppers",
+        "grate": null,
+        "mushroom": "mushrooms",
+        "cooking surface": "a grill"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"grill\": \"a grill\",\n  \"pizza\": null,\n  \"basil leaf\": \"basil\",\n  \"bell pepper\": \"peppers\",\n  \"grate\": null,\n  \"mushroom\": \"mushrooms\",\n  \"cooking surface\": \"a grill\"\n}",
+          "generated_tokens": 65,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "grill": "a grill",
+        "pizza": null,
+        "basil leaf": null,
+        "bell pepper": null,
+        "grate": null,
+        "mushroom": null,
+        "cooking surface": "a grill"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"grill\": \"a grill\",\n  \"pizza\": null,\n  \"basil leaf\": null,\n  \"bell pepper\": null,\n  \"grate\": null,\n  \"mushroom\": null,\n  \"cooking surface\": \"a grill\"\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "409",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "grill",
+        "label": "grill",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pizza",
+        "label": "pizza",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "basil leaf",
+        "label": "basil leaf",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bell pepper",
+        "label": "bell pepper",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "grate",
+        "label": "grate",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "mushroom",
+        "label": "mushroom",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "cooking surface",
+        "label": "cooking surface",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "plate",
+    "broccoli",
+    "chicken"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "plate": "A plate",
+        "broccoli": "steamed broccoli",
+        "chicken": "fried chicken"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": \"A plate\",\n  \"broccoli\": \"steamed broccoli\",\n  \"chicken\": \"fried chicken\"\n}",
+          "generated_tokens": 30,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "plate": "a plate",
+        "broccoli": null,
+        "chicken": "grilled chicken pieces"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": \"a plate\",\n  \"broccoli\": null,\n  \"chicken\": \"grilled chicken pieces\"\n}",
+          "generated_tokens": 29,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "732",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "broccoli",
+        "label": "broccoli",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "chicken",
+        "label": "chicken",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "input": {
+    "id": "257",
+    "prompts": [
+      "person",
+      "mouse",
+      "laptop",
+      "desk"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/257.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 5,
+    "count": 4,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.94921875,
+        "box_xyxy": [
+          0,
+          0,
+          441,
+          388
+        ],
+        "area_pixels": 98298
+      },
+      {
+        "id": "2",
+        "prompt": "mouse",
+        "score": 0.93359375,
+        "box_xyxy": [
+          174,
+          307,
+          453,
+          400
+        ],
+        "area_pixels": 12660
+      },
+      {
+        "id": "3",
+        "prompt": "laptop",
+        "score": 0.8671875,
+        "box_xyxy": [
+          76,
+          44,
+          640,
+          312
+        ],
+        "area_pixels": 24235
+      },
+      {
+        "id": "4",
+        "prompt": "desk",
+        "score": 0.65625,
+        "box_xyxy": [
+          23,
+          323,
+          640,
+          426
+        ],
+        "area_pixels": 15659
+      }
+    ]
+  }
+}

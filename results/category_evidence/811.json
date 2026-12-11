@@ -1,0 +1,78 @@
+{
+  "status": "complete",
+  "categories": [
+    "tree",
+    "bird",
+    "fruit",
+    "snow"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "tree": "Snow-covered tree branches",
+        "bird": null,
+        "fruit": "orange fruits",
+        "snow": "Snow-covered"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"tree\": \"Snow-covered tree branches\",\n  \"bird\": null,\n  \"fruit\": \"orange fruits\",\n  \"snow\": \"Snow-covered\"\n}",
+          "generated_tokens": 35,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "tree": "Snow-covered tree",
+        "bird": "a few small birds",
+        "fruit": null,
+        "snow": "Snow-covered"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"tree\": \"Snow-covered tree\",\n  \"bird\": \"a few small birds\",\n  \"fruit\": null,\n  \"snow\": \"snow-covered\"\n}",
+          "generated_tokens": 36,
+          "hit_token_limit": false,
+          "parse_error": "snow: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"tree\": \"Snow-covered tree\",\n  \"bird\": \"a few small birds\",\n  \"fruit\": null,\n  \"snow\": \"snow-covered\"\n}",
+          "generated_tokens": 36,
+          "hit_token_limit": false,
+          "parse_error": "snow: evidence must be copied from the description"
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "811",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bird",
+        "label": "bird",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "fruit",
+        "label": "fruit",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "snow",
+        "label": "snow",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

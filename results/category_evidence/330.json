@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "sofa",
+    "dog"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sofa": "beige couch",
+        "dog": "golden retriever"
+      },
+      "attempts": [
+        {
+          "text": "{\"sofa\":\"beige couch\",\"dog\":\"golden retriever\"}",
+          "generated_tokens": 15,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sofa": null,
+        "dog": "golden retriever puppy"
+      },
+      "attempts": [
+        {
+          "text": "{\"sofa\":null,\"dog\":\"golden retriever puppy\"}",
+          "generated_tokens": 14,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "330",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "sofa",
+        "label": "sofa",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "dog",
+        "label": "dog",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

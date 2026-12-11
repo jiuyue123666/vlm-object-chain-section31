@@ -1,0 +1,105 @@
+{
+  "status": "complete",
+  "categories": [
+    "bicycle",
+    "truck",
+    "backpack",
+    "hillside",
+    "road",
+    "sign",
+    "rocks"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bicycle": "broken bicycle",
+        "truck": "van",
+        "backpack": null,
+        "hillside": null,
+        "road": "a road",
+        "sign": null,
+        "rocks": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bicycle\": \"broken bicycle\",\n  \"truck\": \"van\",\n  \"backpack\": null,\n  \"hillside\": null,\n  \"road\": \"a road\",\n  \"sign\": null,\n  \"rocks\": null\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bicycle": "a bicycle",
+        "truck": "a truck",
+        "backpack": null,
+        "hillside": null,
+        "road": "a gravel road",
+        "sign": null,
+        "rocks": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bicycle\": \"A bicycle\",\n  \"truck\": \"a truck\",\n  \"backpack\": null,\n  \"hillside\": null,\n  \"road\": \"a gravel road\",\n  \"sign\": null,\n  \"rocks\": null\n}",
+          "generated_tokens": 56,
+          "hit_token_limit": false,
+          "parse_error": "bicycle: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"bicycle\": \"A bicycle\",\n  \"truck\": \"a truck\",\n  \"backpack\": null,\n  \"hillside\": null,\n  \"road\": \"a gravel road\",\n  \"sign\": null,\n  \"rocks\": null\n}",
+          "generated_tokens": 56,
+          "hit_token_limit": false,
+          "parse_error": "bicycle: evidence must be copied from the description"
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "624",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "bicycle",
+        "label": "bicycle",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "truck",
+        "label": "truck",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "backpack",
+        "label": "backpack",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "hillside",
+        "label": "hillside",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "road",
+        "label": "road",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "rocks",
+        "label": "rocks",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

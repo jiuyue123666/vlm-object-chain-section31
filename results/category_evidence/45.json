@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "rug",
+    "bed",
+    "drawer",
+    "canopy",
+    "wall",
+    "table"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "rug": null,
+        "bed": "four-poster bed",
+        "drawer": null,
+        "canopy": "canopy",
+        "wall": null,
+        "table": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"rug\": null,\n  \"bed\": \"four-poster bed\",\n  \"drawer\": null,\n  \"canopy\": \"canopy\",\n  \"wall\": null,\n  \"table\": null\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "rug": null,
+        "bed": null,
+        "drawer": null,
+        "canopy": "canopy",
+        "wall": null,
+        "table": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"rug\": null,\n  \"bed\": null,\n  \"drawer\": null,\n  \"canopy\": \"canopy\",\n  \"wall\": null,\n  \"table\": null\n}",
+          "generated_tokens": 42,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "45",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "rug",
+        "label": "rug",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bed",
+        "label": "bed",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "drawer",
+        "label": "drawer",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "canopy",
+        "label": "canopy",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

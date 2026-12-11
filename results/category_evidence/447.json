@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "bus",
+    "sky",
+    "road",
+    "signpost",
+    "trees"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bus": "green shuttle bus",
+        "sky": null,
+        "road": null,
+        "signpost": "sign for the Toklat Trail System",
+        "trees": "forested area"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": \"green shuttle bus\",\n  \"sky\": null,\n  \"road\": null,\n  \"signpost\": \"sign for the Toklat Trail System\",\n  \"trees\": \"forested area\"\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bus": null,
+        "sky": null,
+        "road": null,
+        "signpost": null,
+        "trees": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": null,\n  \"sky\": null,\n  \"road\": null,\n  \"signpost\": null,\n  \"trees\": null\n}",
+          "generated_tokens": 34,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "447",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bus",
+        "label": "bus",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "road",
+        "label": "road",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "signpost",
+        "label": "signpost",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "trees",
+        "label": "trees",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

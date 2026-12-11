@@ -1,0 +1,170 @@
+{
+  "input": {
+    "id": "264",
+    "prompts": [
+      "person",
+      "skateboard",
+      "car",
+      "bench",
+      "pole"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/264.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 436,
+    "candidates": 12,
+    "count": 12,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.97265625,
+        "box_xyxy": [
+          374,
+          44,
+          473,
+          375
+        ],
+        "area_pixels": 18681
+      },
+      {
+        "id": "2",
+        "prompt": "bench",
+        "score": 0.9609375,
+        "box_xyxy": [
+          536,
+          165,
+          640,
+          267
+        ],
+        "area_pixels": 6265
+      },
+      {
+        "id": "3",
+        "prompt": "skateboard",
+        "score": 0.953125,
+        "box_xyxy": [
+          418,
+          352,
+          520,
+          393
+        ],
+        "area_pixels": 1300
+      },
+      {
+        "id": "4",
+        "prompt": "car",
+        "score": 0.953125,
+        "box_xyxy": [
+          226,
+          118,
+          382,
+          233
+        ],
+        "area_pixels": 14231
+      },
+      {
+        "id": "5",
+        "prompt": "car",
+        "score": 0.9453125,
+        "box_xyxy": [
+          16,
+          110,
+          186,
+          240
+        ],
+        "area_pixels": 16731
+      },
+      {
+        "id": "6",
+        "prompt": "car",
+        "score": 0.921875,
+        "box_xyxy": [
+          154,
+          115,
+          238,
+          188
+        ],
+        "area_pixels": 3887
+      },
+      {
+        "id": "7",
+        "prompt": "car",
+        "score": 0.8984375,
+        "box_xyxy": [
+          461,
+          117,
+          638,
+          222
+        ],
+        "area_pixels": 6407
+      },
+      {
+        "id": "8",
+        "prompt": "car",
+        "score": 0.890625,
+        "box_xyxy": [
+          0,
+          112,
+          44,
+          191
+        ],
+        "area_pixels": 2254
+      },
+      {
+        "id": "9",
+        "prompt": "car",
+        "score": 0.80078125,
+        "box_xyxy": [
+          289,
+          105,
+          383,
+          127
+        ],
+        "area_pixels": 1142
+      },
+      {
+        "id": "10",
+        "prompt": "car",
+        "score": 0.77734375,
+        "box_xyxy": [
+          560,
+          113,
+          636,
+          159
+        ],
+        "area_pixels": 1381
+      },
+      {
+        "id": "11",
+        "prompt": "pole",
+        "score": 0.546875,
+        "box_xyxy": [
+          269,
+          0,
+          278,
+          120
+        ],
+        "area_pixels": 839
+      },
+      {
+        "id": "12",
+        "prompt": "pole",
+        "score": 0.515625,
+        "box_xyxy": [
+          74,
+          4,
+          86,
+          98
+        ],
+        "area_pixels": 435
+      }
+    ]
+  }
+}

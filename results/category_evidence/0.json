@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "dog",
+    "person"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "dog": "black and white dog",
+        "person": "someone"
+      },
+      "attempts": [
+        {
+          "text": "{\"dog\":\"black and white dog\",\"person\":\"someone\"}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "dog": "black and white dog",
+        "person": "someone"
+      },
+      "attempts": [
+        {
+          "text": "{\"dog\":\"black and white dog\",\"person\":\"someone\"}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "0",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "dog",
+        "label": "dog",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

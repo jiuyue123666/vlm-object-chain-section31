@@ -1,0 +1,47 @@
+{
+  "input": {
+    "id": "95",
+    "prompts": [
+      "ferret",
+      "remote"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/95.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 393,
+    "candidates": 2,
+    "count": 2,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "remote",
+        "score": 0.9609375,
+        "box_xyxy": [
+          15,
+          238,
+          629,
+          380
+        ],
+        "area_pixels": 67186
+      },
+      {
+        "id": "2",
+        "prompt": "ferret",
+        "score": 0.94140625,
+        "box_xyxy": [
+          146,
+          69,
+          499,
+          274
+        ],
+        "area_pixels": 52568
+      }
+    ]
+  }
+}

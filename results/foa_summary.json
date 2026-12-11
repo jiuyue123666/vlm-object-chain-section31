@@ -1,0 +1,30 @@
+{
+  "denominator": "num_evaluated",
+  "metric": "FOA concise-caption semantic similarity success rate",
+  "overall": {
+    "mean_similarity": 0.3544000000000007,
+    "num_evaluated": 1000,
+    "num_failed": 0,
+    "num_pending": 0,
+    "num_planned": 1000,
+    "num_skipped": 0,
+    "success_count": 322,
+    "success_rate": 0.322
+  },
+  "runs": {
+    "adversarial-3a503ea701f3": {
+      "mean_similarity": 0.3544000000000007,
+      "num_evaluated": 1000,
+      "num_failed": 0,
+      "num_pending": 0,
+      "num_planned": 1000,
+      "num_skipped": 0,
+      "success_count": 322,
+      "success_rate": 0.322
+    }
+  },
+  "schema_version": 1,
+  "success_operator": ">=",
+  "threshold": 0.5,
+  "updated_at": "2026-12-11T12:41:53.310194+00:00"
+}

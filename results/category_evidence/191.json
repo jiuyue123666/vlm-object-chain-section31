@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "umbrella",
+    "vent",
+    "rope",
+    "wall",
+    "anchor"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A man",
+        "umbrella": "umbrella",
+        "vent": null,
+        "rope": null,
+        "wall": null,
+        "anchor": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A man\",\n  \"umbrella\": \"umbrella\",\n  \"vent\": null,\n  \"rope\": null,\n  \"wall\": null,\n  \"anchor\": null\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "umbrella": null,
+        "vent": null,
+        "rope": "coiled cables",
+        "wall": "textured wall",
+        "anchor": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"umbrella\": null,\n  \"vent\": null,\n  \"rope\": \"coiled cables\",\n  \"wall\": \"textured wall\",\n  \"anchor\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "191",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "umbrella",
+        "label": "umbrella",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "vent",
+        "label": "vent",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "rope",
+        "label": "rope",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "anchor",
+        "label": "anchor",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

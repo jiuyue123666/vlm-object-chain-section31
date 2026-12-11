@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "stroller",
+    "motorcycle",
+    "road",
+    "chair",
+    "sidewalk",
+    "grass",
+    "house"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A man",
+        "stroller": null,
+        "motorcycle": "motorcycle",
+        "road": "street",
+        "chair": null,
+        "sidewalk": "sidewalk",
+        "grass": null,
+        "house": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A man\",\n  \"stroller\": null,\n  \"motorcycle\": \"motorcycle\",\n  \"road\": \"street\",\n  \"chair\": null,\n  \"sidewalk\": \"sidewalk\",\n  \"grass\": null,\n  \"house\": null\n}",
+          "generated_tokens": 63,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": null,
+        "stroller": null,
+        "motorcycle": "silver motorcycle",
+        "road": null,
+        "chair": null,
+        "sidewalk": null,
+        "grass": "grass",
+        "house": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": null,\n  \"stroller\": null,\n  \"motorcycle\": \"silver motorcycle\",\n  \"road\": null,\n  \"chair\": null,\n  \"sidewalk\": null,\n  \"grass\": \"grass\",\n  \"house\": null\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "535",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "stroller",
+        "label": "stroller",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "motorcycle",
+        "label": "motorcycle",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "road",
+        "label": "road",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "house",
+        "label": "house",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

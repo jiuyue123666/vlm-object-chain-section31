@@ -1,0 +1,305 @@
+{
+  "input": {
+    "id": "746",
+    "prompts": [
+      "pizza",
+      "plate",
+      "napkin",
+      "knife",
+      "fork",
+      "olives",
+      "tomatoes",
+      "almonds"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/746.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 23,
+    "count": 23,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "pizza",
+        "score": 0.97265625,
+        "box_xyxy": [
+          119,
+          90,
+          555,
+          427
+        ],
+        "area_pixels": 116063
+      },
+      {
+        "id": "2",
+        "prompt": "napkin",
+        "score": 0.91796875,
+        "box_xyxy": [
+          244,
+          72,
+          640,
+          480
+        ],
+        "area_pixels": 52761
+      },
+      {
+        "id": "3",
+        "prompt": "napkin",
+        "score": 0.86328125,
+        "box_xyxy": [
+          0,
+          59,
+          111,
+          133
+        ],
+        "area_pixels": 5626
+      },
+      {
+        "id": "4",
+        "prompt": "tomatoes",
+        "score": 0.80859375,
+        "box_xyxy": [
+          373,
+          298,
+          443,
+          349
+        ],
+        "area_pixels": 2701
+      },
+      {
+        "id": "5",
+        "prompt": "olives",
+        "score": 0.765625,
+        "box_xyxy": [
+          454,
+          236,
+          490,
+          266
+        ],
+        "area_pixels": 639
+      },
+      {
+        "id": "6",
+        "prompt": "tomatoes",
+        "score": 0.765625,
+        "box_xyxy": [
+          230,
+          295,
+          303,
+          357
+        ],
+        "area_pixels": 3512
+      },
+      {
+        "id": "7",
+        "prompt": "olives",
+        "score": 0.73828125,
+        "box_xyxy": [
+          314,
+          330,
+          363,
+          356
+        ],
+        "area_pixels": 949
+      },
+      {
+        "id": "8",
+        "prompt": "olives",
+        "score": 0.71484375,
+        "box_xyxy": [
+          378,
+          191,
+          402,
+          220
+        ],
+        "area_pixels": 494
+      },
+      {
+        "id": "9",
+        "prompt": "tomatoes",
+        "score": 0.70703125,
+        "box_xyxy": [
+          190,
+          195,
+          247,
+          239
+        ],
+        "area_pixels": 1845
+      },
+      {
+        "id": "10",
+        "prompt": "plate",
+        "score": 0.6875,
+        "box_xyxy": [
+          91,
+          152,
+          453,
+          451
+        ],
+        "area_pixels": 13126
+      },
+      {
+        "id": "11",
+        "prompt": "olives",
+        "score": 0.67578125,
+        "box_xyxy": [
+          195,
+          252,
+          234,
+          272
+        ],
+        "area_pixels": 607
+      },
+      {
+        "id": "12",
+        "prompt": "olives",
+        "score": 0.66796875,
+        "box_xyxy": [
+          247,
+          212,
+          274,
+          238
+        ],
+        "area_pixels": 542
+      },
+      {
+        "id": "13",
+        "prompt": "tomatoes",
+        "score": 0.65625,
+        "box_xyxy": [
+          319,
+          160,
+          367,
+          192
+        ],
+        "area_pixels": 1217
+      },
+      {
+        "id": "14",
+        "prompt": "olives",
+        "score": 0.6328125,
+        "box_xyxy": [
+          411,
+          158,
+          435,
+          190
+        ],
+        "area_pixels": 451
+      },
+      {
+        "id": "15",
+        "prompt": "tomatoes",
+        "score": 0.62890625,
+        "box_xyxy": [
+          275,
+          211,
+          330,
+          253
+        ],
+        "area_pixels": 1620
+      },
+      {
+        "id": "16",
+        "prompt": "plate",
+        "score": 0.625,
+        "box_xyxy": [
+          98,
+          62,
+          637,
+          460
+        ],
+        "area_pixels": 12802
+      },
+      {
+        "id": "17",
+        "prompt": "olives",
+        "score": 0.62109375,
+        "box_xyxy": [
+          284,
+          102,
+          311,
+          126
+        ],
+        "area_pixels": 420
+      },
+      {
+        "id": "18",
+        "prompt": "tomatoes",
+        "score": 0.609375,
+        "box_xyxy": [
+          424,
+          190,
+          479,
+          243
+        ],
+        "area_pixels": 2181
+      },
+      {
+        "id": "19",
+        "prompt": "tomatoes",
+        "score": 0.6015625,
+        "box_xyxy": [
+          264,
+          125,
+          314,
+          168
+        ],
+        "area_pixels": 1617
+      },
+      {
+        "id": "20",
+        "prompt": "olives",
+        "score": 0.58984375,
+        "box_xyxy": [
+          226,
+          146,
+          255,
+          167
+        ],
+        "area_pixels": 303
+      },
+      {
+        "id": "21",
+        "prompt": "olives",
+        "score": 0.58203125,
+        "box_xyxy": [
+          454,
+          236,
+          508,
+          267
+        ],
+        "area_pixels": 1202
+      },
+      {
+        "id": "22",
+        "prompt": "tomatoes",
+        "score": 0.5703125,
+        "box_xyxy": [
+          364,
+          125,
+          416,
+          175
+        ],
+        "area_pixels": 1898
+      },
+      {
+        "id": "23",
+        "prompt": "plate",
+        "score": 0.515625,
+        "box_xyxy": [
+          569,
+          0,
+          596,
+          9
+        ],
+        "area_pixels": 161
+      }
+    ]
+  }
+}

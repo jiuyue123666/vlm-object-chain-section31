@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "sofa",
+    "chair",
+    "refrigerator",
+    "lamp",
+    "table",
+    "rug",
+    "cabinet",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sofa": "leather couch",
+        "chair": null,
+        "refrigerator": null,
+        "lamp": null,
+        "table": null,
+        "rug": null,
+        "cabinet": null,
+        "tree": "tree mural"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sofa\": \"leather couch\",\n  \"chair\": null,\n  \"refrigerator\": null,\n  \"lamp\": null,\n  \"table\": null,\n  \"rug\": null,\n  \"cabinet\": null,\n  \"tree\": \"tree mural\"\n}",
+          "generated_tokens": 60,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sofa": "leather couches",
+        "chair": null,
+        "refrigerator": null,
+        "lamp": null,
+        "table": "coffee table",
+        "rug": null,
+        "cabinet": null,
+        "tree": "decorative trees"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sofa\": \"leather couches\",\n  \"chair\": null,\n  \"refrigerator\": null,\n  \"lamp\": null,\n  \"table\": \"coffee table\",\n  \"rug\": null,\n  \"cabinet\": null,\n  \"tree\": \"decorative trees\"\n}",
+          "generated_tokens": 64,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "329",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "sofa",
+        "label": "sofa",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "refrigerator",
+        "label": "refrigerator",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "rug",
+        "label": "rug",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cabinet",
+        "label": "cabinet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

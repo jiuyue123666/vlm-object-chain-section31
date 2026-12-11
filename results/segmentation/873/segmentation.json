@@ -1,0 +1,257 @@
+{
+  "input": {
+    "id": "873",
+    "prompts": [
+      "dolphin",
+      "person",
+      "surfboard",
+      "railing",
+      "water",
+      "pool",
+      "audience",
+      "bench"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/873.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 25,
+    "count": 19,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.94140625,
+        "box_xyxy": [
+          275,
+          52,
+          423,
+          216
+        ],
+        "area_pixels": 8215
+      },
+      {
+        "id": "2",
+        "prompt": "dolphin",
+        "score": 0.91015625,
+        "box_xyxy": [
+          356,
+          215,
+          454,
+          274
+        ],
+        "area_pixels": 2976
+      },
+      {
+        "id": "3",
+        "prompt": "water",
+        "score": 0.91015625,
+        "box_xyxy": [
+          0,
+          0,
+          533,
+          479
+        ],
+        "area_pixels": 159077
+      },
+      {
+        "id": "4",
+        "prompt": "dolphin",
+        "score": 0.8828125,
+        "box_xyxy": [
+          241,
+          239,
+          357,
+          294
+        ],
+        "area_pixels": 3380
+      },
+      {
+        "id": "5",
+        "prompt": "person",
+        "score": 0.7890625,
+        "box_xyxy": [
+          571,
+          25,
+          638,
+          144
+        ],
+        "area_pixels": 3333
+      },
+      {
+        "id": "6",
+        "prompt": "person",
+        "score": 0.7890625,
+        "box_xyxy": [
+          551,
+          21,
+          611,
+          140
+        ],
+        "area_pixels": 2420
+      },
+      {
+        "id": "7",
+        "prompt": "railing",
+        "score": 0.73046875,
+        "box_xyxy": [
+          112,
+          0,
+          559,
+          480
+        ],
+        "area_pixels": 56004
+      },
+      {
+        "id": "8",
+        "prompt": "person",
+        "score": 0.7265625,
+        "box_xyxy": [
+          356,
+          0,
+          413,
+          43
+        ],
+        "area_pixels": 1665
+      },
+      {
+        "id": "9",
+        "prompt": "person",
+        "score": 0.71875,
+        "box_xyxy": [
+          436,
+          0,
+          488,
+          76
+        ],
+        "area_pixels": 2015
+      },
+      {
+        "id": "10",
+        "prompt": "person",
+        "score": 0.6953125,
+        "box_xyxy": [
+          462,
+          0,
+          518,
+          86
+        ],
+        "area_pixels": 1728
+      },
+      {
+        "id": "11",
+        "prompt": "person",
+        "score": 0.6796875,
+        "box_xyxy": [
+          520,
+          11,
+          580,
+          120
+        ],
+        "area_pixels": 2226
+      },
+      {
+        "id": "12",
+        "prompt": "person",
+        "score": 0.62109375,
+        "box_xyxy": [
+          496,
+          9,
+          544,
+          111
+        ],
+        "area_pixels": 1738
+      },
+      {
+        "id": "13",
+        "prompt": "person",
+        "score": 0.6171875,
+        "box_xyxy": [
+          508,
+          15,
+          560,
+          120
+        ],
+        "area_pixels": 1727
+      },
+      {
+        "id": "14",
+        "prompt": "person",
+        "score": 0.609375,
+        "box_xyxy": [
+          288,
+          0,
+          332,
+          21
+        ],
+        "area_pixels": 612
+      },
+      {
+        "id": "15",
+        "prompt": "person",
+        "score": 0.58203125,
+        "box_xyxy": [
+          326,
+          0,
+          367,
+          30
+        ],
+        "area_pixels": 748
+      },
+      {
+        "id": "16",
+        "prompt": "person",
+        "score": 0.55859375,
+        "box_xyxy": [
+          348,
+          0,
+          383,
+          34
+        ],
+        "area_pixels": 578
+      },
+      {
+        "id": "17",
+        "prompt": "person",
+        "score": 0.53515625,
+        "box_xyxy": [
+          575,
+          0,
+          603,
+          48
+        ],
+        "area_pixels": 799
+      },
+      {
+        "id": "18",
+        "prompt": "person",
+        "score": 0.53125,
+        "box_xyxy": [
+          621,
+          0,
+          640,
+          58
+        ],
+        "area_pixels": 768
+      },
+      {
+        "id": "19",
+        "prompt": "person",
+        "score": 0.515625,
+        "box_xyxy": [
+          600,
+          0,
+          620,
+          29
+        ],
+        "area_pixels": 395
+      }
+    ]
+  }
+}

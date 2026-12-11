@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "microwave",
+    "kettle",
+    "fridge",
+    "chair",
+    "counter",
+    "window",
+    "cabinet"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "microwave": "microwave",
+        "kettle": "kettle",
+        "fridge": "fridge",
+        "chair": null,
+        "counter": null,
+        "window": null,
+        "cabinet": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"microwave\": \"microwave\",\n  \"kettle\": \"kettle\",\n  \"fridge\": \"fridge\",\n  \"chair\": null,\n  \"counter\": null,\n  \"window\": null,\n  \"cabinet\": null\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "microwave": "A microwave",
+        "kettle": null,
+        "fridge": null,
+        "chair": null,
+        "counter": null,
+        "window": null,
+        "cabinet": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"microwave\": \"A microwave\",\n  \"kettle\": null,\n  \"fridge\": null,\n  \"chair\": null,\n  \"counter\": null,\n  \"window\": null,\n  \"cabinet\": null\n}",
+          "generated_tokens": 51,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "718",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "microwave",
+        "label": "microwave",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "kettle",
+        "label": "kettle",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "fridge",
+        "label": "fridge",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "counter",
+        "label": "counter",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cabinet",
+        "label": "cabinet",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

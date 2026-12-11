@@ -1,0 +1,231 @@
+{
+  "input": {
+    "id": "612",
+    "prompts": [
+      "person",
+      "bat",
+      "home plate",
+      "baseball",
+      "catcher's mitt",
+      "fence"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/612.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 458,
+    "candidates": 17,
+    "count": 17,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.97265625,
+        "box_xyxy": [
+          230,
+          120,
+          500,
+          406
+        ],
+        "area_pixels": 21678
+      },
+      {
+        "id": "2",
+        "prompt": "catcher's mitt",
+        "score": 0.9296875,
+        "box_xyxy": [
+          77,
+          279,
+          107,
+          331
+        ],
+        "area_pixels": 1145
+      },
+      {
+        "id": "3",
+        "prompt": "home plate",
+        "score": 0.9140625,
+        "box_xyxy": [
+          286,
+          368,
+          367,
+          382
+        ],
+        "area_pixels": 797
+      },
+      {
+        "id": "4",
+        "prompt": "person",
+        "score": 0.86328125,
+        "box_xyxy": [
+          0,
+          215,
+          104,
+          336
+        ],
+        "area_pixels": 2813
+      },
+      {
+        "id": "5",
+        "prompt": "fence",
+        "score": 0.85546875,
+        "box_xyxy": [
+          0,
+          0,
+          617,
+          94
+        ],
+        "area_pixels": 17483
+      },
+      {
+        "id": "6",
+        "prompt": "baseball",
+        "score": 0.83984375,
+        "box_xyxy": [
+          418,
+          280,
+          434,
+          293
+        ],
+        "area_pixels": 168
+      },
+      {
+        "id": "7",
+        "prompt": "bat",
+        "score": 0.76953125,
+        "box_xyxy": [
+          394,
+          215,
+          413,
+          258
+        ],
+        "area_pixels": 393
+      },
+      {
+        "id": "8",
+        "prompt": "person",
+        "score": 0.69921875,
+        "box_xyxy": [
+          190,
+          0,
+          235,
+          55
+        ],
+        "area_pixels": 2108
+      },
+      {
+        "id": "9",
+        "prompt": "person",
+        "score": 0.69140625,
+        "box_xyxy": [
+          319,
+          0,
+          374,
+          38
+        ],
+        "area_pixels": 1731
+      },
+      {
+        "id": "10",
+        "prompt": "person",
+        "score": 0.671875,
+        "box_xyxy": [
+          74,
+          0,
+          136,
+          69
+        ],
+        "area_pixels": 3021
+      },
+      {
+        "id": "11",
+        "prompt": "person",
+        "score": 0.66015625,
+        "box_xyxy": [
+          33,
+          0,
+          93,
+          76
+        ],
+        "area_pixels": 3389
+      },
+      {
+        "id": "12",
+        "prompt": "person",
+        "score": 0.62109375,
+        "box_xyxy": [
+          460,
+          0,
+          486,
+          19
+        ],
+        "area_pixels": 425
+      },
+      {
+        "id": "13",
+        "prompt": "person",
+        "score": 0.6015625,
+        "box_xyxy": [
+          392,
+          0,
+          424,
+          27
+        ],
+        "area_pixels": 786
+      },
+      {
+        "id": "14",
+        "prompt": "person",
+        "score": 0.58984375,
+        "box_xyxy": [
+          148,
+          0,
+          197,
+          56
+        ],
+        "area_pixels": 1530
+      },
+      {
+        "id": "15",
+        "prompt": "person",
+        "score": 0.5703125,
+        "box_xyxy": [
+          273,
+          0,
+          307,
+          44
+        ],
+        "area_pixels": 1173
+      },
+      {
+        "id": "16",
+        "prompt": "person",
+        "score": 0.55859375,
+        "box_xyxy": [
+          0,
+          0,
+          13,
+          81
+        ],
+        "area_pixels": 779
+      },
+      {
+        "id": "17",
+        "prompt": "bat",
+        "score": 0.52734375,
+        "box_xyxy": [
+          394,
+          187,
+          423,
+          258
+        ],
+        "area_pixels": 523
+      }
+    ]
+  }
+}

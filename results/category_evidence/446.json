@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "child",
+    "drawer",
+    "table",
+    "stuffed animal",
+    "teddy bear",
+    "toy",
+    "shelf"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "child": "A child",
+        "drawer": null,
+        "table": null,
+        "stuffed animal": "large teddy bear",
+        "teddy bear": "large teddy bear",
+        "toy": "large teddy bear",
+        "shelf": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"child\": \"A child\",\n  \"drawer\": null,\n  \"table\": null,\n  \"stuffed animal\": \"large teddy bear\",\n  \"teddy bear\": \"large teddy bear\",\n  \"toy\": \"large teddy bear\",\n  \"shelf\": null\n}",
+          "generated_tokens": 63,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "child": "A child",
+        "drawer": null,
+        "table": "a small table",
+        "stuffed animal": "teddy bears",
+        "teddy bear": "teddy bears",
+        "toy": "teddy bears",
+        "shelf": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"child\": \"A child\",\n  \"drawer\": null,\n  \"table\": \"a small table\",\n  \"stuffed animal\": \"teddy bears\",\n  \"teddy bear\": \"teddy bears\",\n  \"toy\": \"teddy bears\",\n  \"shelf\": null\n}",
+          "generated_tokens": 63,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "446",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "child",
+        "label": "child",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "drawer",
+        "label": "drawer",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "stuffed animal",
+        "label": "stuffed animal",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "teddy bear",
+        "label": "teddy bear",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "toy",
+        "label": "toy",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "shelf",
+        "label": "shelf",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

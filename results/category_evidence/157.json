@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "microwave",
+    "sink",
+    "cabinet",
+    "soap",
+    "stove",
+    "countertop",
+    "plastic bag"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "microwave": "microwave",
+        "sink": null,
+        "cabinet": "wooden cabinets",
+        "soap": null,
+        "stove": "white stove",
+        "countertop": null,
+        "plastic bag": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"microwave\": \"microwave\",\n  \"sink\": null,\n  \"cabinet\": \"wooden cabinets\",\n  \"soap\": null,\n  \"stove\": \"white stove\",\n  \"countertop\": null,\n  \"plastic bag\": null\n}",
+          "generated_tokens": 59,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "microwave": "microwave",
+        "sink": null,
+        "cabinet": null,
+        "soap": null,
+        "stove": "stove",
+        "countertop": "counter",
+        "plastic bag": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"microwave\": \"microwave\",\n  \"sink\": null,\n  \"cabinet\": null,\n  \"soap\": null,\n  \"stove\": \"stove\",\n  \"countertop\": \"counter\",\n  \"plastic bag\": null\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "157",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "microwave",
+        "label": "microwave",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cabinet",
+        "label": "cabinet",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "soap",
+        "label": "soap",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "stove",
+        "label": "stove",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "countertop",
+        "label": "countertop",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "plastic bag",
+        "label": "plastic bag",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

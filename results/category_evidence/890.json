@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "bench",
+    "statue"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A person",
+        "bench": "a bench",
+        "statue": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"bench\": \"a bench\",\n  \"statue\": null\n}",
+          "generated_tokens": 26,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "bench": null,
+        "statue": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A person\",\"bench\":null,\"statue\":null}",
+          "generated_tokens": 16,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "890",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bench",
+        "label": "bench",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "statue",
+        "label": "statue",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

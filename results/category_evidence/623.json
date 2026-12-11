@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "glove",
+    "fire hydrant"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "glove": "black glove",
+        "fire hydrant": "red fire hydrant"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"glove\": \"black glove\",\n  \"fire hydrant\": \"red fire hydrant\"\n}",
+          "generated_tokens": 24,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "glove": null,
+        "fire hydrant": null
+      },
+      "attempts": [
+        {
+          "text": "{\"glove\":null,\"fire hydrant\":null}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "623",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "glove",
+        "label": "glove",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "fire hydrant",
+        "label": "fire hydrant",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

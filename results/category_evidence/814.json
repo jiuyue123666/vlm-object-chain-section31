@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "cupcake"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cupcake": "A variety of colorful cupcakes"
+      },
+      "attempts": [
+        {
+          "text": "{\"cupcake\":\"A variety of colorful cupcakes\"}",
+          "generated_tokens": 11,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cupcake": "cupcakes"
+      },
+      "attempts": [
+        {
+          "text": "{\"cupcake\":\"cupcakes\"}",
+          "generated_tokens": 8,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "814",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "cupcake",
+        "label": "cupcake",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

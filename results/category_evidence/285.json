@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "tire",
+    "road",
+    "palm tree",
+    "truck",
+    "boat",
+    "house"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "tire": null,
+        "road": null,
+        "palm tree": "palm trees",
+        "truck": "white truck",
+        "boat": "boat",
+        "house": "buildings"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"tire\": null,\n  \"road\": null,\n  \"palm tree\": \"palm trees\",\n  \"truck\": \"white truck\",\n  \"boat\": \"boat\",\n  \"house\": \"buildings\"\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "tire": null,
+        "road": null,
+        "palm tree": null,
+        "truck": null,
+        "boat": null,
+        "house": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"tire\": null,\n  \"road\": null,\n  \"palm tree\": null,\n  \"truck\": null,\n  \"boat\": null,\n  \"house\": null\n}",
+          "generated_tokens": 42,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "285",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "tire",
+        "label": "tire",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "road",
+        "label": "road",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "palm tree",
+        "label": "palm tree",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "truck",
+        "label": "truck",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "boat",
+        "label": "boat",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "house",
+        "label": "house",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

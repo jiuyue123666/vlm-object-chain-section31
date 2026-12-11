@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "toilet",
+    "trash can"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "toilet": "A compact bathroom with a toilet, green seat cover, and small space for storage.",
+        "trash can": null
+      },
+      "attempts": [
+        {
+          "text": "{\"toilet\":\"A compact bathroom with a toilet, green seat cover, and small space for storage.\",\"trash can\":null}",
+          "generated_tokens": 27,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "toilet": "a toilet",
+        "trash can": null
+      },
+      "attempts": [
+        {
+          "text": "{\"toilet\":\"a toilet\",\"trash can\":null}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "839",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "toilet",
+        "label": "toilet",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "trash can",
+        "label": "trash can",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

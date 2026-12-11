@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "bread",
+    "strawberry",
+    "tomato",
+    "banana",
+    "blueberry",
+    "ham",
+    "pasta"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bread": "bread",
+        "strawberry": null,
+        "tomato": null,
+        "banana": null,
+        "blueberry": null,
+        "ham": null,
+        "pasta": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bread\": \"bread\",\n  \"strawberry\": null,\n  \"tomato\": null,\n  \"banana\": null,\n  \"blueberry\": null,\n  \"ham\": null,\n  \"pasta\": null\n}",
+          "generated_tokens": 51,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bread": null,
+        "strawberry": null,
+        "tomato": null,
+        "banana": "bananas",
+        "blueberry": "berries",
+        "ham": null,
+        "pasta": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bread\": null,\n  \"strawberry\": null,\n  \"tomato\": null,\n  \"banana\": \"bananas\",\n  \"blueberry\": \"berries\",\n  \"ham\": null,\n  \"pasta\": null\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "252",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "bread",
+        "label": "bread",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "strawberry",
+        "label": "strawberry",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tomato",
+        "label": "tomato",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "banana",
+        "label": "banana",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "blueberry",
+        "label": "blueberry",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "ham",
+        "label": "ham",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pasta",
+        "label": "pasta",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "pizza",
+    "plate",
+    "fork"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "pizza": "A freshly baked pizza with red peppers and green peppers",
+        "plate": "white plate",
+        "fork": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"pizza\": \"A freshly baked pizza with red peppers and green peppers\",\n  \"plate\": \"white plate\",\n  \"fork\": null\n}",
+          "generated_tokens": 33,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "pizza": "A slice of pizza",
+        "plate": null,
+        "fork": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"pizza\": \"A slice of pizza\",\n  \"plate\": null,\n  \"fork\": null\n}",
+          "generated_tokens": 25,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "208",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "pizza",
+        "label": "pizza",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "fork",
+        "label": "fork",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

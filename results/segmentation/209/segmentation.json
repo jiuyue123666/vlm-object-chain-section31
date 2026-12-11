@@ -1,0 +1,73 @@
+{
+  "input": {
+    "id": "209",
+    "prompts": [
+      "person",
+      "donut",
+      "waterfall",
+      "trees"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/209.jpg"
+  },
+  "target": {
+    "width": 375,
+    "height": 500,
+    "candidates": 4,
+    "count": 4,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.984375,
+        "box_xyxy": [
+          0,
+          0,
+          281,
+          500
+        ],
+        "area_pixels": 114834
+      },
+      {
+        "id": "2",
+        "prompt": "donut",
+        "score": 0.9296875,
+        "box_xyxy": [
+          137,
+          296,
+          226,
+          382
+        ],
+        "area_pixels": 3710
+      },
+      {
+        "id": "3",
+        "prompt": "trees",
+        "score": 0.81640625,
+        "box_xyxy": [
+          234,
+          0,
+          375,
+          288
+        ],
+        "area_pixels": 29502
+      },
+      {
+        "id": "4",
+        "prompt": "waterfall",
+        "score": 0.73828125,
+        "box_xyxy": [
+          187,
+          262,
+          375,
+          451
+        ],
+        "area_pixels": 19523
+      }
+    ]
+  }
+}

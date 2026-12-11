@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "truck",
+    "parking lot"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "truck": "A green vintage pickup truck with large tires",
+        "parking lot": "a lot"
+      },
+      "attempts": [
+        {
+          "text": "{\"truck\":\"A green vintage pickup truck with large tires\",\"parking lot\":\"a lot\"}",
+          "generated_tokens": 20,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "truck": "red semi-truck",
+        "parking lot": null
+      },
+      "attempts": [
+        {
+          "text": "{\"truck\":\"red semi-truck\",\"parking lot\":null}",
+          "generated_tokens": 15,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "933",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "truck",
+        "label": "truck",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "parking lot",
+        "label": "parking lot",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

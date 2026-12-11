@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "bus",
+    "person",
+    "sidewalk",
+    "bicycle",
+    "street",
+    "tree",
+    "sign",
+    "building"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bus": "An orange articulated bus",
+        "person": null,
+        "sidewalk": null,
+        "bicycle": null,
+        "street": "city street",
+        "tree": null,
+        "sign": null,
+        "building": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": \"An orange articulated bus\",\n  \"person\": null,\n  \"sidewalk\": null,\n  \"bicycle\": null,\n  \"street\": \"city street\",\n  \"tree\": null,\n  \"sign\": null,\n  \"building\": null\n}",
+          "generated_tokens": 60,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bus": "A colorful bus with \"JACO\" branding",
+        "person": "pedestrians",
+        "sidewalk": null,
+        "bicycle": null,
+        "street": "a busy street",
+        "tree": null,
+        "sign": null,
+        "building": "buildings"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": \"A colorful bus with \\\"JACO\\\" branding\",\n  \"person\": \"pedestrians\",\n  \"sidewalk\": null,\n  \"bicycle\": null,\n  \"street\": \"a busy street\",\n  \"tree\": null,\n  \"sign\": null,\n  \"building\": \"buildings\"\n}",
+          "generated_tokens": 72,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "118",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "bus",
+        "label": "bus",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bicycle",
+        "label": "bicycle",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "street",
+        "label": "street",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "input": {
+    "id": "313",
+    "prompts": [
+      "person",
+      "camera"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/313.jpg"
+  },
+  "target": {
+    "width": 500,
+    "height": 375,
+    "candidates": 3,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.83203125,
+        "box_xyxy": [
+          149,
+          0,
+          411,
+          374
+        ],
+        "area_pixels": 65318
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.61328125,
+        "box_xyxy": [
+          409,
+          93,
+          500,
+          374
+        ],
+        "area_pixels": 11907
+      },
+      {
+        "id": "3",
+        "prompt": "camera",
+        "score": 0.51953125,
+        "box_xyxy": [
+          290,
+          144,
+          463,
+          213
+        ],
+        "area_pixels": 9574
+      }
+    ]
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "input": {
+    "id": "672",
+    "prompts": [
+      "mirror",
+      "towel",
+      "bathtub",
+      "shower",
+      "cabinet",
+      "rug"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/672.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 426,
+    "candidates": 15,
+    "count": 15,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "mirror",
+        "score": 0.96484375,
+        "box_xyxy": [
+          34,
+          38,
+          179,
+          241
+        ],
+        "area_pixels": 23243
+      },
+      {
+        "id": "2",
+        "prompt": "rug",
+        "score": 0.95703125,
+        "box_xyxy": [
+          244,
+          370,
+          466,
+          426
+        ],
+        "area_pixels": 6235
+      },
+      {
+        "id": "3",
+        "prompt": "bathtub",
+        "score": 0.94921875,
+        "box_xyxy": [
+          298,
+          251,
+          470,
+          392
+        ],
+        "area_pixels": 16170
+      },
+      {
+        "id": "4",
+        "prompt": "towel",
+        "score": 0.91015625,
+        "box_xyxy": [
+          19,
+          263,
+          70,
+          295
+        ],
+        "area_pixels": 1108
+      },
+      {
+        "id": "5",
+        "prompt": "towel",
+        "score": 0.8828125,
+        "box_xyxy": [
+          317,
+          274,
+          344,
+          311
+        ],
+        "area_pixels": 714
+      },
+      {
+        "id": "6",
+        "prompt": "towel",
+        "score": 0.84765625,
+        "box_xyxy": [
+          316,
+          134,
+          344,
+          209
+        ],
+        "area_pixels": 1637
+      },
+      {
+        "id": "7",
+        "prompt": "towel",
+        "score": 0.84375,
+        "box_xyxy": [
+          341,
+          134,
+          366,
+          205
+        ],
+        "area_pixels": 1335
+      },
+      {
+        "id": "8",
+        "prompt": "towel",
+        "score": 0.78515625,
+        "box_xyxy": [
+          332,
+          133,
+          353,
+          163
+        ],
+        "area_pixels": 478
+      },
+      {
+        "id": "9",
+        "prompt": "shower",
+        "score": 0.78125,
+        "box_xyxy": [
+          510,
+          54,
+          640,
+          425
+        ],
+        "area_pixels": 41347
+      },
+      {
+        "id": "10",
+        "prompt": "cabinet",
+        "score": 0.71875,
+        "box_xyxy": [
+          0,
+          266,
+          256,
+          425
+        ],
+        "area_pixels": 28726
+      },
+      {
+        "id": "11",
+        "prompt": "towel",
+        "score": 0.6171875,
+        "box_xyxy": [
+          168,
+          229,
+          203,
+          244
+        ],
+        "area_pixels": 332
+      },
+      {
+        "id": "12",
+        "prompt": "cabinet",
+        "score": 0.53515625,
+        "box_xyxy": [
+          0,
+          315,
+          80,
+          425
+        ],
+        "area_pixels": 7400
+      },
+      {
+        "id": "13",
+        "prompt": "cabinet",
+        "score": 0.5234375,
+        "box_xyxy": [
+          0,
+          353,
+          80,
+          426
+        ],
+        "area_pixels": 4682
+      },
+      {
+        "id": "14",
+        "prompt": "cabinet",
+        "score": 0.51953125,
+        "box_xyxy": [
+          71,
+          322,
+          182,
+          425
+        ],
+        "area_pixels": 9039
+      },
+      {
+        "id": "15",
+        "prompt": "cabinet",
+        "score": 0.51171875,
+        "box_xyxy": [
+          173,
+          297,
+          256,
+          424
+        ],
+        "area_pixels": 7835
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "bird",
+    "bird feeder"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bird": "birds",
+        "bird feeder": "bird feeder"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bird\": \"birds\",\n  \"bird feeder\": \"bird feeder\"\n}",
+          "generated_tokens": 19,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bird": "Birds",
+        "bird feeder": "feeder"
+      },
+      "attempts": [
+        {
+          "text": "{\"bird\":\"Birds\",\"bird feeder\":\"feeder\"}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "699",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "bird",
+        "label": "bird",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bird feeder",
+        "label": "bird feeder",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

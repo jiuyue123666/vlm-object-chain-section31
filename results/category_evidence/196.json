@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "paddle",
+    "surfboard"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "woman",
+        "paddle": "paddle",
+        "surfboard": "paddleboard"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"woman\",\n  \"paddle\": \"paddle\",\n  \"surfboard\": \"paddleboard\"\n}",
+          "generated_tokens": 29,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "woman",
+        "paddle": null,
+        "surfboard": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"woman\",\n  \"paddle\": null,\n  \"surfboard\": null\n}",
+          "generated_tokens": 24,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "196",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "paddle",
+        "label": "paddle",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "surfboard",
+        "label": "surfboard",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

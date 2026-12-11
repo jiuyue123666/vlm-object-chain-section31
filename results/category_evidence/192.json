@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "tree",
+    "rock",
+    "sheep",
+    "hay"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "tree": "trees",
+        "rock": null,
+        "sheep": "flock of sheep",
+        "hay": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"tree\": \"trees\",\n  \"rock\": null,\n  \"sheep\": \"flock of sheep\",\n  \"hay\": null\n}",
+          "generated_tokens": 33,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "tree": null,
+        "rock": null,
+        "sheep": "Sheep",
+        "hay": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"tree\": null,\n  \"rock\": null,\n  \"sheep\": \"Sheep\",\n  \"hay\": null\n}",
+          "generated_tokens": 30,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "192",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "rock",
+        "label": "rock",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sheep",
+        "label": "sheep",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "hay",
+        "label": "hay",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,401 @@
+{
+  "input": {
+    "id": "944",
+    "prompts": [
+      "pizza",
+      "egg",
+      "onion",
+      "tomato",
+      "green onion",
+      "cheese",
+      "bowl",
+      "plate"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/944.jpg"
+  },
+  "target": {
+    "width": 612,
+    "height": 612,
+    "candidates": 31,
+    "count": 31,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "plate",
+        "score": 0.96484375,
+        "box_xyxy": [
+          34,
+          11,
+          431,
+          108
+        ],
+        "area_pixels": 14464
+      },
+      {
+        "id": "2",
+        "prompt": "pizza",
+        "score": 0.94140625,
+        "box_xyxy": [
+          15,
+          119,
+          601,
+          543
+        ],
+        "area_pixels": 222098
+      },
+      {
+        "id": "3",
+        "prompt": "plate",
+        "score": 0.91015625,
+        "box_xyxy": [
+          406,
+          11,
+          601,
+          64
+        ],
+        "area_pixels": 3840
+      },
+      {
+        "id": "4",
+        "prompt": "tomato",
+        "score": 0.79296875,
+        "box_xyxy": [
+          482,
+          319,
+          545,
+          349
+        ],
+        "area_pixels": 1428
+      },
+      {
+        "id": "5",
+        "prompt": "bowl",
+        "score": 0.77734375,
+        "box_xyxy": [
+          271,
+          21,
+          349,
+          92
+        ],
+        "area_pixels": 4209
+      },
+      {
+        "id": "6",
+        "prompt": "tomato",
+        "score": 0.76953125,
+        "box_xyxy": [
+          34,
+          197,
+          98,
+          227
+        ],
+        "area_pixels": 1432
+      },
+      {
+        "id": "7",
+        "prompt": "onion",
+        "score": 0.73828125,
+        "box_xyxy": [
+          22,
+          329,
+          80,
+          387
+        ],
+        "area_pixels": 1558
+      },
+      {
+        "id": "8",
+        "prompt": "onion",
+        "score": 0.734375,
+        "box_xyxy": [
+          327,
+          147,
+          376,
+          179
+        ],
+        "area_pixels": 708
+      },
+      {
+        "id": "9",
+        "prompt": "tomato",
+        "score": 0.734375,
+        "box_xyxy": [
+          304,
+          300,
+          360,
+          320
+        ],
+        "area_pixels": 768
+      },
+      {
+        "id": "10",
+        "prompt": "tomato",
+        "score": 0.66796875,
+        "box_xyxy": [
+          579,
+          281,
+          601,
+          315
+        ],
+        "area_pixels": 560
+      },
+      {
+        "id": "11",
+        "prompt": "tomato",
+        "score": 0.6640625,
+        "box_xyxy": [
+          385,
+          322,
+          453,
+          357
+        ],
+        "area_pixels": 1378
+      },
+      {
+        "id": "12",
+        "prompt": "tomato",
+        "score": 0.65234375,
+        "box_xyxy": [
+          420,
+          373,
+          493,
+          417
+        ],
+        "area_pixels": 1887
+      },
+      {
+        "id": "13",
+        "prompt": "tomato",
+        "score": 0.65234375,
+        "box_xyxy": [
+          109,
+          183,
+          141,
+          216
+        ],
+        "area_pixels": 724
+      },
+      {
+        "id": "14",
+        "prompt": "tomato",
+        "score": 0.6171875,
+        "box_xyxy": [
+          65,
+          240,
+          101,
+          264
+        ],
+        "area_pixels": 514
+      },
+      {
+        "id": "15",
+        "prompt": "green onion",
+        "score": 0.6171875,
+        "box_xyxy": [
+          219,
+          339,
+          254,
+          368
+        ],
+        "area_pixels": 674
+      },
+      {
+        "id": "16",
+        "prompt": "green onion",
+        "score": 0.6015625,
+        "box_xyxy": [
+          328,
+          323,
+          355,
+          348
+        ],
+        "area_pixels": 490
+      },
+      {
+        "id": "17",
+        "prompt": "egg",
+        "score": 0.59375,
+        "box_xyxy": [
+          71,
+          224,
+          272,
+          312
+        ],
+        "area_pixels": 9945
+      },
+      {
+        "id": "18",
+        "prompt": "egg",
+        "score": 0.5859375,
+        "box_xyxy": [
+          410,
+          215,
+          530,
+          285
+        ],
+        "area_pixels": 5799
+      },
+      {
+        "id": "19",
+        "prompt": "egg",
+        "score": 0.58203125,
+        "box_xyxy": [
+          165,
+          298,
+          428,
+          502
+        ],
+        "area_pixels": 26150
+      },
+      {
+        "id": "20",
+        "prompt": "egg",
+        "score": 0.56640625,
+        "box_xyxy": [
+          387,
+          182,
+          531,
+          286
+        ],
+        "area_pixels": 8501
+      },
+      {
+        "id": "21",
+        "prompt": "green onion",
+        "score": 0.55859375,
+        "box_xyxy": [
+          97,
+          257,
+          122,
+          280
+        ],
+        "area_pixels": 398
+      },
+      {
+        "id": "22",
+        "prompt": "green onion",
+        "score": 0.53515625,
+        "box_xyxy": [
+          130,
+          236,
+          161,
+          255
+        ],
+        "area_pixels": 448
+      },
+      {
+        "id": "23",
+        "prompt": "egg",
+        "score": 0.53125,
+        "box_xyxy": [
+          180,
+          156,
+          349,
+          229
+        ],
+        "area_pixels": 8544
+      },
+      {
+        "id": "24",
+        "prompt": "onion",
+        "score": 0.53125,
+        "box_xyxy": [
+          439,
+          330,
+          481,
+          381
+        ],
+        "area_pixels": 941
+      },
+      {
+        "id": "25",
+        "prompt": "tomato",
+        "score": 0.515625,
+        "box_xyxy": [
+          429,
+          181,
+          466,
+          203
+        ],
+        "area_pixels": 528
+      },
+      {
+        "id": "26",
+        "prompt": "green onion",
+        "score": 0.51171875,
+        "box_xyxy": [
+          444,
+          291,
+          465,
+          308
+        ],
+        "area_pixels": 295
+      },
+      {
+        "id": "27",
+        "prompt": "cheese",
+        "score": 0.51171875,
+        "box_xyxy": [
+          166,
+          346,
+          428,
+          503
+        ],
+        "area_pixels": 16075
+      },
+      {
+        "id": "28",
+        "prompt": "green onion",
+        "score": 0.5078125,
+        "box_xyxy": [
+          68,
+          391,
+          92,
+          410
+        ],
+        "area_pixels": 312
+      },
+      {
+        "id": "29",
+        "prompt": "onion",
+        "score": 0.50390625,
+        "box_xyxy": [
+          247,
+          150,
+          277,
+          166
+        ],
+        "area_pixels": 360
+      },
+      {
+        "id": "30",
+        "prompt": "onion",
+        "score": 0.50390625,
+        "box_xyxy": [
+          441,
+          371,
+          466,
+          399
+        ],
+        "area_pixels": 354
+      },
+      {
+        "id": "31",
+        "prompt": "green onion",
+        "score": 0.50390625,
+        "box_xyxy": [
+          354,
+          326,
+          380,
+          350
+        ],
+        "area_pixels": 504
+      }
+    ]
+  }
+}

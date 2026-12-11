@@ -1,0 +1,47 @@
+{
+  "input": {
+    "id": "556",
+    "prompts": [
+      "scissors",
+      "coin"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/556.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 2,
+    "count": 2,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "scissors",
+        "score": 0.984375,
+        "box_xyxy": [
+          125,
+          166,
+          462,
+          362
+        ],
+        "area_pixels": 23721
+      },
+      {
+        "id": "2",
+        "prompt": "coin",
+        "score": 0.9140625,
+        "box_xyxy": [
+          391,
+          141,
+          510,
+          210
+        ],
+        "area_pixels": 6421
+      }
+    ]
+  }
+}

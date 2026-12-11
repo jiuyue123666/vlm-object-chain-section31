@@ -1,0 +1,280 @@
+{
+  "input": {
+    "id": "493",
+    "prompts": [
+      "truck",
+      "car",
+      "bus",
+      "house",
+      "street",
+      "sidewalk",
+      "grass"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/493.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 23,
+    "count": 21,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "truck",
+        "score": 0.96484375,
+        "box_xyxy": [
+          202,
+          96,
+          470,
+          301
+        ],
+        "area_pixels": 43274
+      },
+      {
+        "id": "2",
+        "prompt": "car",
+        "score": 0.890625,
+        "box_xyxy": [
+          478,
+          206,
+          509,
+          229
+        ],
+        "area_pixels": 544
+      },
+      {
+        "id": "3",
+        "prompt": "car",
+        "score": 0.8828125,
+        "box_xyxy": [
+          506,
+          204,
+          528,
+          221
+        ],
+        "area_pixels": 300
+      },
+      {
+        "id": "4",
+        "prompt": "bus",
+        "score": 0.83984375,
+        "box_xyxy": [
+          518,
+          184,
+          547,
+          213
+        ],
+        "area_pixels": 670
+      },
+      {
+        "id": "5",
+        "prompt": "sidewalk",
+        "score": 0.828125,
+        "box_xyxy": [
+          319,
+          216,
+          640,
+          480
+        ],
+        "area_pixels": 42361
+      },
+      {
+        "id": "6",
+        "prompt": "street",
+        "score": 0.80859375,
+        "box_xyxy": [
+          0,
+          213,
+          552,
+          479
+        ],
+        "area_pixels": 54251
+      },
+      {
+        "id": "7",
+        "prompt": "car",
+        "score": 0.8046875,
+        "box_xyxy": [
+          469,
+          207,
+          479,
+          221
+        ],
+        "area_pixels": 110
+      },
+      {
+        "id": "8",
+        "prompt": "truck",
+        "score": 0.79296875,
+        "box_xyxy": [
+          492,
+          189,
+          511,
+          210
+        ],
+        "area_pixels": 305
+      },
+      {
+        "id": "9",
+        "prompt": "house",
+        "score": 0.7734375,
+        "box_xyxy": [
+          109,
+          137,
+          216,
+          233
+        ],
+        "area_pixels": 7071
+      },
+      {
+        "id": "10",
+        "prompt": "house",
+        "score": 0.765625,
+        "box_xyxy": [
+          0,
+          79,
+          118,
+          234
+        ],
+        "area_pixels": 7224
+      },
+      {
+        "id": "11",
+        "prompt": "car",
+        "score": 0.7578125,
+        "box_xyxy": [
+          170,
+          228,
+          209,
+          238
+        ],
+        "area_pixels": 255
+      },
+      {
+        "id": "12",
+        "prompt": "grass",
+        "score": 0.6875,
+        "box_xyxy": [
+          0,
+          272,
+          171,
+          306
+        ],
+        "area_pixels": 2043
+      },
+      {
+        "id": "13",
+        "prompt": "grass",
+        "score": 0.64453125,
+        "box_xyxy": [
+          161,
+          339,
+          452,
+          480
+        ],
+        "area_pixels": 17008
+      },
+      {
+        "id": "14",
+        "prompt": "car",
+        "score": 0.640625,
+        "box_xyxy": [
+          129,
+          235,
+          152,
+          242
+        ],
+        "area_pixels": 127
+      },
+      {
+        "id": "15",
+        "prompt": "grass",
+        "score": 0.63671875,
+        "box_xyxy": [
+          443,
+          222,
+          550,
+          294
+        ],
+        "area_pixels": 2552
+      },
+      {
+        "id": "16",
+        "prompt": "grass",
+        "score": 0.55859375,
+        "box_xyxy": [
+          593,
+          312,
+          640,
+          480
+        ],
+        "area_pixels": 6828
+      },
+      {
+        "id": "17",
+        "prompt": "grass",
+        "score": 0.546875,
+        "box_xyxy": [
+          584,
+          219,
+          640,
+          280
+        ],
+        "area_pixels": 2939
+      },
+      {
+        "id": "18",
+        "prompt": "grass",
+        "score": 0.53515625,
+        "box_xyxy": [
+          0,
+          219,
+          640,
+          480
+        ],
+        "area_pixels": 29766
+      },
+      {
+        "id": "19",
+        "prompt": "grass",
+        "score": 0.52734375,
+        "box_xyxy": [
+          584,
+          219,
+          640,
+          480
+        ],
+        "area_pixels": 9867
+      },
+      {
+        "id": "20",
+        "prompt": "car",
+        "score": 0.51953125,
+        "box_xyxy": [
+          481,
+          203,
+          494,
+          213
+        ],
+        "area_pixels": 54
+      },
+      {
+        "id": "21",
+        "prompt": "grass",
+        "score": 0.51953125,
+        "box_xyxy": [
+          156,
+          258,
+          209,
+          270
+        ],
+        "area_pixels": 338
+      }
+    ]
+  }
+}

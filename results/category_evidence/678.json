@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "dog",
+    "bookshelf",
+    "blanket",
+    "bed"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A man",
+        "dog": "his dog",
+        "bookshelf": null,
+        "blanket": "a green blanket",
+        "bed": "on a bed"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A man\",\n  \"dog\": \"his dog\",\n  \"bookshelf\": null,\n  \"blanket\": \"a green blanket\",\n  \"bed\": \"on a bed\"\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": null,
+        "dog": "A dog",
+        "bookshelf": null,
+        "blanket": "a blanket",
+        "bed": "a bed"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": null,\n  \"dog\": \"A dog\",\n  \"bookshelf\": null,\n  \"blanket\": \"a blanket\",\n  \"bed\": \"a bed\"\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "678",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "dog",
+        "label": "dog",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bookshelf",
+        "label": "bookshelf",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "blanket",
+        "label": "blanket",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bed",
+        "label": "bed",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

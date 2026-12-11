@@ -1,0 +1,137 @@
+{
+  "input": {
+    "id": "630",
+    "prompts": [
+      "person",
+      "traffic light",
+      "fire hydrant",
+      "manhole cover",
+      "sidewalk",
+      "street",
+      "road",
+      "tree"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/630.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 426,
+    "candidates": 10,
+    "count": 9,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.9765625,
+        "box_xyxy": [
+          262,
+          105,
+          384,
+          425
+        ],
+        "area_pixels": 23942
+      },
+      {
+        "id": "2",
+        "prompt": "traffic light",
+        "score": 0.92578125,
+        "box_xyxy": [
+          530,
+          15,
+          551,
+          72
+        ],
+        "area_pixels": 1034
+      },
+      {
+        "id": "3",
+        "prompt": "fire hydrant",
+        "score": 0.9140625,
+        "box_xyxy": [
+          512,
+          193,
+          530,
+          239
+        ],
+        "area_pixels": 497
+      },
+      {
+        "id": "4",
+        "prompt": "road",
+        "score": 0.91015625,
+        "box_xyxy": [
+          0,
+          189,
+          640,
+          425
+        ],
+        "area_pixels": 94700
+      },
+      {
+        "id": "5",
+        "prompt": "manhole cover",
+        "score": 0.85546875,
+        "box_xyxy": [
+          495,
+          355,
+          581,
+          365
+        ],
+        "area_pixels": 744
+      },
+      {
+        "id": "6",
+        "prompt": "sidewalk",
+        "score": 0.796875,
+        "box_xyxy": [
+          403,
+          184,
+          640,
+          259
+        ],
+        "area_pixels": 5659
+      },
+      {
+        "id": "7",
+        "prompt": "person",
+        "score": 0.73046875,
+        "box_xyxy": [
+          49,
+          184,
+          57,
+          208
+        ],
+        "area_pixels": 139
+      },
+      {
+        "id": "8",
+        "prompt": "tree",
+        "score": 0.62890625,
+        "box_xyxy": [
+          0,
+          31,
+          146,
+          166
+        ],
+        "area_pixels": 12938
+      },
+      {
+        "id": "9",
+        "prompt": "tree",
+        "score": 0.59765625,
+        "box_xyxy": [
+          0,
+          0,
+          526,
+          216
+        ],
+        "area_pixels": 26647
+      }
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "plate",
+    "cup",
+    "fork",
+    "knife",
+    "sign",
+    "table",
+    "pizza",
+    "hand"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "plate": "blue plate",
+        "cup": null,
+        "fork": null,
+        "knife": null,
+        "sign": "Sven & Ole's Grand Marais, MN",
+        "table": null,
+        "pizza": "slice of pizza",
+        "hand": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": \"blue plate\",\n  \"cup\": null,\n  \"fork\": null,\n  \"knife\": null,\n  \"sign\": \"Sven & Ole's Grand Marais, MN\",\n  \"table\": null,\n  \"pizza\": \"slice of pizza\",\n  \"hand\": null\n}",
+          "generated_tokens": 66,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "plate": null,
+        "cup": null,
+        "fork": null,
+        "knife": null,
+        "sign": null,
+        "table": null,
+        "pizza": "pizza",
+        "hand": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": null,\n  \"cup\": null,\n  \"fork\": null,\n  \"knife\": null,\n  \"sign\": null,\n  \"table\": null,\n  \"pizza\": \"pizza\",\n  \"hand\": null\n}",
+          "generated_tokens": 52,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "955",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "cup",
+        "label": "cup",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "fork",
+        "label": "fork",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "knife",
+        "label": "knife",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pizza",
+        "label": "pizza",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "hand",
+        "label": "hand",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

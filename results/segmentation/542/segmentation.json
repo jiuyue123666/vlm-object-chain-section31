@@ -1,0 +1,146 @@
+{
+  "input": {
+    "id": "542",
+    "prompts": [
+      "person",
+      "dog",
+      "ski pole",
+      "ski",
+      "rock"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/542.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 10,
+    "count": 10,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.97265625,
+        "box_xyxy": [
+          308,
+          105,
+          406,
+          241
+        ],
+        "area_pixels": 5037
+      },
+      {
+        "id": "2",
+        "prompt": "dog",
+        "score": 0.9453125,
+        "box_xyxy": [
+          137,
+          278,
+          164,
+          328
+        ],
+        "area_pixels": 972
+      },
+      {
+        "id": "3",
+        "prompt": "dog",
+        "score": 0.9375,
+        "box_xyxy": [
+          218,
+          235,
+          265,
+          297
+        ],
+        "area_pixels": 1934
+      },
+      {
+        "id": "4",
+        "prompt": "dog",
+        "score": 0.93359375,
+        "box_xyxy": [
+          236,
+          285,
+          268,
+          345
+        ],
+        "area_pixels": 1421
+      },
+      {
+        "id": "5",
+        "prompt": "ski pole",
+        "score": 0.76171875,
+        "box_xyxy": [
+          386,
+          131,
+          402,
+          238
+        ],
+        "area_pixels": 326
+      },
+      {
+        "id": "6",
+        "prompt": "dog",
+        "score": 0.75,
+        "box_xyxy": [
+          276,
+          260,
+          308,
+          283
+        ],
+        "area_pixels": 429
+      },
+      {
+        "id": "7",
+        "prompt": "ski pole",
+        "score": 0.73828125,
+        "box_xyxy": [
+          314,
+          148,
+          324,
+          259
+        ],
+        "area_pixels": 341
+      },
+      {
+        "id": "8",
+        "prompt": "ski",
+        "score": 0.7265625,
+        "box_xyxy": [
+          267,
+          251,
+          328,
+          261
+        ],
+        "area_pixels": 192
+      },
+      {
+        "id": "9",
+        "prompt": "ski",
+        "score": 0.72265625,
+        "box_xyxy": [
+          340,
+          236,
+          388,
+          244
+        ],
+        "area_pixels": 154
+      },
+      {
+        "id": "10",
+        "prompt": "rock",
+        "score": 0.66015625,
+        "box_xyxy": [
+          178,
+          297,
+          328,
+          325
+        ],
+        "area_pixels": 1965
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "suitcase",
+    "luggage",
+    "painting",
+    "door",
+    "wall",
+    "hallway"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "suitcase": "Luggage",
+        "luggage": "Luggage",
+        "painting": "framed artwork",
+        "door": "a door",
+        "wall": "framed artwork",
+        "hallway": "hotel hallway"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"suitcase\": \"Luggage\",\n  \"luggage\": \"Luggage\",\n  \"painting\": \"framed artwork\",\n  \"door\": \"a door\",\n  \"wall\": \"framed artwork\",\n  \"hallway\": \"hotel hallway\"\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "suitcase": "luggage",
+        "luggage": "luggage",
+        "painting": null,
+        "door": null,
+        "wall": null,
+        "hallway": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"suitcase\": \"luggage\",\n  \"luggage\": \"luggage\",\n  \"painting\": null,\n  \"door\": null,\n  \"wall\": null,\n  \"hallway\": null\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "267",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "suitcase",
+        "label": "suitcase",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "luggage",
+        "label": "luggage",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "painting",
+        "label": "painting",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "hallway",
+        "label": "hallway",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

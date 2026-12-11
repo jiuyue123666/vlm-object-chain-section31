@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "tie",
+    "chair",
+    "belt",
+    "shirt",
+    "table"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "men",
+        "tie": null,
+        "chair": null,
+        "belt": null,
+        "shirt": null,
+        "table": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"men\",\n  \"tie\": null,\n  \"chair\": null,\n  \"belt\": null,\n  \"shirt\": null,\n  \"table\": null\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "men",
+        "tie": null,
+        "chair": null,
+        "belt": null,
+        "shirt": null,
+        "table": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"men\",\n  \"tie\": null,\n  \"chair\": null,\n  \"belt\": null,\n  \"shirt\": null,\n  \"table\": null\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "470",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tie",
+        "label": "tie",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "belt",
+        "label": "belt",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "shirt",
+        "label": "shirt",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

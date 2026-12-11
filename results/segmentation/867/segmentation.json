@@ -1,0 +1,305 @@
+{
+  "input": {
+    "id": "867",
+    "prompts": [
+      "car",
+      "traffic light",
+      "street sign",
+      "building",
+      "road",
+      "sidewalk",
+      "street lamp",
+      "rain"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/867.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 407,
+    "candidates": 23,
+    "count": 23,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "car",
+        "score": 0.953125,
+        "box_xyxy": [
+          0,
+          249,
+          112,
+          334
+        ],
+        "area_pixels": 7196
+      },
+      {
+        "id": "2",
+        "prompt": "car",
+        "score": 0.94140625,
+        "box_xyxy": [
+          93,
+          247,
+          173,
+          306
+        ],
+        "area_pixels": 3302
+      },
+      {
+        "id": "3",
+        "prompt": "car",
+        "score": 0.92578125,
+        "box_xyxy": [
+          159,
+          252,
+          216,
+          296
+        ],
+        "area_pixels": 1812
+      },
+      {
+        "id": "4",
+        "prompt": "car",
+        "score": 0.9140625,
+        "box_xyxy": [
+          297,
+          241,
+          493,
+          405
+        ],
+        "area_pixels": 24016
+      },
+      {
+        "id": "5",
+        "prompt": "street sign",
+        "score": 0.86328125,
+        "box_xyxy": [
+          295,
+          166,
+          340,
+          182
+        ],
+        "area_pixels": 688
+      },
+      {
+        "id": "6",
+        "prompt": "car",
+        "score": 0.83984375,
+        "box_xyxy": [
+          509,
+          304,
+          640,
+          407
+        ],
+        "area_pixels": 7199
+      },
+      {
+        "id": "7",
+        "prompt": "road",
+        "score": 0.82421875,
+        "box_xyxy": [
+          0,
+          282,
+          597,
+          407
+        ],
+        "area_pixels": 38189
+      },
+      {
+        "id": "8",
+        "prompt": "traffic light",
+        "score": 0.70703125,
+        "box_xyxy": [
+          350,
+          182,
+          359,
+          202
+        ],
+        "area_pixels": 154
+      },
+      {
+        "id": "9",
+        "prompt": "sidewalk",
+        "score": 0.6796875,
+        "box_xyxy": [
+          492,
+          270,
+          640,
+          327
+        ],
+        "area_pixels": 5158
+      },
+      {
+        "id": "10",
+        "prompt": "street sign",
+        "score": 0.67578125,
+        "box_xyxy": [
+          600,
+          161,
+          626,
+          199
+        ],
+        "area_pixels": 862
+      },
+      {
+        "id": "11",
+        "prompt": "traffic light",
+        "score": 0.6484375,
+        "box_xyxy": [
+          393,
+          184,
+          402,
+          200
+        ],
+        "area_pixels": 117
+      },
+      {
+        "id": "12",
+        "prompt": "building",
+        "score": 0.64453125,
+        "box_xyxy": [
+          0,
+          3,
+          121,
+          252
+        ],
+        "area_pixels": 22766
+      },
+      {
+        "id": "13",
+        "prompt": "traffic light",
+        "score": 0.57421875,
+        "box_xyxy": [
+          472,
+          185,
+          482,
+          200
+        ],
+        "area_pixels": 124
+      },
+      {
+        "id": "14",
+        "prompt": "traffic light",
+        "score": 0.55859375,
+        "box_xyxy": [
+          334,
+          159,
+          342,
+          186
+        ],
+        "area_pixels": 102
+      },
+      {
+        "id": "15",
+        "prompt": "traffic light",
+        "score": 0.546875,
+        "box_xyxy": [
+          451,
+          227,
+          462,
+          238
+        ],
+        "area_pixels": 94
+      },
+      {
+        "id": "16",
+        "prompt": "street lamp",
+        "score": 0.546875,
+        "box_xyxy": [
+          211,
+          105,
+          296,
+          269
+        ],
+        "area_pixels": 2186
+      },
+      {
+        "id": "17",
+        "prompt": "building",
+        "score": 0.53515625,
+        "box_xyxy": [
+          449,
+          159,
+          611,
+          269
+        ],
+        "area_pixels": 15041
+      },
+      {
+        "id": "18",
+        "prompt": "traffic light",
+        "score": 0.53125,
+        "box_xyxy": [
+          503,
+          180,
+          514,
+          195
+        ],
+        "area_pixels": 148
+      },
+      {
+        "id": "19",
+        "prompt": "traffic light",
+        "score": 0.53125,
+        "box_xyxy": [
+          425,
+          184,
+          439,
+          200
+        ],
+        "area_pixels": 168
+      },
+      {
+        "id": "20",
+        "prompt": "traffic light",
+        "score": 0.52734375,
+        "box_xyxy": [
+          345,
+          156,
+          358,
+          168
+        ],
+        "area_pixels": 120
+      },
+      {
+        "id": "21",
+        "prompt": "street lamp",
+        "score": 0.52734375,
+        "box_xyxy": [
+          280,
+          106,
+          295,
+          120
+        ],
+        "area_pixels": 175
+      },
+      {
+        "id": "22",
+        "prompt": "traffic light",
+        "score": 0.5234375,
+        "box_xyxy": [
+          400,
+          155,
+          413,
+          167
+        ],
+        "area_pixels": 123
+      },
+      {
+        "id": "23",
+        "prompt": "traffic light",
+        "score": 0.51171875,
+        "box_xyxy": [
+          281,
+          160,
+          292,
+          178
+        ],
+        "area_pixels": 161
+      }
+    ]
+  }
+}

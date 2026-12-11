@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "lifebuoy",
+    "crane",
+    "boat",
+    "flagpole",
+    "door"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "lifebuoy": null,
+        "crane": "industrial cranes",
+        "boat": "tugboat",
+        "flagpole": null,
+        "door": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"lifebuoy\": null,\n  \"crane\": \"industrial cranes\",\n  \"boat\": \"tugboat\",\n  \"flagpole\": null,\n  \"door\": null\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "lifebuoy": null,
+        "crane": null,
+        "boat": "tugboat",
+        "flagpole": null,
+        "door": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"lifebuoy\": null,\n  \"crane\": null,\n  \"boat\": \"tugboat\",\n  \"flagpole\": null,\n  \"door\": null\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "389",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "lifebuoy",
+        "label": "lifebuoy",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "crane",
+        "label": "crane",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "boat",
+        "label": "boat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "flagpole",
+        "label": "flagpole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

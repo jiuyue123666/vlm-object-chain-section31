@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "umbrella"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A person",
+        "umbrella": "an umbrella"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A person\",\"umbrella\":\"an umbrella\"}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "umbrella": "an umbrella"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A person\",\"umbrella\":\"an umbrella\"}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "220",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "umbrella",
+        "label": "umbrella",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

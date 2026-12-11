@@ -1,0 +1,257 @@
+{
+  "input": {
+    "id": "102",
+    "prompts": [
+      "horse",
+      "polo mallet",
+      "ball",
+      "helmet",
+      "saddle",
+      "boot",
+      "polo shirt",
+      "sand"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/102.jpg"
+  },
+  "target": {
+    "width": 429,
+    "height": 640,
+    "candidates": 19,
+    "count": 19,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "horse",
+        "score": 0.95703125,
+        "box_xyxy": [
+          218,
+          287,
+          429,
+          546
+        ],
+        "area_pixels": 16144
+      },
+      {
+        "id": "2",
+        "prompt": "horse",
+        "score": 0.9296875,
+        "box_xyxy": [
+          122,
+          276,
+          209,
+          479
+        ],
+        "area_pixels": 6520
+      },
+      {
+        "id": "3",
+        "prompt": "horse",
+        "score": 0.92578125,
+        "box_xyxy": [
+          11,
+          293,
+          137,
+          467
+        ],
+        "area_pixels": 7884
+      },
+      {
+        "id": "4",
+        "prompt": "horse",
+        "score": 0.92578125,
+        "box_xyxy": [
+          174,
+          294,
+          306,
+          510
+        ],
+        "area_pixels": 8169
+      },
+      {
+        "id": "5",
+        "prompt": "helmet",
+        "score": 0.92578125,
+        "box_xyxy": [
+          293,
+          257,
+          331,
+          279
+        ],
+        "area_pixels": 497
+      },
+      {
+        "id": "6",
+        "prompt": "helmet",
+        "score": 0.92578125,
+        "box_xyxy": [
+          212,
+          261,
+          241,
+          290
+        ],
+        "area_pixels": 546
+      },
+      {
+        "id": "7",
+        "prompt": "helmet",
+        "score": 0.91796875,
+        "box_xyxy": [
+          150,
+          236,
+          175,
+          258
+        ],
+        "area_pixels": 460
+      },
+      {
+        "id": "8",
+        "prompt": "helmet",
+        "score": 0.90234375,
+        "box_xyxy": [
+          57,
+          251,
+          80,
+          269
+        ],
+        "area_pixels": 298
+      },
+      {
+        "id": "9",
+        "prompt": "boot",
+        "score": 0.90234375,
+        "box_xyxy": [
+          358,
+          339,
+          429,
+          422
+        ],
+        "area_pixels": 1762
+      },
+      {
+        "id": "10",
+        "prompt": "polo mallet",
+        "score": 0.890625,
+        "box_xyxy": [
+          111,
+          165,
+          144,
+          242
+        ],
+        "area_pixels": 281
+      },
+      {
+        "id": "11",
+        "prompt": "ball",
+        "score": 0.86328125,
+        "box_xyxy": [
+          141,
+          456,
+          166,
+          481
+        ],
+        "area_pixels": 482
+      },
+      {
+        "id": "12",
+        "prompt": "polo mallet",
+        "score": 0.84375,
+        "box_xyxy": [
+          164,
+          391,
+          217,
+          453
+        ],
+        "area_pixels": 363
+      },
+      {
+        "id": "13",
+        "prompt": "sand",
+        "score": 0.828125,
+        "box_xyxy": [
+          0,
+          355,
+          429,
+          640
+        ],
+        "area_pixels": 80345
+      },
+      {
+        "id": "14",
+        "prompt": "boot",
+        "score": 0.82421875,
+        "box_xyxy": [
+          78,
+          336,
+          97,
+          402
+        ],
+        "area_pixels": 870
+      },
+      {
+        "id": "15",
+        "prompt": "polo mallet",
+        "score": 0.8125,
+        "box_xyxy": [
+          196,
+          391,
+          276,
+          516
+        ],
+        "area_pixels": 582
+      },
+      {
+        "id": "16",
+        "prompt": "polo mallet",
+        "score": 0.79296875,
+        "box_xyxy": [
+          56,
+          337,
+          70,
+          444
+        ],
+        "area_pixels": 324
+      },
+      {
+        "id": "17",
+        "prompt": "boot",
+        "score": 0.765625,
+        "box_xyxy": [
+          212,
+          427,
+          234,
+          450
+        ],
+        "area_pixels": 260
+      },
+      {
+        "id": "18",
+        "prompt": "polo shirt",
+        "score": 0.5390625,
+        "box_xyxy": [
+          48,
+          271,
+          105,
+          322
+        ],
+        "area_pixels": 1817
+      },
+      {
+        "id": "19",
+        "prompt": "polo shirt",
+        "score": 0.5234375,
+        "box_xyxy": [
+          135,
+          261,
+          187,
+          316
+        ],
+        "area_pixels": 1331
+      }
+    ]
+  }
+}

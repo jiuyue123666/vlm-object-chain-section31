@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "cow",
+    "hay"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A man",
+        "cow": "a cow",
+        "hay": "haystack"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A man\",\n  \"cow\": \"a cow\",\n  \"hay\": \"haystack\"\n}",
+          "generated_tokens": 27,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "cow": "a cow",
+        "hay": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A person\",\"cow\":\"a cow\",\"hay\":null}",
+          "generated_tokens": 16,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "437",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cow",
+        "label": "cow",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "hay",
+        "label": "hay",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

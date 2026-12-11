@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "laptop",
+    "backpack",
+    "desk",
+    "router",
+    "wire"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "laptop": "laptops",
+        "backpack": "backpacks",
+        "desk": "table",
+        "router": null,
+        "wire": "cables"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"laptop\": \"laptops\",\n  \"backpack\": \"backpacks\",\n  \"desk\": \"table\",\n  \"router\": null,\n  \"wire\": \"cables\"\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "laptop": "laptops",
+        "backpack": null,
+        "desk": "cluttered desk",
+        "router": null,
+        "wire": "cables"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"laptop\": \"laptops\",\n  \"backpack\": null,\n  \"desk\": \"cluttered desk\",\n  \"router\": null,\n  \"wire\": \"cables\"\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "444",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "laptop",
+        "label": "laptop",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "backpack",
+        "label": "backpack",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "desk",
+        "label": "desk",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "router",
+        "label": "router",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wire",
+        "label": "wire",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

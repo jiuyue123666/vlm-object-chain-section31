@@ -1,0 +1,161 @@
+{
+  "input": {
+    "id": "393",
+    "prompts": [
+      "bottle",
+      "cup",
+      "apple",
+      "snack bowl",
+      "napkin",
+      "plastic container",
+      "cracker",
+      "egg"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/393.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 14,
+    "count": 11,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "bottle",
+        "score": 0.96875,
+        "box_xyxy": [
+          6,
+          0,
+          138,
+          207
+        ],
+        "area_pixels": 15686
+      },
+      {
+        "id": "2",
+        "prompt": "apple",
+        "score": 0.96875,
+        "box_xyxy": [
+          244,
+          107,
+          331,
+          218
+        ],
+        "area_pixels": 6982
+      },
+      {
+        "id": "3",
+        "prompt": "napkin",
+        "score": 0.953125,
+        "box_xyxy": [
+          503,
+          304,
+          640,
+          480
+        ],
+        "area_pixels": 15449
+      },
+      {
+        "id": "4",
+        "prompt": "snack bowl",
+        "score": 0.93359375,
+        "box_xyxy": [
+          288,
+          228,
+          555,
+          460
+        ],
+        "area_pixels": 34943
+      },
+      {
+        "id": "5",
+        "prompt": "egg",
+        "score": 0.921875,
+        "box_xyxy": [
+          440,
+          180,
+          499,
+          231
+        ],
+        "area_pixels": 2239
+      },
+      {
+        "id": "6",
+        "prompt": "cup",
+        "score": 0.90625,
+        "box_xyxy": [
+          106,
+          90,
+          264,
+          304
+        ],
+        "area_pixels": 24431
+      },
+      {
+        "id": "7",
+        "prompt": "cracker",
+        "score": 0.8515625,
+        "box_xyxy": [
+          520,
+          172,
+          602,
+          231
+        ],
+        "area_pixels": 2329
+      },
+      {
+        "id": "8",
+        "prompt": "cracker",
+        "score": 0.8046875,
+        "box_xyxy": [
+          389,
+          125,
+          444,
+          173
+        ],
+        "area_pixels": 2010
+      },
+      {
+        "id": "9",
+        "prompt": "cracker",
+        "score": 0.7265625,
+        "box_xyxy": [
+          387,
+          145,
+          441,
+          180
+        ],
+        "area_pixels": 445
+      },
+      {
+        "id": "10",
+        "prompt": "snack bowl",
+        "score": 0.5625,
+        "box_xyxy": [
+          392,
+          118,
+          586,
+          244
+        ],
+        "area_pixels": 3865
+      },
+      {
+        "id": "11",
+        "prompt": "napkin",
+        "score": 0.5078125,
+        "box_xyxy": [
+          164,
+          31,
+          315,
+          115
+        ],
+        "area_pixels": 7179
+      }
+    ]
+  }
+}

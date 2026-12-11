@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "ceiling",
+    "television",
+    "chair",
+    "table",
+    "bed",
+    "lamp",
+    "fireplace",
+    "wall"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "ceiling": null,
+        "television": null,
+        "chair": null,
+        "table": null,
+        "bed": null,
+        "lamp": null,
+        "fireplace": "stone fireplace",
+        "wall": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"ceiling\": null,\n  \"television\": null,\n  \"chair\": null,\n  \"table\": null,\n  \"bed\": null,\n  \"lamp\": null,\n  \"fireplace\": \"stone fireplace\",\n  \"wall\": null\n}",
+          "generated_tokens": 56,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "ceiling": null,
+        "television": null,
+        "chair": "chairs",
+        "table": null,
+        "bed": "bed",
+        "lamp": null,
+        "fireplace": null,
+        "wall": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"ceiling\": null,\n  \"television\": null,\n  \"chair\": \"chairs\",\n  \"table\": null,\n  \"bed\": \"bed\",\n  \"lamp\": null,\n  \"fireplace\": null,\n  \"wall\": null\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "190",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "ceiling",
+        "label": "ceiling",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "television",
+        "label": "television",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bed",
+        "label": "bed",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "fireplace",
+        "label": "fireplace",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "bird",
+    "cage"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bird": "crowned cranes",
+        "cage": "wire fence"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bird\": \"crowned cranes\",\n  \"cage\": \"wire fence\"\n}",
+          "generated_tokens": 22,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bird": "A decorative bird",
+        "cage": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bird\": \"A decorative bird\",\n  \"cage\": null\n}",
+          "generated_tokens": 19,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "86",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bird",
+        "label": "bird",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cage",
+        "label": "cage",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

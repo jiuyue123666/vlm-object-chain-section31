@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "flower pot",
+    "potted plant",
+    "ivy",
+    "brick wall"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "flower pot": null,
+        "potted plant": "potted plants",
+        "ivy": "climbing vines",
+        "brick wall": "brick wall"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"flower pot\": null,\n  \"potted plant\": \"potted plants\",\n  \"ivy\": \"climbing vines\",\n  \"brick wall\": \"brick wall\"\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "flower pot": null,
+        "potted plant": null,
+        "ivy": null,
+        "brick wall": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"flower pot\": null,\n  \"potted plant\": null,\n  \"ivy\": null,\n  \"brick wall\": null\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "898",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "flower pot",
+        "label": "flower pot",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "potted plant",
+        "label": "potted plant",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "ivy",
+        "label": "ivy",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "brick wall",
+        "label": "brick wall",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

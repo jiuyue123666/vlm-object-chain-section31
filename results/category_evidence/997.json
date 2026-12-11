@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "elephant",
+    "pole"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "elephant": "baby elephant",
+        "pole": null
+      },
+      "attempts": [
+        {
+          "text": "{\"elephant\":\"baby elephant\",\"pole\":null}",
+          "generated_tokens": 12,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "elephant": "An elephant",
+        "pole": null
+      },
+      "attempts": [
+        {
+          "text": "{\"elephant\":\"An elephant\",\"pole\":null}",
+          "generated_tokens": 12,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "997",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "elephant",
+        "label": "elephant",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

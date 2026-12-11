@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "snowboard",
+    "person"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "snowboard": "snowboarder",
+        "person": "snowboarder"
+      },
+      "attempts": [
+        {
+          "text": "{\"snowboard\":\"snowboarder\",\"person\":\"snowboarder\"}",
+          "generated_tokens": 15,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "snowboard": null,
+        "person": "A person"
+      },
+      "attempts": [
+        {
+          "text": "{\"snowboard\":null,\"person\":\"A person\"}",
+          "generated_tokens": 12,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "984",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "snowboard",
+        "label": "snowboard",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

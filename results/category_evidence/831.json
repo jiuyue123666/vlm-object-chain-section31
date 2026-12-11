@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "toothbrush"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A young child",
+        "toothbrush": "a toothbrush"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\": \"A young child\", \"toothbrush\": \"a toothbrush\"}",
+          "generated_tokens": 19,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "child",
+        "toothbrush": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\": \"child\", \"toothbrush\": null}",
+          "generated_tokens": 14,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "831",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "toothbrush",
+        "label": "toothbrush",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

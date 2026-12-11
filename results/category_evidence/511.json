@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "street sign",
+    "lamp post",
+    "building",
+    "tree",
+    "sky"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "street sign": "\"Beacon Hill Resident Permit Parking Only\"",
+        "lamp post": "A street lamp",
+        "building": null,
+        "tree": null,
+        "sky": "clear blue sky"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"street sign\": \"\\\"Beacon Hill Resident Permit Parking Only\\\"\",\n  \"lamp post\": \"A street lamp\",\n  \"building\": null,\n  \"tree\": null,\n  \"sky\": \"clear blue sky\"\n}",
+          "generated_tokens": 48,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "street sign": "A street sign for Beacon Hill",
+        "lamp post": null,
+        "building": null,
+        "tree": "near a tree",
+        "sky": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"street sign\": \"A street sign for Beacon Hill\",\n  \"lamp post\": null,\n  \"building\": null,\n  \"tree\": \"near a tree\",\n  \"sky\": null\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "511",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "street sign",
+        "label": "street sign",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "lamp post",
+        "label": "lamp post",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

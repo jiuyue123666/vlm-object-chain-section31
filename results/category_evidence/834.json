@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "sky",
+    "people",
+    "road",
+    "flag",
+    "truck",
+    "trees"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sky": null,
+        "people": null,
+        "road": null,
+        "flag": null,
+        "truck": null,
+        "trees": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": null,\n  \"people\": null,\n  \"road\": null,\n  \"flag\": null,\n  \"truck\": null,\n  \"trees\": null\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sky": null,
+        "people": null,
+        "road": null,
+        "flag": null,
+        "truck": null,
+        "trees": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": null,\n  \"people\": null,\n  \"road\": null,\n  \"flag\": null,\n  \"truck\": null,\n  \"trees\": null\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "834",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "people",
+        "label": "people",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "road",
+        "label": "road",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "flag",
+        "label": "flag",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "truck",
+        "label": "truck",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "trees",
+        "label": "trees",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

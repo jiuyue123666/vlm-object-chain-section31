@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "skate park",
+    "light post",
+    "skateboard",
+    "fence",
+    "tree",
+    "concrete"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "skate park": "a skate park",
+        "light post": "light poles",
+        "skateboard": "skateboarder",
+        "fence": null,
+        "tree": "trees",
+        "concrete": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"skate park\": \"a skate park\",\n  \"light post\": \"light poles\",\n  \"skateboard\": \"skateboarder\",\n  \"fence\": null,\n  \"tree\": \"trees\",\n  \"concrete\": null\n}",
+          "generated_tokens": 56,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "skate park": "skateboard ramp",
+        "light post": null,
+        "skateboard": "skateboard",
+        "fence": null,
+        "tree": null,
+        "concrete": "ramp"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"skate park\": \"skateboard ramp\",\n  \"light post\": null,\n  \"skateboard\": \"skateboard\",\n  \"fence\": null,\n  \"tree\": null,\n  \"concrete\": \"ramp\"\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "434",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "skate park",
+        "label": "skate park",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "light post",
+        "label": "light post",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "skateboard",
+        "label": "skateboard",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "concrete",
+        "label": "concrete",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

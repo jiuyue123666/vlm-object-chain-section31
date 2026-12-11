@@ -1,0 +1,125 @@
+{
+  "input": {
+    "id": "799",
+    "prompts": [
+      "tennis court",
+      "net",
+      "audience",
+      "lights",
+      "chair",
+      "sign",
+      "player",
+      "ball"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/799.jpg"
+  },
+  "target": {
+    "width": 612,
+    "height": 612,
+    "candidates": 8,
+    "count": 8,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "net",
+        "score": 0.875,
+        "box_xyxy": [
+          153,
+          288,
+          412,
+          317
+        ],
+        "area_pixels": 5738
+      },
+      {
+        "id": "2",
+        "prompt": "tennis court",
+        "score": 0.78125,
+        "box_xyxy": [
+          151,
+          277,
+          523,
+          384
+        ],
+        "area_pixels": 23419
+      },
+      {
+        "id": "3",
+        "prompt": "lights",
+        "score": 0.71875,
+        "box_xyxy": [
+          489,
+          68,
+          559,
+          115
+        ],
+        "area_pixels": 2476
+      },
+      {
+        "id": "4",
+        "prompt": "player",
+        "score": 0.671875,
+        "box_xyxy": [
+          382,
+          316,
+          398,
+          367
+        ],
+        "area_pixels": 551
+      },
+      {
+        "id": "5",
+        "prompt": "sign",
+        "score": 0.6640625,
+        "box_xyxy": [
+          158,
+          296,
+          183,
+          312
+        ],
+        "area_pixels": 318
+      },
+      {
+        "id": "6",
+        "prompt": "sign",
+        "score": 0.61328125,
+        "box_xyxy": [
+          390,
+          289,
+          412,
+          305
+        ],
+        "area_pixels": 293
+      },
+      {
+        "id": "7",
+        "prompt": "player",
+        "score": 0.578125,
+        "box_xyxy": [
+          190,
+          246,
+          202,
+          278
+        ],
+        "area_pixels": 278
+      },
+      {
+        "id": "8",
+        "prompt": "player",
+        "score": 0.5078125,
+        "box_xyxy": [
+          211,
+          247,
+          222,
+          265
+        ],
+        "area_pixels": 162
+      }
+    ]
+  }
+}

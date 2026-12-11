@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "laptop",
+    "mouse",
+    "chair",
+    "remote",
+    "table",
+    "fire extinguisher",
+    "glass",
+    "paper"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "laptop": "A laptop",
+        "mouse": null,
+        "chair": "wooden chairs",
+        "remote": null,
+        "table": "dining table",
+        "fire extinguisher": null,
+        "glass": null,
+        "paper": "papers"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"laptop\": \"A laptop\",\n  \"mouse\": null,\n  \"chair\": \"wooden chairs\",\n  \"remote\": null,\n  \"table\": \"dining table\",\n  \"fire extinguisher\": null,\n  \"glass\": null,\n  \"paper\": \"papers\"\n}",
+          "generated_tokens": 63,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "laptop": "laptop",
+        "mouse": null,
+        "chair": null,
+        "remote": null,
+        "table": "table",
+        "fire extinguisher": null,
+        "glass": null,
+        "paper": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"laptop\": \"laptop\",\n  \"mouse\": null,\n  \"chair\": null,\n  \"remote\": null,\n  \"table\": \"table\",\n  \"fire extinguisher\": null,\n  \"glass\": null,\n  \"paper\": null\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "787",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "laptop",
+        "label": "laptop",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "mouse",
+        "label": "mouse",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "remote",
+        "label": "remote",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "fire extinguisher",
+        "label": "fire extinguisher",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "glass",
+        "label": "glass",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "paper",
+        "label": "paper",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

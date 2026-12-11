@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "motorcycle",
+    "road",
+    "truck",
+    "sign",
+    "bicycle",
+    "pedestrian",
+    "building"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "motorcycle": "motorcycles",
+        "road": "busy street",
+        "truck": "Ashok Leyland truck",
+        "sign": null,
+        "bicycle": null,
+        "pedestrian": null,
+        "building": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"motorcycle\": \"motorcycles\",\n  \"road\": \"busy street\",\n  \"truck\": \"Ashok Leyland truck\",\n  \"sign\": null,\n  \"bicycle\": null,\n  \"pedestrian\": null,\n  \"building\": null\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "motorcycle": null,
+        "road": "dusty road",
+        "truck": "weathered truck",
+        "sign": null,
+        "bicycle": null,
+        "pedestrian": null,
+        "building": "building"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"motorcycle\": null,\n  \"road\": \"dusty road\",\n  \"truck\": \"weathered truck\",\n  \"sign\": null,\n  \"bicycle\": null,\n  \"pedestrian\": null,\n  \"building\": \"building\"\n}",
+          "generated_tokens": 56,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "707",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "motorcycle",
+        "label": "motorcycle",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "road",
+        "label": "road",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "truck",
+        "label": "truck",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bicycle",
+        "label": "bicycle",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pedestrian",
+        "label": "pedestrian",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

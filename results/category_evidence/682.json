@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "laptop",
+    "scissors",
+    "box",
+    "couch",
+    "table",
+    "person",
+    "cup"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "laptop": "laptops",
+        "scissors": null,
+        "box": null,
+        "couch": "couch",
+        "table": "table",
+        "person": "person",
+        "cup": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"laptop\": \"laptops\",\n  \"scissors\": null,\n  \"box\": null,\n  \"couch\": \"couch\",\n  \"table\": \"table\",\n  \"person\": \"person\",\n  \"cup\": null\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "laptop": "laptop",
+        "scissors": null,
+        "box": null,
+        "couch": null,
+        "table": null,
+        "person": "person",
+        "cup": "mug"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"laptop\": \"laptop\",\n  \"scissors\": null,\n  \"box\": null,\n  \"couch\": null,\n  \"table\": null,\n  \"person\": \"person\",\n  \"cup\": \"mug\"\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "682",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "laptop",
+        "label": "laptop",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "scissors",
+        "label": "scissors",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "box",
+        "label": "box",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "couch",
+        "label": "couch",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cup",
+        "label": "cup",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

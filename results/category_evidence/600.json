@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "fire hydrant",
+    "grass",
+    "tree",
+    "car",
+    "sign"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "fire hydrant": "A red and white fire hydrant",
+        "grass": "green grass",
+        "tree": "trees",
+        "car": null,
+        "sign": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"fire hydrant\": \"A red and white fire hydrant\",\n  \"grass\": \"green grass\",\n  \"tree\": \"trees\",\n  \"car\": null,\n  \"sign\": null\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "fire hydrant": null,
+        "grass": "grass",
+        "tree": null,
+        "car": null,
+        "sign": "Vista"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"fire hydrant\": null,\n  \"grass\": \"grass\",\n  \"tree\": null,\n  \"car\": null,\n  \"sign\": \"Vista\"\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "600",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "fire hydrant",
+        "label": "fire hydrant",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

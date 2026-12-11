@@ -1,0 +1,217 @@
+{
+  "input": {
+    "id": "150",
+    "prompts": [
+      "kale",
+      "green onions",
+      "radishes",
+      "tablecloth"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/150.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 424,
+    "candidates": 17,
+    "count": 16,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "tablecloth",
+        "score": 0.92578125,
+        "box_xyxy": [
+          0,
+          68,
+          597,
+          424
+        ],
+        "area_pixels": 76654
+      },
+      {
+        "id": "2",
+        "prompt": "radishes",
+        "score": 0.76171875,
+        "box_xyxy": [
+          439,
+          165,
+          489,
+          192
+        ],
+        "area_pixels": 913
+      },
+      {
+        "id": "3",
+        "prompt": "radishes",
+        "score": 0.73828125,
+        "box_xyxy": [
+          449,
+          187,
+          507,
+          217
+        ],
+        "area_pixels": 1142
+      },
+      {
+        "id": "4",
+        "prompt": "radishes",
+        "score": 0.72265625,
+        "box_xyxy": [
+          450,
+          292,
+          495,
+          332
+        ],
+        "area_pixels": 1300
+      },
+      {
+        "id": "5",
+        "prompt": "radishes",
+        "score": 0.6953125,
+        "box_xyxy": [
+          487,
+          204,
+          514,
+          237
+        ],
+        "area_pixels": 665
+      },
+      {
+        "id": "6",
+        "prompt": "radishes",
+        "score": 0.69140625,
+        "box_xyxy": [
+          392,
+          292,
+          420,
+          334
+        ],
+        "area_pixels": 853
+      },
+      {
+        "id": "7",
+        "prompt": "radishes",
+        "score": 0.68359375,
+        "box_xyxy": [
+          488,
+          239,
+          521,
+          278
+        ],
+        "area_pixels": 961
+      },
+      {
+        "id": "8",
+        "prompt": "radishes",
+        "score": 0.66796875,
+        "box_xyxy": [
+          448,
+          255,
+          489,
+          304
+        ],
+        "area_pixels": 1121
+      },
+      {
+        "id": "9",
+        "prompt": "radishes",
+        "score": 0.65625,
+        "box_xyxy": [
+          448,
+          213,
+          495,
+          253
+        ],
+        "area_pixels": 1176
+      },
+      {
+        "id": "10",
+        "prompt": "radishes",
+        "score": 0.640625,
+        "box_xyxy": [
+          368,
+          322,
+          488,
+          362
+        ],
+        "area_pixels": 1506
+      },
+      {
+        "id": "11",
+        "prompt": "radishes",
+        "score": 0.59375,
+        "box_xyxy": [
+          409,
+          238,
+          464,
+          345
+        ],
+        "area_pixels": 2325
+      },
+      {
+        "id": "12",
+        "prompt": "kale",
+        "score": 0.5859375,
+        "box_xyxy": [
+          331,
+          163,
+          453,
+          290
+        ],
+        "area_pixels": 10208
+      },
+      {
+        "id": "13",
+        "prompt": "radishes",
+        "score": 0.57421875,
+        "box_xyxy": [
+          310,
+          278,
+          415,
+          355
+        ],
+        "area_pixels": 2278
+      },
+      {
+        "id": "14",
+        "prompt": "kale",
+        "score": 0.56640625,
+        "box_xyxy": [
+          158,
+          171,
+          352,
+          361
+        ],
+        "area_pixels": 27850
+      },
+      {
+        "id": "15",
+        "prompt": "kale",
+        "score": 0.51171875,
+        "box_xyxy": [
+          27,
+          273,
+          77,
+          330
+        ],
+        "area_pixels": 1647
+      },
+      {
+        "id": "16",
+        "prompt": "kale",
+        "score": 0.50390625,
+        "box_xyxy": [
+          246,
+          378,
+          271,
+          401
+        ],
+        "area_pixels": 425
+      }
+    ]
+  }
+}

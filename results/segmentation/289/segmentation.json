@@ -1,0 +1,221 @@
+{
+  "input": {
+    "id": "289",
+    "prompts": [
+      "train",
+      "platform",
+      "door",
+      "ceiling",
+      "wall",
+      "barrier",
+      "people",
+      "track"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/289.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 424,
+    "candidates": 17,
+    "count": 16,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "train",
+        "score": 0.9453125,
+        "box_xyxy": [
+          97,
+          92,
+          486,
+          408
+        ],
+        "area_pixels": 82638
+      },
+      {
+        "id": "2",
+        "prompt": "ceiling",
+        "score": 0.9140625,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          191
+        ],
+        "area_pixels": 91278
+      },
+      {
+        "id": "3",
+        "prompt": "door",
+        "score": 0.796875,
+        "box_xyxy": [
+          347,
+          171,
+          382,
+          307
+        ],
+        "area_pixels": 3754
+      },
+      {
+        "id": "4",
+        "prompt": "door",
+        "score": 0.7890625,
+        "box_xyxy": [
+          146,
+          139,
+          212,
+          316
+        ],
+        "area_pixels": 10391
+      },
+      {
+        "id": "5",
+        "prompt": "people",
+        "score": 0.75390625,
+        "box_xyxy": [
+          621,
+          264,
+          639,
+          321
+        ],
+        "area_pixels": 565
+      },
+      {
+        "id": "6",
+        "prompt": "people",
+        "score": 0.75,
+        "box_xyxy": [
+          561,
+          263,
+          584,
+          333
+        ],
+        "area_pixels": 1022
+      },
+      {
+        "id": "7",
+        "prompt": "people",
+        "score": 0.734375,
+        "box_xyxy": [
+          600,
+          264,
+          618,
+          316
+        ],
+        "area_pixels": 666
+      },
+      {
+        "id": "8",
+        "prompt": "platform",
+        "score": 0.7265625,
+        "box_xyxy": [
+          494,
+          298,
+          640,
+          424
+        ],
+        "area_pixels": 14313
+      },
+      {
+        "id": "9",
+        "prompt": "people",
+        "score": 0.71484375,
+        "box_xyxy": [
+          576,
+          266,
+          596,
+          325
+        ],
+        "area_pixels": 523
+      },
+      {
+        "id": "10",
+        "prompt": "barrier",
+        "score": 0.6953125,
+        "box_xyxy": [
+          362,
+          281,
+          524,
+          424
+        ],
+        "area_pixels": 9894
+      },
+      {
+        "id": "11",
+        "prompt": "people",
+        "score": 0.64453125,
+        "box_xyxy": [
+          530,
+          270,
+          547,
+          309
+        ],
+        "area_pixels": 390
+      },
+      {
+        "id": "12",
+        "prompt": "door",
+        "score": 0.6328125,
+        "box_xyxy": [
+          431,
+          213,
+          444,
+          288
+        ],
+        "area_pixels": 741
+      },
+      {
+        "id": "13",
+        "prompt": "track",
+        "score": 0.57421875,
+        "box_xyxy": [
+          0,
+          302,
+          482,
+          424
+        ],
+        "area_pixels": 22595
+      },
+      {
+        "id": "14",
+        "prompt": "people",
+        "score": 0.546875,
+        "box_xyxy": [
+          551,
+          266,
+          565,
+          294
+        ],
+        "area_pixels": 203
+      },
+      {
+        "id": "15",
+        "prompt": "people",
+        "score": 0.53515625,
+        "box_xyxy": [
+          585,
+          265,
+          601,
+          307
+        ],
+        "area_pixels": 332
+      },
+      {
+        "id": "16",
+        "prompt": "track",
+        "score": 0.52734375,
+        "box_xyxy": [
+          0,
+          325,
+          231,
+          424
+        ],
+        "area_pixels": 15733
+      }
+    ]
+  }
+}

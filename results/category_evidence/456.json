@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "grass",
+    "sand",
+    "kite"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "woman and child",
+        "grass": null,
+        "sand": "sandy beach",
+        "kite": "colorful kite"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"woman and child\",\n  \"grass\": null,\n  \"sand\": \"sandy beach\",\n  \"kite\": \"colorful kite\"\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": null,
+        "grass": "green grass",
+        "sand": "sand",
+        "kite": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": null,\n  \"grass\": \"green grass\",\n  \"sand\": \"sand\",\n  \"kite\": null\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "456",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "sand",
+        "label": "sand",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "kite",
+        "label": "kite",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

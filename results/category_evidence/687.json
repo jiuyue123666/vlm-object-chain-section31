@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "bench",
+    "path"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bench": null,
+        "path": "lakeside path"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bench\": null,\n  \"path\": \"lakeside path\"\n}",
+          "generated_tokens": 19,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bench": "a bench",
+        "path": null
+      },
+      "attempts": [
+        {
+          "text": "{\"bench\":\"a bench\",\"path\":null}",
+          "generated_tokens": 11,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "687",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bench",
+        "label": "bench",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "path",
+        "label": "path",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "input": {
+    "id": "47",
+    "prompts": [
+      "boat",
+      "ocean",
+      "person",
+      "cap",
+      "sunglasses",
+      "sweatshirt",
+      "jeans"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/47.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 7,
+    "count": 7,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.98046875,
+        "box_xyxy": [
+          336,
+          81,
+          595,
+          480
+        ],
+        "area_pixels": 62140
+      },
+      {
+        "id": "2",
+        "prompt": "boat",
+        "score": 0.93359375,
+        "box_xyxy": [
+          0,
+          256,
+          640,
+          480
+        ],
+        "area_pixels": 59587
+      },
+      {
+        "id": "3",
+        "prompt": "jeans",
+        "score": 0.9296875,
+        "box_xyxy": [
+          336,
+          354,
+          595,
+          480
+        ],
+        "area_pixels": 15230
+      },
+      {
+        "id": "4",
+        "prompt": "ocean",
+        "score": 0.9140625,
+        "box_xyxy": [
+          0,
+          185,
+          640,
+          419
+        ],
+        "area_pixels": 55028
+      },
+      {
+        "id": "5",
+        "prompt": "sunglasses",
+        "score": 0.90625,
+        "box_xyxy": [
+          429,
+          129,
+          502,
+          151
+        ],
+        "area_pixels": 1043
+      },
+      {
+        "id": "6",
+        "prompt": "sweatshirt",
+        "score": 0.82421875,
+        "box_xyxy": [
+          349,
+          182,
+          565,
+          472
+        ],
+        "area_pixels": 34754
+      },
+      {
+        "id": "7",
+        "prompt": "cap",
+        "score": 0.8203125,
+        "box_xyxy": [
+          416,
+          80,
+          508,
+          131
+        ],
+        "area_pixels": 2616
+      }
+    ]
+  }
+}

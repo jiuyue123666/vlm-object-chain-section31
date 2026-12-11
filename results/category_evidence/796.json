@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "giraffe",
+    "fence"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "giraffe": "Two giraffes",
+        "fence": "wooden fence"
+      },
+      "attempts": [
+        {
+          "text": "{\"giraffe\":\"Two giraffes\",\"fence\":\"wooden fence\"}",
+          "generated_tokens": 18,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "giraffe": "Two giraffes",
+        "fence": null
+      },
+      "attempts": [
+        {
+          "text": "{\"giraffe\":\"Two giraffes\",\"fence\":null}",
+          "generated_tokens": 16,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "796",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "giraffe",
+        "label": "giraffe",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

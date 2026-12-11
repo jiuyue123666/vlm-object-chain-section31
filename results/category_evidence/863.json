@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "bus",
+    "car",
+    "crane",
+    "building",
+    "sidewalk",
+    "tree",
+    "street"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bus": "two buses",
+        "car": "a car",
+        "crane": null,
+        "building": "buildings",
+        "sidewalk": null,
+        "tree": "trees",
+        "street": "wet road"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": \"two buses\",\n  \"car\": \"a car\",\n  \"crane\": null,\n  \"building\": \"buildings\",\n  \"sidewalk\": null,\n  \"tree\": \"trees\",\n  \"street\": \"wet road\"\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bus": "A red bus",
+        "car": null,
+        "crane": null,
+        "building": "a building",
+        "sidewalk": null,
+        "tree": null,
+        "street": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": \"A red bus\",\n  \"car\": null,\n  \"crane\": null,\n  \"building\": \"a building\",\n  \"sidewalk\": null,\n  \"tree\": null,\n  \"street\": null\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "863",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bus",
+        "label": "bus",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "crane",
+        "label": "crane",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "street",
+        "label": "street",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

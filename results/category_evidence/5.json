@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "donut",
+    "person",
+    "napkin",
+    "box"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "donut": "donuts",
+        "person": "child",
+        "napkin": null,
+        "box": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"donut\": \"donuts\",\n  \"person\": \"child\",\n  \"napkin\": null,\n  \"box\": null\n}",
+          "generated_tokens": 32,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "donut": "chocolate-covered donuts",
+        "person": "Two people in blue shirts",
+        "napkin": null,
+        "box": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"donut\": \"chocolate-covered donuts\",\n  \"person\": \"Two people in blue shirts\",\n  \"napkin\": null,\n  \"box\": null\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "5",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "donut",
+        "label": "donut",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "napkin",
+        "label": "napkin",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "box",
+        "label": "box",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

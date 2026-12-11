@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "chair",
+    "lamp",
+    "computer monitor",
+    "desk",
+    "keyboard",
+    "plant",
+    "mouse",
+    "bookshelf"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "chair": "chair",
+        "lamp": null,
+        "computer monitor": null,
+        "desk": "desk",
+        "keyboard": null,
+        "plant": "potted plants",
+        "mouse": null,
+        "bookshelf": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"chair\": \"chair\",\n  \"lamp\": null,\n  \"computer monitor\": null,\n  \"desk\": \"desk\",\n  \"keyboard\": null,\n  \"plant\": \"potted plants\",\n  \"mouse\": null,\n  \"bookshelf\": null\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "chair": "chair",
+        "lamp": null,
+        "computer monitor": null,
+        "desk": "desk",
+        "keyboard": null,
+        "plant": null,
+        "mouse": null,
+        "bookshelf": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"chair\": \"chair\",\n  \"lamp\": null,\n  \"computer monitor\": null,\n  \"desk\": \"desk\",\n  \"keyboard\": null,\n  \"plant\": null,\n  \"mouse\": null,\n  \"bookshelf\": null\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "819",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "computer monitor",
+        "label": "computer monitor",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "desk",
+        "label": "desk",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "keyboard",
+        "label": "keyboard",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "plant",
+        "label": "plant",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "mouse",
+        "label": "mouse",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bookshelf",
+        "label": "bookshelf",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

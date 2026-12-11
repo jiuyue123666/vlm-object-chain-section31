@@ -1,0 +1,34 @@
+{
+  "input": {
+    "id": "206",
+    "prompts": [
+      "cow"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/206.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 1,
+    "count": 1,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "cow",
+        "score": 0.96875,
+        "box_xyxy": [
+          73,
+          120,
+          459,
+          381
+        ],
+        "area_pixels": 56757
+      }
+    ]
+  }
+}

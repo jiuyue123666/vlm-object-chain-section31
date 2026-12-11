@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "teddy bear",
+    "book"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "teddy bear": "A teddy bear",
+        "book": "an open book"
+      },
+      "attempts": [
+        {
+          "text": "{\"teddy bear\":\"A teddy bear\",\"book\":\"an open book\"}",
+          "generated_tokens": 17,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "teddy bear": "A teddy bear",
+        "book": "a book"
+      },
+      "attempts": [
+        {
+          "text": "{\"teddy bear\":\"A teddy bear\",\"book\":\"a book\"}",
+          "generated_tokens": 16,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "543",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "teddy bear",
+        "label": "teddy bear",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "book",
+        "label": "book",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

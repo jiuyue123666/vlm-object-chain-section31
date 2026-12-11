@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "sign",
+    "building"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sign": "Directional signs",
+        "building": null
+      },
+      "attempts": [
+        {
+          "text": "{\"sign\": \"Directional signs\", \"building\": null}",
+          "generated_tokens": 14,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sign": null,
+        "building": null
+      },
+      "attempts": [
+        {
+          "text": "{\"sign\":null,\"building\":null}",
+          "generated_tokens": 10,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "883",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

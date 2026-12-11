@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "fire hydrant",
+    "umbrella",
+    "crosswalk"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "woman",
+        "fire hydrant": null,
+        "umbrella": "umbrella",
+        "crosswalk": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"woman\",\n  \"fire hydrant\": null,\n  \"umbrella\": \"umbrella\",\n  \"crosswalk\": null\n}",
+          "generated_tokens": 34,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "fire hydrant": null,
+        "umbrella": "holding an umbrella",
+        "crosswalk": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"fire hydrant\": null,\n  \"umbrella\": \"holding an umbrella\",\n  \"crosswalk\": null\n}",
+          "generated_tokens": 36,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "344",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "fire hydrant",
+        "label": "fire hydrant",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "umbrella",
+        "label": "umbrella",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "crosswalk",
+        "label": "crosswalk",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

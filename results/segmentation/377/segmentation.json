@@ -1,0 +1,98 @@
+{
+  "input": {
+    "id": "377",
+    "prompts": [
+      "bed",
+      "lamp",
+      "chair",
+      "painting",
+      "curtain"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/377.jpg"
+  },
+  "target": {
+    "width": 612,
+    "height": 612,
+    "candidates": 6,
+    "count": 6,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "lamp",
+        "score": 0.9609375,
+        "box_xyxy": [
+          325,
+          183,
+          397,
+          318
+        ],
+        "area_pixels": 4321
+      },
+      {
+        "id": "2",
+        "prompt": "lamp",
+        "score": 0.9453125,
+        "box_xyxy": [
+          536,
+          153,
+          591,
+          309
+        ],
+        "area_pixels": 3491
+      },
+      {
+        "id": "3",
+        "prompt": "bed",
+        "score": 0.91796875,
+        "box_xyxy": [
+          24,
+          207,
+          590,
+          589
+        ],
+        "area_pixels": 126300
+      },
+      {
+        "id": "4",
+        "prompt": "chair",
+        "score": 0.91796875,
+        "box_xyxy": [
+          434,
+          243,
+          590,
+          369
+        ],
+        "area_pixels": 12989
+      },
+      {
+        "id": "5",
+        "prompt": "curtain",
+        "score": 0.91796875,
+        "box_xyxy": [
+          477,
+          39,
+          590,
+          315
+        ],
+        "area_pixels": 20935
+      },
+      {
+        "id": "6",
+        "prompt": "painting",
+        "score": 0.91015625,
+        "box_xyxy": [
+          24,
+          22,
+          227,
+          182
+        ],
+        "area_pixels": 31491
+      }
+    ]
+  }
+}

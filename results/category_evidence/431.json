@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "frisbee"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A person",
+        "frisbee": "a white frisbee"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A person\",\"frisbee\":\"a white frisbee\"}",
+          "generated_tokens": 17,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": null,
+        "frisbee": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":null,\"frisbee\":null}",
+          "generated_tokens": 12,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "431",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "frisbee",
+        "label": "frisbee",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "teddy bear",
+    "wine glass",
+    "window",
+    "building",
+    "tablecloth"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "teddy bear": "teddy bears",
+        "wine glass": null,
+        "window": null,
+        "building": null,
+        "tablecloth": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"teddy bear\": \"teddy bears\",\n  \"wine glass\": null,\n  \"window\": null,\n  \"building\": null,\n  \"tablecloth\": null\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "teddy bear": "A teddy bear wearing a blue vest",
+        "wine glass": null,
+        "window": null,
+        "building": null,
+        "tablecloth": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"teddy bear\": \"A teddy bear wearing a blue vest\",\n  \"wine glass\": null,\n  \"window\": null,\n  \"building\": null,\n  \"tablecloth\": null\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "633",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "teddy bear",
+        "label": "teddy bear",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "wine glass",
+        "label": "wine glass",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tablecloth",
+        "label": "tablecloth",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

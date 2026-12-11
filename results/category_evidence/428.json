@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "sky",
+    "person",
+    "kite",
+    "tree",
+    "building"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sky": "clear blue sky",
+        "person": "A person",
+        "kite": "flies a kite",
+        "tree": "green trees",
+        "building": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": \"clear blue sky\",\n  \"person\": \"A person\",\n  \"kite\": \"flies a kite\",\n  \"tree\": \"green trees\",\n  \"building\": null\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sky": null,
+        "person": "A person",
+        "kite": "flying a kite",
+        "tree": null,
+        "building": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": null,\n  \"person\": \"A person\",\n  \"kite\": \"flying a kite\",\n  \"tree\": null,\n  \"building\": null\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "428",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "kite",
+        "label": "kite",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

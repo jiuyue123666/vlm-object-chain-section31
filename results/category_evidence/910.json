@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "cat",
+    "lamp",
+    "desk"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cat": "An orange tabby cat",
+        "lamp": "a lamp",
+        "desk": "a wooden desk"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": \"An orange tabby cat\",\n  \"lamp\": \"a lamp\",\n  \"desk\": \"a wooden desk\"\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cat": "A cat lounges",
+        "lamp": null,
+        "desk": "ornate desk"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": \"A cat lounges\",\n  \"lamp\": null,\n  \"desk\": \"ornate desk\"\n}",
+          "generated_tokens": 28,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "910",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "desk",
+        "label": "desk",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

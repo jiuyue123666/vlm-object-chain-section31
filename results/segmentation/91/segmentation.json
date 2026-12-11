@@ -1,0 +1,135 @@
+{
+  "input": {
+    "id": "91",
+    "prompts": [
+      "elephant",
+      "log",
+      "rock",
+      "water",
+      "hay",
+      "cave"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/91.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 424,
+    "candidates": 10,
+    "count": 9,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "elephant",
+        "score": 0.9765625,
+        "box_xyxy": [
+          134,
+          102,
+          389,
+          334
+        ],
+        "area_pixels": 36913
+      },
+      {
+        "id": "2",
+        "prompt": "elephant",
+        "score": 0.9609375,
+        "box_xyxy": [
+          531,
+          121,
+          637,
+          214
+        ],
+        "area_pixels": 6591
+      },
+      {
+        "id": "3",
+        "prompt": "elephant",
+        "score": 0.95703125,
+        "box_xyxy": [
+          0,
+          77,
+          75,
+          224
+        ],
+        "area_pixels": 6543
+      },
+      {
+        "id": "4",
+        "prompt": "elephant",
+        "score": 0.94921875,
+        "box_xyxy": [
+          404,
+          145,
+          452,
+          227
+        ],
+        "area_pixels": 2916
+      },
+      {
+        "id": "5",
+        "prompt": "log",
+        "score": 0.796875,
+        "box_xyxy": [
+          14,
+          336,
+          506,
+          424
+        ],
+        "area_pixels": 20133
+      },
+      {
+        "id": "6",
+        "prompt": "rock",
+        "score": 0.75390625,
+        "box_xyxy": [
+          461,
+          106,
+          541,
+          223
+        ],
+        "area_pixels": 5766
+      },
+      {
+        "id": "7",
+        "prompt": "hay",
+        "score": 0.68359375,
+        "box_xyxy": [
+          10,
+          184,
+          161,
+          222
+        ],
+        "area_pixels": 3174
+      },
+      {
+        "id": "8",
+        "prompt": "rock",
+        "score": 0.57421875,
+        "box_xyxy": [
+          388,
+          164,
+          406,
+          200
+        ],
+        "area_pixels": 488
+      },
+      {
+        "id": "9",
+        "prompt": "rock",
+        "score": 0.51953125,
+        "box_xyxy": [
+          619,
+          271,
+          640,
+          345
+        ],
+        "area_pixels": 967
+      }
+    ]
+  }
+}

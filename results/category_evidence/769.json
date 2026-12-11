@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "couch",
+    "person",
+    "tv",
+    "garland",
+    "cup",
+    "table",
+    "snack"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "couch": "the couch",
+        "person": "A couple",
+        "tv": "watching TV",
+        "garland": null,
+        "cup": null,
+        "table": null,
+        "snack": "snacks"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"couch\": \"the couch\",\n  \"person\": \"A couple\",\n  \"tv\": \"watching TV\",\n  \"garland\": null,\n  \"cup\": null,\n  \"table\": null,\n  \"snack\": \"snacks\"\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "couch": "couches",
+        "person": "people",
+        "tv": null,
+        "garland": null,
+        "cup": null,
+        "table": "coffee table",
+        "snack": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"couch\": \"couches\",\n  \"person\": \"people\",\n  \"tv\": null,\n  \"garland\": null,\n  \"cup\": null,\n  \"table\": \"coffee table\",\n  \"snack\": null\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "769",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "couch",
+        "label": "couch",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tv",
+        "label": "tv",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "garland",
+        "label": "garland",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cup",
+        "label": "cup",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "snack",
+        "label": "snack",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

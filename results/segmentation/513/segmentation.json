@@ -1,0 +1,146 @@
+{
+  "input": {
+    "id": "513",
+    "prompts": [
+      "truck",
+      "boat",
+      "cone",
+      "pole",
+      "barrier"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/513.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 10,
+    "count": 10,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "boat",
+        "score": 0.90234375,
+        "box_xyxy": [
+          210,
+          101,
+          640,
+          299
+        ],
+        "area_pixels": 54552
+      },
+      {
+        "id": "2",
+        "prompt": "truck",
+        "score": 0.890625,
+        "box_xyxy": [
+          15,
+          163,
+          319,
+          337
+        ],
+        "area_pixels": 27155
+      },
+      {
+        "id": "3",
+        "prompt": "cone",
+        "score": 0.8203125,
+        "box_xyxy": [
+          203,
+          338,
+          238,
+          414
+        ],
+        "area_pixels": 1321
+      },
+      {
+        "id": "4",
+        "prompt": "pole",
+        "score": 0.80078125,
+        "box_xyxy": [
+          158,
+          132,
+          170,
+          343
+        ],
+        "area_pixels": 1767
+      },
+      {
+        "id": "5",
+        "prompt": "pole",
+        "score": 0.77734375,
+        "box_xyxy": [
+          316,
+          0,
+          351,
+          480
+        ],
+        "area_pixels": 12603
+      },
+      {
+        "id": "6",
+        "prompt": "barrier",
+        "score": 0.75,
+        "box_xyxy": [
+          258,
+          323,
+          640,
+          479
+        ],
+        "area_pixels": 50619
+      },
+      {
+        "id": "7",
+        "prompt": "barrier",
+        "score": 0.63671875,
+        "box_xyxy": [
+          275,
+          299,
+          499,
+          331
+        ],
+        "area_pixels": 2112
+      },
+      {
+        "id": "8",
+        "prompt": "pole",
+        "score": 0.60546875,
+        "box_xyxy": [
+          523,
+          148,
+          539,
+          322
+        ],
+        "area_pixels": 1339
+      },
+      {
+        "id": "9",
+        "prompt": "barrier",
+        "score": 0.56640625,
+        "box_xyxy": [
+          513,
+          293,
+          640,
+          324
+        ],
+        "area_pixels": 1435
+      },
+      {
+        "id": "10",
+        "prompt": "pole",
+        "score": 0.5546875,
+        "box_xyxy": [
+          198,
+          9,
+          209,
+          255
+        ],
+        "area_pixels": 1153
+      }
+    ]
+  }
+}

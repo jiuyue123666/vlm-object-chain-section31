@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "motorcycle"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "motorcyclist",
+        "motorcycle": "sleek black motorcycle"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\": \"motorcyclist\", \"motorcycle\": \"sleek black motorcycle\"}",
+          "generated_tokens": 20,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "motorcycle": "futuristic motorcycle"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A person\",\"motorcycle\":\"futuristic motorcycle\"}",
+          "generated_tokens": 15,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "940",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "motorcycle",
+        "label": "motorcycle",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

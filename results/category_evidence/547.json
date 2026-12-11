@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "frisbee"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "frisbee": "Innova Champion Monster"
+      },
+      "attempts": [
+        {
+          "text": "{\"frisbee\":\"Innova Champion Monster\"}",
+          "generated_tokens": 11,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "frisbee": "Innova disc golf driver"
+      },
+      "attempts": [
+        {
+          "text": "{\"frisbee\":\"Innova disc golf driver\"}",
+          "generated_tokens": 12,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "547",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "frisbee",
+        "label": "frisbee",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

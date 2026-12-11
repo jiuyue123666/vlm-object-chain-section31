@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "plate",
+    "bottle",
+    "cake",
+    "table",
+    "cup"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "family",
+        "plate": null,
+        "bottle": null,
+        "cake": "birthday cake",
+        "table": "on a table",
+        "cup": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"family\",\n  \"plate\": null,\n  \"bottle\": null,\n  \"cake\": \"birthday cake\",\n  \"table\": \"on a table\",\n  \"cup\": null\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "people",
+        "plate": null,
+        "bottle": null,
+        "cake": null,
+        "table": null,
+        "cup": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"people\",\n  \"plate\": null,\n  \"bottle\": null,\n  \"cake\": null,\n  \"table\": null,\n  \"cup\": null\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "18",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bottle",
+        "label": "bottle",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cake",
+        "label": "cake",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "cup",
+        "label": "cup",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

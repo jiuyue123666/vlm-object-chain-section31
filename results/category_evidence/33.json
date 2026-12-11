@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "banana"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A person",
+        "banana": "banana-themed accessories"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A person\",\"banana\":\"banana-themed accessories\"}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "banana": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A person\",\"banana\":null}",
+          "generated_tokens": 11,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "33",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "banana",
+        "label": "banana",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

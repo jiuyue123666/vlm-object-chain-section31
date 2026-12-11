@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "lamp",
+    "chair",
+    "table",
+    "plant",
+    "fireplace",
+    "bookcase",
+    "candle",
+    "picture"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "lamp": null,
+        "chair": null,
+        "table": null,
+        "plant": null,
+        "fireplace": "fireplace",
+        "bookcase": "bookshelves",
+        "candle": null,
+        "picture": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"lamp\": null,\n  \"chair\": null,\n  \"table\": null,\n  \"plant\": null,\n  \"fireplace\": \"fireplace\",\n  \"bookcase\": \"bookshelves\",\n  \"candle\": null,\n  \"picture\": null\n}",
+          "generated_tokens": 59,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "lamp": null,
+        "chair": null,
+        "table": null,
+        "plant": null,
+        "fireplace": null,
+        "bookcase": null,
+        "candle": null,
+        "picture": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"lamp\": null,\n  \"chair\": null,\n  \"table\": null,\n  \"plant\": null,\n  \"fireplace\": null,\n  \"bookcase\": null,\n  \"candle\": null,\n  \"picture\": null\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "347",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "plant",
+        "label": "plant",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "fireplace",
+        "label": "fireplace",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bookcase",
+        "label": "bookcase",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "candle",
+        "label": "candle",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "picture",
+        "label": "picture",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

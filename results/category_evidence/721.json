@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "aircraft",
+    "tarmac",
+    "person"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "aircraft": "fighter jet",
+        "tarmac": null,
+        "person": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"aircraft\": \"fighter jet\",\n  \"tarmac\": null,\n  \"person\": null\n}",
+          "generated_tokens": 25,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "aircraft": "fighter jets",
+        "tarmac": "tarmac",
+        "person": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"aircraft\": \"fighter jets\",\n  \"tarmac\": \"tarmac\",\n  \"person\": null\n}",
+          "generated_tokens": 27,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "721",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "aircraft",
+        "label": "aircraft",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tarmac",
+        "label": "tarmac",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

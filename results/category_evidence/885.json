@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "cake",
+    "cooling rack",
+    "counter",
+    "knife"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cake": "golden-brown cake",
+        "cooling rack": "cooling rack",
+        "counter": null,
+        "knife": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cake\": \"golden-brown cake\",\n  \"cooling rack\": \"cooling rack\",\n  \"counter\": null,\n  \"knife\": null\n}",
+          "generated_tokens": 36,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cake": "golden-brown baked dish",
+        "cooling rack": "cooling rack",
+        "counter": null,
+        "knife": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cake\": \"golden-brown baked dish\",\n  \"cooling rack\": \"cooling rack\",\n  \"counter\": null,\n  \"knife\": null\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "885",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "cake",
+        "label": "cake",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cooling rack",
+        "label": "cooling rack",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "counter",
+        "label": "counter",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "knife",
+        "label": "knife",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

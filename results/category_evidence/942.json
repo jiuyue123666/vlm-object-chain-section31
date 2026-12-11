@@ -1,0 +1,59 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "chair"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A person wearing a white shirt and a tie with a seafood pattern",
+        "chair": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"a person wearing a white shirt and a tie with a seafood pattern\",\"chair\":null}",
+          "generated_tokens": 22,
+          "hit_token_limit": false,
+          "parse_error": "person: evidence must be copied from the description"
+        },
+        {
+          "text": "{\"person\":\"A person wearing a white shirt and a tie with a seafood pattern\",\"chair\":null}",
+          "generated_tokens": 22,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "chair": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A person\", \"chair\":null}",
+          "generated_tokens": 12,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "942",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

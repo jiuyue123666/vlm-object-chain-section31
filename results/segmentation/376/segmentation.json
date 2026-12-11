@@ -1,0 +1,329 @@
+{
+  "input": {
+    "id": "376",
+    "prompts": [
+      "box",
+      "doughnut",
+      "pastry",
+      "cake",
+      "tag",
+      "price tag",
+      "label",
+      "shelf"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/376.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 38,
+    "count": 25,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "box",
+        "score": 0.88671875,
+        "box_xyxy": [
+          107,
+          31,
+          379,
+          194
+        ],
+        "area_pixels": 21061
+      },
+      {
+        "id": "2",
+        "prompt": "label",
+        "score": 0.8828125,
+        "box_xyxy": [
+          211,
+          499,
+          371,
+          577
+        ],
+        "area_pixels": 9588
+      },
+      {
+        "id": "3",
+        "prompt": "doughnut",
+        "score": 0.84375,
+        "box_xyxy": [
+          150,
+          94,
+          232,
+          135
+        ],
+        "area_pixels": 2698
+      },
+      {
+        "id": "4",
+        "prompt": "label",
+        "score": 0.8359375,
+        "box_xyxy": [
+          275,
+          111,
+          364,
+          149
+        ],
+        "area_pixels": 3043
+      },
+      {
+        "id": "5",
+        "prompt": "label",
+        "score": 0.828125,
+        "box_xyxy": [
+          268,
+          165,
+          356,
+          191
+        ],
+        "area_pixels": 1891
+      },
+      {
+        "id": "6",
+        "prompt": "box",
+        "score": 0.8203125,
+        "box_xyxy": [
+          92,
+          276,
+          384,
+          596
+        ],
+        "area_pixels": 40748
+      },
+      {
+        "id": "7",
+        "prompt": "label",
+        "score": 0.8125,
+        "box_xyxy": [
+          268,
+          201,
+          349,
+          222
+        ],
+        "area_pixels": 1352
+      },
+      {
+        "id": "8",
+        "prompt": "label",
+        "score": 0.77734375,
+        "box_xyxy": [
+          202,
+          292,
+          309,
+          327
+        ],
+        "area_pixels": 2833
+      },
+      {
+        "id": "9",
+        "prompt": "pastry",
+        "score": 0.7734375,
+        "box_xyxy": [
+          119,
+          395,
+          241,
+          477
+        ],
+        "area_pixels": 8011
+      },
+      {
+        "id": "10",
+        "prompt": "box",
+        "score": 0.765625,
+        "box_xyxy": [
+          119,
+          180,
+          368,
+          230
+        ],
+        "area_pixels": 7344
+      },
+      {
+        "id": "11",
+        "prompt": "doughnut",
+        "score": 0.765625,
+        "box_xyxy": [
+          237,
+          99,
+          306,
+          133
+        ],
+        "area_pixels": 1181
+      },
+      {
+        "id": "12",
+        "prompt": "pastry",
+        "score": 0.765625,
+        "box_xyxy": [
+          243,
+          323,
+          324,
+          440
+        ],
+        "area_pixels": 7720
+      },
+      {
+        "id": "13",
+        "prompt": "pastry",
+        "score": 0.765625,
+        "box_xyxy": [
+          237,
+          446,
+          319,
+          511
+        ],
+        "area_pixels": 4500
+      },
+      {
+        "id": "14",
+        "prompt": "price tag",
+        "score": 0.76171875,
+        "box_xyxy": [
+          181,
+          49,
+          277,
+          80
+        ],
+        "area_pixels": 2664
+      },
+      {
+        "id": "15",
+        "prompt": "pastry",
+        "score": 0.7578125,
+        "box_xyxy": [
+          132,
+          323,
+          244,
+          394
+        ],
+        "area_pixels": 6274
+      },
+      {
+        "id": "16",
+        "prompt": "label",
+        "score": 0.734375,
+        "box_xyxy": [
+          442,
+          266,
+          480,
+          299
+        ],
+        "area_pixels": 1089
+      },
+      {
+        "id": "17",
+        "prompt": "box",
+        "score": 0.71875,
+        "box_xyxy": [
+          117,
+          210,
+          345,
+          255
+        ],
+        "area_pixels": 5810
+      },
+      {
+        "id": "18",
+        "prompt": "doughnut",
+        "score": 0.71484375,
+        "box_xyxy": [
+          292,
+          71,
+          331,
+          111
+        ],
+        "area_pixels": 1081
+      },
+      {
+        "id": "19",
+        "prompt": "label",
+        "score": 0.7109375,
+        "box_xyxy": [
+          255,
+          233,
+          328,
+          249
+        ],
+        "area_pixels": 910
+      },
+      {
+        "id": "20",
+        "prompt": "doughnut",
+        "score": 0.6328125,
+        "box_xyxy": [
+          189,
+          59,
+          293,
+          114
+        ],
+        "area_pixels": 2538
+      },
+      {
+        "id": "21",
+        "prompt": "doughnut",
+        "score": 0.6171875,
+        "box_xyxy": [
+          151,
+          67,
+          185,
+          102
+        ],
+        "area_pixels": 785
+      },
+      {
+        "id": "22",
+        "prompt": "pastry",
+        "score": 0.6171875,
+        "box_xyxy": [
+          401,
+          254,
+          480,
+          391
+        ],
+        "area_pixels": 5889
+      },
+      {
+        "id": "23",
+        "prompt": "pastry",
+        "score": 0.58984375,
+        "box_xyxy": [
+          439,
+          322,
+          480,
+          469
+        ],
+        "area_pixels": 4260
+      },
+      {
+        "id": "24",
+        "prompt": "doughnut",
+        "score": 0.53515625,
+        "box_xyxy": [
+          249,
+          59,
+          293,
+          108
+        ],
+        "area_pixels": 1146
+      },
+      {
+        "id": "25",
+        "prompt": "doughnut",
+        "score": 0.5078125,
+        "box_xyxy": [
+          189,
+          82,
+          254,
+          114
+        ],
+        "area_pixels": 1383
+      }
+    ]
+  }
+}

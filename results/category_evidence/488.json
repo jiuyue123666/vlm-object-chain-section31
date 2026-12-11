@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "ocean",
+    "beach",
+    "clouds"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "a person",
+        "ocean": null,
+        "beach": "on the beach",
+        "clouds": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"a person\",\"ocean\":null,\"beach\":\"on the beach\",\"clouds\":null}",
+          "generated_tokens": 24,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "ocean": "the ocean",
+        "beach": "a beach",
+        "clouds": "sky"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"ocean\": \"the ocean\",\n  \"beach\": \"a beach\",\n  \"clouds\": \"sky\"\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "488",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "ocean",
+        "label": "ocean",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "beach",
+        "label": "beach",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "clouds",
+        "label": "clouds",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

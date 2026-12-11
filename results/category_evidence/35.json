@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "ashtray",
+    "candle holder",
+    "oranges",
+    "pitcher",
+    "candle",
+    "table"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "ashtray": null,
+        "candle holder": null,
+        "oranges": "oranges",
+        "pitcher": "pitcher",
+        "candle": "candle",
+        "table": "bowl"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"ashtray\": null,\n  \"candle holder\": null,\n  \"oranges\": \"oranges\",\n  \"pitcher\": \"pitcher\",\n  \"candle\": \"candle\",\n  \"table\": \"bowl\"\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "ashtray": null,
+        "candle holder": null,
+        "oranges": "bowl of oranges",
+        "pitcher": null,
+        "candle": null,
+        "table": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"ashtray\": null,\n  \"candle holder\": null,\n  \"oranges\": \"bowl of oranges\",\n  \"pitcher\": null,\n  \"candle\": null,\n  \"table\": null\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "35",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "ashtray",
+        "label": "ashtray",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "candle holder",
+        "label": "candle holder",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "oranges",
+        "label": "oranges",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pitcher",
+        "label": "pitcher",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "candle",
+        "label": "candle",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

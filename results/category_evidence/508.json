@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "heart",
+    "cake",
+    "bear"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "heart": "heart",
+        "cake": "teddy bear cake topper",
+        "bear": "teddy bear"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"heart\": \"heart\",\n  \"cake\": \"teddy bear cake topper\",\n  \"bear\": \"teddy bear\"\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "heart": "heart decorations",
+        "cake": null,
+        "bear": "teddy bears"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"heart\": \"heart decorations\",\n  \"cake\": null,\n  \"bear\": \"teddy bears\"\n}",
+          "generated_tokens": 26,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "508",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "heart",
+        "label": "heart",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cake",
+        "label": "cake",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bear",
+        "label": "bear",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

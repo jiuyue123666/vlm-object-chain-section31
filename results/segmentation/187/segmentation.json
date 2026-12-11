@@ -1,0 +1,85 @@
+{
+  "input": {
+    "id": "187",
+    "prompts": [
+      "person",
+      "snowboard",
+      "mountain",
+      "ski pole"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/187.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 5,
+    "count": 5,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.9609375,
+        "box_xyxy": [
+          138,
+          246,
+          345,
+          412
+        ],
+        "area_pixels": 12458
+      },
+      {
+        "id": "2",
+        "prompt": "snowboard",
+        "score": 0.95703125,
+        "box_xyxy": [
+          247,
+          342,
+          406,
+          408
+        ],
+        "area_pixels": 3588
+      },
+      {
+        "id": "3",
+        "prompt": "mountain",
+        "score": 0.796875,
+        "box_xyxy": [
+          0,
+          24,
+          637,
+          298
+        ],
+        "area_pixels": 88947
+      },
+      {
+        "id": "4",
+        "prompt": "mountain",
+        "score": 0.52734375,
+        "box_xyxy": [
+          315,
+          44,
+          640,
+          298
+        ],
+        "area_pixels": 40652
+      },
+      {
+        "id": "5",
+        "prompt": "mountain",
+        "score": 0.5078125,
+        "box_xyxy": [
+          0,
+          197,
+          640,
+          480
+        ],
+        "area_pixels": 129571
+      }
+    ]
+  }
+}

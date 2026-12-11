@@ -1,0 +1,160 @@
+{
+  "input": {
+    "id": "475",
+    "prompts": [
+      "person",
+      "tv",
+      "remote",
+      "wii remote",
+      "drawer",
+      "painting",
+      "door"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/475.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 426,
+    "candidates": 13,
+    "count": 11,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.984375,
+        "box_xyxy": [
+          49,
+          22,
+          249,
+          426
+        ],
+        "area_pixels": 55828
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.9765625,
+        "box_xyxy": [
+          390,
+          102,
+          571,
+          426
+        ],
+        "area_pixels": 39062
+      },
+      {
+        "id": "3",
+        "prompt": "painting",
+        "score": 0.94140625,
+        "box_xyxy": [
+          527,
+          78,
+          640,
+          230
+        ],
+        "area_pixels": 16449
+      },
+      {
+        "id": "4",
+        "prompt": "remote",
+        "score": 0.91015625,
+        "box_xyxy": [
+          375,
+          312,
+          433,
+          342
+        ],
+        "area_pixels": 847
+      },
+      {
+        "id": "5",
+        "prompt": "tv",
+        "score": 0.90234375,
+        "box_xyxy": [
+          240,
+          208,
+          389,
+          324
+        ],
+        "area_pixels": 15915
+      },
+      {
+        "id": "6",
+        "prompt": "remote",
+        "score": 0.89453125,
+        "box_xyxy": [
+          141,
+          176,
+          167,
+          210
+        ],
+        "area_pixels": 566
+      },
+      {
+        "id": "7",
+        "prompt": "drawer",
+        "score": 0.8125,
+        "box_xyxy": [
+          234,
+          377,
+          384,
+          419
+        ],
+        "area_pixels": 5672
+      },
+      {
+        "id": "8",
+        "prompt": "door",
+        "score": 0.69140625,
+        "box_xyxy": [
+          0,
+          25,
+          48,
+          413
+        ],
+        "area_pixels": 15039
+      },
+      {
+        "id": "9",
+        "prompt": "door",
+        "score": 0.6875,
+        "box_xyxy": [
+          38,
+          26,
+          145,
+          414
+        ],
+        "area_pixels": 13546
+      },
+      {
+        "id": "10",
+        "prompt": "remote",
+        "score": 0.6328125,
+        "box_xyxy": [
+          572,
+          362,
+          598,
+          379
+        ],
+        "area_pixels": 231
+      },
+      {
+        "id": "11",
+        "prompt": "drawer",
+        "score": 0.52734375,
+        "box_xyxy": [
+          233,
+          417,
+          384,
+          426
+        ],
+        "area_pixels": 1206
+      }
+    ]
+  }
+}

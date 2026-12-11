@@ -1,0 +1,653 @@
+{
+  "input": {
+    "id": "904",
+    "prompts": [
+      "plate",
+      "broccoli",
+      "potato",
+      "onion",
+      "bottle",
+      "jar",
+      "spoon",
+      "table"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/904.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 54,
+    "count": 52,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "plate",
+        "score": 0.98046875,
+        "box_xyxy": [
+          218,
+          78,
+          640,
+          480
+        ],
+        "area_pixels": 35811
+      },
+      {
+        "id": "2",
+        "prompt": "plate",
+        "score": 0.98046875,
+        "box_xyxy": [
+          0,
+          117,
+          232,
+          379
+        ],
+        "area_pixels": 8960
+      },
+      {
+        "id": "3",
+        "prompt": "bottle",
+        "score": 0.921875,
+        "box_xyxy": [
+          0,
+          38,
+          96,
+          141
+        ],
+        "area_pixels": 4975
+      },
+      {
+        "id": "4",
+        "prompt": "bottle",
+        "score": 0.9140625,
+        "box_xyxy": [
+          117,
+          0,
+          240,
+          105
+        ],
+        "area_pixels": 5362
+      },
+      {
+        "id": "5",
+        "prompt": "jar",
+        "score": 0.9140625,
+        "box_xyxy": [
+          73,
+          46,
+          174,
+          134
+        ],
+        "area_pixels": 5159
+      },
+      {
+        "id": "6",
+        "prompt": "bottle",
+        "score": 0.89453125,
+        "box_xyxy": [
+          186,
+          0,
+          308,
+          124
+        ],
+        "area_pixels": 7624
+      },
+      {
+        "id": "7",
+        "prompt": "bottle",
+        "score": 0.87109375,
+        "box_xyxy": [
+          478,
+          0,
+          581,
+          81
+        ],
+        "area_pixels": 6764
+      },
+      {
+        "id": "8",
+        "prompt": "potato",
+        "score": 0.82421875,
+        "box_xyxy": [
+          566,
+          154,
+          640,
+          217
+        ],
+        "area_pixels": 3432
+      },
+      {
+        "id": "9",
+        "prompt": "potato",
+        "score": 0.81640625,
+        "box_xyxy": [
+          254,
+          296,
+          323,
+          345
+        ],
+        "area_pixels": 2503
+      },
+      {
+        "id": "10",
+        "prompt": "potato",
+        "score": 0.81640625,
+        "box_xyxy": [
+          572,
+          213,
+          640,
+          274
+        ],
+        "area_pixels": 3010
+      },
+      {
+        "id": "11",
+        "prompt": "potato",
+        "score": 0.8125,
+        "box_xyxy": [
+          261,
+          206,
+          306,
+          259
+        ],
+        "area_pixels": 1490
+      },
+      {
+        "id": "12",
+        "prompt": "bottle",
+        "score": 0.80859375,
+        "box_xyxy": [
+          79,
+          0,
+          168,
+          79
+        ],
+        "area_pixels": 2764
+      },
+      {
+        "id": "13",
+        "prompt": "broccoli",
+        "score": 0.796875,
+        "box_xyxy": [
+          516,
+          94,
+          565,
+          137
+        ],
+        "area_pixels": 1280
+      },
+      {
+        "id": "14",
+        "prompt": "potato",
+        "score": 0.796875,
+        "box_xyxy": [
+          430,
+          87,
+          496,
+          136
+        ],
+        "area_pixels": 1828
+      },
+      {
+        "id": "15",
+        "prompt": "bottle",
+        "score": 0.79296875,
+        "box_xyxy": [
+          367,
+          0,
+          491,
+          88
+        ],
+        "area_pixels": 7847
+      },
+      {
+        "id": "16",
+        "prompt": "potato",
+        "score": 0.7890625,
+        "box_xyxy": [
+          522,
+          130,
+          576,
+          180
+        ],
+        "area_pixels": 1918
+      },
+      {
+        "id": "17",
+        "prompt": "table",
+        "score": 0.7890625,
+        "box_xyxy": [
+          0,
+          65,
+          640,
+          479
+        ],
+        "area_pixels": 24732
+      },
+      {
+        "id": "18",
+        "prompt": "broccoli",
+        "score": 0.76953125,
+        "box_xyxy": [
+          338,
+          92,
+          426,
+          175
+        ],
+        "area_pixels": 3529
+      },
+      {
+        "id": "19",
+        "prompt": "potato",
+        "score": 0.76953125,
+        "box_xyxy": [
+          151,
+          254,
+          187,
+          294
+        ],
+        "area_pixels": 1063
+      },
+      {
+        "id": "20",
+        "prompt": "potato",
+        "score": 0.76171875,
+        "box_xyxy": [
+          305,
+          148,
+          354,
+          188
+        ],
+        "area_pixels": 1336
+      },
+      {
+        "id": "21",
+        "prompt": "potato",
+        "score": 0.76171875,
+        "box_xyxy": [
+          558,
+          142,
+          616,
+          185
+        ],
+        "area_pixels": 882
+      },
+      {
+        "id": "22",
+        "prompt": "potato",
+        "score": 0.75390625,
+        "box_xyxy": [
+          502,
+          180,
+          567,
+          223
+        ],
+        "area_pixels": 1946
+      },
+      {
+        "id": "23",
+        "prompt": "potato",
+        "score": 0.75390625,
+        "box_xyxy": [
+          336,
+          310,
+          393,
+          361
+        ],
+        "area_pixels": 1724
+      },
+      {
+        "id": "24",
+        "prompt": "broccoli",
+        "score": 0.734375,
+        "box_xyxy": [
+          312,
+          371,
+          406,
+          467
+        ],
+        "area_pixels": 5865
+      },
+      {
+        "id": "25",
+        "prompt": "broccoli",
+        "score": 0.7265625,
+        "box_xyxy": [
+          276,
+          344,
+          406,
+          467
+        ],
+        "area_pixels": 8267
+      },
+      {
+        "id": "26",
+        "prompt": "bottle",
+        "score": 0.7265625,
+        "box_xyxy": [
+          250,
+          0,
+          317,
+          80
+        ],
+        "area_pixels": 1563
+      },
+      {
+        "id": "27",
+        "prompt": "potato",
+        "score": 0.72265625,
+        "box_xyxy": [
+          142,
+          217,
+          186,
+          254
+        ],
+        "area_pixels": 1115
+      },
+      {
+        "id": "28",
+        "prompt": "potato",
+        "score": 0.72265625,
+        "box_xyxy": [
+          470,
+          115,
+          522,
+          165
+        ],
+        "area_pixels": 1954
+      },
+      {
+        "id": "29",
+        "prompt": "potato",
+        "score": 0.71875,
+        "box_xyxy": [
+          288,
+          185,
+          329,
+          231
+        ],
+        "area_pixels": 1005
+      },
+      {
+        "id": "30",
+        "prompt": "broccoli",
+        "score": 0.71484375,
+        "box_xyxy": [
+          263,
+          242,
+          297,
+          295
+        ],
+        "area_pixels": 948
+      },
+      {
+        "id": "31",
+        "prompt": "potato",
+        "score": 0.69921875,
+        "box_xyxy": [
+          292,
+          232,
+          315,
+          283
+        ],
+        "area_pixels": 768
+      },
+      {
+        "id": "32",
+        "prompt": "broccoli",
+        "score": 0.6875,
+        "box_xyxy": [
+          309,
+          179,
+          364,
+          223
+        ],
+        "area_pixels": 970
+      },
+      {
+        "id": "33",
+        "prompt": "potato",
+        "score": 0.67578125,
+        "box_xyxy": [
+          168,
+          174,
+          216,
+          231
+        ],
+        "area_pixels": 1738
+      },
+      {
+        "id": "34",
+        "prompt": "potato",
+        "score": 0.671875,
+        "box_xyxy": [
+          134,
+          247,
+          160,
+          281
+        ],
+        "area_pixels": 556
+      },
+      {
+        "id": "35",
+        "prompt": "potato",
+        "score": 0.66015625,
+        "box_xyxy": [
+          154,
+          162,
+          198,
+          206
+        ],
+        "area_pixels": 1006
+      },
+      {
+        "id": "36",
+        "prompt": "potato",
+        "score": 0.625,
+        "box_xyxy": [
+          398,
+          127,
+          441,
+          160
+        ],
+        "area_pixels": 652
+      },
+      {
+        "id": "37",
+        "prompt": "potato",
+        "score": 0.625,
+        "box_xyxy": [
+          377,
+          343,
+          435,
+          424
+        ],
+        "area_pixels": 3265
+      },
+      {
+        "id": "38",
+        "prompt": "broccoli",
+        "score": 0.6171875,
+        "box_xyxy": [
+          276,
+          343,
+          340,
+          399
+        ],
+        "area_pixels": 2074
+      },
+      {
+        "id": "39",
+        "prompt": "potato",
+        "score": 0.6171875,
+        "box_xyxy": [
+          172,
+          147,
+          206,
+          179
+        ],
+        "area_pixels": 610
+      },
+      {
+        "id": "40",
+        "prompt": "broccoli",
+        "score": 0.60546875,
+        "box_xyxy": [
+          12,
+          179,
+          92,
+          286
+        ],
+        "area_pixels": 3240
+      },
+      {
+        "id": "41",
+        "prompt": "bottle",
+        "score": 0.60546875,
+        "box_xyxy": [
+          271,
+          0,
+          401,
+          108
+        ],
+        "area_pixels": 8634
+      },
+      {
+        "id": "42",
+        "prompt": "broccoli",
+        "score": 0.59765625,
+        "box_xyxy": [
+          436,
+          110,
+          483,
+          164
+        ],
+        "area_pixels": 1326
+      },
+      {
+        "id": "43",
+        "prompt": "potato",
+        "score": 0.5625,
+        "box_xyxy": [
+          140,
+          121,
+          199,
+          162
+        ],
+        "area_pixels": 1720
+      },
+      {
+        "id": "44",
+        "prompt": "broccoli",
+        "score": 0.5546875,
+        "box_xyxy": [
+          56,
+          297,
+          131,
+          368
+        ],
+        "area_pixels": 3054
+      },
+      {
+        "id": "45",
+        "prompt": "broccoli",
+        "score": 0.5390625,
+        "box_xyxy": [
+          448,
+          110,
+          483,
+          142
+        ],
+        "area_pixels": 634
+      },
+      {
+        "id": "46",
+        "prompt": "broccoli",
+        "score": 0.53125,
+        "box_xyxy": [
+          6,
+          180,
+          155,
+          367
+        ],
+        "area_pixels": 11893
+      },
+      {
+        "id": "47",
+        "prompt": "broccoli",
+        "score": 0.52734375,
+        "box_xyxy": [
+          95,
+          278,
+          141,
+          315
+        ],
+        "area_pixels": 1222
+      },
+      {
+        "id": "48",
+        "prompt": "potato",
+        "score": 0.52734375,
+        "box_xyxy": [
+          159,
+          120,
+          198,
+          152
+        ],
+        "area_pixels": 832
+      },
+      {
+        "id": "49",
+        "prompt": "onion",
+        "score": 0.5234375,
+        "box_xyxy": [
+          430,
+          242,
+          637,
+          416
+        ],
+        "area_pixels": 19402
+      },
+      {
+        "id": "50",
+        "prompt": "broccoli",
+        "score": 0.515625,
+        "box_xyxy": [
+          316,
+          337,
+          408,
+          381
+        ],
+        "area_pixels": 1653
+      },
+      {
+        "id": "51",
+        "prompt": "broccoli",
+        "score": 0.5078125,
+        "box_xyxy": [
+          6,
+          279,
+          140,
+          367
+        ],
+        "area_pixels": 7689
+      },
+      {
+        "id": "52",
+        "prompt": "broccoli",
+        "score": 0.50390625,
+        "box_xyxy": [
+          124,
+          274,
+          158,
+          307
+        ],
+        "area_pixels": 543
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "food",
+    "broccoli",
+    "pot",
+    "soup",
+    "spoon",
+    "meat",
+    "container"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "food": "A hearty stew",
+        "broccoli": "broccoli",
+        "pot": null,
+        "soup": null,
+        "spoon": null,
+        "meat": "meat",
+        "container": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"food\": \"A hearty stew\",\n  \"broccoli\": \"broccoli\",\n  \"pot\": null,\n  \"soup\": null,\n  \"spoon\": null,\n  \"meat\": \"meat\",\n  \"container\": null\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "food": "A close-up of a dish",
+        "broccoli": "broccoli",
+        "pot": null,
+        "soup": null,
+        "spoon": null,
+        "meat": "meat",
+        "container": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"food\": \"A close-up of a dish\",\n  \"broccoli\": \"broccoli\",\n  \"pot\": null,\n  \"soup\": null,\n  \"spoon\": null,\n  \"meat\": \"meat\",\n  \"container\": null\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "724",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "food",
+        "label": "food",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "broccoli",
+        "label": "broccoli",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pot",
+        "label": "pot",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "soup",
+        "label": "soup",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "spoon",
+        "label": "spoon",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "meat",
+        "label": "meat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "container",
+        "label": "container",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

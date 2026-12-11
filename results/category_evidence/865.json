@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "baseball field",
+    "catcher",
+    "umpire",
+    "baseball bat",
+    "baseball glove"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "baseball field": null,
+        "catcher": null,
+        "umpire": "umpire",
+        "baseball bat": null,
+        "baseball glove": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"baseball field\": null,\n  \"catcher\": null,\n  \"umpire\": \"umpire\",\n  \"baseball bat\": null,\n  \"baseball glove\": null\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "baseball field": null,
+        "catcher": null,
+        "umpire": null,
+        "baseball bat": null,
+        "baseball glove": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"baseball field\": null,\n  \"catcher\": null,\n  \"umpire\": null,\n  \"baseball bat\": null,\n  \"baseball glove\": null\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "865",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "baseball field",
+        "label": "baseball field",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "catcher",
+        "label": "catcher",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "umpire",
+        "label": "umpire",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "baseball bat",
+        "label": "baseball bat",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "baseball glove",
+        "label": "baseball glove",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

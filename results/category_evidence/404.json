@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "phone",
+    "chair",
+    "table",
+    "window"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A person",
+        "phone": "their phone",
+        "chair": null,
+        "table": null,
+        "window": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"phone\": \"their phone\",\n  \"chair\": null,\n  \"table\": null,\n  \"window\": null\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "phone": null,
+        "chair": null,
+        "table": null,
+        "window": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"phone\": null,\n  \"chair\": null,\n  \"table\": null,\n  \"window\": null\n}",
+          "generated_tokens": 35,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "404",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "phone",
+        "label": "phone",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

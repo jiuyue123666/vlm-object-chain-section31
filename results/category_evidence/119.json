@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "train",
+    "tree",
+    "road",
+    "sidewalk",
+    "sign",
+    "building"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "train": "CSX train",
+        "tree": "trees",
+        "road": null,
+        "sidewalk": null,
+        "sign": null,
+        "building": "historic buildings"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"CSX train\",\n  \"tree\": \"trees\",\n  \"road\": null,\n  \"sidewalk\": null,\n  \"sign\": null,\n  \"building\": \"historic buildings\"\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "train": "A train",
+        "tree": "trees",
+        "road": null,
+        "sidewalk": null,
+        "sign": "a sign for \"CSF\"",
+        "building": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"A train\",\n  \"tree\": \"trees\",\n  \"road\": null,\n  \"sidewalk\": null,\n  \"sign\": \"a sign for \\\"CSF\\\"\",\n  \"building\": null\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "119",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "train",
+        "label": "train",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "road",
+        "label": "road",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

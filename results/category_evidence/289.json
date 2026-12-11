@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "train",
+    "ceiling",
+    "door",
+    "people",
+    "platform",
+    "barrier",
+    "track"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "train": "A train car",
+        "ceiling": null,
+        "door": null,
+        "people": "people",
+        "platform": "a platform",
+        "barrier": null,
+        "track": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"A train car\",\n  \"ceiling\": null,\n  \"door\": null,\n  \"people\": \"people\",\n  \"platform\": \"a platform\",\n  \"barrier\": null,\n  \"track\": null\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "train": "A train",
+        "ceiling": null,
+        "door": "doors open",
+        "people": null,
+        "platform": null,
+        "barrier": null,
+        "track": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"A train\",\n  \"ceiling\": null,\n  \"door\": \"doors open\",\n  \"people\": null,\n  \"platform\": null,\n  \"barrier\": null,\n  \"track\": null\n}",
+          "generated_tokens": 51,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "289",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "train",
+        "label": "train",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "ceiling",
+        "label": "ceiling",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "people",
+        "label": "people",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "platform",
+        "label": "platform",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "barrier",
+        "label": "barrier",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "track",
+        "label": "track",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

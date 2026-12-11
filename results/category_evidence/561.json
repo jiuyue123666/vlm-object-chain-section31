@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "basket",
+    "fruit",
+    "container",
+    "vegetable"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "basket": "A basket",
+        "fruit": "red jackfruit",
+        "container": "A basket",
+        "vegetable": "root vegetables"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"basket\": \"A basket\",\n  \"fruit\": \"red jackfruit\",\n  \"container\": \"A basket\",\n  \"vegetable\": \"root vegetables\"\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "basket": null,
+        "fruit": "tropical fruits",
+        "container": null,
+        "vegetable": "root vegetables"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"basket\": null,\n  \"fruit\": \"tropical fruits\",\n  \"container\": null,\n  \"vegetable\": \"root vegetables\"\n}",
+          "generated_tokens": 33,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "561",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "basket",
+        "label": "basket",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "fruit",
+        "label": "fruit",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "container",
+        "label": "container",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "vegetable",
+        "label": "vegetable",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

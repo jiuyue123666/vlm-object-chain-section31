@@ -1,0 +1,86 @@
+{
+  "input": {
+    "id": "249",
+    "prompts": [
+      "fire hydrant",
+      "bicycle",
+      "cone",
+      "car",
+      "sidewalk"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/249.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 428,
+    "candidates": 5,
+    "count": 5,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "car",
+        "score": 0.9609375,
+        "box_xyxy": [
+          472,
+          0,
+          640,
+          185
+        ],
+        "area_pixels": 25223
+      },
+      {
+        "id": "2",
+        "prompt": "cone",
+        "score": 0.95703125,
+        "box_xyxy": [
+          391,
+          0,
+          457,
+          106
+        ],
+        "area_pixels": 3555
+      },
+      {
+        "id": "3",
+        "prompt": "fire hydrant",
+        "score": 0.93359375,
+        "box_xyxy": [
+          234,
+          84,
+          360,
+          323
+        ],
+        "area_pixels": 17754
+      },
+      {
+        "id": "4",
+        "prompt": "sidewalk",
+        "score": 0.83984375,
+        "box_xyxy": [
+          0,
+          0,
+          538,
+          427
+        ],
+        "area_pixels": 128485
+      },
+      {
+        "id": "5",
+        "prompt": "bicycle",
+        "score": 0.78515625,
+        "box_xyxy": [
+          53,
+          25,
+          428,
+          238
+        ],
+        "area_pixels": 16003
+      }
+    ]
+  }
+}

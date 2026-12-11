@@ -1,0 +1,72 @@
+{
+  "input": {
+    "id": "891",
+    "prompts": [
+      "teddy bear",
+      "towel",
+      "shelf"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/891.jpg"
+  },
+  "target": {
+    "width": 500,
+    "height": 375,
+    "candidates": 4,
+    "count": 4,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "towel",
+        "score": 0.96484375,
+        "box_xyxy": [
+          205,
+          153,
+          386,
+          366
+        ],
+        "area_pixels": 28330
+      },
+      {
+        "id": "2",
+        "prompt": "teddy bear",
+        "score": 0.9609375,
+        "box_xyxy": [
+          300,
+          48,
+          456,
+          255
+        ],
+        "area_pixels": 14821
+      },
+      {
+        "id": "3",
+        "prompt": "teddy bear",
+        "score": 0.9609375,
+        "box_xyxy": [
+          31,
+          93,
+          228,
+          242
+        ],
+        "area_pixels": 15210
+      },
+      {
+        "id": "4",
+        "prompt": "shelf",
+        "score": 0.7578125,
+        "box_xyxy": [
+          168,
+          180,
+          500,
+          217
+        ],
+        "area_pixels": 5506
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "sign",
+    "platform",
+    "train",
+    "signal",
+    "building",
+    "pole",
+    "track"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sign": "speed limit sign",
+        "platform": "A train station platform",
+        "train": "two yellow trains",
+        "signal": null,
+        "building": null,
+        "pole": null,
+        "track": "tracks"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sign\": \"speed limit sign\",\n  \"platform\": \"A train station platform\",\n  \"train\": \"two yellow trains\",\n  \"signal\": null,\n  \"building\": null,\n  \"pole\": null,\n  \"track\": \"tracks\"\n}",
+          "generated_tokens": 56,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sign": null,
+        "platform": "station platform",
+        "train": "yellow train",
+        "signal": null,
+        "building": null,
+        "pole": null,
+        "track": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sign\": null,\n  \"platform\": \"station platform\",\n  \"train\": \"yellow train\",\n  \"signal\": null,\n  \"building\": null,\n  \"pole\": null,\n  \"track\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "949",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "platform",
+        "label": "platform",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "train",
+        "label": "train",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "signal",
+        "label": "signal",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "track",
+        "label": "track",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

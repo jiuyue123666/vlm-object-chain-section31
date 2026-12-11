@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "chair",
+    "bottle",
+    "stroller",
+    "tag",
+    "bread",
+    "table",
+    "bag"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A young girl",
+        "chair": null,
+        "bottle": null,
+        "stroller": "a stroller",
+        "tag": null,
+        "bread": "a sandwich",
+        "table": null,
+        "bag": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A young girl\",\n  \"chair\": null,\n  \"bottle\": null,\n  \"stroller\": \"a stroller\",\n  \"tag\": null,\n  \"bread\": \"a sandwich\",\n  \"table\": null,\n  \"bag\": null\n}",
+          "generated_tokens": 61,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "child",
+        "chair": null,
+        "bottle": null,
+        "stroller": "stroller",
+        "tag": null,
+        "bread": "sandwich",
+        "table": null,
+        "bag": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"child\",\n  \"chair\": null,\n  \"bottle\": null,\n  \"stroller\": \"stroller\",\n  \"tag\": null,\n  \"bread\": \"sandwich\",\n  \"table\": null,\n  \"bag\": null\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "189",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bottle",
+        "label": "bottle",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "stroller",
+        "label": "stroller",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tag",
+        "label": "tag",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bread",
+        "label": "bread",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bag",
+        "label": "bag",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

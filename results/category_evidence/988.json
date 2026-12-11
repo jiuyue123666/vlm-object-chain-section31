@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "horse",
+    "jockey",
+    "fence"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "horse": "horse",
+        "jockey": "rider",
+        "fence": "wooden fence"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"horse\": \"horse\",\n  \"jockey\": \"rider\",\n  \"fence\": \"wooden fence\"\n}",
+          "generated_tokens": 29,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "horse": "A horse",
+        "jockey": "rider",
+        "fence": "a wooden fence"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"horse\": \"A horse\",\n  \"jockey\": \"rider\",\n  \"fence\": \"a wooden fence\"\n}",
+          "generated_tokens": 30,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "988",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "horse",
+        "label": "horse",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "jockey",
+        "label": "jockey",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

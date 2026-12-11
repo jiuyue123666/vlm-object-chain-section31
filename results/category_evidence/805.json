@@ -1,0 +1,115 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "baseball bat",
+    "baseball glove",
+    "baseball helmet",
+    "catcher's mask",
+    "baseball field",
+    "bat"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "spectators",
+        "baseball bat": "batter",
+        "baseball helmet": null,
+        "catcher's mask": "catcher",
+        "baseball field": null,
+        "bat": null,
+        "baseball glove": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"spectators\",\n  \"baseball bat\": \"batter\",\n  \"baseball glove\": \"catcher's mask\",\n  \"baseball helmet\": \"null\",\n  \"catcher's mask\": \"catcher\",\n  \"baseball field\": \"null\",\n  \"bat\": \"null\"\n}",
+          "generated_tokens": 69,
+          "hit_token_limit": false,
+          "parse_error": "baseball glove: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"person\": \"spectators\",\n  \"baseball bat\": \"batter\",\n  \"baseball glove\": \"catcher's mask\",\n  \"baseball helmet\": \"null\",\n  \"catcher's mask\": \"null\",\n  \"baseball field\": \"null\",\n  \"bat\": \"null\"\n}",
+          "generated_tokens": 68,
+          "hit_token_limit": false,
+          "parse_error": "baseball glove: evidence must be copied from the description"
+        }
+      ],
+      "category_attempts": {
+        "baseball glove": [
+          {
+            "text": "null",
+            "generated_tokens": 2,
+            "hit_token_limit": false,
+            "instruction": "Does the description explicitly refer to the requested object category? Accept clear synonyms and subtypes. Ignore quantities. Do not infer the object from a setting, activity, or negated mention. If present, copy one short contiguous phrase from the description that names the object. Return it as a JSON string. If absent, return JSON null. Examples: dog in 'Two puppies play' -> \"puppies\"; dog in 'A park at noon' -> null. Return only the string or null."
+          }
+        ]
+      }
+    },
+    "generated": {
+      "mentions": {
+        "person": "A young baseball player",
+        "baseball bat": "bat",
+        "baseball glove": null,
+        "baseball helmet": null,
+        "catcher's mask": null,
+        "baseball field": null,
+        "bat": "bat"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A young baseball player\",\n  \"baseball bat\": \"bat\",\n  \"baseball glove\": null,\n  \"baseball helmet\": null,\n  \"catcher's mask\": null,\n  \"baseball field\": null,\n  \"bat\": \"bat\"\n}",
+          "generated_tokens": 62,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "805",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "baseball bat",
+        "label": "baseball bat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "baseball glove",
+        "label": "baseball glove",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "baseball helmet",
+        "label": "baseball helmet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "catcher's mask",
+        "label": "catcher's mask",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "baseball field",
+        "label": "baseball field",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bat",
+        "label": "bat",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

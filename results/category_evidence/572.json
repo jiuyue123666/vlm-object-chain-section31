@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "cabinet",
+    "bottle",
+    "sink",
+    "window",
+    "knife"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A person",
+        "cabinet": null,
+        "bottle": null,
+        "sink": null,
+        "window": "window",
+        "knife": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"cabinet\": null,\n  \"bottle\": null,\n  \"sink\": null,\n  \"window\": \"window\",\n  \"knife\": null\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "cabinet": null,
+        "bottle": null,
+        "sink": null,
+        "window": null,
+        "knife": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"cabinet\": null,\n  \"bottle\": null,\n  \"sink\": null,\n  \"window\": null,\n  \"knife\": null\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "572",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cabinet",
+        "label": "cabinet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bottle",
+        "label": "bottle",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "knife",
+        "label": "knife",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

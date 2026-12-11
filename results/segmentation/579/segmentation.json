@@ -1,0 +1,134 @@
+{
+  "input": {
+    "id": "579",
+    "prompts": [
+      "frisbee",
+      "basketball hoop",
+      "court lines",
+      "court",
+      "people"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/579.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 426,
+    "candidates": 9,
+    "count": 9,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "people",
+        "score": 0.9453125,
+        "box_xyxy": [
+          0,
+          244,
+          65,
+          426
+        ],
+        "area_pixels": 7823
+      },
+      {
+        "id": "2",
+        "prompt": "people",
+        "score": 0.94140625,
+        "box_xyxy": [
+          291,
+          159,
+          398,
+          312
+        ],
+        "area_pixels": 4833
+      },
+      {
+        "id": "3",
+        "prompt": "people",
+        "score": 0.921875,
+        "box_xyxy": [
+          292,
+          160,
+          350,
+          306
+        ],
+        "area_pixels": 3807
+      },
+      {
+        "id": "4",
+        "prompt": "frisbee",
+        "score": 0.91796875,
+        "box_xyxy": [
+          273,
+          124,
+          302,
+          141
+        ],
+        "area_pixels": 317
+      },
+      {
+        "id": "5",
+        "prompt": "basketball hoop",
+        "score": 0.89453125,
+        "box_xyxy": [
+          303,
+          16,
+          339,
+          50
+        ],
+        "area_pixels": 734
+      },
+      {
+        "id": "6",
+        "prompt": "court",
+        "score": 0.80859375,
+        "box_xyxy": [
+          0,
+          157,
+          640,
+          425
+        ],
+        "area_pixels": 127180
+      },
+      {
+        "id": "7",
+        "prompt": "court lines",
+        "score": 0.640625,
+        "box_xyxy": [
+          0,
+          194,
+          637,
+          424
+        ],
+        "area_pixels": 51174
+      },
+      {
+        "id": "8",
+        "prompt": "court lines",
+        "score": 0.546875,
+        "box_xyxy": [
+          0,
+          170,
+          640,
+          256
+        ],
+        "area_pixels": 3003
+      },
+      {
+        "id": "9",
+        "prompt": "court lines",
+        "score": 0.53125,
+        "box_xyxy": [
+          0,
+          222,
+          640,
+          369
+        ],
+        "area_pixels": 3867
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "pizza",
+    "dishwasher",
+    "sink",
+    "kitchen counter",
+    "kitchen cabinet",
+    "kitchen utensil"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A young boy",
+        "pizza": "pizza with toppings",
+        "dishwasher": null,
+        "sink": null,
+        "kitchen counter": "counter",
+        "kitchen cabinet": null,
+        "kitchen utensil": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A young boy\",\n  \"pizza\": \"pizza with toppings\",\n  \"dishwasher\": null,\n  \"sink\": null,\n  \"kitchen counter\": \"counter\",\n  \"kitchen cabinet\": null,\n  \"kitchen utensil\": null\n}",
+          "generated_tokens": 60,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "pizza": null,
+        "dishwasher": null,
+        "sink": null,
+        "kitchen counter": null,
+        "kitchen cabinet": null,
+        "kitchen utensil": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"pizza\": null,\n  \"dishwasher\": null,\n  \"sink\": null,\n  \"kitchen counter\": null,\n  \"kitchen cabinet\": null,\n  \"kitchen utensil\": null\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "892",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pizza",
+        "label": "pizza",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "dishwasher",
+        "label": "dishwasher",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "kitchen counter",
+        "label": "kitchen counter",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "kitchen cabinet",
+        "label": "kitchen cabinet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "kitchen utensil",
+        "label": "kitchen utensil",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "bus",
+    "sidewalk"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bus": "A white and blue public transit bus with route number 41 heading to Mt. Airy",
+        "sidewalk": null
+      },
+      "attempts": [
+        {
+          "text": "{\"bus\":\"A white and blue public transit bus with route number 41 heading to Mt. Airy\",\"sidewalk\":null}",
+          "generated_tokens": 30,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bus": "A white bus with route number 50122 and destination \"Maryland\" is parked on the side of the road.",
+        "sidewalk": null
+      },
+      "attempts": [
+        {
+          "text": "{\"bus\":\"A white bus with route number 50122 and destination \\\"Maryland\\\" is parked on the side of the road.\",\"sidewalk\":null}",
+          "generated_tokens": 37,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "383",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bus",
+        "label": "bus",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

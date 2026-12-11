@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "water",
+    "boat",
+    "tower",
+    "clock",
+    "building",
+    "flagpole"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "water": "River Thames",
+        "boat": null,
+        "tower": "Big Ben",
+        "clock": "Big Ben",
+        "building": "Houses of Parliament",
+        "flagpole": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"water\": \"River Thames\",\n  \"boat\": null,\n  \"tower\": \"Big Ben\",\n  \"clock\": \"Big Ben\",\n  \"building\": \"Houses of Parliament\",\n  \"flagpole\": null\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "water": null,
+        "boat": null,
+        "tower": "Houses of Parliament",
+        "clock": null,
+        "building": "Westminster Abbey",
+        "flagpole": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"water\": null,\n  \"boat\": null,\n  \"tower\": \"Houses of Parliament\",\n  \"clock\": null,\n  \"building\": \"Westminster Abbey\",\n  \"flagpole\": null\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "758",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "water",
+        "label": "water",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "boat",
+        "label": "boat",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tower",
+        "label": "tower",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "clock",
+        "label": "clock",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "flagpole",
+        "label": "flagpole",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

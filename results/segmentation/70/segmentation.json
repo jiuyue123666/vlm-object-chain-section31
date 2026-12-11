@@ -1,0 +1,85 @@
+{
+  "input": {
+    "id": "70",
+    "prompts": [
+      "person",
+      "soccer ball",
+      "goalpost",
+      "fence"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/70.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 5,
+    "count": 5,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.98046875,
+        "box_xyxy": [
+          377,
+          63,
+          522,
+          390
+        ],
+        "area_pixels": 17077
+      },
+      {
+        "id": "2",
+        "prompt": "soccer ball",
+        "score": 0.9375,
+        "box_xyxy": [
+          240,
+          275,
+          267,
+          300
+        ],
+        "area_pixels": 557
+      },
+      {
+        "id": "3",
+        "prompt": "goalpost",
+        "score": 0.8984375,
+        "box_xyxy": [
+          0,
+          165,
+          51,
+          301
+        ],
+        "area_pixels": 3916
+      },
+      {
+        "id": "4",
+        "prompt": "fence",
+        "score": 0.83984375,
+        "box_xyxy": [
+          0,
+          150,
+          640,
+          305
+        ],
+        "area_pixels": 75089
+      },
+      {
+        "id": "5",
+        "prompt": "soccer ball",
+        "score": 0.796875,
+        "box_xyxy": [
+          388,
+          159,
+          426,
+          199
+        ],
+        "area_pixels": 930
+      }
+    ]
+  }
+}

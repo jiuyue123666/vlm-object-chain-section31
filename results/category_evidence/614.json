@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "sink",
+    "toilet",
+    "mirror",
+    "faucet",
+    "shower",
+    "bathroom",
+    "door",
+    "cabinet"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sink": "sink",
+        "toilet": null,
+        "mirror": null,
+        "faucet": null,
+        "shower": "shower",
+        "bathroom": "bathroom",
+        "door": null,
+        "cabinet": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sink\": \"sink\",\n  \"toilet\": null,\n  \"mirror\": null,\n  \"faucet\": null,\n  \"shower\": \"shower\",\n  \"bathroom\": \"bathroom\",\n  \"door\": null,\n  \"cabinet\": null\n}",
+          "generated_tokens": 62,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sink": null,
+        "toilet": null,
+        "mirror": null,
+        "faucet": null,
+        "shower": null,
+        "bathroom": null,
+        "door": null,
+        "cabinet": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sink\": null,\n  \"toilet\": null,\n  \"mirror\": null,\n  \"faucet\": null,\n  \"shower\": null,\n  \"bathroom\": null,\n  \"door\": null,\n  \"cabinet\": null\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "614",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "toilet",
+        "label": "toilet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "mirror",
+        "label": "mirror",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "faucet",
+        "label": "faucet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "shower",
+        "label": "shower",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bathroom",
+        "label": "bathroom",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cabinet",
+        "label": "cabinet",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "motorcycle"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "motorcycle": "Two motorcycles"
+      },
+      "attempts": [
+        {
+          "text": "{\"motorcycle\":\"Two motorcycles\"}",
+          "generated_tokens": 8,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "motorcycle": "vintage motorcycles"
+      },
+      "attempts": [
+        {
+          "text": "{\"motorcycle\":\"vintage motorcycles\"}",
+          "generated_tokens": 9,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "318",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "motorcycle",
+        "label": "motorcycle",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

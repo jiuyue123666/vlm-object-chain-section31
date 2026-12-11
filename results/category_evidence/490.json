@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "teddy bear",
+    "chair",
+    "baby",
+    "pillow"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "teddy bear": "teddy bear",
+        "chair": "wicker chair",
+        "baby": "baby",
+        "pillow": "white pillows"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"teddy bear\": \"teddy bear\",\n  \"chair\": \"wicker chair\",\n  \"baby\": \"baby\",\n  \"pillow\": \"white pillows\"\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "teddy bear": "teddy bear",
+        "chair": null,
+        "baby": "baby",
+        "pillow": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"teddy bear\": \"teddy bear\",\n  \"chair\": null,\n  \"baby\": \"baby\",\n  \"pillow\": null\n}",
+          "generated_tokens": 34,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "490",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "teddy bear",
+        "label": "teddy bear",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "baby",
+        "label": "baby",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pillow",
+        "label": "pillow",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

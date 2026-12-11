@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "sky",
+    "person",
+    "umbrella",
+    "fence",
+    "water",
+    "boat",
+    "grass"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sky": null,
+        "person": "A person",
+        "umbrella": "holding an umbrella",
+        "fence": null,
+        "water": "by a lake",
+        "boat": null,
+        "grass": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": null,\n  \"person\": \"A person\",\n  \"umbrella\": \"holding an umbrella\",\n  \"fence\": null,\n  \"water\": \"by a lake\",\n  \"boat\": null,\n  \"grass\": null\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sky": null,
+        "person": "A person",
+        "umbrella": "under an umbrella",
+        "fence": null,
+        "water": null,
+        "boat": null,
+        "grass": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": null,\n  \"person\": \"A person\",\n  \"umbrella\": \"under an umbrella\",\n  \"fence\": null,\n  \"water\": null,\n  \"boat\": null,\n  \"grass\": null\n}",
+          "generated_tokens": 52,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "807",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "umbrella",
+        "label": "umbrella",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "water",
+        "label": "water",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "boat",
+        "label": "boat",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

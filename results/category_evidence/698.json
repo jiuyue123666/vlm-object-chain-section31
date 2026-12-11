@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "sky",
+    "tree",
+    "elephant",
+    "water",
+    "grass"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sky": null,
+        "tree": "trees",
+        "elephant": "herd of elephants",
+        "water": "river",
+        "grass": "lush greenery"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": null,\n  \"tree\": \"trees\",\n  \"elephant\": \"herd of elephants\",\n  \"water\": \"river\",\n  \"grass\": \"lush greenery\"\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sky": null,
+        "tree": null,
+        "elephant": null,
+        "water": null,
+        "grass": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": null,\n  \"tree\": null,\n  \"elephant\": null,\n  \"water\": null,\n  \"grass\": null\n}",
+          "generated_tokens": 34,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "698",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "elephant",
+        "label": "elephant",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "water",
+        "label": "water",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

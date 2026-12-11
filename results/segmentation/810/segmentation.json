@@ -1,0 +1,125 @@
+{
+  "input": {
+    "id": "810",
+    "prompts": [
+      "snowboarder",
+      "snowboard",
+      "jump",
+      "block",
+      "slope",
+      "flag",
+      "audience",
+      "sky"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/810.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 426,
+    "candidates": 8,
+    "count": 8,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "sky",
+        "score": 0.94921875,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          189
+        ],
+        "area_pixels": 106599
+      },
+      {
+        "id": "2",
+        "prompt": "snowboard",
+        "score": 0.91796875,
+        "box_xyxy": [
+          319,
+          124,
+          348,
+          186
+        ],
+        "area_pixels": 480
+      },
+      {
+        "id": "3",
+        "prompt": "snowboard",
+        "score": 0.91015625,
+        "box_xyxy": [
+          202,
+          65,
+          230,
+          105
+        ],
+        "area_pixels": 568
+      },
+      {
+        "id": "4",
+        "prompt": "flag",
+        "score": 0.83984375,
+        "box_xyxy": [
+          316,
+          234,
+          328,
+          245
+        ],
+        "area_pixels": 80
+      },
+      {
+        "id": "5",
+        "prompt": "snowboarder",
+        "score": 0.734375,
+        "box_xyxy": [
+          217,
+          66,
+          273,
+          104
+        ],
+        "area_pixels": 1159
+      },
+      {
+        "id": "6",
+        "prompt": "snowboarder",
+        "score": 0.71484375,
+        "box_xyxy": [
+          332,
+          137,
+          366,
+          170
+        ],
+        "area_pixels": 709
+      },
+      {
+        "id": "7",
+        "prompt": "flag",
+        "score": 0.6796875,
+        "box_xyxy": [
+          483,
+          223,
+          487,
+          235
+        ],
+        "area_pixels": 37
+      },
+      {
+        "id": "8",
+        "prompt": "slope",
+        "score": 0.65625,
+        "box_xyxy": [
+          0,
+          154,
+          318,
+          377
+        ],
+        "area_pixels": 47247
+      }
+    ]
+  }
+}

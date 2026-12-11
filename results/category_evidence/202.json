@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "sky",
+    "street sign",
+    "car",
+    "stop sign",
+    "pole",
+    "house",
+    "tree",
+    "signpost"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sky": "clear blue sky",
+        "street sign": "directional signs",
+        "car": null,
+        "stop sign": null,
+        "pole": "red pole",
+        "house": null,
+        "tree": null,
+        "signpost": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": \"clear blue sky\",\n  \"street sign\": \"directional signs\",\n  \"car\": null,\n  \"stop sign\": null,\n  \"pole\": \"red pole\",\n  \"house\": null,\n  \"tree\": null,\n  \"signpost\": null\n}",
+          "generated_tokens": 62,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sky": "bright sky",
+        "street sign": "two blue street signs",
+        "car": null,
+        "stop sign": null,
+        "pole": null,
+        "house": null,
+        "tree": null,
+        "signpost": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": \"bright sky\",\n  \"street sign\": \"two blue street signs\",\n  \"car\": null,\n  \"stop sign\": null,\n  \"pole\": null,\n  \"house\": null,\n  \"tree\": null,\n  \"signpost\": null\n}",
+          "generated_tokens": 60,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "202",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "street sign",
+        "label": "street sign",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "stop sign",
+        "label": "stop sign",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "house",
+        "label": "house",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "signpost",
+        "label": "signpost",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

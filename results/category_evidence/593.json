@@ -1,0 +1,60 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "ski"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "snowboarder",
+        "ski": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"snowboarder\",\"ski\":null}",
+          "generated_tokens": 12,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A skier",
+        "ski": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A skier\",\"ski\":\"null\"}",
+          "generated_tokens": 12,
+          "hit_token_limit": false,
+          "parse_error": "ski: evidence must be copied from the description"
+        },
+        {
+          "text": "{\"person\":\"A skier\",\"ski\":\"null\"}",
+          "generated_tokens": 12,
+          "hit_token_limit": false,
+          "parse_error": "ski: evidence must be copied from the description"
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "593",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "ski",
+        "label": "ski",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

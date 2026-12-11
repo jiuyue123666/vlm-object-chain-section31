@@ -1,0 +1,72 @@
+{
+  "input": {
+    "id": "36",
+    "prompts": [
+      "bird",
+      "pot",
+      "tree"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/36.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 481,
+    "candidates": 4,
+    "count": 4,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "bird",
+        "score": 0.953125,
+        "box_xyxy": [
+          254,
+          164,
+          608,
+          339
+        ],
+        "area_pixels": 29412
+      },
+      {
+        "id": "2",
+        "prompt": "pot",
+        "score": 0.84375,
+        "box_xyxy": [
+          18,
+          143,
+          619,
+          465
+        ],
+        "area_pixels": 72472
+      },
+      {
+        "id": "3",
+        "prompt": "pot",
+        "score": 0.75,
+        "box_xyxy": [
+          329,
+          8,
+          628,
+          206
+        ],
+        "area_pixels": 38457
+      },
+      {
+        "id": "4",
+        "prompt": "tree",
+        "score": 0.59375,
+        "box_xyxy": [
+          147,
+          8,
+          318,
+          145
+        ],
+        "area_pixels": 22607
+      }
+    ]
+  }
+}

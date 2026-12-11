@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "surfboard",
+    "river",
+    "bridge",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "surfers",
+        "surfboard": null,
+        "river": "river",
+        "bridge": "bridge",
+        "tree": "lush greenery"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"surfers\",\n  \"surfboard\": null,\n  \"river\": \"river\",\n  \"bridge\": \"bridge\",\n  \"tree\": \"lush greenery\"\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "surfboard": null,
+        "river": null,
+        "bridge": null,
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"surfboard\": null,\n  \"river\": null,\n  \"bridge\": null,\n  \"tree\": null\n}",
+          "generated_tokens": 36,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "964",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "surfboard",
+        "label": "surfboard",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "river",
+        "label": "river",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bridge",
+        "label": "bridge",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

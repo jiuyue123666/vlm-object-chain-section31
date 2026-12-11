@@ -1,0 +1,98 @@
+{
+  "input": {
+    "id": "458",
+    "prompts": [
+      "skier",
+      "ski",
+      "ski pole",
+      "snowboarder",
+      "snowboard"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/458.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 8,
+    "count": 6,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "skier",
+        "score": 0.91796875,
+        "box_xyxy": [
+          150,
+          27,
+          280,
+          162
+        ],
+        "area_pixels": 6586
+      },
+      {
+        "id": "2",
+        "prompt": "ski pole",
+        "score": 0.90625,
+        "box_xyxy": [
+          86,
+          38,
+          153,
+          89
+        ],
+        "area_pixels": 311
+      },
+      {
+        "id": "3",
+        "prompt": "ski",
+        "score": 0.8671875,
+        "box_xyxy": [
+          128,
+          120,
+          334,
+          184
+        ],
+        "area_pixels": 2535
+      },
+      {
+        "id": "4",
+        "prompt": "snowboarder",
+        "score": 0.8359375,
+        "box_xyxy": [
+          594,
+          217,
+          640,
+          320
+        ],
+        "area_pixels": 2230
+      },
+      {
+        "id": "5",
+        "prompt": "ski",
+        "score": 0.80078125,
+        "box_xyxy": [
+          237,
+          13,
+          267,
+          216
+        ],
+        "area_pixels": 2149
+      },
+      {
+        "id": "6",
+        "prompt": "ski",
+        "score": 0.703125,
+        "box_xyxy": [
+          556,
+          311,
+          640,
+          323
+        ],
+        "area_pixels": 287
+      }
+    ]
+  }
+}

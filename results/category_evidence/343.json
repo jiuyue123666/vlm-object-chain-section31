@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "tennis court",
+    "fence",
+    "tennis racket",
+    "tennis ball"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "tennis court": "outdoor court",
+        "fence": null,
+        "tennis racket": null,
+        "tennis ball": "ball"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"tennis court\": \"outdoor court\",\n  \"fence\": null,\n  \"tennis racket\": null,\n  \"tennis ball\": \"ball\"\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "tennis court": null,
+        "fence": null,
+        "tennis racket": "racket",
+        "tennis ball": "ball"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"tennis court\": null,\n  \"fence\": null,\n  \"tennis racket\": \"racket\",\n  \"tennis ball\": \"ball\"\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "343",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "tennis court",
+        "label": "tennis court",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tennis racket",
+        "label": "tennis racket",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "tennis ball",
+        "label": "tennis ball",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

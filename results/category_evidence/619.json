@@ -1,0 +1,78 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "skateboard",
+    "shoe",
+    "concrete"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": null,
+        "skateboard": "skateboard",
+        "shoe": "worn black sneakers",
+        "concrete": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": null,\n  \"skateboard\": \"skateboard\",\n  \"shoe\": \"worn black sneakers\",\n  \"concrete\": null\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "skateboarder",
+        "skateboard": null,
+        "shoe": null,
+        "concrete": "concrete"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"skateboarder\",\n  \"skateboard\": \"null\",\n  \"shoe\": \"null\",\n  \"concrete\": \"concrete\"\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false,
+          "parse_error": "skateboard: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"person\": \"skateboarder\",\n  \"skateboard\": \"null\",\n  \"shoe\": \"null\",\n  \"concrete\": \"concrete\"\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false,
+          "parse_error": "skateboard: evidence must be copied from the description"
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "619",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "skateboard",
+        "label": "skateboard",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "shoe",
+        "label": "shoe",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "concrete",
+        "label": "concrete",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

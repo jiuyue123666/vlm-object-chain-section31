@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "knife",
+    "cake",
+    "plate"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "knife": null,
+        "cake": "A partially eaten cake",
+        "plate": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"knife\": null,\n  \"cake\": \"A partially eaten cake\",\n  \"plate\": null\n}",
+          "generated_tokens": 25,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "knife": null,
+        "cake": "A partially eaten slice of cake",
+        "plate": "a white plate"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"knife\": null,\n  \"cake\": \"A partially eaten slice of cake\",\n  \"plate\": \"a white plate\"\n}",
+          "generated_tokens": 30,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "679",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "knife",
+        "label": "knife",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cake",
+        "label": "cake",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

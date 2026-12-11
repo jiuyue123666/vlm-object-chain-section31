@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "car",
+    "cone",
+    "fire hydrant",
+    "sidewalk",
+    "bicycle"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "car": "car",
+        "cone": null,
+        "fire hydrant": "fire hydrant",
+        "sidewalk": "sidewalk",
+        "bicycle": "bicycle"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"car\": \"car\",\n  \"cone\": null,\n  \"fire hydrant\": \"fire hydrant\",\n  \"sidewalk\": \"sidewalk\",\n  \"bicycle\": \"bicycle\"\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "car": null,
+        "cone": null,
+        "fire hydrant": "A whimsical fire hydrant",
+        "sidewalk": null,
+        "bicycle": "a bicycle"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"car\": null,\n  \"cone\": null,\n  \"fire hydrant\": \"A whimsical fire hydrant\",\n  \"sidewalk\": null,\n  \"bicycle\": \"a bicycle\"\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "249",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "car",
+        "label": "car",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "cone",
+        "label": "cone",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "fire hydrant",
+        "label": "fire hydrant",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bicycle",
+        "label": "bicycle",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

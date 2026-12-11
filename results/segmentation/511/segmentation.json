@@ -1,0 +1,110 @@
+{
+  "input": {
+    "id": "511",
+    "prompts": [
+      "lamp post",
+      "street sign",
+      "building",
+      "tree",
+      "sky"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/511.jpg"
+  },
+  "target": {
+    "width": 375,
+    "height": 500,
+    "candidates": 7,
+    "count": 7,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "street sign",
+        "score": 0.94140625,
+        "box_xyxy": [
+          113,
+          293,
+          244,
+          472
+        ],
+        "area_pixels": 20640
+      },
+      {
+        "id": "2",
+        "prompt": "lamp post",
+        "score": 0.875,
+        "box_xyxy": [
+          109,
+          0,
+          240,
+          500
+        ],
+        "area_pixels": 27165
+      },
+      {
+        "id": "3",
+        "prompt": "building",
+        "score": 0.734375,
+        "box_xyxy": [
+          0,
+          66,
+          46,
+          500
+        ],
+        "area_pixels": 10439
+      },
+      {
+        "id": "4",
+        "prompt": "tree",
+        "score": 0.6640625,
+        "box_xyxy": [
+          64,
+          0,
+          375,
+          354
+        ],
+        "area_pixels": 41920
+      },
+      {
+        "id": "5",
+        "prompt": "tree",
+        "score": 0.625,
+        "box_xyxy": [
+          22,
+          125,
+          139,
+          498
+        ],
+        "area_pixels": 25883
+      },
+      {
+        "id": "6",
+        "prompt": "building",
+        "score": 0.6171875,
+        "box_xyxy": [
+          223,
+          271,
+          375,
+          500
+        ],
+        "area_pixels": 21675
+      },
+      {
+        "id": "7",
+        "prompt": "sky",
+        "score": 0.53125,
+        "box_xyxy": [
+          0,
+          0,
+          119,
+          144
+        ],
+        "area_pixels": 8484
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "donut"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "donut": null
+      },
+      "attempts": [
+        {
+          "text": "{\"donut\":null}",
+          "generated_tokens": 7,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "donut": "flaky pastry"
+      },
+      "attempts": [
+        {
+          "text": "{\"donut\":\"flaky pastry\"}",
+          "generated_tokens": 9,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "958",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "donut",
+        "label": "donut",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

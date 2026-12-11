@@ -1,0 +1,124 @@
+{
+  "input": {
+    "id": "562",
+    "prompts": [
+      "clock tower",
+      "building",
+      "street",
+      "traffic light",
+      "bus",
+      "car",
+      "airplane"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/562.jpg"
+  },
+  "target": {
+    "width": 426,
+    "height": 640,
+    "candidates": 9,
+    "count": 8,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "clock tower",
+        "score": 0.9375,
+        "box_xyxy": [
+          99,
+          133,
+          157,
+          430
+        ],
+        "area_pixels": 12595
+      },
+      {
+        "id": "2",
+        "prompt": "bus",
+        "score": 0.86328125,
+        "box_xyxy": [
+          120,
+          407,
+          236,
+          456
+        ],
+        "area_pixels": 4197
+      },
+      {
+        "id": "3",
+        "prompt": "street",
+        "score": 0.7265625,
+        "box_xyxy": [
+          1,
+          484,
+          424,
+          640
+        ],
+        "area_pixels": 49859
+      },
+      {
+        "id": "4",
+        "prompt": "traffic light",
+        "score": 0.68359375,
+        "box_xyxy": [
+          308,
+          399,
+          320,
+          428
+        ],
+        "area_pixels": 267
+      },
+      {
+        "id": "5",
+        "prompt": "building",
+        "score": 0.6796875,
+        "box_xyxy": [
+          99,
+          134,
+          419,
+          439
+        ],
+        "area_pixels": 28843
+      },
+      {
+        "id": "6",
+        "prompt": "traffic light",
+        "score": 0.640625,
+        "box_xyxy": [
+          399,
+          408,
+          411,
+          437
+        ],
+        "area_pixels": 234
+      },
+      {
+        "id": "7",
+        "prompt": "traffic light",
+        "score": 0.57421875,
+        "box_xyxy": [
+          278,
+          414,
+          294,
+          438
+        ],
+        "area_pixels": 314
+      },
+      {
+        "id": "8",
+        "prompt": "traffic light",
+        "score": 0.53515625,
+        "box_xyxy": [
+          278,
+          414,
+          287,
+          437
+        ],
+        "area_pixels": 175
+      }
+    ]
+  }
+}

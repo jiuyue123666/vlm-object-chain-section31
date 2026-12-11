@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "mirror",
+    "toilet",
+    "sink",
+    "door",
+    "pipe",
+    "window"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "mirror": "mirror",
+        "toilet": "toilet",
+        "sink": "sink",
+        "door": null,
+        "pipe": null,
+        "window": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"mirror\": \"mirror\",\n  \"toilet\": \"toilet\",\n  \"sink\": \"sink\",\n  \"door\": null,\n  \"pipe\": null,\n  \"window\": null\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "mirror": "mirror",
+        "toilet": "toilet",
+        "sink": "sink",
+        "door": null,
+        "pipe": null,
+        "window": "window"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"mirror\": \"mirror\",\n  \"toilet\": \"toilet\",\n  \"sink\": \"sink\",\n  \"door\": null,\n  \"pipe\": null,\n  \"window\": \"window\"\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "609",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "mirror",
+        "label": "mirror",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "toilet",
+        "label": "toilet",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pipe",
+        "label": "pipe",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

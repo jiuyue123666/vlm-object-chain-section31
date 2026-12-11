@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "remote",
+    "coaster",
+    "desk",
+    "paper",
+    "pen"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "remote": "remote control",
+        "coaster": "Heineken coaster",
+        "desk": "desk",
+        "paper": "papers",
+        "pen": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"remote\": \"remote control\",\n  \"coaster\": \"Heineken coaster\",\n  \"desk\": \"desk\",\n  \"paper\": \"papers\",\n  \"pen\": null\n}",
+          "generated_tokens": 42,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "remote": null,
+        "coaster": null,
+        "desk": "A cluttered desk",
+        "paper": "papers",
+        "pen": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"remote\": null,\n  \"coaster\": null,\n  \"desk\": \"A cluttered desk\",\n  \"paper\": \"papers\",\n  \"pen\": null\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "309",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "remote",
+        "label": "remote",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "coaster",
+        "label": "coaster",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "desk",
+        "label": "desk",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "paper",
+        "label": "paper",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pen",
+        "label": "pen",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

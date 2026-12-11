@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "motorcycle",
+    "car",
+    "sign",
+    "sidewalk",
+    "curb"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "motorcycle": "KTM RC8",
+        "car": null,
+        "sign": "sidewalk closure sign",
+        "sidewalk": null,
+        "curb": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"motorcycle\": \"KTM RC8\",\n  \"car\": null,\n  \"sign\": \"sidewalk closure sign\",\n  \"sidewalk\": null,\n  \"curb\": null\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "motorcycle": "A sleek black and orange motorcycle",
+        "car": null,
+        "sign": null,
+        "sidewalk": null,
+        "curb": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"motorcycle\": \"A sleek black and orange motorcycle\",\n  \"car\": null,\n  \"sign\": null,\n  \"sidewalk\": null,\n  \"curb\": null\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "783",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "motorcycle",
+        "label": "motorcycle",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "curb",
+        "label": "curb",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "status": "complete",
+  "categories": [
+    "traffic light",
+    "pole",
+    "road",
+    "sign",
+    "sidewalk",
+    "curb"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "traffic light": null,
+        "pole": "a pole",
+        "road": null,
+        "sign": "A yellow pedestrian crossing sign",
+        "sidewalk": null,
+        "curb": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"traffic light\": null,\n  \"pole\": \"a pole\",\n  \"road\": null,\n  \"sign\": \"a yellow pedestrian crossing sign\",\n  \"sidewalk\": null,\n  \"curb\": null\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false,
+          "parse_error": "sign: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"traffic light\": null,\n  \"pole\": \"a pole\",\n  \"road\": null,\n  \"sign\": \"a yellow pedestrian crossing sign\",\n  \"sidewalk\": null,\n  \"curb\": null\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false,
+          "parse_error": "sign: evidence must be copied from the description"
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "traffic light": null,
+        "pole": null,
+        "road": null,
+        "sign": null,
+        "sidewalk": null,
+        "curb": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"traffic light\": null,\n  \"pole\": null,\n  \"road\": null,\n  \"sign\": null,\n  \"sidewalk\": null,\n  \"curb\": null\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "474",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "traffic light",
+        "label": "traffic light",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "road",
+        "label": "road",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "curb",
+        "label": "curb",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "input": {
+    "id": "61",
+    "prompts": [
+      "zebra"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/61.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 1,
+    "count": 1,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "zebra",
+        "score": 0.97265625,
+        "box_xyxy": [
+          0,
+          0,
+          550,
+          398
+        ],
+        "area_pixels": 104922
+      }
+    ]
+  }
+}

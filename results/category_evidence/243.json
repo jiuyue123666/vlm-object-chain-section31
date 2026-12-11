@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "bed",
+    "table",
+    "toy",
+    "picture",
+    "window",
+    "child"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bed": "beds",
+        "table": null,
+        "toy": "stuffed animals",
+        "picture": "A black-and-white photo",
+        "window": null,
+        "child": "children"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bed\": \"beds\",\n  \"table\": null,\n  \"toy\": \"stuffed animals\",\n  \"picture\": \"A black-and-white photo\",\n  \"window\": null,\n  \"child\": \"children\"\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bed": "beds",
+        "table": null,
+        "toy": null,
+        "picture": null,
+        "window": null,
+        "child": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bed\": \"beds\",\n  \"table\": null,\n  \"toy\": null,\n  \"picture\": null,\n  \"window\": null,\n  \"child\": null\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "243",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bed",
+        "label": "bed",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "toy",
+        "label": "toy",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "picture",
+        "label": "picture",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "child",
+        "label": "child",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

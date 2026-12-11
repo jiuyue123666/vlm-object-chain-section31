@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "streetlight",
+    "car",
+    "overpass",
+    "traffic light",
+    "road"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "streetlight": null,
+        "car": "Cars",
+        "overpass": "overpass",
+        "traffic light": "traffic lights",
+        "road": "road"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"streetlight\": null,\n  \"car\": \"Cars\",\n  \"overpass\": \"overpass\",\n  \"traffic light\": \"traffic lights\",\n  \"road\": \"road\"\n}",
+          "generated_tokens": 42,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "streetlight": "illuminated lights",
+        "car": "vehicles",
+        "overpass": "complex highway interchange",
+        "traffic light": null,
+        "road": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"streetlight\": \"illuminated lights\",\n  \"car\": \"vehicles\",\n  \"overpass\": \"complex highway interchange\",\n  \"traffic light\": null,\n  \"road\": null\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "355",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "streetlight",
+        "label": "streetlight",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "overpass",
+        "label": "overpass",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "traffic light",
+        "label": "traffic light",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "road",
+        "label": "road",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

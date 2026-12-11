@@ -1,0 +1,72 @@
+{
+  "input": {
+    "id": "954",
+    "prompts": [
+      "train",
+      "railway track",
+      "grass"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/954.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 640,
+    "candidates": 4,
+    "count": 4,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "train",
+        "score": 0.9140625,
+        "box_xyxy": [
+          54,
+          103,
+          568,
+          449
+        ],
+        "area_pixels": 125476
+      },
+      {
+        "id": "2",
+        "prompt": "railway track",
+        "score": 0.828125,
+        "box_xyxy": [
+          296,
+          467,
+          581,
+          640
+        ],
+        "area_pixels": 22671
+      },
+      {
+        "id": "3",
+        "prompt": "grass",
+        "score": 0.70703125,
+        "box_xyxy": [
+          0,
+          418,
+          409,
+          640
+        ],
+        "area_pixels": 66044
+      },
+      {
+        "id": "4",
+        "prompt": "grass",
+        "score": 0.53125,
+        "box_xyxy": [
+          547,
+          445,
+          640,
+          640
+        ],
+        "area_pixels": 9288
+      }
+    ]
+  }
+}

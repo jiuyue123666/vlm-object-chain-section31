@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "cat"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cat": "A black and white cat"
+      },
+      "attempts": [
+        {
+          "text": "{\"cat\":\"A black and white cat\"}",
+          "generated_tokens": 10,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cat": "A black cat with white markings"
+      },
+      "attempts": [
+        {
+          "text": "{\"cat\":\"A black cat with white markings\"}",
+          "generated_tokens": 11,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "485",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

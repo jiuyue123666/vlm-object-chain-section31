@@ -1,0 +1,59 @@
+{
+  "input": {
+    "id": "585",
+    "prompts": [
+      "person",
+      "frisbee"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/585.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 3,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.9765625,
+        "box_xyxy": [
+          323,
+          181,
+          407,
+          313
+        ],
+        "area_pixels": 4949
+      },
+      {
+        "id": "2",
+        "prompt": "frisbee",
+        "score": 0.89453125,
+        "box_xyxy": [
+          327,
+          250,
+          350,
+          263
+        ],
+        "area_pixels": 189
+      },
+      {
+        "id": "3",
+        "prompt": "frisbee",
+        "score": 0.86328125,
+        "box_xyxy": [
+          381,
+          250,
+          398,
+          271
+        ],
+        "area_pixels": 259
+      }
+    ]
+  }
+}

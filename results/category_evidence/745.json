@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "elephant"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "elephant": "A large elephant with prominent tusks"
+      },
+      "attempts": [
+        {
+          "text": "{\"elephant\":\"A large elephant with prominent tusks\"}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "elephant": "An elephant"
+      },
+      "attempts": [
+        {
+          "text": "{\"elephant\":\"An elephant\"}",
+          "generated_tokens": 8,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "745",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "elephant",
+        "label": "elephant",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

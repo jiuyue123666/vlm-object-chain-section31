@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "umbrella"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A young boy",
+        "umbrella": "a large floral umbrella"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\": \"A young boy\", \"umbrella\": \"a large floral umbrella\"}",
+          "generated_tokens": 19,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A young child",
+        "umbrella": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A young child\",\"umbrella\":null}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "827",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "umbrella",
+        "label": "umbrella",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

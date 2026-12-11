@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "flower crown",
+    "horse",
+    "bridle",
+    "beach"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "woman",
+        "flower crown": "floral headband",
+        "horse": "horse",
+        "bridle": null,
+        "beach": "beach"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"woman\",\n  \"flower crown\": \"floral headband\",\n  \"horse\": \"horse\",\n  \"bridle\": null,\n  \"beach\": \"beach\"\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "woman",
+        "flower crown": null,
+        "horse": "horse",
+        "bridle": null,
+        "beach": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"woman\",\n  \"flower crown\": null,\n  \"horse\": \"horse\",\n  \"bridle\": null,\n  \"beach\": null\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "65",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "flower crown",
+        "label": "flower crown",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "horse",
+        "label": "horse",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bridle",
+        "label": "bridle",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "beach",
+        "label": "beach",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

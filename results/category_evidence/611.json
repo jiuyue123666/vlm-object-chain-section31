@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "road",
+    "truck",
+    "sacks",
+    "pipe"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "road": "mountain road",
+        "truck": "truck",
+        "sacks": "loaded with sacks",
+        "pipe": "carrying pipes"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"road\": \"mountain road\",\n  \"truck\": \"truck\",\n  \"sacks\": \"loaded with sacks\",\n  \"pipe\": \"carrying pipes\"\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "road": null,
+        "truck": null,
+        "sacks": null,
+        "pipe": null
+      },
+      "attempts": [
+        {
+          "text": "{\"road\":null,\"truck\":null,\"sacks\":null,\"pipe\":null}",
+          "generated_tokens": 19,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "611",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "road",
+        "label": "road",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "truck",
+        "label": "truck",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sacks",
+        "label": "sacks",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "pipe",
+        "label": "pipe",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

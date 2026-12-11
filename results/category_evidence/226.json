@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "tennis player",
+    "tennis ball",
+    "tennis court",
+    "chair",
+    "sign",
+    "tennis racket"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "tennis player": "A tennis player",
+        "tennis ball": null,
+        "tennis court": null,
+        "chair": null,
+        "sign": null,
+        "tennis racket": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"tennis player\": \"A tennis player\",\n  \"tennis ball\": null,\n  \"tennis court\": null,\n  \"chair\": null,\n  \"sign\": null,\n  \"tennis racket\": null\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "tennis player": "A tennis player",
+        "tennis ball": null,
+        "tennis court": "clay court",
+        "chair": null,
+        "sign": null,
+        "tennis racket": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"tennis player\": \"A tennis player\",\n  \"tennis ball\": null,\n  \"tennis court\": \"clay court\",\n  \"chair\": null,\n  \"sign\": null,\n  \"tennis racket\": null\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "226",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "tennis player",
+        "label": "tennis player",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tennis ball",
+        "label": "tennis ball",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tennis court",
+        "label": "tennis court",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tennis racket",
+        "label": "tennis racket",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

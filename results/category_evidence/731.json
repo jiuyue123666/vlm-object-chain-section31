@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "hat",
+    "person",
+    "umbrella",
+    "skirt",
+    "shirt"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "hat": null,
+        "person": "A man",
+        "umbrella": "polka-dot umbrella",
+        "skirt": null,
+        "shirt": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"hat\": null,\n  \"person\": \"A man\",\n  \"umbrella\": \"polka-dot umbrella\",\n  \"skirt\": null,\n  \"shirt\": null\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "hat": "large hat",
+        "person": "A person",
+        "umbrella": "umbrella",
+        "skirt": "striped dress",
+        "shirt": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"hat\": \"large hat\",\n  \"person\": \"A person\",\n  \"umbrella\": \"umbrella\",\n  \"skirt\": \"striped dress\",\n  \"shirt\": null\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "731",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "hat",
+        "label": "hat",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "umbrella",
+        "label": "umbrella",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "skirt",
+        "label": "skirt",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "shirt",
+        "label": "shirt",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

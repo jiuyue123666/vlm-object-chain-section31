@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "ring",
+    "hot dog"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A man with glasses and a beard",
+        "ring": null,
+        "hot dog": "hot dog topped with mustard"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A man with glasses and a beard\", \"ring\":null, \"hot dog\":\"hot dog topped with mustard\"}",
+          "generated_tokens": 27,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A man",
+        "ring": null,
+        "hot dog": "giant hot dog"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A man\",\"ring\":null,\"hot dog\":\"giant hot dog\"}",
+          "generated_tokens": 19,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "915",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "ring",
+        "label": "ring",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "hot dog",
+        "label": "hot dog",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

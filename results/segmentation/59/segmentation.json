@@ -1,0 +1,192 @@
+{
+  "input": {
+    "id": "59",
+    "prompts": [
+      "broccoli",
+      "pasta",
+      "plate"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/59.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 479,
+    "candidates": 14,
+    "count": 14,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "plate",
+        "score": 0.9140625,
+        "box_xyxy": [
+          0,
+          0,
+          340,
+          478
+        ],
+        "area_pixels": 65706
+      },
+      {
+        "id": "2",
+        "prompt": "broccoli",
+        "score": 0.90625,
+        "box_xyxy": [
+          239,
+          168,
+          419,
+          371
+        ],
+        "area_pixels": 22619
+      },
+      {
+        "id": "3",
+        "prompt": "broccoli",
+        "score": 0.875,
+        "box_xyxy": [
+          461,
+          205,
+          640,
+          479
+        ],
+        "area_pixels": 27672
+      },
+      {
+        "id": "4",
+        "prompt": "broccoli",
+        "score": 0.86328125,
+        "box_xyxy": [
+          151,
+          0,
+          244,
+          67
+        ],
+        "area_pixels": 4301
+      },
+      {
+        "id": "5",
+        "prompt": "broccoli",
+        "score": 0.84765625,
+        "box_xyxy": [
+          311,
+          16,
+          534,
+          210
+        ],
+        "area_pixels": 25857
+      },
+      {
+        "id": "6",
+        "prompt": "broccoli",
+        "score": 0.82421875,
+        "box_xyxy": [
+          110,
+          71,
+          246,
+          223
+        ],
+        "area_pixels": 13084
+      },
+      {
+        "id": "7",
+        "prompt": "broccoli",
+        "score": 0.8046875,
+        "box_xyxy": [
+          492,
+          0,
+          640,
+          145
+        ],
+        "area_pixels": 12894
+      },
+      {
+        "id": "8",
+        "prompt": "broccoli",
+        "score": 0.59375,
+        "box_xyxy": [
+          230,
+          58,
+          294,
+          110
+        ],
+        "area_pixels": 1384
+      },
+      {
+        "id": "9",
+        "prompt": "broccoli",
+        "score": 0.5859375,
+        "box_xyxy": [
+          244,
+          0,
+          282,
+          31
+        ],
+        "area_pixels": 749
+      },
+      {
+        "id": "10",
+        "prompt": "broccoli",
+        "score": 0.57421875,
+        "box_xyxy": [
+          366,
+          0,
+          404,
+          20
+        ],
+        "area_pixels": 529
+      },
+      {
+        "id": "11",
+        "prompt": "broccoli",
+        "score": 0.55859375,
+        "box_xyxy": [
+          534,
+          180,
+          598,
+          267
+        ],
+        "area_pixels": 3487
+      },
+      {
+        "id": "12",
+        "prompt": "pasta",
+        "score": 0.55859375,
+        "box_xyxy": [
+          108,
+          110,
+          333,
+          361
+        ],
+        "area_pixels": 17158
+      },
+      {
+        "id": "13",
+        "prompt": "pasta",
+        "score": 0.54296875,
+        "box_xyxy": [
+          114,
+          1,
+          633,
+          478
+        ],
+        "area_pixels": 82635
+      },
+      {
+        "id": "14",
+        "prompt": "pasta",
+        "score": 0.51953125,
+        "box_xyxy": [
+          95,
+          69,
+          142,
+          112
+        ],
+        "area_pixels": 1460
+      }
+    ]
+  }
+}

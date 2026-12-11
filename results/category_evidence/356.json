@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "cat",
+    "remote",
+    "couch"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cat": "A cat",
+        "remote": "a remote control",
+        "couch": "black couch"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": \"A cat\",\n  \"remote\": \"a remote control\",\n  \"couch\": \"black couch\"\n}",
+          "generated_tokens": 29,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cat": "A cat lounges",
+        "remote": "a remote control",
+        "couch": "on a couch"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": \"A cat lounges\",\n  \"remote\": \"a remote control\",\n  \"couch\": \"on a couch\"\n}",
+          "generated_tokens": 32,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "356",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "remote",
+        "label": "remote",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "couch",
+        "label": "couch",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "cat",
+    "windshield",
+    "road",
+    "car",
+    "dashboard",
+    "trees"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cat": "tabby cat",
+        "windshield": null,
+        "road": null,
+        "car": "dashboard",
+        "dashboard": "dashboard",
+        "trees": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": \"tabby cat\",\n  \"windshield\": null,\n  \"road\": null,\n  \"car\": \"dashboard\",\n  \"dashboard\": \"dashboard\",\n  \"trees\": null\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cat": "A cat",
+        "windshield": null,
+        "road": null,
+        "car": "roof of a moving car",
+        "dashboard": null,
+        "trees": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": \"A cat\",\n  \"windshield\": null,\n  \"road\": null,\n  \"car\": \"roof of a moving car\",\n  \"dashboard\": null,\n  \"trees\": null\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "893",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "windshield",
+        "label": "windshield",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "road",
+        "label": "road",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "dashboard",
+        "label": "dashboard",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "trees",
+        "label": "trees",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

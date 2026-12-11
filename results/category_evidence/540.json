@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "faucet",
+    "person",
+    "plant",
+    "cutting board",
+    "sink",
+    "wall"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "faucet": null,
+        "person": "woman",
+        "plant": null,
+        "cutting board": "wooden cutting board",
+        "sink": "sink",
+        "wall": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"faucet\": null,\n  \"person\": \"woman\",\n  \"plant\": null,\n  \"cutting board\": \"wooden cutting board\",\n  \"sink\": \"sink\",\n  \"wall\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "faucet": "modern faucet with a circular design",
+        "person": "A person",
+        "plant": "plants",
+        "cutting board": null,
+        "sink": null,
+        "wall": "wall"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"faucet\": \"modern faucet with a circular design\",\n  \"person\": \"A person\",\n  \"plant\": \"plants\",\n  \"cutting board\": null,\n  \"sink\": null,\n  \"wall\": \"wall\"\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "540",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "faucet",
+        "label": "faucet",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "plant",
+        "label": "plant",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "cutting board",
+        "label": "cutting board",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

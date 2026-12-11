@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "stop sign",
+    "car",
+    "street sign",
+    "road",
+    "pole",
+    "mountain",
+    "tree",
+    "sidewalk"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "stop sign": "A stop sign",
+        "car": null,
+        "street sign": "No Stopping Any Time",
+        "road": null,
+        "pole": null,
+        "mountain": "mountains",
+        "tree": "trees",
+        "sidewalk": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"stop sign\": \"A stop sign\",\n  \"car\": null,\n  \"street sign\": \"No Stopping Any Time\",\n  \"road\": null,\n  \"pole\": null,\n  \"mountain\": \"mountains\",\n  \"tree\": \"trees\",\n  \"sidewalk\": null\n}",
+          "generated_tokens": 67,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "stop sign": "A stop sign",
+        "car": null,
+        "street sign": null,
+        "road": "a road",
+        "pole": null,
+        "mountain": null,
+        "tree": null,
+        "sidewalk": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"stop sign\": \"A stop sign\",\n  \"car\": null,\n  \"street sign\": null,\n  \"road\": \"a road\",\n  \"pole\": null,\n  \"mountain\": null,\n  \"tree\": null,\n  \"sidewalk\": null\n}",
+          "generated_tokens": 61,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "676",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "stop sign",
+        "label": "stop sign",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "street sign",
+        "label": "street sign",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "road",
+        "label": "road",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "mountain",
+        "label": "mountain",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

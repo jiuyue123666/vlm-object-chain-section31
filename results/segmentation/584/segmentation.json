@@ -1,0 +1,245 @@
+{
+  "input": {
+    "id": "584",
+    "prompts": [
+      "cabinet",
+      "stove",
+      "refrigerator",
+      "chair",
+      "table",
+      "ceiling fan",
+      "window",
+      "plate"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/584.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 18,
+    "count": 18,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "chair",
+        "score": 0.9609375,
+        "box_xyxy": [
+          70,
+          309,
+          221,
+          480
+        ],
+        "area_pixels": 16995
+      },
+      {
+        "id": "2",
+        "prompt": "chair",
+        "score": 0.95703125,
+        "box_xyxy": [
+          0,
+          317,
+          86,
+          480
+        ],
+        "area_pixels": 5499
+      },
+      {
+        "id": "3",
+        "prompt": "ceiling fan",
+        "score": 0.94921875,
+        "box_xyxy": [
+          267,
+          105,
+          402,
+          160
+        ],
+        "area_pixels": 2475
+      },
+      {
+        "id": "4",
+        "prompt": "refrigerator",
+        "score": 0.9375,
+        "box_xyxy": [
+          520,
+          179,
+          580,
+          415
+        ],
+        "area_pixels": 10565
+      },
+      {
+        "id": "5",
+        "prompt": "plate",
+        "score": 0.921875,
+        "box_xyxy": [
+          461,
+          144,
+          501,
+          174
+        ],
+        "area_pixels": 945
+      },
+      {
+        "id": "6",
+        "prompt": "plate",
+        "score": 0.890625,
+        "box_xyxy": [
+          530,
+          133,
+          555,
+          169
+        ],
+        "area_pixels": 684
+      },
+      {
+        "id": "7",
+        "prompt": "window",
+        "score": 0.84765625,
+        "box_xyxy": [
+          461,
+          214,
+          512,
+          276
+        ],
+        "area_pixels": 2723
+      },
+      {
+        "id": "8",
+        "prompt": "cabinet",
+        "score": 0.82421875,
+        "box_xyxy": [
+          12,
+          152,
+          85,
+          254
+        ],
+        "area_pixels": 6615
+      },
+      {
+        "id": "9",
+        "prompt": "cabinet",
+        "score": 0.82421875,
+        "box_xyxy": [
+          266,
+          172,
+          342,
+          246
+        ],
+        "area_pixels": 5144
+      },
+      {
+        "id": "10",
+        "prompt": "cabinet",
+        "score": 0.796875,
+        "box_xyxy": [
+          430,
+          291,
+          456,
+          378
+        ],
+        "area_pixels": 1798
+      },
+      {
+        "id": "11",
+        "prompt": "chair",
+        "score": 0.796875,
+        "box_xyxy": [
+          220,
+          301,
+          381,
+          480
+        ],
+        "area_pixels": 22398
+      },
+      {
+        "id": "12",
+        "prompt": "cabinet",
+        "score": 0.77734375,
+        "box_xyxy": [
+          339,
+          168,
+          412,
+          213
+        ],
+        "area_pixels": 2997
+      },
+      {
+        "id": "13",
+        "prompt": "window",
+        "score": 0.7734375,
+        "box_xyxy": [
+          166,
+          204,
+          249,
+          270
+        ],
+        "area_pixels": 4020
+      },
+      {
+        "id": "14",
+        "prompt": "cabinet",
+        "score": 0.76953125,
+        "box_xyxy": [
+          85,
+          174,
+          130,
+          253
+        ],
+        "area_pixels": 3244
+      },
+      {
+        "id": "15",
+        "prompt": "stove",
+        "score": 0.72265625,
+        "box_xyxy": [
+          342,
+          258,
+          434,
+          387
+        ],
+        "area_pixels": 7847
+      },
+      {
+        "id": "16",
+        "prompt": "cabinet",
+        "score": 0.703125,
+        "box_xyxy": [
+          411,
+          166,
+          437,
+          240
+        ],
+        "area_pixels": 1583
+      },
+      {
+        "id": "17",
+        "prompt": "cabinet",
+        "score": 0.6171875,
+        "box_xyxy": [
+          127,
+          186,
+          152,
+          253
+        ],
+        "area_pixels": 1423
+      },
+      {
+        "id": "18",
+        "prompt": "plate",
+        "score": 0.515625,
+        "box_xyxy": [
+          357,
+          303,
+          376,
+          313
+        ],
+        "area_pixels": 148
+      }
+    ]
+  }
+}

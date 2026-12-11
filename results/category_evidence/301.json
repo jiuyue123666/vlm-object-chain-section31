@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "dog",
+    "person",
+    "shoe",
+    "sock",
+    "sandal"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "dog": "A small brown dog",
+        "person": "people",
+        "shoe": null,
+        "sock": null,
+        "sandal": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"dog\": \"A small brown dog\",\n  \"person\": \"people\",\n  \"shoe\": null,\n  \"sock\": null,\n  \"sandal\": null\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "dog": "dog swimming",
+        "person": "A person",
+        "shoe": null,
+        "sock": null,
+        "sandal": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"dog\": \"dog swimming\",\n  \"person\": \"A person\",\n  \"shoe\": null,\n  \"sock\": null,\n  \"sandal\": null\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "301",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "dog",
+        "label": "dog",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "shoe",
+        "label": "shoe",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sock",
+        "label": "sock",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sandal",
+        "label": "sandal",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

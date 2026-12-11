@@ -1,0 +1,221 @@
+{
+  "input": {
+    "id": "802",
+    "prompts": [
+      "person",
+      "sandwich",
+      "glass",
+      "cup",
+      "knife",
+      "fork",
+      "plate",
+      "tomato"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/802.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 19,
+    "count": 16,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.9765625,
+        "box_xyxy": [
+          8,
+          0,
+          389,
+          459
+        ],
+        "area_pixels": 67614
+      },
+      {
+        "id": "2",
+        "prompt": "cup",
+        "score": 0.9609375,
+        "box_xyxy": [
+          234,
+          422,
+          362,
+          574
+        ],
+        "area_pixels": 11882
+      },
+      {
+        "id": "3",
+        "prompt": "tomato",
+        "score": 0.93359375,
+        "box_xyxy": [
+          215,
+          602,
+          258,
+          640
+        ],
+        "area_pixels": 1363
+      },
+      {
+        "id": "4",
+        "prompt": "tomato",
+        "score": 0.91796875,
+        "box_xyxy": [
+          96,
+          312,
+          127,
+          342
+        ],
+        "area_pixels": 736
+      },
+      {
+        "id": "5",
+        "prompt": "plate",
+        "score": 0.91015625,
+        "box_xyxy": [
+          25,
+          353,
+          213,
+          443
+        ],
+        "area_pixels": 1752
+      },
+      {
+        "id": "6",
+        "prompt": "glass",
+        "score": 0.90625,
+        "box_xyxy": [
+          180,
+          311,
+          305,
+          499
+        ],
+        "area_pixels": 10577
+      },
+      {
+        "id": "7",
+        "prompt": "cup",
+        "score": 0.90625,
+        "box_xyxy": [
+          0,
+          385,
+          98,
+          524
+        ],
+        "area_pixels": 10960
+      },
+      {
+        "id": "8",
+        "prompt": "cup",
+        "score": 0.8984375,
+        "box_xyxy": [
+          0,
+          248,
+          32,
+          354
+        ],
+        "area_pixels": 1838
+      },
+      {
+        "id": "9",
+        "prompt": "plate",
+        "score": 0.8671875,
+        "box_xyxy": [
+          0,
+          527,
+          374,
+          640
+        ],
+        "area_pixels": 3596
+      },
+      {
+        "id": "10",
+        "prompt": "knife",
+        "score": 0.80078125,
+        "box_xyxy": [
+          322,
+          578,
+          344,
+          640
+        ],
+        "area_pixels": 817
+      },
+      {
+        "id": "11",
+        "prompt": "sandwich",
+        "score": 0.76171875,
+        "box_xyxy": [
+          144,
+          564,
+          297,
+          640
+        ],
+        "area_pixels": 5707
+      },
+      {
+        "id": "12",
+        "prompt": "fork",
+        "score": 0.7421875,
+        "box_xyxy": [
+          330,
+          612,
+          365,
+          640
+        ],
+        "area_pixels": 641
+      },
+      {
+        "id": "13",
+        "prompt": "sandwich",
+        "score": 0.734375,
+        "box_xyxy": [
+          31,
+          302,
+          209,
+          438
+        ],
+        "area_pixels": 14649
+      },
+      {
+        "id": "14",
+        "prompt": "person",
+        "score": 0.61328125,
+        "box_xyxy": [
+          407,
+          265,
+          473,
+          376
+        ],
+        "area_pixels": 3270
+      },
+      {
+        "id": "15",
+        "prompt": "tomato",
+        "score": 0.5234375,
+        "box_xyxy": [
+          293,
+          275,
+          334,
+          314
+        ],
+        "area_pixels": 926
+      },
+      {
+        "id": "16",
+        "prompt": "sandwich",
+        "score": 0.5078125,
+        "box_xyxy": [
+          265,
+          268,
+          353,
+          356
+        ],
+        "area_pixels": 4950
+      }
+    ]
+  }
+}

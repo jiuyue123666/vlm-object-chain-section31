@@ -1,0 +1,183 @@
+{
+  "input": {
+    "id": "415",
+    "prompts": [
+      "person",
+      "bicycle",
+      "backpack",
+      "sidewalk",
+      "curb",
+      "fence"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/415.jpg"
+  },
+  "target": {
+    "width": 500,
+    "height": 351,
+    "candidates": 13,
+    "count": 13,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.984375,
+        "box_xyxy": [
+          0,
+          9,
+          129,
+          351
+        ],
+        "area_pixels": 35077
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.9765625,
+        "box_xyxy": [
+          152,
+          25,
+          228,
+          243
+        ],
+        "area_pixels": 9486
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.96484375,
+        "box_xyxy": [
+          426,
+          44,
+          500,
+          351
+        ],
+        "area_pixels": 16027
+      },
+      {
+        "id": "4",
+        "prompt": "bicycle",
+        "score": 0.9453125,
+        "box_xyxy": [
+          333,
+          117,
+          423,
+          226
+        ],
+        "area_pixels": 4533
+      },
+      {
+        "id": "5",
+        "prompt": "person",
+        "score": 0.94140625,
+        "box_xyxy": [
+          238,
+          171,
+          315,
+          283
+        ],
+        "area_pixels": 4654
+      },
+      {
+        "id": "6",
+        "prompt": "bicycle",
+        "score": 0.91015625,
+        "box_xyxy": [
+          112,
+          114,
+          176,
+          241
+        ],
+        "area_pixels": 3480
+      },
+      {
+        "id": "7",
+        "prompt": "backpack",
+        "score": 0.90625,
+        "box_xyxy": [
+          264,
+          258,
+          314,
+          309
+        ],
+        "area_pixels": 2039
+      },
+      {
+        "id": "8",
+        "prompt": "sidewalk",
+        "score": 0.875,
+        "box_xyxy": [
+          120,
+          222,
+          434,
+          319
+        ],
+        "area_pixels": 15647
+      },
+      {
+        "id": "9",
+        "prompt": "fence",
+        "score": 0.859375,
+        "box_xyxy": [
+          0,
+          0,
+          498,
+          125
+        ],
+        "area_pixels": 33043
+      },
+      {
+        "id": "10",
+        "prompt": "curb",
+        "score": 0.828125,
+        "box_xyxy": [
+          120,
+          262,
+          435,
+          319
+        ],
+        "area_pixels": 6569
+      },
+      {
+        "id": "11",
+        "prompt": "backpack",
+        "score": 0.609375,
+        "box_xyxy": [
+          401,
+          135,
+          494,
+          252
+        ],
+        "area_pixels": 2693
+      },
+      {
+        "id": "12",
+        "prompt": "backpack",
+        "score": 0.56640625,
+        "box_xyxy": [
+          400,
+          134,
+          436,
+          208
+        ],
+        "area_pixels": 1616
+      },
+      {
+        "id": "13",
+        "prompt": "backpack",
+        "score": 0.5390625,
+        "box_xyxy": [
+          401,
+          106,
+          500,
+          252
+        ],
+        "area_pixels": 3588
+      }
+    ]
+  }
+}

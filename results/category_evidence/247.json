@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "tie",
+    "lamp",
+    "chair",
+    "suit",
+    "table",
+    "flower"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A man",
+        "tie": "tie",
+        "lamp": "dimly lit",
+        "chair": null,
+        "suit": "suit",
+        "table": "table",
+        "flower": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A man\",\n  \"tie\": \"tie\",\n  \"lamp\": \"dimly lit\",\n  \"chair\": null,\n  \"suit\": \"suit\",\n  \"table\": \"table\",\n  \"flower\": null\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A woman in a floral dress stands near a man in a suit",
+        "tie": null,
+        "lamp": null,
+        "chair": null,
+        "suit": "a man in a suit",
+        "table": "guests seated at tables",
+        "flower": "floral dress"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A woman in a floral dress stands near a man in a suit\",\n  \"tie\": null,\n  \"lamp\": null,\n  \"chair\": null,\n  \"suit\": \"a man in a suit\",\n  \"table\": \"guests seated at tables\",\n  \"flower\": \"floral dress\"\n}",
+          "generated_tokens": 71,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "247",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tie",
+        "label": "tie",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "suit",
+        "label": "suit",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "flower",
+        "label": "flower",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

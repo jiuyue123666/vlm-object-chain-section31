@@ -1,0 +1,72 @@
+{
+  "input": {
+    "id": "283",
+    "prompts": [
+      "bathtub",
+      "toilet",
+      "sink"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/283.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 4,
+    "count": 4,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "toilet",
+        "score": 0.9765625,
+        "box_xyxy": [
+          248,
+          152,
+          545,
+          480
+        ],
+        "area_pixels": 49811
+      },
+      {
+        "id": "2",
+        "prompt": "bathtub",
+        "score": 0.97265625,
+        "box_xyxy": [
+          0,
+          129,
+          352,
+          268
+        ],
+        "area_pixels": 26188
+      },
+      {
+        "id": "3",
+        "prompt": "sink",
+        "score": 0.75390625,
+        "box_xyxy": [
+          531,
+          282,
+          640,
+          395
+        ],
+        "area_pixels": 7381
+      },
+      {
+        "id": "4",
+        "prompt": "sink",
+        "score": 0.6875,
+        "box_xyxy": [
+          448,
+          246,
+          640,
+          449
+        ],
+        "area_pixels": 20714
+      }
+    ]
+  }
+}

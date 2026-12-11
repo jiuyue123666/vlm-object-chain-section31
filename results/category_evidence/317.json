@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "refrigerator",
+    "vase",
+    "microwave",
+    "light",
+    "window",
+    "plant",
+    "shelf",
+    "picture"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "refrigerator": null,
+        "vase": "vase of flowers",
+        "microwave": "microwave",
+        "light": null,
+        "window": "near a window",
+        "plant": null,
+        "shelf": null,
+        "picture": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"refrigerator\": null,\n  \"vase\": \"vase of flowers\",\n  \"microwave\": \"microwave\",\n  \"light\": null,\n  \"window\": \"near a window\",\n  \"plant\": null,\n  \"shelf\": null,\n  \"picture\": null\n}",
+          "generated_tokens": 64,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "refrigerator": null,
+        "vase": "vase",
+        "microwave": null,
+        "light": null,
+        "window": "window",
+        "plant": "plants",
+        "shelf": null,
+        "picture": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"refrigerator\": null,\n  \"vase\": \"vase\",\n  \"microwave\": null,\n  \"light\": null,\n  \"window\": \"window\",\n  \"plant\": \"plants\",\n  \"shelf\": null,\n  \"picture\": null\n}",
+          "generated_tokens": 59,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "317",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "refrigerator",
+        "label": "refrigerator",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "vase",
+        "label": "vase",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "microwave",
+        "label": "microwave",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "light",
+        "label": "light",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "plant",
+        "label": "plant",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "shelf",
+        "label": "shelf",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "picture",
+        "label": "picture",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "plate",
+    "hot dog",
+    "book",
+    "mustard",
+    "bun"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "plate": "a black plate",
+        "hot dog": "hot dogs",
+        "book": null,
+        "mustard": "mustard",
+        "bun": "buns"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": \"a black plate\",\n  \"hot dog\": \"hot dogs\",\n  \"book\": null,\n  \"mustard\": \"mustard\",\n  \"bun\": \"buns\"\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "plate": null,
+        "hot dog": "hot dogs",
+        "book": null,
+        "mustard": "mustard",
+        "bun": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": null,\n  \"hot dog\": \"hot dogs\",\n  \"book\": null,\n  \"mustard\": \"mustard\",\n  \"bun\": null\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "236",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "hot dog",
+        "label": "hot dog",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "book",
+        "label": "book",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "mustard",
+        "label": "mustard",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bun",
+        "label": "bun",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

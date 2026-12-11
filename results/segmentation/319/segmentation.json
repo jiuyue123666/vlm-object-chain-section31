@@ -1,0 +1,184 @@
+{
+  "input": {
+    "id": "319",
+    "prompts": [
+      "bowl",
+      "plate",
+      "spoon",
+      "vegetable",
+      "meat",
+      "soup",
+      "table"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/319.jpg"
+  },
+  "target": {
+    "width": 612,
+    "height": 612,
+    "candidates": 16,
+    "count": 13,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "spoon",
+        "score": 0.97265625,
+        "box_xyxy": [
+          265,
+          415,
+          499,
+          566
+        ],
+        "area_pixels": 11756
+      },
+      {
+        "id": "2",
+        "prompt": "bowl",
+        "score": 0.9375,
+        "box_xyxy": [
+          96,
+          323,
+          336,
+          572
+        ],
+        "area_pixels": 38191
+      },
+      {
+        "id": "3",
+        "prompt": "table",
+        "score": 0.9375,
+        "box_xyxy": [
+          0,
+          0,
+          612,
+          610
+        ],
+        "area_pixels": 197282
+      },
+      {
+        "id": "4",
+        "prompt": "bowl",
+        "score": 0.93359375,
+        "box_xyxy": [
+          120,
+          122,
+          340,
+          330
+        ],
+        "area_pixels": 14860
+      },
+      {
+        "id": "5",
+        "prompt": "bowl",
+        "score": 0.9296875,
+        "box_xyxy": [
+          324,
+          28,
+          545,
+          240
+        ],
+        "area_pixels": 14920
+      },
+      {
+        "id": "6",
+        "prompt": "bowl",
+        "score": 0.89453125,
+        "box_xyxy": [
+          311,
+          241,
+          541,
+          468
+        ],
+        "area_pixels": 9074
+      },
+      {
+        "id": "7",
+        "prompt": "vegetable",
+        "score": 0.8515625,
+        "box_xyxy": [
+          323,
+          237,
+          550,
+          454
+        ],
+        "area_pixels": 31514
+      },
+      {
+        "id": "8",
+        "prompt": "meat",
+        "score": 0.69921875,
+        "box_xyxy": [
+          344,
+          54,
+          521,
+          229
+        ],
+        "area_pixels": 21407
+      },
+      {
+        "id": "9",
+        "prompt": "vegetable",
+        "score": 0.640625,
+        "box_xyxy": [
+          369,
+          88,
+          387,
+          136
+        ],
+        "area_pixels": 365
+      },
+      {
+        "id": "10",
+        "prompt": "vegetable",
+        "score": 0.60546875,
+        "box_xyxy": [
+          437,
+          74,
+          475,
+          88
+        ],
+        "area_pixels": 380
+      },
+      {
+        "id": "11",
+        "prompt": "vegetable",
+        "score": 0.5234375,
+        "box_xyxy": [
+          438,
+          89,
+          463,
+          126
+        ],
+        "area_pixels": 285
+      },
+      {
+        "id": "12",
+        "prompt": "meat",
+        "score": 0.51171875,
+        "box_xyxy": [
+          221,
+          393,
+          298,
+          439
+        ],
+        "area_pixels": 2310
+      },
+      {
+        "id": "13",
+        "prompt": "vegetable",
+        "score": 0.5078125,
+        "box_xyxy": [
+          466,
+          133,
+          491,
+          161
+        ],
+        "area_pixels": 527
+      }
+    ]
+  }
+}

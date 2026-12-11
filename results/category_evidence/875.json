@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "keyboard",
+    "mouse",
+    "monitor",
+    "wall",
+    "desk",
+    "shelf"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "keyboard": "keyboard",
+        "mouse": "mouse",
+        "monitor": "monitor",
+        "wall": null,
+        "desk": "desk",
+        "shelf": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"keyboard\": \"keyboard\",\n  \"mouse\": \"mouse\",\n  \"monitor\": \"monitor\",\n  \"wall\": null,\n  \"desk\": \"desk\",\n  \"shelf\": null\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "keyboard": null,
+        "mouse": null,
+        "monitor": null,
+        "wall": null,
+        "desk": "desk",
+        "shelf": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"keyboard\": null,\n  \"mouse\": null,\n  \"monitor\": null,\n  \"wall\": null,\n  \"desk\": \"desk\",\n  \"shelf\": null\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "875",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "keyboard",
+        "label": "keyboard",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "mouse",
+        "label": "mouse",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "monitor",
+        "label": "monitor",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "desk",
+        "label": "desk",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "shelf",
+        "label": "shelf",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

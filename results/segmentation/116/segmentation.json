@@ -1,0 +1,221 @@
+{
+  "input": {
+    "id": "116",
+    "prompts": [
+      "stop sign",
+      "shopping cart",
+      "fire hydrant",
+      "parking lot",
+      "sidewalk",
+      "tree",
+      "building",
+      "street"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/116.jpg"
+  },
+  "target": {
+    "width": 389,
+    "height": 500,
+    "candidates": 17,
+    "count": 16,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "stop sign",
+        "score": 0.96875,
+        "box_xyxy": [
+          140,
+          13,
+          237,
+          106
+        ],
+        "area_pixels": 7271
+      },
+      {
+        "id": "2",
+        "prompt": "shopping cart",
+        "score": 0.88671875,
+        "box_xyxy": [
+          200,
+          306,
+          347,
+          500
+        ],
+        "area_pixels": 16902
+      },
+      {
+        "id": "3",
+        "prompt": "tree",
+        "score": 0.8203125,
+        "box_xyxy": [
+          0,
+          119,
+          50,
+          242
+        ],
+        "area_pixels": 4312
+      },
+      {
+        "id": "4",
+        "prompt": "tree",
+        "score": 0.76953125,
+        "box_xyxy": [
+          44,
+          141,
+          134,
+          282
+        ],
+        "area_pixels": 6352
+      },
+      {
+        "id": "5",
+        "prompt": "sidewalk",
+        "score": 0.6953125,
+        "box_xyxy": [
+          18,
+          278,
+          358,
+          500
+        ],
+        "area_pixels": 4010
+      },
+      {
+        "id": "6",
+        "prompt": "tree",
+        "score": 0.67578125,
+        "box_xyxy": [
+          333,
+          162,
+          355,
+          261
+        ],
+        "area_pixels": 1248
+      },
+      {
+        "id": "7",
+        "prompt": "tree",
+        "score": 0.66015625,
+        "box_xyxy": [
+          74,
+          0,
+          389,
+          292
+        ],
+        "area_pixels": 26456
+      },
+      {
+        "id": "8",
+        "prompt": "tree",
+        "score": 0.6328125,
+        "box_xyxy": [
+          238,
+          167,
+          295,
+          265
+        ],
+        "area_pixels": 2755
+      },
+      {
+        "id": "9",
+        "prompt": "street",
+        "score": 0.6328125,
+        "box_xyxy": [
+          0,
+          296,
+          230,
+          500
+        ],
+        "area_pixels": 28460
+      },
+      {
+        "id": "10",
+        "prompt": "sidewalk",
+        "score": 0.60546875,
+        "box_xyxy": [
+          0,
+          277,
+          358,
+          306
+        ],
+        "area_pixels": 2669
+      },
+      {
+        "id": "11",
+        "prompt": "tree",
+        "score": 0.5859375,
+        "box_xyxy": [
+          142,
+          153,
+          229,
+          251
+        ],
+        "area_pixels": 4711
+      },
+      {
+        "id": "12",
+        "prompt": "tree",
+        "score": 0.55078125,
+        "box_xyxy": [
+          37,
+          225,
+          80,
+          251
+        ],
+        "area_pixels": 628
+      },
+      {
+        "id": "13",
+        "prompt": "tree",
+        "score": 0.53125,
+        "box_xyxy": [
+          153,
+          231,
+          187,
+          258
+        ],
+        "area_pixels": 531
+      },
+      {
+        "id": "14",
+        "prompt": "tree",
+        "score": 0.5234375,
+        "box_xyxy": [
+          240,
+          213,
+          265,
+          255
+        ],
+        "area_pixels": 670
+      },
+      {
+        "id": "15",
+        "prompt": "tree",
+        "score": 0.5078125,
+        "box_xyxy": [
+          197,
+          164,
+          229,
+          252
+        ],
+        "area_pixels": 1650
+      },
+      {
+        "id": "16",
+        "prompt": "tree",
+        "score": 0.5078125,
+        "box_xyxy": [
+          212,
+          218,
+          243,
+          252
+        ],
+        "area_pixels": 658
+      }
+    ]
+  }
+}

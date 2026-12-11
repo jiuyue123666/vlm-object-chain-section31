@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "bus",
+    "window",
+    "building",
+    "sign",
+    "sidewalk",
+    "reflection"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bus": "A teal bus",
+        "window": null,
+        "building": null,
+        "sign": "\"New York Hip Hop\"",
+        "sidewalk": null,
+        "reflection": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": \"A teal bus\",\n  \"window\": null,\n  \"building\": null,\n  \"sign\": \"\\\"New York Hip Hop\\\"\",\n  \"sidewalk\": null,\n  \"reflection\": null\n}",
+          "generated_tokens": 48,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bus": "A bus",
+        "window": null,
+        "building": null,
+        "sign": "TOKYO",
+        "sidewalk": null,
+        "reflection": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": \"A bus\",\n  \"window\": null,\n  \"building\": null,\n  \"sign\": \"TOKYO\",\n  \"sidewalk\": null,\n  \"reflection\": null\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "897",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bus",
+        "label": "bus",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "reflection",
+        "label": "reflection",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

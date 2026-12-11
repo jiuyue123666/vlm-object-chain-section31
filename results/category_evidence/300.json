@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "dog",
+    "truck",
+    "steering wheel",
+    "door handle",
+    "light bar",
+    "window"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "dog": "German Shepherd",
+        "truck": "DCR vehicle",
+        "steering wheel": null,
+        "door handle": null,
+        "light bar": "orange light on top",
+        "window": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"dog\": \"German Shepherd\",\n  \"truck\": \"DCR vehicle\",\n  \"steering wheel\": null,\n  \"door handle\": null,\n  \"light bar\": \"orange light on top\",\n  \"window\": null\n}",
+          "generated_tokens": 52,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "dog": "dachshund",
+        "truck": null,
+        "steering wheel": null,
+        "door handle": null,
+        "light bar": "emergency lights",
+        "window": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"dog\": \"dachshund\",\n  \"truck\": null,\n  \"steering wheel\": null,\n  \"door handle\": null,\n  \"light bar\": \"emergency lights\",\n  \"window\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "300",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "dog",
+        "label": "dog",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "truck",
+        "label": "truck",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "steering wheel",
+        "label": "steering wheel",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "door handle",
+        "label": "door handle",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "light bar",
+        "label": "light bar",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

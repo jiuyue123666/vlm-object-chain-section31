@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "car",
+    "street",
+    "sign",
+    "sidewalk"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": null,
+        "car": null,
+        "street": "A bustling street scene",
+        "sign": "colorful signs",
+        "sidewalk": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": null,\n  \"car\": null,\n  \"street\": \"A bustling street scene\",\n  \"sign\": \"colorful signs\",\n  \"sidewalk\": null\n}",
+          "generated_tokens": 42,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": null,
+        "car": null,
+        "street": "A bustling city street",
+        "sign": "vibrant signage",
+        "sidewalk": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": null,\n  \"car\": null,\n  \"street\": \"A bustling city street\",\n  \"sign\": \"vibrant signage\",\n  \"sidewalk\": null\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "32",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "street",
+        "label": "street",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

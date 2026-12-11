@@ -1,0 +1,47 @@
+{
+  "input": {
+    "id": "17",
+    "prompts": [
+      "person",
+      "baseball bat"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/17.jpg"
+  },
+  "target": {
+    "width": 444,
+    "height": 640,
+    "candidates": 2,
+    "count": 2,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.95703125,
+        "box_xyxy": [
+          169,
+          96,
+          412,
+          602
+        ],
+        "area_pixels": 42048
+      },
+      {
+        "id": "2",
+        "prompt": "baseball bat",
+        "score": 0.80859375,
+        "box_xyxy": [
+          197,
+          40,
+          268,
+          191
+        ],
+        "area_pixels": 1292
+      }
+    ]
+  }
+}

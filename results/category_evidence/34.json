@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "vase"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "vase": "A decorative vase"
+      },
+      "attempts": [
+        {
+          "text": "{\"vase\":\"A decorative vase\"}",
+          "generated_tokens": 9,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "vase": "ornate vases"
+      },
+      "attempts": [
+        {
+          "text": "{\"vase\": \"ornate vases\"}",
+          "generated_tokens": 11,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "34",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "vase",
+        "label": "vase",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

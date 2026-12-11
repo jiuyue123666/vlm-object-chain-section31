@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "horse",
+    "ocean",
+    "person",
+    "beach",
+    "bird"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "horse": "horse",
+        "ocean": "ocean",
+        "person": "person",
+        "beach": "beach",
+        "bird": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"horse\": \"horse\",\n  \"ocean\": \"ocean\",\n  \"person\": \"person\",\n  \"beach\": \"beach\",\n  \"bird\": null\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "horse": "a horse",
+        "ocean": "waves",
+        "person": "A person",
+        "beach": "along the beach",
+        "bird": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"horse\": \"a horse\",\n  \"ocean\": \"waves\",\n  \"person\": \"A person\",\n  \"beach\": \"along the beach\",\n  \"bird\": null\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "302",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "horse",
+        "label": "horse",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "ocean",
+        "label": "ocean",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "beach",
+        "label": "beach",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bird",
+        "label": "bird",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

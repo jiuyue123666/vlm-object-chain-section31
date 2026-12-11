@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "bench",
+    "sidewalk",
+    "tree",
+    "park"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bench": null,
+        "sidewalk": null,
+        "tree": "yellow-leaved trees",
+        "park": "Autumn park"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bench\": null,\n  \"sidewalk\": null,\n  \"tree\": \"yellow-leaved trees\",\n  \"park\": \"Autumn park\"\n}",
+          "generated_tokens": 36,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bench": "benches",
+        "sidewalk": null,
+        "tree": "trees",
+        "park": "park"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bench\": \"benches\",\n  \"sidewalk\": null,\n  \"tree\": \"trees\",\n  \"park\": \"park\"\n}",
+          "generated_tokens": 33,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "522",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bench",
+        "label": "bench",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "park",
+        "label": "park",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

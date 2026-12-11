@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "bottle",
+    "plate",
+    "napkin",
+    "table",
+    "glass",
+    "chair"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "people",
+        "bottle": null,
+        "plate": null,
+        "napkin": null,
+        "table": "long wooden table",
+        "glass": null,
+        "chair": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"people\",\n  \"bottle\": null,\n  \"plate\": null,\n  \"napkin\": null,\n  \"table\": \"long wooden table\",\n  \"glass\": null,\n  \"chair\": null\n}",
+          "generated_tokens": 51,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "people",
+        "bottle": null,
+        "plate": null,
+        "napkin": null,
+        "table": "table",
+        "glass": null,
+        "chair": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"people\",\n  \"bottle\": null,\n  \"plate\": null,\n  \"napkin\": null,\n  \"table\": \"table\",\n  \"glass\": null,\n  \"chair\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "751",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bottle",
+        "label": "bottle",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "napkin",
+        "label": "napkin",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "glass",
+        "label": "glass",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

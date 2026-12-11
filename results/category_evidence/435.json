@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "cell phone"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A person with curly hair",
+        "cell phone": "flip phone"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\": \"A person with curly hair\", \"cell phone\": \"flip phone\"}",
+          "generated_tokens": 19,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "woman",
+        "cell phone": "phone"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\": \"woman\", \"cell phone\": \"phone\"}",
+          "generated_tokens": 14,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "435",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cell phone",
+        "label": "cell phone",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

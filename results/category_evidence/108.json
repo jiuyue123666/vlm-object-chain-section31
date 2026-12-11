@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "bus",
+    "manhole",
+    "sidewalk",
+    "crosswalk",
+    "streetlight",
+    "building",
+    "taxi"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bus": "white bus with route number 102",
+        "manhole": null,
+        "sidewalk": null,
+        "crosswalk": null,
+        "streetlight": null,
+        "building": null,
+        "taxi": "yellow taxi"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": \"white bus with route number 102\",\n  \"manhole\": null,\n  \"sidewalk\": null,\n  \"crosswalk\": null,\n  \"streetlight\": null,\n  \"building\": null,\n  \"taxi\": \"yellow taxi\"\n}",
+          "generated_tokens": 62,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bus": "A white bus with blue and red stripes",
+        "manhole": null,
+        "sidewalk": null,
+        "crosswalk": null,
+        "streetlight": null,
+        "building": "tall buildings",
+        "taxi": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": \"A white bus with blue and red stripes\",\n  \"manhole\": null,\n  \"sidewalk\": null,\n  \"crosswalk\": null,\n  \"streetlight\": null,\n  \"building\": \"tall buildings\",\n  \"taxi\": null\n}",
+          "generated_tokens": 62,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "108",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bus",
+        "label": "bus",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "manhole",
+        "label": "manhole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "crosswalk",
+        "label": "crosswalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "streetlight",
+        "label": "streetlight",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "taxi",
+        "label": "taxi",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

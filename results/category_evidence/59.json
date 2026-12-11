@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "plate",
+    "broccoli",
+    "pasta"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "plate": "A plate",
+        "broccoli": "fresh broccoli florets",
+        "pasta": "rotini pasta"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": \"A plate\",\n  \"broccoli\": \"fresh broccoli florets\",\n  \"pasta\": \"rotini pasta\"\n}",
+          "generated_tokens": 32,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "plate": "a green plate",
+        "broccoli": "broccoli florets and stems",
+        "pasta": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": \"a green plate\",\n  \"broccoli\": \"broccoli florets and stems\",\n  \"pasta\": null\n}",
+          "generated_tokens": 32,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "59",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "broccoli",
+        "label": "broccoli",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pasta",
+        "label": "pasta",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

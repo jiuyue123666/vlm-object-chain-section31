@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "pole",
+    "sign",
+    "sky",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "pole": null,
+        "sign": "red circular sign",
+        "sky": "clear sky",
+        "tree": "bare trees"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"pole\": null,\n  \"sign\": \"red circular sign\",\n  \"sky\": \"clear sky\",\n  \"tree\": \"bare trees\"\n}",
+          "generated_tokens": 34,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "pole": null,
+        "sign": "road sign",
+        "sky": null,
+        "tree": "trees"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"pole\": null,\n  \"sign\": \"road sign\",\n  \"sky\": null,\n  \"tree\": \"trees\"\n}",
+          "generated_tokens": 30,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "143",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

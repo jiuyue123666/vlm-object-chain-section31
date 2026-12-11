@@ -1,0 +1,99 @@
+{
+  "input": {
+    "id": "781",
+    "prompts": [
+      "motorcycle",
+      "car",
+      "tree",
+      "building",
+      "street",
+      "curb"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/781.jpg"
+  },
+  "target": {
+    "width": 376,
+    "height": 640,
+    "candidates": 6,
+    "count": 6,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "motorcycle",
+        "score": 0.9609375,
+        "box_xyxy": [
+          17,
+          107,
+          360,
+          636
+        ],
+        "area_pixels": 88232
+      },
+      {
+        "id": "2",
+        "prompt": "car",
+        "score": 0.9296875,
+        "box_xyxy": [
+          94,
+          209,
+          376,
+          381
+        ],
+        "area_pixels": 14436
+      },
+      {
+        "id": "3",
+        "prompt": "tree",
+        "score": 0.921875,
+        "box_xyxy": [
+          195,
+          0,
+          376,
+          223
+        ],
+        "area_pixels": 31383
+      },
+      {
+        "id": "4",
+        "prompt": "tree",
+        "score": 0.89453125,
+        "box_xyxy": [
+          0,
+          51,
+          150,
+          275
+        ],
+        "area_pixels": 19139
+      },
+      {
+        "id": "5",
+        "prompt": "street",
+        "score": 0.83984375,
+        "box_xyxy": [
+          0,
+          282,
+          376,
+          640
+        ],
+        "area_pixels": 48208
+      },
+      {
+        "id": "6",
+        "prompt": "building",
+        "score": 0.51953125,
+        "box_xyxy": [
+          124,
+          99,
+          208,
+          245
+        ],
+        "area_pixels": 4301
+      }
+    ]
+  }
+}

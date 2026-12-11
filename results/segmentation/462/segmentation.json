@@ -1,0 +1,161 @@
+{
+  "input": {
+    "id": "462",
+    "prompts": [
+      "bed",
+      "nightstand",
+      "lamp",
+      "bathroom",
+      "bathtub",
+      "door",
+      "ceiling",
+      "floor"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/462.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 11,
+    "count": 11,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "bathtub",
+        "score": 0.95703125,
+        "box_xyxy": [
+          254,
+          336,
+          379,
+          432
+        ],
+        "area_pixels": 8332
+      },
+      {
+        "id": "2",
+        "prompt": "ceiling",
+        "score": 0.95703125,
+        "box_xyxy": [
+          0,
+          0,
+          480,
+          84
+        ],
+        "area_pixels": 22374
+      },
+      {
+        "id": "3",
+        "prompt": "floor",
+        "score": 0.95703125,
+        "box_xyxy": [
+          254,
+          396,
+          378,
+          541
+        ],
+        "area_pixels": 9427
+      },
+      {
+        "id": "4",
+        "prompt": "lamp",
+        "score": 0.92578125,
+        "box_xyxy": [
+          6,
+          43,
+          117,
+          289
+        ],
+        "area_pixels": 6163
+      },
+      {
+        "id": "5",
+        "prompt": "door",
+        "score": 0.91796875,
+        "box_xyxy": [
+          107,
+          149,
+          251,
+          463
+        ],
+        "area_pixels": 36424
+      },
+      {
+        "id": "6",
+        "prompt": "bed",
+        "score": 0.890625,
+        "box_xyxy": [
+          0,
+          425,
+          368,
+          640
+        ],
+        "area_pixels": 45437
+      },
+      {
+        "id": "7",
+        "prompt": "nightstand",
+        "score": 0.875,
+        "box_xyxy": [
+          20,
+          382,
+          148,
+          445
+        ],
+        "area_pixels": 5101
+      },
+      {
+        "id": "8",
+        "prompt": "door",
+        "score": 0.82421875,
+        "box_xyxy": [
+          437,
+          116,
+          480,
+          565
+        ],
+        "area_pixels": 16386
+      },
+      {
+        "id": "9",
+        "prompt": "bathroom",
+        "score": 0.8203125,
+        "box_xyxy": [
+          254,
+          161,
+          384,
+          537
+        ],
+        "area_pixels": 14562
+      },
+      {
+        "id": "10",
+        "prompt": "door",
+        "score": 0.796875,
+        "box_xyxy": [
+          307,
+          194,
+          383,
+          396
+        ],
+        "area_pixels": 10837
+      },
+      {
+        "id": "11",
+        "prompt": "lamp",
+        "score": 0.578125,
+        "box_xyxy": [
+          226,
+          0,
+          266,
+          20
+        ],
+        "area_pixels": 500
+      }
+    ]
+  }
+}

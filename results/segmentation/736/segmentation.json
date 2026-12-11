@@ -1,0 +1,629 @@
+{
+  "input": {
+    "id": "736",
+    "prompts": [
+      "boat",
+      "basket",
+      "person",
+      "net",
+      "anchor",
+      "oar",
+      "fishing rod",
+      "bucket"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/736.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 640,
+    "candidates": 50,
+    "count": 50,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "bucket",
+        "score": 0.89453125,
+        "box_xyxy": [
+          489,
+          423,
+          517,
+          456
+        ],
+        "area_pixels": 734
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.890625,
+        "box_xyxy": [
+          364,
+          367,
+          411,
+          435
+        ],
+        "area_pixels": 2163
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.8828125,
+        "box_xyxy": [
+          101,
+          214,
+          124,
+          270
+        ],
+        "area_pixels": 721
+      },
+      {
+        "id": "4",
+        "prompt": "person",
+        "score": 0.84765625,
+        "box_xyxy": [
+          397,
+          348,
+          451,
+          429
+        ],
+        "area_pixels": 1854
+      },
+      {
+        "id": "5",
+        "prompt": "person",
+        "score": 0.84375,
+        "box_xyxy": [
+          332,
+          333,
+          362,
+          440
+        ],
+        "area_pixels": 2012
+      },
+      {
+        "id": "6",
+        "prompt": "person",
+        "score": 0.83984375,
+        "box_xyxy": [
+          314,
+          332,
+          360,
+          434
+        ],
+        "area_pixels": 1545
+      },
+      {
+        "id": "7",
+        "prompt": "person",
+        "score": 0.82421875,
+        "box_xyxy": [
+          127,
+          330,
+          156,
+          372
+        ],
+        "area_pixels": 742
+      },
+      {
+        "id": "8",
+        "prompt": "person",
+        "score": 0.8203125,
+        "box_xyxy": [
+          356,
+          340,
+          397,
+          415
+        ],
+        "area_pixels": 1537
+      },
+      {
+        "id": "9",
+        "prompt": "bucket",
+        "score": 0.7890625,
+        "box_xyxy": [
+          144,
+          372,
+          166,
+          386
+        ],
+        "area_pixels": 276
+      },
+      {
+        "id": "10",
+        "prompt": "boat",
+        "score": 0.765625,
+        "box_xyxy": [
+          71,
+          164,
+          215,
+          212
+        ],
+        "area_pixels": 3092
+      },
+      {
+        "id": "11",
+        "prompt": "boat",
+        "score": 0.76171875,
+        "box_xyxy": [
+          114,
+          537,
+          358,
+          625
+        ],
+        "area_pixels": 13841
+      },
+      {
+        "id": "12",
+        "prompt": "boat",
+        "score": 0.76171875,
+        "box_xyxy": [
+          174,
+          501,
+          399,
+          591
+        ],
+        "area_pixels": 8650
+      },
+      {
+        "id": "13",
+        "prompt": "boat",
+        "score": 0.7265625,
+        "box_xyxy": [
+          388,
+          530,
+          625,
+          626
+        ],
+        "area_pixels": 13106
+      },
+      {
+        "id": "14",
+        "prompt": "boat",
+        "score": 0.71875,
+        "box_xyxy": [
+          116,
+          440,
+          294,
+          505
+        ],
+        "area_pixels": 7722
+      },
+      {
+        "id": "15",
+        "prompt": "boat",
+        "score": 0.71484375,
+        "box_xyxy": [
+          431,
+          383,
+          589,
+          434
+        ],
+        "area_pixels": 5855
+      },
+      {
+        "id": "16",
+        "prompt": "boat",
+        "score": 0.7109375,
+        "box_xyxy": [
+          393,
+          474,
+          605,
+          552
+        ],
+        "area_pixels": 11562
+      },
+      {
+        "id": "17",
+        "prompt": "boat",
+        "score": 0.7109375,
+        "box_xyxy": [
+          15,
+          582,
+          156,
+          625
+        ],
+        "area_pixels": 4476
+      },
+      {
+        "id": "18",
+        "prompt": "boat",
+        "score": 0.703125,
+        "box_xyxy": [
+          21,
+          481,
+          217,
+          570
+        ],
+        "area_pixels": 7707
+      },
+      {
+        "id": "19",
+        "prompt": "boat",
+        "score": 0.6953125,
+        "box_xyxy": [
+          366,
+          439,
+          564,
+          514
+        ],
+        "area_pixels": 5953
+      },
+      {
+        "id": "20",
+        "prompt": "boat",
+        "score": 0.6953125,
+        "box_xyxy": [
+          246,
+          594,
+          500,
+          625
+        ],
+        "area_pixels": 4931
+      },
+      {
+        "id": "21",
+        "prompt": "boat",
+        "score": 0.67578125,
+        "box_xyxy": [
+          427,
+          423,
+          606,
+          482
+        ],
+        "area_pixels": 4655
+      },
+      {
+        "id": "22",
+        "prompt": "person",
+        "score": 0.671875,
+        "box_xyxy": [
+          236,
+          285,
+          254,
+          315
+        ],
+        "area_pixels": 295
+      },
+      {
+        "id": "23",
+        "prompt": "boat",
+        "score": 0.66796875,
+        "box_xyxy": [
+          555,
+          243,
+          625,
+          287
+        ],
+        "area_pixels": 2441
+      },
+      {
+        "id": "24",
+        "prompt": "boat",
+        "score": 0.66015625,
+        "box_xyxy": [
+          595,
+          401,
+          625,
+          445
+        ],
+        "area_pixels": 1063
+      },
+      {
+        "id": "25",
+        "prompt": "boat",
+        "score": 0.66015625,
+        "box_xyxy": [
+          94,
+          278,
+          457,
+          363
+        ],
+        "area_pixels": 7686
+      },
+      {
+        "id": "26",
+        "prompt": "boat",
+        "score": 0.66015625,
+        "box_xyxy": [
+          476,
+          296,
+          589,
+          323
+        ],
+        "area_pixels": 2083
+      },
+      {
+        "id": "27",
+        "prompt": "boat",
+        "score": 0.65234375,
+        "box_xyxy": [
+          563,
+          460,
+          626,
+          555
+        ],
+        "area_pixels": 2956
+      },
+      {
+        "id": "28",
+        "prompt": "person",
+        "score": 0.65234375,
+        "box_xyxy": [
+          281,
+          276,
+          312,
+          317
+        ],
+        "area_pixels": 793
+      },
+      {
+        "id": "29",
+        "prompt": "boat",
+        "score": 0.640625,
+        "box_xyxy": [
+          105,
+          353,
+          301,
+          429
+        ],
+        "area_pixels": 6002
+      },
+      {
+        "id": "30",
+        "prompt": "boat",
+        "score": 0.640625,
+        "box_xyxy": [
+          465,
+          316,
+          604,
+          351
+        ],
+        "area_pixels": 3125
+      },
+      {
+        "id": "31",
+        "prompt": "boat",
+        "score": 0.63671875,
+        "box_xyxy": [
+          506,
+          354,
+          625,
+          384
+        ],
+        "area_pixels": 2417
+      },
+      {
+        "id": "32",
+        "prompt": "boat",
+        "score": 0.625,
+        "box_xyxy": [
+          479,
+          230,
+          555,
+          267
+        ],
+        "area_pixels": 2304
+      },
+      {
+        "id": "33",
+        "prompt": "boat",
+        "score": 0.62109375,
+        "box_xyxy": [
+          471,
+          371,
+          623,
+          439
+        ],
+        "area_pixels": 1899
+      },
+      {
+        "id": "34",
+        "prompt": "boat",
+        "score": 0.6171875,
+        "box_xyxy": [
+          29,
+          318,
+          114,
+          380
+        ],
+        "area_pixels": 2442
+      },
+      {
+        "id": "35",
+        "prompt": "boat",
+        "score": 0.60546875,
+        "box_xyxy": [
+          397,
+          349,
+          507,
+          393
+        ],
+        "area_pixels": 1803
+      },
+      {
+        "id": "36",
+        "prompt": "boat",
+        "score": 0.60546875,
+        "box_xyxy": [
+          15,
+          473,
+          83,
+          513
+        ],
+        "area_pixels": 1778
+      },
+      {
+        "id": "37",
+        "prompt": "boat",
+        "score": 0.60546875,
+        "box_xyxy": [
+          101,
+          395,
+          261,
+          445
+        ],
+        "area_pixels": 5258
+      },
+      {
+        "id": "38",
+        "prompt": "boat",
+        "score": 0.6015625,
+        "box_xyxy": [
+          15,
+          542,
+          62,
+          587
+        ],
+        "area_pixels": 1586
+      },
+      {
+        "id": "39",
+        "prompt": "person",
+        "score": 0.59765625,
+        "box_xyxy": [
+          236,
+          285,
+          269,
+          317
+        ],
+        "area_pixels": 562
+      },
+      {
+        "id": "40",
+        "prompt": "boat",
+        "score": 0.59375,
+        "box_xyxy": [
+          484,
+          337,
+          625,
+          361
+        ],
+        "area_pixels": 1760
+      },
+      {
+        "id": "41",
+        "prompt": "oar",
+        "score": 0.5703125,
+        "box_xyxy": [
+          518,
+          525,
+          553,
+          596
+        ],
+        "area_pixels": 636
+      },
+      {
+        "id": "42",
+        "prompt": "boat",
+        "score": 0.56640625,
+        "box_xyxy": [
+          553,
+          192,
+          624,
+          236
+        ],
+        "area_pixels": 2082
+      },
+      {
+        "id": "43",
+        "prompt": "oar",
+        "score": 0.5625,
+        "box_xyxy": [
+          59,
+          271,
+          75,
+          327
+        ],
+        "area_pixels": 239
+      },
+      {
+        "id": "44",
+        "prompt": "boat",
+        "score": 0.546875,
+        "box_xyxy": [
+          596,
+          303,
+          625,
+          327
+        ],
+        "area_pixels": 620
+      },
+      {
+        "id": "45",
+        "prompt": "boat",
+        "score": 0.546875,
+        "box_xyxy": [
+          469,
+          165,
+          543,
+          192
+        ],
+        "area_pixels": 1153
+      },
+      {
+        "id": "46",
+        "prompt": "boat",
+        "score": 0.53125,
+        "box_xyxy": [
+          26,
+          444,
+          125,
+          480
+        ],
+        "area_pixels": 2349
+      },
+      {
+        "id": "47",
+        "prompt": "boat",
+        "score": 0.52734375,
+        "box_xyxy": [
+          481,
+          281,
+          599,
+          322
+        ],
+        "area_pixels": 1549
+      },
+      {
+        "id": "48",
+        "prompt": "boat",
+        "score": 0.5234375,
+        "box_xyxy": [
+          191,
+          230,
+          475,
+          304
+        ],
+        "area_pixels": 5262
+      },
+      {
+        "id": "49",
+        "prompt": "boat",
+        "score": 0.50390625,
+        "box_xyxy": [
+          15,
+          513,
+          90,
+          589
+        ],
+        "area_pixels": 2142
+      },
+      {
+        "id": "50",
+        "prompt": "person",
+        "score": 0.50390625,
+        "box_xyxy": [
+          301,
+          276,
+          326,
+          313
+        ],
+        "area_pixels": 564
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "plant",
+    "umbrella",
+    "light",
+    "ceiling",
+    "building"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "plant": null,
+        "umbrella": "Colorful umbrellas",
+        "light": null,
+        "ceiling": "glass ceiling",
+        "building": "modern building"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plant\": null,\n  \"umbrella\": \"Colorful umbrellas\",\n  \"light\": null,\n  \"ceiling\": \"glass ceiling\",\n  \"building\": \"modern building\"\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "plant": null,
+        "umbrella": "umbrellas",
+        "light": null,
+        "ceiling": "ceiling",
+        "building": "glass structure"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plant\": null,\n  \"umbrella\": \"umbrellas\",\n  \"light\": null,\n  \"ceiling\": \"ceiling\",\n  \"building\": \"glass structure\"\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "414",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "plant",
+        "label": "plant",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "umbrella",
+        "label": "umbrella",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "light",
+        "label": "light",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "ceiling",
+        "label": "ceiling",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

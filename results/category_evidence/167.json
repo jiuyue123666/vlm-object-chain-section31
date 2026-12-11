@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "banana"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "banana": "A bunch of ripe bananas"
+      },
+      "attempts": [
+        {
+          "text": "{\"banana\":\"A bunch of ripe bananas\"}",
+          "generated_tokens": 10,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "banana": "ripe bananas"
+      },
+      "attempts": [
+        {
+          "text": "{\"banana\":\"ripe bananas\"}",
+          "generated_tokens": 7,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "167",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "banana",
+        "label": "banana",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

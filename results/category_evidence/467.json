@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "backpack",
+    "railing",
+    "staircase"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A man",
+        "backpack": "backpack",
+        "railing": null,
+        "staircase": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A man\",\n  \"backpack\": \"backpack\",\n  \"railing\": null,\n  \"staircase\": null\n}",
+          "generated_tokens": 35,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "backpack": null,
+        "railing": null,
+        "staircase": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A person\",\"backpack\":null,\"railing\":null,\"staircase\":null}",
+          "generated_tokens": 23,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "467",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "backpack",
+        "label": "backpack",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "railing",
+        "label": "railing",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "staircase",
+        "label": "staircase",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

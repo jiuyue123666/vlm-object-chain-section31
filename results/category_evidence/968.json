@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "polar bear",
+    "water",
+    "concrete"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "polar bear": "A polar bear",
+        "water": "water",
+        "concrete": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"polar bear\": \"A polar bear\",\n  \"water\": \"water\",\n  \"concrete\": null\n}",
+          "generated_tokens": 28,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "polar bear": "A polar bear",
+        "water": "water",
+        "concrete": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"polar bear\": \"A polar bear\",\n  \"water\": \"water\",\n  \"concrete\": null\n}",
+          "generated_tokens": 28,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "968",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "polar bear",
+        "label": "polar bear",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "water",
+        "label": "water",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "concrete",
+        "label": "concrete",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

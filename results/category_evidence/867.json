@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "car",
+    "street sign",
+    "road",
+    "traffic light",
+    "sidewalk",
+    "building",
+    "street lamp"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "car": "cars",
+        "street sign": null,
+        "road": null,
+        "traffic light": "red light",
+        "sidewalk": null,
+        "building": null,
+        "street lamp": "streetlights"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"car\": \"cars\",\n  \"street sign\": null,\n  \"road\": null,\n  \"traffic light\": \"red light\",\n  \"sidewalk\": null,\n  \"building\": null,\n  \"street lamp\": \"streetlights\"\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "car": "red and black race car",
+        "street sign": null,
+        "road": "wet road",
+        "traffic light": null,
+        "sidewalk": null,
+        "building": null,
+        "street lamp": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"car\": \"red and black race car\",\n  \"street sign\": null,\n  \"road\": \"wet road\",\n  \"traffic light\": null,\n  \"sidewalk\": null,\n  \"building\": null,\n  \"street lamp\": null\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "867",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "car",
+        "label": "car",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "street sign",
+        "label": "street sign",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "road",
+        "label": "road",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "traffic light",
+        "label": "traffic light",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "street lamp",
+        "label": "street lamp",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

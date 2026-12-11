@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "concrete"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "concrete": null
+      },
+      "attempts": [
+        {
+          "text": "{\"concrete\":null}",
+          "generated_tokens": 7,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "concrete": null
+      },
+      "attempts": [
+        {
+          "text": "{\"concrete\":null}",
+          "generated_tokens": 7,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "558",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "concrete",
+        "label": "concrete",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

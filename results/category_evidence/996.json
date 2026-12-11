@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "keyboard"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "keyboard": "keyboard"
+      },
+      "attempts": [
+        {
+          "text": "{\"keyboard\": \"keyboard\"}",
+          "generated_tokens": 7,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "keyboard": null
+      },
+      "attempts": [
+        {
+          "text": "{\"keyboard\":null}",
+          "generated_tokens": 6,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "996",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "keyboard",
+        "label": "keyboard",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

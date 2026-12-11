@@ -1,0 +1,135 @@
+{
+  "input": {
+    "id": "466",
+    "prompts": [
+      "person",
+      "umbrella",
+      "door",
+      "wall",
+      "rain",
+      "radiator"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/466.jpg"
+  },
+  "target": {
+    "width": 426,
+    "height": 640,
+    "candidates": 10,
+    "count": 9,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.9765625,
+        "box_xyxy": [
+          88,
+          200,
+          312,
+          640
+        ],
+        "area_pixels": 60729
+      },
+      {
+        "id": "2",
+        "prompt": "umbrella",
+        "score": 0.94921875,
+        "box_xyxy": [
+          36,
+          53,
+          364,
+          233
+        ],
+        "area_pixels": 27474
+      },
+      {
+        "id": "3",
+        "prompt": "wall",
+        "score": 0.80078125,
+        "box_xyxy": [
+          0,
+          0,
+          82,
+          640
+        ],
+        "area_pixels": 23538
+      },
+      {
+        "id": "4",
+        "prompt": "door",
+        "score": 0.734375,
+        "box_xyxy": [
+          38,
+          135,
+          81,
+          640
+        ],
+        "area_pixels": 16823
+      },
+      {
+        "id": "5",
+        "prompt": "radiator",
+        "score": 0.734375,
+        "box_xyxy": [
+          328,
+          458,
+          370,
+          640
+        ],
+        "area_pixels": 6703
+      },
+      {
+        "id": "6",
+        "prompt": "wall",
+        "score": 0.6953125,
+        "box_xyxy": [
+          291,
+          0,
+          426,
+          640
+        ],
+        "area_pixels": 47719
+      },
+      {
+        "id": "7",
+        "prompt": "wall",
+        "score": 0.67578125,
+        "box_xyxy": [
+          81,
+          211,
+          177,
+          579
+        ],
+        "area_pixels": 8643
+      },
+      {
+        "id": "8",
+        "prompt": "door",
+        "score": 0.61328125,
+        "box_xyxy": [
+          112,
+          225,
+          252,
+          586
+        ],
+        "area_pixels": 7297
+      },
+      {
+        "id": "9",
+        "prompt": "rain",
+        "score": 0.546875,
+        "box_xyxy": [
+          0,
+          0,
+          424,
+          637
+        ],
+        "area_pixels": 57833
+      }
+    ]
+  }
+}

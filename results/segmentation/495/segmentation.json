@@ -1,0 +1,161 @@
+{
+  "input": {
+    "id": "495",
+    "prompts": [
+      "tennis player",
+      "tennis racket",
+      "tennis ball",
+      "audience",
+      "chair",
+      "signboard",
+      "bench",
+      "tennis court"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/495.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 11,
+    "count": 11,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "tennis racket",
+        "score": 0.92578125,
+        "box_xyxy": [
+          382,
+          312,
+          438,
+          371
+        ],
+        "area_pixels": 655
+      },
+      {
+        "id": "2",
+        "prompt": "tennis player",
+        "score": 0.91796875,
+        "box_xyxy": [
+          429,
+          136,
+          577,
+          419
+        ],
+        "area_pixels": 14809
+      },
+      {
+        "id": "3",
+        "prompt": "tennis court",
+        "score": 0.7734375,
+        "box_xyxy": [
+          0,
+          224,
+          640,
+          480
+        ],
+        "area_pixels": 130531
+      },
+      {
+        "id": "4",
+        "prompt": "signboard",
+        "score": 0.66796875,
+        "box_xyxy": [
+          321,
+          196,
+          640,
+          272
+        ],
+        "area_pixels": 10223
+      },
+      {
+        "id": "5",
+        "prompt": "signboard",
+        "score": 0.6328125,
+        "box_xyxy": [
+          171,
+          0,
+          282,
+          20
+        ],
+        "area_pixels": 2053
+      },
+      {
+        "id": "6",
+        "prompt": "signboard",
+        "score": 0.60546875,
+        "box_xyxy": [
+          331,
+          0,
+          638,
+          33
+        ],
+        "area_pixels": 8684
+      },
+      {
+        "id": "7",
+        "prompt": "tennis ball",
+        "score": 0.57421875,
+        "box_xyxy": [
+          60,
+          39,
+          78,
+          53
+        ],
+        "area_pixels": 179
+      },
+      {
+        "id": "8",
+        "prompt": "chair",
+        "score": 0.53515625,
+        "box_xyxy": [
+          278,
+          48,
+          295,
+          61
+        ],
+        "area_pixels": 208
+      },
+      {
+        "id": "9",
+        "prompt": "signboard",
+        "score": 0.53515625,
+        "box_xyxy": [
+          0,
+          1,
+          154,
+          42
+        ],
+        "area_pixels": 4745
+      },
+      {
+        "id": "10",
+        "prompt": "chair",
+        "score": 0.51953125,
+        "box_xyxy": [
+          294,
+          48,
+          312,
+          61
+        ],
+        "area_pixels": 203
+      },
+      {
+        "id": "11",
+        "prompt": "chair",
+        "score": 0.50390625,
+        "box_xyxy": [
+          428,
+          88,
+          451,
+          104
+        ],
+        "area_pixels": 327
+      }
+    ]
+  }
+}

@@ -1,0 +1,353 @@
+{
+  "input": {
+    "id": "346",
+    "prompts": [
+      "broccoli",
+      "tomato",
+      "spinach",
+      "onion",
+      "mushroom",
+      "cheese",
+      "corn",
+      "basil"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/346.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 640,
+    "candidates": 29,
+    "count": 27,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "tomato",
+        "score": 0.94921875,
+        "box_xyxy": [
+          28,
+          373,
+          128,
+          475
+        ],
+        "area_pixels": 8063
+      },
+      {
+        "id": "2",
+        "prompt": "tomato",
+        "score": 0.94921875,
+        "box_xyxy": [
+          59,
+          257,
+          193,
+          383
+        ],
+        "area_pixels": 13317
+      },
+      {
+        "id": "3",
+        "prompt": "tomato",
+        "score": 0.9453125,
+        "box_xyxy": [
+          0,
+          417,
+          109,
+          559
+        ],
+        "area_pixels": 9603
+      },
+      {
+        "id": "4",
+        "prompt": "tomato",
+        "score": 0.93359375,
+        "box_xyxy": [
+          112,
+          368,
+          230,
+          494
+        ],
+        "area_pixels": 10521
+      },
+      {
+        "id": "5",
+        "prompt": "tomato",
+        "score": 0.92578125,
+        "box_xyxy": [
+          0,
+          292,
+          76,
+          416
+        ],
+        "area_pixels": 6068
+      },
+      {
+        "id": "6",
+        "prompt": "onion",
+        "score": 0.9140625,
+        "box_xyxy": [
+          88,
+          488,
+          186,
+          579
+        ],
+        "area_pixels": 6676
+      },
+      {
+        "id": "7",
+        "prompt": "onion",
+        "score": 0.9140625,
+        "box_xyxy": [
+          172,
+          499,
+          268,
+          596
+        ],
+        "area_pixels": 7228
+      },
+      {
+        "id": "8",
+        "prompt": "broccoli",
+        "score": 0.90625,
+        "box_xyxy": [
+          10,
+          92,
+          178,
+          273
+        ],
+        "area_pixels": 21964
+      },
+      {
+        "id": "9",
+        "prompt": "tomato",
+        "score": 0.90234375,
+        "box_xyxy": [
+          178,
+          278,
+          258,
+          370
+        ],
+        "area_pixels": 4701
+      },
+      {
+        "id": "10",
+        "prompt": "mushroom",
+        "score": 0.88671875,
+        "box_xyxy": [
+          479,
+          78,
+          529,
+          128
+        ],
+        "area_pixels": 1842
+      },
+      {
+        "id": "11",
+        "prompt": "mushroom",
+        "score": 0.87890625,
+        "box_xyxy": [
+          472,
+          135,
+          521,
+          185
+        ],
+        "area_pixels": 1872
+      },
+      {
+        "id": "12",
+        "prompt": "mushroom",
+        "score": 0.85546875,
+        "box_xyxy": [
+          448,
+          111,
+          496,
+          160
+        ],
+        "area_pixels": 1338
+      },
+      {
+        "id": "13",
+        "prompt": "onion",
+        "score": 0.84765625,
+        "box_xyxy": [
+          211,
+          401,
+          281,
+          541
+        ],
+        "area_pixels": 4547
+      },
+      {
+        "id": "14",
+        "prompt": "mushroom",
+        "score": 0.84375,
+        "box_xyxy": [
+          444,
+          162,
+          492,
+          191
+        ],
+        "area_pixels": 996
+      },
+      {
+        "id": "15",
+        "prompt": "mushroom",
+        "score": 0.83203125,
+        "box_xyxy": [
+          413,
+          113,
+          456,
+          167
+        ],
+        "area_pixels": 1551
+      },
+      {
+        "id": "16",
+        "prompt": "mushroom",
+        "score": 0.82421875,
+        "box_xyxy": [
+          392,
+          105,
+          432,
+          145
+        ],
+        "area_pixels": 979
+      },
+      {
+        "id": "17",
+        "prompt": "spinach",
+        "score": 0.8125,
+        "box_xyxy": [
+          126,
+          49,
+          413,
+          291
+        ],
+        "area_pixels": 40519
+      },
+      {
+        "id": "18",
+        "prompt": "mushroom",
+        "score": 0.75,
+        "box_xyxy": [
+          457,
+          83,
+          487,
+          115
+        ],
+        "area_pixels": 639
+      },
+      {
+        "id": "19",
+        "prompt": "broccoli",
+        "score": 0.7421875,
+        "box_xyxy": [
+          346,
+          319,
+          389,
+          355
+        ],
+        "area_pixels": 944
+      },
+      {
+        "id": "20",
+        "prompt": "corn",
+        "score": 0.72265625,
+        "box_xyxy": [
+          516,
+          217,
+          615,
+          522
+        ],
+        "area_pixels": 18820
+      },
+      {
+        "id": "21",
+        "prompt": "mushroom",
+        "score": 0.71875,
+        "box_xyxy": [
+          397,
+          153,
+          444,
+          191
+        ],
+        "area_pixels": 1318
+      },
+      {
+        "id": "22",
+        "prompt": "corn",
+        "score": 0.70703125,
+        "box_xyxy": [
+          545,
+          263,
+          640,
+          600
+        ],
+        "area_pixels": 12072
+      },
+      {
+        "id": "23",
+        "prompt": "spinach",
+        "score": 0.6171875,
+        "box_xyxy": [
+          301,
+          226,
+          406,
+          384
+        ],
+        "area_pixels": 12300
+      },
+      {
+        "id": "24",
+        "prompt": "corn",
+        "score": 0.56640625,
+        "box_xyxy": [
+          466,
+          283,
+          548,
+          501
+        ],
+        "area_pixels": 8454
+      },
+      {
+        "id": "25",
+        "prompt": "mushroom",
+        "score": 0.5625,
+        "box_xyxy": [
+          391,
+          144,
+          416,
+          175
+        ],
+        "area_pixels": 473
+      },
+      {
+        "id": "26",
+        "prompt": "spinach",
+        "score": 0.53125,
+        "box_xyxy": [
+          302,
+          227,
+          385,
+          335
+        ],
+        "area_pixels": 5667
+      },
+      {
+        "id": "27",
+        "prompt": "corn",
+        "score": 0.5234375,
+        "box_xyxy": [
+          599,
+          265,
+          640,
+          582
+        ],
+        "area_pixels": 6105
+      }
+    ]
+  }
+}

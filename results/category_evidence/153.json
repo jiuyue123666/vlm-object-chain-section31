@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "car",
+    "tree",
+    "clock",
+    "sidewalk",
+    "building",
+    "street",
+    "sign",
+    "pole"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "car": null,
+        "tree": null,
+        "clock": "vintage clock",
+        "sidewalk": null,
+        "building": null,
+        "street": "corner of a quiet street intersection",
+        "sign": "\"The Savings Bank\"",
+        "pole": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"car\": null,\n  \"tree\": null,\n  \"clock\": \"vintage clock\",\n  \"sidewalk\": null,\n  \"building\": null,\n  \"street\": \"corner of a quiet street intersection\",\n  \"sign\": \"\\\"The Savings Bank\\\"\",\n  \"pole\": null\n}",
+          "generated_tokens": 65,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "car": null,
+        "tree": null,
+        "clock": "clock",
+        "sidewalk": null,
+        "building": null,
+        "street": null,
+        "sign": null,
+        "pole": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"car\": null,\n  \"tree\": null,\n  \"clock\": \"clock\",\n  \"sidewalk\": null,\n  \"building\": null,\n  \"street\": null,\n  \"sign\": null,\n  \"pole\": null\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "153",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "car",
+        "label": "car",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "clock",
+        "label": "clock",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "street",
+        "label": "street",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

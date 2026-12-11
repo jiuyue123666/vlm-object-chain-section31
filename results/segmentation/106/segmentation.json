@@ -1,0 +1,60 @@
+{
+  "input": {
+    "id": "106",
+    "prompts": [
+      "baseball cap",
+      "baseball glove",
+      "pole"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/106.jpg"
+  },
+  "target": {
+    "width": 288,
+    "height": 307,
+    "candidates": 3,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "baseball cap",
+        "score": 0.9296875,
+        "box_xyxy": [
+          69,
+          29,
+          250,
+          192
+        ],
+        "area_pixels": 18455
+      },
+      {
+        "id": "2",
+        "prompt": "baseball glove",
+        "score": 0.8515625,
+        "box_xyxy": [
+          24,
+          101,
+          221,
+          258
+        ],
+        "area_pixels": 14572
+      },
+      {
+        "id": "3",
+        "prompt": "pole",
+        "score": 0.53515625,
+        "box_xyxy": [
+          236,
+          0,
+          288,
+          283
+        ],
+        "area_pixels": 11643
+      }
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "input": {
+    "id": "966",
+    "prompts": [
+      "seagull",
+      "concrete block"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/966.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 429,
+    "candidates": 3,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "seagull",
+        "score": 0.984375,
+        "box_xyxy": [
+          26,
+          83,
+          385,
+          342
+        ],
+        "area_pixels": 24279
+      },
+      {
+        "id": "2",
+        "prompt": "concrete block",
+        "score": 0.93359375,
+        "box_xyxy": [
+          0,
+          338,
+          338,
+          429
+        ],
+        "area_pixels": 29872
+      },
+      {
+        "id": "3",
+        "prompt": "concrete block",
+        "score": 0.91015625,
+        "box_xyxy": [
+          467,
+          338,
+          640,
+          429
+        ],
+        "area_pixels": 15500
+      }
+    ]
+  }
+}

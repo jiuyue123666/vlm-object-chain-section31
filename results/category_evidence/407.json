@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "tv",
+    "table",
+    "window",
+    "cake",
+    "candle"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A family",
+        "tv": null,
+        "table": null,
+        "window": null,
+        "cake": "a cake",
+        "candle": "candles"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A family\",\n  \"tv\": null,\n  \"table\": null,\n  \"window\": null,\n  \"cake\": \"a cake\",\n  \"candle\": \"candles\"\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "Two people",
+        "tv": null,
+        "table": null,
+        "window": null,
+        "cake": null,
+        "candle": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"Two people\",\n  \"tv\": null,\n  \"table\": null,\n  \"window\": null,\n  \"cake\": null,\n  \"candle\": null\n}",
+          "generated_tokens": 42,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "407",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tv",
+        "label": "tv",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cake",
+        "label": "cake",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "candle",
+        "label": "candle",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

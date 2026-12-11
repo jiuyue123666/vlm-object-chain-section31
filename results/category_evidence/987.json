@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "sofa",
+    "chair",
+    "painting",
+    "table",
+    "lamp",
+    "rug",
+    "picture"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sofa": null,
+        "chair": null,
+        "painting": null,
+        "table": null,
+        "lamp": null,
+        "rug": null,
+        "picture": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sofa\": null,\n  \"chair\": null,\n  \"painting\": null,\n  \"table\": null,\n  \"lamp\": null,\n  \"rug\": null,\n  \"picture\": null\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sofa": "green patterned couch",
+        "chair": null,
+        "painting": null,
+        "table": null,
+        "lamp": null,
+        "rug": null,
+        "picture": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sofa\": \"green patterned couch\",\n  \"chair\": null,\n  \"painting\": null,\n  \"table\": null,\n  \"lamp\": null,\n  \"rug\": null,\n  \"picture\": null\n}",
+          "generated_tokens": 51,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "987",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "sofa",
+        "label": "sofa",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "painting",
+        "label": "painting",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "rug",
+        "label": "rug",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "picture",
+        "label": "picture",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

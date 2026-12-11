@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "horse",
+    "forest",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "horse": "brown horse",
+        "forest": "dense forest",
+        "tree": "green trees"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"horse\": \"brown horse\",\n  \"forest\": \"dense forest\",\n  \"tree\": \"green trees\"\n}",
+          "generated_tokens": 27,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "horse": "A horse",
+        "forest": "forest",
+        "tree": "trees"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"horse\": \"A horse\",\n  \"forest\": \"forest\",\n  \"tree\": \"trees\"\n}",
+          "generated_tokens": 25,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "89",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "horse",
+        "label": "horse",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "forest",
+        "label": "forest",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

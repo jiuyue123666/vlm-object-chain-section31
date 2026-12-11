@@ -1,0 +1,281 @@
+{
+  "input": {
+    "id": "921",
+    "prompts": [
+      "person",
+      "bun",
+      "pan",
+      "oven",
+      "kitchen",
+      "utensil",
+      "bakery",
+      "chef"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/921.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 428,
+    "candidates": 22,
+    "count": 21,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.9453125,
+        "box_xyxy": [
+          263,
+          27,
+          615,
+          428
+        ],
+        "area_pixels": 59427
+      },
+      {
+        "id": "2",
+        "prompt": "bun",
+        "score": 0.87109375,
+        "box_xyxy": [
+          471,
+          212,
+          539,
+          287
+        ],
+        "area_pixels": 3143
+      },
+      {
+        "id": "3",
+        "prompt": "kitchen",
+        "score": 0.8671875,
+        "box_xyxy": [
+          0,
+          0,
+          633,
+          390
+        ],
+        "area_pixels": 30839
+      },
+      {
+        "id": "4",
+        "prompt": "bakery",
+        "score": 0.86328125,
+        "box_xyxy": [
+          0,
+          0,
+          630,
+          424
+        ],
+        "area_pixels": 38531
+      },
+      {
+        "id": "5",
+        "prompt": "bun",
+        "score": 0.84375,
+        "box_xyxy": [
+          254,
+          74,
+          327,
+          130
+        ],
+        "area_pixels": 2042
+      },
+      {
+        "id": "6",
+        "prompt": "utensil",
+        "score": 0.8359375,
+        "box_xyxy": [
+          238,
+          76,
+          309,
+          167
+        ],
+        "area_pixels": 971
+      },
+      {
+        "id": "7",
+        "prompt": "person",
+        "score": 0.7734375,
+        "box_xyxy": [
+          510,
+          0,
+          620,
+          190
+        ],
+        "area_pixels": 6346
+      },
+      {
+        "id": "8",
+        "prompt": "person",
+        "score": 0.7578125,
+        "box_xyxy": [
+          596,
+          122,
+          640,
+          428
+        ],
+        "area_pixels": 9804
+      },
+      {
+        "id": "9",
+        "prompt": "utensil",
+        "score": 0.703125,
+        "box_xyxy": [
+          83,
+          225,
+          194,
+          289
+        ],
+        "area_pixels": 4971
+      },
+      {
+        "id": "10",
+        "prompt": "bun",
+        "score": 0.65234375,
+        "box_xyxy": [
+          243,
+          258,
+          314,
+          289
+        ],
+        "area_pixels": 1738
+      },
+      {
+        "id": "11",
+        "prompt": "bun",
+        "score": 0.64453125,
+        "box_xyxy": [
+          309,
+          258,
+          368,
+          287
+        ],
+        "area_pixels": 1258
+      },
+      {
+        "id": "12",
+        "prompt": "bun",
+        "score": 0.63671875,
+        "box_xyxy": [
+          338,
+          250,
+          386,
+          281
+        ],
+        "area_pixels": 841
+      },
+      {
+        "id": "13",
+        "prompt": "bun",
+        "score": 0.61328125,
+        "box_xyxy": [
+          304,
+          243,
+          348,
+          259
+        ],
+        "area_pixels": 458
+      },
+      {
+        "id": "14",
+        "prompt": "bun",
+        "score": 0.60546875,
+        "box_xyxy": [
+          244,
+          240,
+          292,
+          260
+        ],
+        "area_pixels": 556
+      },
+      {
+        "id": "15",
+        "prompt": "bun",
+        "score": 0.6015625,
+        "box_xyxy": [
+          172,
+          261,
+          247,
+          288
+        ],
+        "area_pixels": 1644
+      },
+      {
+        "id": "16",
+        "prompt": "bun",
+        "score": 0.57421875,
+        "box_xyxy": [
+          76,
+          138,
+          165,
+          173
+        ],
+        "area_pixels": 2328
+      },
+      {
+        "id": "17",
+        "prompt": "bun",
+        "score": 0.5546875,
+        "box_xyxy": [
+          159,
+          140,
+          238,
+          173
+        ],
+        "area_pixels": 2075
+      },
+      {
+        "id": "18",
+        "prompt": "oven",
+        "score": 0.55078125,
+        "box_xyxy": [
+          51,
+          262,
+          438,
+          428
+        ],
+        "area_pixels": 29726
+      },
+      {
+        "id": "19",
+        "prompt": "bun",
+        "score": 0.53515625,
+        "box_xyxy": [
+          177,
+          246,
+          232,
+          263
+        ],
+        "area_pixels": 605
+      },
+      {
+        "id": "20",
+        "prompt": "bun",
+        "score": 0.53125,
+        "box_xyxy": [
+          268,
+          248,
+          323,
+          264
+        ],
+        "area_pixels": 447
+      },
+      {
+        "id": "21",
+        "prompt": "utensil",
+        "score": 0.50390625,
+        "box_xyxy": [
+          289,
+          284,
+          318,
+          342
+        ],
+        "area_pixels": 530
+      }
+    ]
+  }
+}

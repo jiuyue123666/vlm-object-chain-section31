@@ -1,0 +1,149 @@
+{
+  "input": {
+    "id": "743",
+    "prompts": [
+      "airplane",
+      "jet bridge",
+      "tarmac",
+      "truck",
+      "luggage cart",
+      "person",
+      "airport building",
+      "water"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/743.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 10,
+    "count": 10,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.82421875,
+        "box_xyxy": [
+          124,
+          313,
+          134,
+          346
+        ],
+        "area_pixels": 234
+      },
+      {
+        "id": "2",
+        "prompt": "airplane",
+        "score": 0.81640625,
+        "box_xyxy": [
+          16,
+          154,
+          396,
+          319
+        ],
+        "area_pixels": 14667
+      },
+      {
+        "id": "3",
+        "prompt": "airplane",
+        "score": 0.8046875,
+        "box_xyxy": [
+          0,
+          204,
+          16,
+          217
+        ],
+        "area_pixels": 111
+      },
+      {
+        "id": "4",
+        "prompt": "tarmac",
+        "score": 0.7734375,
+        "box_xyxy": [
+          0,
+          222,
+          640,
+          478
+        ],
+        "area_pixels": 81978
+      },
+      {
+        "id": "5",
+        "prompt": "person",
+        "score": 0.76953125,
+        "box_xyxy": [
+          245,
+          314,
+          255,
+          341
+        ],
+        "area_pixels": 200
+      },
+      {
+        "id": "6",
+        "prompt": "jet bridge",
+        "score": 0.7421875,
+        "box_xyxy": [
+          396,
+          172,
+          640,
+          380
+        ],
+        "area_pixels": 25276
+      },
+      {
+        "id": "7",
+        "prompt": "airplane",
+        "score": 0.65625,
+        "box_xyxy": [
+          384,
+          159,
+          435,
+          213
+        ],
+        "area_pixels": 1115
+      },
+      {
+        "id": "8",
+        "prompt": "truck",
+        "score": 0.65625,
+        "box_xyxy": [
+          25,
+          262,
+          70,
+          287
+        ],
+        "area_pixels": 807
+      },
+      {
+        "id": "9",
+        "prompt": "airplane",
+        "score": 0.640625,
+        "box_xyxy": [
+          384,
+          160,
+          471,
+          294
+        ],
+        "area_pixels": 1875
+      },
+      {
+        "id": "10",
+        "prompt": "truck",
+        "score": 0.55859375,
+        "box_xyxy": [
+          118,
+          289,
+          308,
+          339
+        ],
+        "area_pixels": 4728
+      }
+    ]
+  }
+}

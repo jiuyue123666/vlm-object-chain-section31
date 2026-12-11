@@ -1,0 +1,232 @@
+{
+  "input": {
+    "id": "459",
+    "prompts": [
+      "truck",
+      "bicycle",
+      "person",
+      "road",
+      "pole",
+      "light",
+      "shadow"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/459.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 482,
+    "candidates": 17,
+    "count": 17,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.97265625,
+        "box_xyxy": [
+          383,
+          160,
+          480,
+          405
+        ],
+        "area_pixels": 10506
+      },
+      {
+        "id": "2",
+        "prompt": "bicycle",
+        "score": 0.95703125,
+        "box_xyxy": [
+          353,
+          258,
+          501,
+          411
+        ],
+        "area_pixels": 8539
+      },
+      {
+        "id": "3",
+        "prompt": "truck",
+        "score": 0.93359375,
+        "box_xyxy": [
+          30,
+          72,
+          463,
+          269
+        ],
+        "area_pixels": 53771
+      },
+      {
+        "id": "4",
+        "prompt": "road",
+        "score": 0.93359375,
+        "box_xyxy": [
+          0,
+          187,
+          640,
+          481
+        ],
+        "area_pixels": 134020
+      },
+      {
+        "id": "5",
+        "prompt": "truck",
+        "score": 0.9296875,
+        "box_xyxy": [
+          462,
+          136,
+          541,
+          214
+        ],
+        "area_pixels": 5077
+      },
+      {
+        "id": "6",
+        "prompt": "person",
+        "score": 0.890625,
+        "box_xyxy": [
+          227,
+          164,
+          257,
+          267
+        ],
+        "area_pixels": 2267
+      },
+      {
+        "id": "7",
+        "prompt": "truck",
+        "score": 0.859375,
+        "box_xyxy": [
+          545,
+          156,
+          593,
+          196
+        ],
+        "area_pixels": 1613
+      },
+      {
+        "id": "8",
+        "prompt": "shadow",
+        "score": 0.73828125,
+        "box_xyxy": [
+          354,
+          372,
+          554,
+          482
+        ],
+        "area_pixels": 14097
+      },
+      {
+        "id": "9",
+        "prompt": "pole",
+        "score": 0.671875,
+        "box_xyxy": [
+          218,
+          0,
+          231,
+          72
+        ],
+        "area_pixels": 850
+      },
+      {
+        "id": "10",
+        "prompt": "pole",
+        "score": 0.66796875,
+        "box_xyxy": [
+          262,
+          0,
+          269,
+          73
+        ],
+        "area_pixels": 387
+      },
+      {
+        "id": "11",
+        "prompt": "truck",
+        "score": 0.6015625,
+        "box_xyxy": [
+          591,
+          162,
+          607,
+          192
+        ],
+        "area_pixels": 428
+      },
+      {
+        "id": "12",
+        "prompt": "light",
+        "score": 0.546875,
+        "box_xyxy": [
+          18,
+          93,
+          36,
+          144
+        ],
+        "area_pixels": 278
+      },
+      {
+        "id": "13",
+        "prompt": "light",
+        "score": 0.5390625,
+        "box_xyxy": [
+          571,
+          54,
+          580,
+          64
+        ],
+        "area_pixels": 73
+      },
+      {
+        "id": "14",
+        "prompt": "light",
+        "score": 0.53515625,
+        "box_xyxy": [
+          556,
+          126,
+          565,
+          156
+        ],
+        "area_pixels": 119
+      },
+      {
+        "id": "15",
+        "prompt": "pole",
+        "score": 0.515625,
+        "box_xyxy": [
+          571,
+          55,
+          580,
+          155
+        ],
+        "area_pixels": 358
+      },
+      {
+        "id": "16",
+        "prompt": "pole",
+        "score": 0.51171875,
+        "box_xyxy": [
+          533,
+          108,
+          538,
+          147
+        ],
+        "area_pixels": 127
+      },
+      {
+        "id": "17",
+        "prompt": "shadow",
+        "score": 0.51171875,
+        "box_xyxy": [
+          562,
+          344,
+          640,
+          372
+        ],
+        "area_pixels": 1714
+      }
+    ]
+  }
+}

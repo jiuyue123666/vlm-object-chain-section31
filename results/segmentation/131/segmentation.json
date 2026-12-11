@@ -1,0 +1,149 @@
+{
+  "input": {
+    "id": "131",
+    "prompts": [
+      "tower",
+      "clock",
+      "balcony",
+      "roof",
+      "lamp",
+      "fence",
+      "tree",
+      "sky"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/131.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 425,
+    "candidates": 10,
+    "count": 10,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "sky",
+        "score": 0.96875,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          304
+        ],
+        "area_pixels": 107303
+      },
+      {
+        "id": "2",
+        "prompt": "roof",
+        "score": 0.90234375,
+        "box_xyxy": [
+          0,
+          348,
+          640,
+          425
+        ],
+        "area_pixels": 38267
+      },
+      {
+        "id": "3",
+        "prompt": "clock",
+        "score": 0.88671875,
+        "box_xyxy": [
+          306,
+          205,
+          329,
+          229
+        ],
+        "area_pixels": 456
+      },
+      {
+        "id": "4",
+        "prompt": "tower",
+        "score": 0.859375,
+        "box_xyxy": [
+          225,
+          99,
+          371,
+          355
+        ],
+        "area_pixels": 26057
+      },
+      {
+        "id": "5",
+        "prompt": "roof",
+        "score": 0.83984375,
+        "box_xyxy": [
+          238,
+          99,
+          351,
+          194
+        ],
+        "area_pixels": 4230
+      },
+      {
+        "id": "6",
+        "prompt": "lamp",
+        "score": 0.58203125,
+        "box_xyxy": [
+          71,
+          312,
+          94,
+          345
+        ],
+        "area_pixels": 495
+      },
+      {
+        "id": "7",
+        "prompt": "lamp",
+        "score": 0.578125,
+        "box_xyxy": [
+          194,
+          298,
+          218,
+          321
+        ],
+        "area_pixels": 365
+      },
+      {
+        "id": "8",
+        "prompt": "lamp",
+        "score": 0.57421875,
+        "box_xyxy": [
+          101,
+          216,
+          132,
+          246
+        ],
+        "area_pixels": 734
+      },
+      {
+        "id": "9",
+        "prompt": "lamp",
+        "score": 0.5390625,
+        "box_xyxy": [
+          202,
+          283,
+          228,
+          308
+        ],
+        "area_pixels": 494
+      },
+      {
+        "id": "10",
+        "prompt": "lamp",
+        "score": 0.51171875,
+        "box_xyxy": [
+          160,
+          215,
+          190,
+          263
+        ],
+        "area_pixels": 858
+      }
+    ]
+  }
+}

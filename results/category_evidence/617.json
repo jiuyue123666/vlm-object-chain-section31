@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "kite"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A couple",
+        "kite": "kites"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\": \"A couple\", \"kite\": \"kites\"}",
+          "generated_tokens": 16,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": null,
+        "kite": "A kite"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":null,\"kite\":\"A kite\"}",
+          "generated_tokens": 12,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "617",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "kite",
+        "label": "kite",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

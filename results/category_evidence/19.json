@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "scissors"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A man",
+        "scissors": "large scissors"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A man\",\"scissors\":\"large scissors\"}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A man",
+        "scissors": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A man\",\"scissors\":null}",
+          "generated_tokens": 12,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "19",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "scissors",
+        "label": "scissors",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

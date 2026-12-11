@@ -1,0 +1,113 @@
+{
+  "status": "complete",
+  "categories": [
+    "truck",
+    "bus",
+    "billboard",
+    "road",
+    "pole",
+    "sidewalk",
+    "sign",
+    "traffic light"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "truck": "A white tanker truck",
+        "bus": "blue bus",
+        "billboard": "billboards",
+        "road": "share the road",
+        "pole": null,
+        "sidewalk": null,
+        "sign": null,
+        "traffic light": "traffic lights"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"truck\": \"tanker truck\",\n  \"bus\": \"blue bus\",\n  \"billboard\": \"billboards\",\n  \"road\": \"road\",\n  \"pole\": \"null\",\n  \"sidewalk\": \"null\",\n  \"sign\": \"null\",\n  \"traffic light\": \"traffic lights\"\n}",
+          "generated_tokens": 68,
+          "hit_token_limit": false,
+          "parse_error": "pole: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"truck\": \"A white tanker truck\",\n  \"bus\": \"blue bus\",\n  \"billboard\": \"billboards\",\n  \"road\": \"share the road\",\n  \"pole\": null,\n  \"sidewalk\": null,\n  \"sign\": null,\n  \"traffic light\": \"traffic lights\"\n}",
+          "generated_tokens": 68,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "truck": "tanker truck",
+        "bus": null,
+        "billboard": null,
+        "road": "busy road",
+        "pole": null,
+        "sidewalk": null,
+        "sign": null,
+        "traffic light": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"truck\": \"tanker truck\",\n  \"bus\": null,\n  \"billboard\": null,\n  \"road\": \"busy road\",\n  \"pole\": null,\n  \"sidewalk\": null,\n  \"sign\": null,\n  \"traffic light\": null\n}",
+          "generated_tokens": 60,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "847",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "truck",
+        "label": "truck",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bus",
+        "label": "bus",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "billboard",
+        "label": "billboard",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "road",
+        "label": "road",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "traffic light",
+        "label": "traffic light",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

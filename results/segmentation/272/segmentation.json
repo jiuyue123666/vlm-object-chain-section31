@@ -1,0 +1,221 @@
+{
+  "input": {
+    "id": "272",
+    "prompts": [
+      "plate",
+      "toast",
+      "omelette",
+      "bottle",
+      "garlic",
+      "basket",
+      "plastic bag",
+      "toaster"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/272.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 17,
+    "count": 16,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "plate",
+        "score": 0.984375,
+        "box_xyxy": [
+          24,
+          290,
+          462,
+          640
+        ],
+        "area_pixels": 55911
+      },
+      {
+        "id": "2",
+        "prompt": "bottle",
+        "score": 0.96484375,
+        "box_xyxy": [
+          123,
+          28,
+          222,
+          304
+        ],
+        "area_pixels": 18301
+      },
+      {
+        "id": "3",
+        "prompt": "omelette",
+        "score": 0.94921875,
+        "box_xyxy": [
+          141,
+          356,
+          450,
+          614
+        ],
+        "area_pixels": 27377
+      },
+      {
+        "id": "4",
+        "prompt": "toaster",
+        "score": 0.91015625,
+        "box_xyxy": [
+          350,
+          0,
+          480,
+          244
+        ],
+        "area_pixels": 29185
+      },
+      {
+        "id": "5",
+        "prompt": "toast",
+        "score": 0.8125,
+        "box_xyxy": [
+          221,
+          284,
+          318,
+          405
+        ],
+        "area_pixels": 2744
+      },
+      {
+        "id": "6",
+        "prompt": "toast",
+        "score": 0.80078125,
+        "box_xyxy": [
+          173,
+          307,
+          287,
+          443
+        ],
+        "area_pixels": 7712
+      },
+      {
+        "id": "7",
+        "prompt": "toast",
+        "score": 0.765625,
+        "box_xyxy": [
+          109,
+          339,
+          243,
+          520
+        ],
+        "area_pixels": 15062
+      },
+      {
+        "id": "8",
+        "prompt": "plastic bag",
+        "score": 0.765625,
+        "box_xyxy": [
+          0,
+          0,
+          123,
+          143
+        ],
+        "area_pixels": 12886
+      },
+      {
+        "id": "9",
+        "prompt": "garlic",
+        "score": 0.734375,
+        "box_xyxy": [
+          52,
+          214,
+          100,
+          256
+        ],
+        "area_pixels": 1358
+      },
+      {
+        "id": "10",
+        "prompt": "basket",
+        "score": 0.69921875,
+        "box_xyxy": [
+          0,
+          70,
+          227,
+          231
+        ],
+        "area_pixels": 11028
+      },
+      {
+        "id": "11",
+        "prompt": "garlic",
+        "score": 0.69140625,
+        "box_xyxy": [
+          30,
+          218,
+          54,
+          249
+        ],
+        "area_pixels": 509
+      },
+      {
+        "id": "12",
+        "prompt": "garlic",
+        "score": 0.67578125,
+        "box_xyxy": [
+          0,
+          178,
+          32,
+          277
+        ],
+        "area_pixels": 2127
+      },
+      {
+        "id": "13",
+        "prompt": "garlic",
+        "score": 0.59765625,
+        "box_xyxy": [
+          75,
+          235,
+          100,
+          257
+        ],
+        "area_pixels": 416
+      },
+      {
+        "id": "14",
+        "prompt": "plastic bag",
+        "score": 0.5703125,
+        "box_xyxy": [
+          221,
+          68,
+          336,
+          140
+        ],
+        "area_pixels": 6449
+      },
+      {
+        "id": "15",
+        "prompt": "basket",
+        "score": 0.52734375,
+        "box_xyxy": [
+          0,
+          180,
+          146,
+          231
+        ],
+        "area_pixels": 4969
+      },
+      {
+        "id": "16",
+        "prompt": "basket",
+        "score": 0.5234375,
+        "box_xyxy": [
+          0,
+          141,
+          146,
+          230
+        ],
+        "area_pixels": 6658
+      }
+    ]
+  }
+}

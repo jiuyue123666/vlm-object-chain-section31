@@ -1,0 +1,87 @@
+{
+  "input": {
+    "id": "13",
+    "prompts": [
+      "knife",
+      "cake",
+      "glass dome",
+      "plate",
+      "watch",
+      "tablecloth"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/13.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 426,
+    "candidates": 5,
+    "count": 5,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "watch",
+        "score": 0.953125,
+        "box_xyxy": [
+          559,
+          199,
+          638,
+          290
+        ],
+        "area_pixels": 2304
+      },
+      {
+        "id": "2",
+        "prompt": "plate",
+        "score": 0.94921875,
+        "box_xyxy": [
+          107,
+          265,
+          478,
+          416
+        ],
+        "area_pixels": 18540
+      },
+      {
+        "id": "3",
+        "prompt": "knife",
+        "score": 0.92578125,
+        "box_xyxy": [
+          336,
+          137,
+          433,
+          235
+        ],
+        "area_pixels": 1870
+      },
+      {
+        "id": "4",
+        "prompt": "cake",
+        "score": 0.84375,
+        "box_xyxy": [
+          180,
+          219,
+          429,
+          388
+        ],
+        "area_pixels": 33614
+      },
+      {
+        "id": "5",
+        "prompt": "glass dome",
+        "score": 0.68359375,
+        "box_xyxy": [
+          112,
+          140,
+          360,
+          290
+        ],
+        "area_pixels": 20364
+      }
+    ]
+  }
+}

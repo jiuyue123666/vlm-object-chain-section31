@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "foal",
+    "horse"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "foal": "A playful foal",
+        "horse": "adult horse"
+      },
+      "attempts": [
+        {
+          "text": "{\"foal\": \"A playful foal\", \"horse\": \"adult horse\"}",
+          "generated_tokens": 18,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "foal": null,
+        "horse": "horse"
+      },
+      "attempts": [
+        {
+          "text": "{\"foal\":null,\"horse\":\"horse\"}",
+          "generated_tokens": 11,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "312",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "foal",
+        "label": "foal",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "horse",
+        "label": "horse",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "soccer ball"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A young girl in a striped shirt and jeans",
+        "soccer ball": "a soccer ball"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\": \"A young girl in a striped shirt and jeans\", \"soccer ball\": \"a soccer ball\"}",
+          "generated_tokens": 25,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "child",
+        "soccer ball": "soccer ball"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\": \"child\", \"soccer ball\": \"soccer ball\"}",
+          "generated_tokens": 17,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "240",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "soccer ball",
+        "label": "soccer ball",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

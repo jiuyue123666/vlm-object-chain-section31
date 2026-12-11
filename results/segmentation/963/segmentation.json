@@ -1,0 +1,149 @@
+{
+  "input": {
+    "id": "963",
+    "prompts": [
+      "spoon",
+      "knife",
+      "pot",
+      "stove",
+      "teapot",
+      "cutting board",
+      "ladle",
+      "spatula"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/963.jpg"
+  },
+  "target": {
+    "width": 500,
+    "height": 375,
+    "candidates": 14,
+    "count": 10,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "spoon",
+        "score": 0.86328125,
+        "box_xyxy": [
+          137,
+          0,
+          200,
+          117
+        ],
+        "area_pixels": 2236
+      },
+      {
+        "id": "2",
+        "prompt": "knife",
+        "score": 0.8125,
+        "box_xyxy": [
+          59,
+          0,
+          83,
+          50
+        ],
+        "area_pixels": 835
+      },
+      {
+        "id": "3",
+        "prompt": "spoon",
+        "score": 0.796875,
+        "box_xyxy": [
+          123,
+          0,
+          171,
+          117
+        ],
+        "area_pixels": 1411
+      },
+      {
+        "id": "4",
+        "prompt": "pot",
+        "score": 0.796875,
+        "box_xyxy": [
+          269,
+          28,
+          463,
+          175
+        ],
+        "area_pixels": 13906
+      },
+      {
+        "id": "5",
+        "prompt": "ladle",
+        "score": 0.78515625,
+        "box_xyxy": [
+          169,
+          43,
+          265,
+          118
+        ],
+        "area_pixels": 2833
+      },
+      {
+        "id": "6",
+        "prompt": "knife",
+        "score": 0.73046875,
+        "box_xyxy": [
+          41,
+          0,
+          64,
+          42
+        ],
+        "area_pixels": 468
+      },
+      {
+        "id": "7",
+        "prompt": "knife",
+        "score": 0.6875,
+        "box_xyxy": [
+          27,
+          0,
+          46,
+          47
+        ],
+        "area_pixels": 638
+      },
+      {
+        "id": "8",
+        "prompt": "stove",
+        "score": 0.66015625,
+        "box_xyxy": [
+          189,
+          170,
+          500,
+          236
+        ],
+        "area_pixels": 14610
+      },
+      {
+        "id": "9",
+        "prompt": "ladle",
+        "score": 0.6171875,
+        "box_xyxy": [
+          173,
+          28,
+          254,
+          118
+        ],
+        "area_pixels": 1330
+      },
+      {
+        "id": "10",
+        "prompt": "stove",
+        "score": 0.5390625,
+        "box_xyxy": [
+          275,
+          170,
+          500,
+          230
+        ],
+        "area_pixels": 9416
+      }
+    ]
+  }
+}

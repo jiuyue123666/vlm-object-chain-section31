@@ -1,0 +1,147 @@
+{
+  "input": {
+    "id": "420",
+    "prompts": [
+      "person",
+      "toilet",
+      "door",
+      "hand",
+      "toy",
+      "bathroom"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/420.jpg"
+  },
+  "target": {
+    "width": 500,
+    "height": 375,
+    "candidates": 12,
+    "count": 10,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.96484375,
+        "box_xyxy": [
+          150,
+          0,
+          363,
+          375
+        ],
+        "area_pixels": 42946
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.95703125,
+        "box_xyxy": [
+          289,
+          52,
+          500,
+          375
+        ],
+        "area_pixels": 26726
+      },
+      {
+        "id": "3",
+        "prompt": "toy",
+        "score": 0.91015625,
+        "box_xyxy": [
+          237,
+          176,
+          302,
+          248
+        ],
+        "area_pixels": 1811
+      },
+      {
+        "id": "4",
+        "prompt": "hand",
+        "score": 0.83984375,
+        "box_xyxy": [
+          161,
+          187,
+          188,
+          219
+        ],
+        "area_pixels": 592
+      },
+      {
+        "id": "5",
+        "prompt": "hand",
+        "score": 0.83203125,
+        "box_xyxy": [
+          289,
+          265,
+          458,
+          375
+        ],
+        "area_pixels": 11856
+      },
+      {
+        "id": "6",
+        "prompt": "bathroom",
+        "score": 0.8046875,
+        "box_xyxy": [
+          4,
+          0,
+          416,
+          353
+        ],
+        "area_pixels": 21748
+      },
+      {
+        "id": "7",
+        "prompt": "hand",
+        "score": 0.74609375,
+        "box_xyxy": [
+          335,
+          215,
+          355,
+          241
+        ],
+        "area_pixels": 208
+      },
+      {
+        "id": "8",
+        "prompt": "toilet",
+        "score": 0.73828125,
+        "box_xyxy": [
+          203,
+          129,
+          279,
+          321
+        ],
+        "area_pixels": 3195
+      },
+      {
+        "id": "9",
+        "prompt": "door",
+        "score": 0.734375,
+        "box_xyxy": [
+          423,
+          0,
+          500,
+          375
+        ],
+        "area_pixels": 5212
+      },
+      {
+        "id": "10",
+        "prompt": "door",
+        "score": 0.5078125,
+        "box_xyxy": [
+          0,
+          0,
+          81,
+          375
+        ],
+        "area_pixels": 23379
+      }
+    ]
+  }
+}

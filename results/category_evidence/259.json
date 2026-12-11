@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "tennis racket",
+    "tennis ball"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A tennis player",
+        "tennis racket": null,
+        "tennis ball": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A tennis player\",\n  \"tennis racket\": null,\n  \"tennis ball\": null\n}",
+          "generated_tokens": 28,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A young tennis player",
+        "tennis racket": "racket",
+        "tennis ball": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A young tennis player\",\n  \"tennis racket\": \"racket\",\n  \"tennis ball\": null\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "259",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tennis racket",
+        "label": "tennis racket",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "tennis ball",
+        "label": "tennis ball",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

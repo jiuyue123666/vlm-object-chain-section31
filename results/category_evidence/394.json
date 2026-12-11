@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "pants",
+    "shoe",
+    "helmet",
+    "motorcycle",
+    "shirt"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A man",
+        "pants": null,
+        "shoe": null,
+        "helmet": "helmet",
+        "motorcycle": "scooter",
+        "shirt": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A man\",\n  \"pants\": null,\n  \"shoe\": null,\n  \"helmet\": \"helmet\",\n  \"motorcycle\": \"scooter\",\n  \"shirt\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "pants": null,
+        "shoe": null,
+        "helmet": null,
+        "motorcycle": null,
+        "shirt": "red and white patterned outfit"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"pants\": null,\n  \"shoe\": null,\n  \"helmet\": null,\n  \"motorcycle\": null,\n  \"shirt\": \"red and white patterned outfit\"\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "394",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pants",
+        "label": "pants",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "shoe",
+        "label": "shoe",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "helmet",
+        "label": "helmet",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "motorcycle",
+        "label": "motorcycle",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "shirt",
+        "label": "shirt",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

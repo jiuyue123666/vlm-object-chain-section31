@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "giraffe",
+    "sky",
+    "tree",
+    "grass"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "giraffe": "A giraffe",
+        "sky": null,
+        "tree": null,
+        "grass": "lush green"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"giraffe\": \"A giraffe\",\n  \"sky\": null,\n  \"tree\": null,\n  \"grass\": \"lush green\"\n}",
+          "generated_tokens": 34,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "giraffe": "A giraffe",
+        "sky": null,
+        "tree": "trees",
+        "grass": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"giraffe\": \"A giraffe\",\n  \"sky\": null,\n  \"tree\": \"trees\",\n  \"grass\": null\n}",
+          "generated_tokens": 33,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "451",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "giraffe",
+        "label": "giraffe",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

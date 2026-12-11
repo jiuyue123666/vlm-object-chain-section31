@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "horse",
+    "sky",
+    "person",
+    "tree",
+    "field"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "horse": "horse",
+        "sky": "clear sky",
+        "person": "A person",
+        "tree": null,
+        "field": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"horse\": \"horse\",\n  \"sky\": \"clear sky\",\n  \"person\": \"A person\",\n  \"tree\": null,\n  \"field\": null\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "horse": "horseback",
+        "sky": null,
+        "person": "rider",
+        "tree": null,
+        "field": "field"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"horse\": \"horseback\",\n  \"sky\": null,\n  \"person\": \"rider\",\n  \"tree\": null,\n  \"field\": \"field\"\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "381",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "horse",
+        "label": "horse",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "field",
+        "label": "field",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

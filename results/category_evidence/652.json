@@ -1,0 +1,77 @@
+{
+  "status": "complete",
+  "categories": [
+    "toilet",
+    "floor",
+    "pipe",
+    "wall"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "toilet": "A dilapidated toilet",
+        "floor": "debris on the floor",
+        "pipe": null,
+        "wall": "peeling walls"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"toilet\": \"A dilapidated toilet\",\n  \"floor\": \"dirty, abandoned bathroom with debris on the floor\",\n  \"pipe\": null,\n  \"wall\": \"peeling walls\"\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false,
+          "parse_error": "floor: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"toilet\": \"A dilapidated toilet\",\n  \"floor\": \"debris on the floor\",\n  \"pipe\": null,\n  \"wall\": \"peeling walls\"\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "toilet": "car",
+        "floor": null,
+        "pipe": null,
+        "wall": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"toilet\": \"car\",\n  \"floor\": null,\n  \"pipe\": null,\n  \"wall\": null\n}",
+          "generated_tokens": 29,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "652",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "toilet",
+        "label": "toilet",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "floor",
+        "label": "floor",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "pipe",
+        "label": "pipe",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

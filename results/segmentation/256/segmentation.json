@@ -1,0 +1,101 @@
+{
+  "input": {
+    "id": "256",
+    "prompts": [
+      "person",
+      "ski",
+      "boat",
+      "rope",
+      "water",
+      "mountain",
+      "cloud",
+      "tree"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/256.jpg"
+  },
+  "target": {
+    "width": 500,
+    "height": 333,
+    "candidates": 6,
+    "count": 6,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "water",
+        "score": 0.9375,
+        "box_xyxy": [
+          0,
+          159,
+          500,
+          332
+        ],
+        "area_pixels": 75591
+      },
+      {
+        "id": "2",
+        "prompt": "mountain",
+        "score": 0.87890625,
+        "box_xyxy": [
+          0,
+          131,
+          500,
+          171
+        ],
+        "area_pixels": 8902
+      },
+      {
+        "id": "3",
+        "prompt": "rope",
+        "score": 0.875,
+        "box_xyxy": [
+          169,
+          202,
+          309,
+          333
+        ],
+        "area_pixels": 664
+      },
+      {
+        "id": "4",
+        "prompt": "person",
+        "score": 0.85546875,
+        "box_xyxy": [
+          151,
+          173,
+          181,
+          214
+        ],
+        "area_pixels": 454
+      },
+      {
+        "id": "5",
+        "prompt": "cloud",
+        "score": 0.6015625,
+        "box_xyxy": [
+          0,
+          0,
+          500,
+          144
+        ],
+        "area_pixels": 54320
+      },
+      {
+        "id": "6",
+        "prompt": "cloud",
+        "score": 0.515625,
+        "box_xyxy": [
+          11,
+          57,
+          55,
+          85
+        ],
+        "area_pixels": 766
+      }
+    ]
+  }
+}

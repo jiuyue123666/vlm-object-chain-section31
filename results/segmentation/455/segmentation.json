@@ -1,0 +1,125 @@
+{
+  "input": {
+    "id": "455",
+    "prompts": [
+      "batter",
+      "catcher",
+      "umpire",
+      "baseball bat",
+      "helmet",
+      "mask",
+      "baseball glove",
+      "home plate"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/455.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 387,
+    "candidates": 8,
+    "count": 8,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "helmet",
+        "score": 0.9453125,
+        "box_xyxy": [
+          267,
+          47,
+          321,
+          98
+        ],
+        "area_pixels": 1510
+      },
+      {
+        "id": "2",
+        "prompt": "helmet",
+        "score": 0.90625,
+        "box_xyxy": [
+          456,
+          159,
+          518,
+          233
+        ],
+        "area_pixels": 2781
+      },
+      {
+        "id": "3",
+        "prompt": "baseball glove",
+        "score": 0.8984375,
+        "box_xyxy": [
+          414,
+          233,
+          474,
+          277
+        ],
+        "area_pixels": 2127
+      },
+      {
+        "id": "4",
+        "prompt": "catcher",
+        "score": 0.89453125,
+        "box_xyxy": [
+          409,
+          159,
+          583,
+          367
+        ],
+        "area_pixels": 20008
+      },
+      {
+        "id": "5",
+        "prompt": "umpire",
+        "score": 0.8515625,
+        "box_xyxy": [
+          317,
+          71,
+          521,
+          360
+        ],
+        "area_pixels": 19016
+      },
+      {
+        "id": "6",
+        "prompt": "baseball bat",
+        "score": 0.84375,
+        "box_xyxy": [
+          293,
+          168,
+          396,
+          247
+        ],
+        "area_pixels": 1255
+      },
+      {
+        "id": "7",
+        "prompt": "helmet",
+        "score": 0.82421875,
+        "box_xyxy": [
+          392,
+          70,
+          453,
+          121
+        ],
+        "area_pixels": 1648
+      },
+      {
+        "id": "8",
+        "prompt": "baseball bat",
+        "score": 0.68359375,
+        "box_xyxy": [
+          425,
+          0,
+          437,
+          77
+        ],
+        "area_pixels": 497
+      }
+    ]
+  }
+}

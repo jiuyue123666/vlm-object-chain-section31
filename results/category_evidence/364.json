@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "helmet",
+    "sunglasses",
+    "person",
+    "snowboard",
+    "bag"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "helmet": "A child wearing a helmet",
+        "sunglasses": "goggles",
+        "person": "A child",
+        "snowboard": null,
+        "bag": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"helmet\": \"A child wearing a helmet\",\n  \"sunglasses\": \"goggles\",\n  \"person\": \"A child\",\n  \"snowboard\": null,\n  \"bag\": null\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "helmet": null,
+        "sunglasses": null,
+        "person": "child",
+        "snowboard": null,
+        "bag": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"helmet\": null,\n  \"sunglasses\": null,\n  \"person\": \"child\",\n  \"snowboard\": null,\n  \"bag\": null\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "364",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "helmet",
+        "label": "helmet",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sunglasses",
+        "label": "sunglasses",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "snowboard",
+        "label": "snowboard",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bag",
+        "label": "bag",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

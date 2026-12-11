@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "train",
+    "railway track",
+    "platform"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "train": "A train",
+        "railway track": null,
+        "platform": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"A train\",\n  \"railway track\": null,\n  \"platform\": null\n}",
+          "generated_tokens": 25,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "train": "A train",
+        "railway track": null,
+        "platform": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"A train\",\n  \"railway track\": null,\n  \"platform\": null\n}",
+          "generated_tokens": 25,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "127",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "train",
+        "label": "train",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "railway track",
+        "label": "railway track",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "platform",
+        "label": "platform",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

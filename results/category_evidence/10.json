@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "sky",
+    "grass",
+    "water",
+    "boat",
+    "cloud",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sky": null,
+        "grass": "lush greenery",
+        "water": "lakeside",
+        "boat": "boats",
+        "cloud": null,
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": null,\n  \"grass\": \"lush greenery\",\n  \"water\": \"lakeside\",\n  \"boat\": \"boats\",\n  \"cloud\": null,\n  \"tree\": null\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sky": null,
+        "grass": null,
+        "water": null,
+        "boat": "boats",
+        "cloud": null,
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": null,\n  \"grass\": null,\n  \"water\": null,\n  \"boat\": \"boats\",\n  \"cloud\": null,\n  \"tree\": null\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "10",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "water",
+        "label": "water",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "boat",
+        "label": "boat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cloud",
+        "label": "cloud",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

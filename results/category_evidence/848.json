@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "sidewalk",
+    "parking meter",
+    "truck",
+    "pole",
+    "building"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sidewalk": null,
+        "parking meter": "a row of parking meters",
+        "truck": null,
+        "pole": null,
+        "building": "a domed building"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sidewalk\": null,\n  \"parking meter\": \"a row of parking meters\",\n  \"truck\": null,\n  \"pole\": null,\n  \"building\": \"a domed building\"\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sidewalk": null,
+        "parking meter": null,
+        "truck": null,
+        "pole": null,
+        "building": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sidewalk\": null,\n  \"parking meter\": null,\n  \"truck\": null,\n  \"pole\": null,\n  \"building\": null\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "848",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "parking meter",
+        "label": "parking meter",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "truck",
+        "label": "truck",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "input": {
+    "id": "977",
+    "prompts": [
+      "wagon",
+      "horse",
+      "man",
+      "building",
+      "porch",
+      "post office sign",
+      "wheel",
+      "rope"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/977.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 390,
+    "candidates": 16,
+    "count": 16,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "wheel",
+        "score": 0.94921875,
+        "box_xyxy": [
+          36,
+          233,
+          117,
+          340
+        ],
+        "area_pixels": 6703
+      },
+      {
+        "id": "2",
+        "prompt": "man",
+        "score": 0.921875,
+        "box_xyxy": [
+          117,
+          79,
+          188,
+          162
+        ],
+        "area_pixels": 2277
+      },
+      {
+        "id": "3",
+        "prompt": "horse",
+        "score": 0.890625,
+        "box_xyxy": [
+          370,
+          176,
+          633,
+          380
+        ],
+        "area_pixels": 20186
+      },
+      {
+        "id": "4",
+        "prompt": "horse",
+        "score": 0.8828125,
+        "box_xyxy": [
+          119,
+          183,
+          321,
+          358
+        ],
+        "area_pixels": 15654
+      },
+      {
+        "id": "5",
+        "prompt": "man",
+        "score": 0.8671875,
+        "box_xyxy": [
+          399,
+          130,
+          426,
+          207
+        ],
+        "area_pixels": 1325
+      },
+      {
+        "id": "6",
+        "prompt": "man",
+        "score": 0.86328125,
+        "box_xyxy": [
+          474,
+          131,
+          491,
+          200
+        ],
+        "area_pixels": 856
+      },
+      {
+        "id": "7",
+        "prompt": "man",
+        "score": 0.85546875,
+        "box_xyxy": [
+          445,
+          133,
+          474,
+          205
+        ],
+        "area_pixels": 1003
+      },
+      {
+        "id": "8",
+        "prompt": "man",
+        "score": 0.84375,
+        "box_xyxy": [
+          64,
+          70,
+          140,
+          172
+        ],
+        "area_pixels": 3020
+      },
+      {
+        "id": "9",
+        "prompt": "man",
+        "score": 0.8046875,
+        "box_xyxy": [
+          429,
+          136,
+          449,
+          200
+        ],
+        "area_pixels": 816
+      },
+      {
+        "id": "10",
+        "prompt": "wheel",
+        "score": 0.8046875,
+        "box_xyxy": [
+          157,
+          286,
+          223,
+          322
+        ],
+        "area_pixels": 1283
+      },
+      {
+        "id": "11",
+        "prompt": "wagon",
+        "score": 0.765625,
+        "box_xyxy": [
+          0,
+          16,
+          222,
+          339
+        ],
+        "area_pixels": 32521
+      },
+      {
+        "id": "12",
+        "prompt": "horse",
+        "score": 0.73828125,
+        "box_xyxy": [
+          247,
+          178,
+          355,
+          353
+        ],
+        "area_pixels": 6207
+      },
+      {
+        "id": "13",
+        "prompt": "horse",
+        "score": 0.671875,
+        "box_xyxy": [
+          310,
+          174,
+          402,
+          343
+        ],
+        "area_pixels": 5305
+      },
+      {
+        "id": "14",
+        "prompt": "horse",
+        "score": 0.64453125,
+        "box_xyxy": [
+          444,
+          182,
+          638,
+          368
+        ],
+        "area_pixels": 5063
+      },
+      {
+        "id": "15",
+        "prompt": "building",
+        "score": 0.625,
+        "box_xyxy": [
+          111,
+          0,
+          640,
+          207
+        ],
+        "area_pixels": 80042
+      },
+      {
+        "id": "16",
+        "prompt": "porch",
+        "score": 0.52734375,
+        "box_xyxy": [
+          328,
+          100,
+          577,
+          208
+        ],
+        "area_pixels": 16805
+      }
+    ]
+  }
+}

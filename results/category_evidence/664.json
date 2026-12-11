@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "tv",
+    "couch",
+    "table",
+    "wall",
+    "lamp",
+    "clock"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "tv": "vintage TV",
+        "couch": "red couch",
+        "table": null,
+        "wall": "yellow patterned wallpaper",
+        "lamp": null,
+        "clock": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"tv\": \"vintage TV\",\n  \"couch\": \"red couch\",\n  \"table\": null,\n  \"wall\": \"yellow patterned wallpaper\",\n  \"lamp\": null,\n  \"clock\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "tv": null,
+        "couch": "green couch",
+        "table": null,
+        "wall": "colorful wall",
+        "lamp": null,
+        "clock": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"tv\": null,\n  \"couch\": \"green couch\",\n  \"table\": null,\n  \"wall\": \"colorful wall\",\n  \"lamp\": null,\n  \"clock\": null\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "664",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "tv",
+        "label": "tv",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "couch",
+        "label": "couch",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "clock",
+        "label": "clock",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

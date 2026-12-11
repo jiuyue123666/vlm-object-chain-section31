@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "painting",
+    "remote",
+    "tv",
+    "drawer",
+    "door"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "older couple",
+        "painting": null,
+        "remote": "Wii controllers",
+        "tv": "TV",
+        "drawer": null,
+        "door": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"older couple\",\n  \"painting\": null,\n  \"remote\": \"Wii controllers\",\n  \"tv\": \"TV\",\n  \"drawer\": null,\n  \"door\": null\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "elderly couple",
+        "painting": null,
+        "remote": null,
+        "tv": null,
+        "drawer": null,
+        "door": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"elderly couple\",\n  \"painting\": null,\n  \"remote\": null,\n  \"tv\": null,\n  \"drawer\": null,\n  \"door\": null\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "475",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "painting",
+        "label": "painting",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "remote",
+        "label": "remote",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tv",
+        "label": "tv",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "drawer",
+        "label": "drawer",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "chair",
+    "phone",
+    "box",
+    "desk",
+    "fan",
+    "computer",
+    "poster",
+    "lamp"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "chair": null,
+        "phone": null,
+        "box": null,
+        "desk": "desk",
+        "fan": null,
+        "computer": null,
+        "poster": null,
+        "lamp": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"chair\": null,\n  \"phone\": null,\n  \"box\": null,\n  \"desk\": \"desk\",\n  \"fan\": null,\n  \"computer\": null,\n  \"poster\": null,\n  \"lamp\": null\n}",
+          "generated_tokens": 52,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "chair": null,
+        "phone": null,
+        "box": null,
+        "desk": "A cluttered desk",
+        "fan": null,
+        "computer": null,
+        "poster": null,
+        "lamp": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"chair\": null,\n  \"phone\": null,\n  \"box\": null,\n  \"desk\": \"A cluttered desk\",\n  \"fan\": null,\n  \"computer\": null,\n  \"poster\": null,\n  \"lamp\": null\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "688",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "phone",
+        "label": "phone",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "box",
+        "label": "box",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "desk",
+        "label": "desk",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "fan",
+        "label": "fan",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "computer",
+        "label": "computer",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "poster",
+        "label": "poster",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

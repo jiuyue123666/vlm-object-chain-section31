@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "sky",
+    "water",
+    "cow",
+    "house",
+    "tree",
+    "field"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sky": "cloudy",
+        "water": "river",
+        "cow": "Cows",
+        "house": "houses",
+        "tree": "trees",
+        "field": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": \"cloudy\",\n  \"water\": \"river\",\n  \"cow\": \"Cows\",\n  \"house\": \"houses\",\n  \"tree\": \"trees\",\n  \"field\": null\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sky": "cloudy",
+        "water": "river",
+        "cow": "cows",
+        "house": "distant house",
+        "tree": null,
+        "field": "green fields"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": \"cloudy\",\n  \"water\": \"river\",\n  \"cow\": \"cows\",\n  \"house\": \"distant house\",\n  \"tree\": null,\n  \"field\": \"green fields\"\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "261",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "water",
+        "label": "water",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cow",
+        "label": "cow",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "house",
+        "label": "house",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "field",
+        "label": "field",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

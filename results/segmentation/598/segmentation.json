@@ -1,0 +1,100 @@
+{
+  "input": {
+    "id": "598",
+    "prompts": [
+      "hot dog",
+      "fries",
+      "bun",
+      "onion",
+      "cheese",
+      "condiment",
+      "paper tray"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/598.jpg"
+  },
+  "target": {
+    "width": 612,
+    "height": 612,
+    "candidates": 6,
+    "count": 6,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "fries",
+        "score": 0.88671875,
+        "box_xyxy": [
+          63,
+          0,
+          493,
+          131
+        ],
+        "area_pixels": 43759
+      },
+      {
+        "id": "2",
+        "prompt": "paper tray",
+        "score": 0.8125,
+        "box_xyxy": [
+          59,
+          0,
+          549,
+          138
+        ],
+        "area_pixels": 10863
+      },
+      {
+        "id": "3",
+        "prompt": "paper tray",
+        "score": 0.796875,
+        "box_xyxy": [
+          0,
+          300,
+          612,
+          520
+        ],
+        "area_pixels": 15816
+      },
+      {
+        "id": "4",
+        "prompt": "hot dog",
+        "score": 0.77734375,
+        "box_xyxy": [
+          0,
+          211,
+          612,
+          504
+        ],
+        "area_pixels": 144729
+      },
+      {
+        "id": "5",
+        "prompt": "bun",
+        "score": 0.75,
+        "box_xyxy": [
+          0,
+          219,
+          612,
+          492
+        ],
+        "area_pixels": 32194
+      },
+      {
+        "id": "6",
+        "prompt": "cheese",
+        "score": 0.5390625,
+        "box_xyxy": [
+          20,
+          226,
+          564,
+          392
+        ],
+        "area_pixels": 37540
+      }
+    ]
+  }
+}

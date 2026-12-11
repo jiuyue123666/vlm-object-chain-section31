@@ -1,0 +1,72 @@
+{
+  "input": {
+    "id": "9",
+    "prompts": [
+      "dog",
+      "snow",
+      "frisbee"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/9.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 360,
+    "candidates": 4,
+    "count": 4,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "dog",
+        "score": 0.96875,
+        "box_xyxy": [
+          366,
+          28,
+          589,
+          271
+        ],
+        "area_pixels": 23310
+      },
+      {
+        "id": "2",
+        "prompt": "dog",
+        "score": 0.96875,
+        "box_xyxy": [
+          160,
+          59,
+          396,
+          261
+        ],
+        "area_pixels": 25575
+      },
+      {
+        "id": "3",
+        "prompt": "snow",
+        "score": 0.8828125,
+        "box_xyxy": [
+          0,
+          98,
+          640,
+          359
+        ],
+        "area_pixels": 102897
+      },
+      {
+        "id": "4",
+        "prompt": "frisbee",
+        "score": 0.80859375,
+        "box_xyxy": [
+          305,
+          229,
+          384,
+          272
+        ],
+        "area_pixels": 1500
+      }
+    ]
+  }
+}

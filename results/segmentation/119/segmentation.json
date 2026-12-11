@@ -1,0 +1,173 @@
+{
+  "input": {
+    "id": "119",
+    "prompts": [
+      "train",
+      "building",
+      "tree",
+      "street",
+      "road",
+      "flagpole",
+      "sign",
+      "sidewalk"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/119.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 426,
+    "candidates": 13,
+    "count": 12,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "train",
+        "score": 0.91796875,
+        "box_xyxy": [
+          103,
+          86,
+          346,
+          318
+        ],
+        "area_pixels": 43419
+      },
+      {
+        "id": "2",
+        "prompt": "tree",
+        "score": 0.89453125,
+        "box_xyxy": [
+          485,
+          90,
+          640,
+          333
+        ],
+        "area_pixels": 19897
+      },
+      {
+        "id": "3",
+        "prompt": "road",
+        "score": 0.86328125,
+        "box_xyxy": [
+          0,
+          298,
+          640,
+          424
+        ],
+        "area_pixels": 51973
+      },
+      {
+        "id": "4",
+        "prompt": "tree",
+        "score": 0.83984375,
+        "box_xyxy": [
+          305,
+          73,
+          408,
+          174
+        ],
+        "area_pixels": 5161
+      },
+      {
+        "id": "5",
+        "prompt": "tree",
+        "score": 0.83203125,
+        "box_xyxy": [
+          413,
+          104,
+          515,
+          133
+        ],
+        "area_pixels": 1891
+      },
+      {
+        "id": "6",
+        "prompt": "tree",
+        "score": 0.82421875,
+        "box_xyxy": [
+          329,
+          129,
+          383,
+          266
+        ],
+        "area_pixels": 4562
+      },
+      {
+        "id": "7",
+        "prompt": "sidewalk",
+        "score": 0.78515625,
+        "box_xyxy": [
+          336,
+          310,
+          640,
+          350
+        ],
+        "area_pixels": 3340
+      },
+      {
+        "id": "8",
+        "prompt": "tree",
+        "score": 0.7421875,
+        "box_xyxy": [
+          390,
+          238,
+          443,
+          290
+        ],
+        "area_pixels": 1990
+      },
+      {
+        "id": "9",
+        "prompt": "tree",
+        "score": 0.73046875,
+        "box_xyxy": [
+          0,
+          0,
+          124,
+          127
+        ],
+        "area_pixels": 9216
+      },
+      {
+        "id": "10",
+        "prompt": "tree",
+        "score": 0.68359375,
+        "box_xyxy": [
+          0,
+          110,
+          115,
+          276
+        ],
+        "area_pixels": 14848
+      },
+      {
+        "id": "11",
+        "prompt": "sign",
+        "score": 0.6640625,
+        "box_xyxy": [
+          431,
+          262,
+          440,
+          279
+        ],
+        "area_pixels": 123
+      },
+      {
+        "id": "12",
+        "prompt": "building",
+        "score": 0.55859375,
+        "box_xyxy": [
+          404,
+          50,
+          640,
+          305
+        ],
+        "area_pixels": 15662
+      }
+    ]
+  }
+}

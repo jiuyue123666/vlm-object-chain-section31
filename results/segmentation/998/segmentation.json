@@ -1,0 +1,185 @@
+{
+  "input": {
+    "id": "998",
+    "prompts": [
+      "clock tower",
+      "street sign",
+      "lamp post",
+      "building",
+      "road",
+      "sidewalk",
+      "tree",
+      "street"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/998.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 14,
+    "count": 13,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "tree",
+        "score": 0.94140625,
+        "box_xyxy": [
+          0,
+          293,
+          91,
+          515
+        ],
+        "area_pixels": 13611
+      },
+      {
+        "id": "2",
+        "prompt": "tree",
+        "score": 0.93359375,
+        "box_xyxy": [
+          411,
+          392,
+          480,
+          514
+        ],
+        "area_pixels": 5285
+      },
+      {
+        "id": "3",
+        "prompt": "road",
+        "score": 0.8671875,
+        "box_xyxy": [
+          0,
+          521,
+          480,
+          640
+        ],
+        "area_pixels": 31403
+      },
+      {
+        "id": "4",
+        "prompt": "lamp post",
+        "score": 0.859375,
+        "box_xyxy": [
+          397,
+          362,
+          421,
+          527
+        ],
+        "area_pixels": 793
+      },
+      {
+        "id": "5",
+        "prompt": "clock tower",
+        "score": 0.828125,
+        "box_xyxy": [
+          184,
+          0,
+          322,
+          587
+        ],
+        "area_pixels": 45661
+      },
+      {
+        "id": "6",
+        "prompt": "building",
+        "score": 0.76953125,
+        "box_xyxy": [
+          0,
+          230,
+          188,
+          354
+        ],
+        "area_pixels": 11517
+      },
+      {
+        "id": "7",
+        "prompt": "building",
+        "score": 0.73828125,
+        "box_xyxy": [
+          339,
+          313,
+          433,
+          405
+        ],
+        "area_pixels": 2717
+      },
+      {
+        "id": "8",
+        "prompt": "street sign",
+        "score": 0.734375,
+        "box_xyxy": [
+          161,
+          476,
+          179,
+          508
+        ],
+        "area_pixels": 482
+      },
+      {
+        "id": "9",
+        "prompt": "street sign",
+        "score": 0.71484375,
+        "box_xyxy": [
+          317,
+          474,
+          340,
+          506
+        ],
+        "area_pixels": 602
+      },
+      {
+        "id": "10",
+        "prompt": "building",
+        "score": 0.6953125,
+        "box_xyxy": [
+          73,
+          235,
+          445,
+          526
+        ],
+        "area_pixels": 39690
+      },
+      {
+        "id": "11",
+        "prompt": "sidewalk",
+        "score": 0.6484375,
+        "box_xyxy": [
+          0,
+          515,
+          480,
+          611
+        ],
+        "area_pixels": 10782
+      },
+      {
+        "id": "12",
+        "prompt": "sidewalk",
+        "score": 0.578125,
+        "box_xyxy": [
+          0,
+          513,
+          480,
+          547
+        ],
+        "area_pixels": 2910
+      },
+      {
+        "id": "13",
+        "prompt": "lamp post",
+        "score": 0.55078125,
+        "box_xyxy": [
+          156,
+          254,
+          215,
+          476
+        ],
+        "area_pixels": 2997
+      }
+    ]
+  }
+}

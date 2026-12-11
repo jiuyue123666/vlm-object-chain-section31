@@ -1,0 +1,95 @@
+{
+  "status": "complete",
+  "categories": [
+    "elephant",
+    "person",
+    "ground",
+    "trunk",
+    "tree",
+    "chair"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "elephant": "Tourists",
+        "person": "Tourists",
+        "ground": null,
+        "trunk": null,
+        "tree": null,
+        "chair": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"elephant\": \"elephants\",\n  \"person\": \"tourists\",\n  \"ground\": null,\n  \"trunk\": null,\n  \"tree\": null,\n  \"chair\": null\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false,
+          "parse_error": "person: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"elephant\": \"Tourists\",\n  \"person\": \"Tourists\",\n  \"ground\": null,\n  \"trunk\": null,\n  \"tree\": null,\n  \"chair\": null\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "elephant": "elephant",
+        "person": null,
+        "ground": null,
+        "trunk": null,
+        "tree": null,
+        "chair": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"elephant\": \"elephant\",\n  \"person\": null,\n  \"ground\": null,\n  \"trunk\": null,\n  \"tree\": null,\n  \"chair\": null\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "149",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "elephant",
+        "label": "elephant",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "ground",
+        "label": "ground",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "trunk",
+        "label": "trunk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "duck",
+    "car",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "duck": "Two ducks",
+        "car": "cars",
+        "tree": "trees"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"duck\": \"Two ducks\",\n  \"car\": \"cars\",\n  \"tree\": \"trees\"\n}",
+          "generated_tokens": 25,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "duck": "duck",
+        "car": null,
+        "tree": "greenery"
+      },
+      "attempts": [
+        {
+          "text": "{\"duck\":\"duck\",\"car\":null,\"tree\":\"greenery\"}",
+          "generated_tokens": 15,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "78",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "duck",
+        "label": "duck",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

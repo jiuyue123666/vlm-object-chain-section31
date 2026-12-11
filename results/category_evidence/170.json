@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "dog",
+    "grass",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A person",
+        "dog": null,
+        "grass": "grass",
+        "tree": "trees"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"dog\": null,\n  \"grass\": \"grass\",\n  \"tree\": \"trees\"\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "skateboarder",
+        "dog": null,
+        "grass": null,
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"skateboarder\",\n  \"dog\": null,\n  \"grass\": null,\n  \"tree\": null\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "170",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "dog",
+        "label": "dog",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

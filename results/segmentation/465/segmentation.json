@@ -1,0 +1,149 @@
+{
+  "input": {
+    "id": "465",
+    "prompts": [
+      "toilet",
+      "bucket",
+      "trash can",
+      "broom",
+      "shelves",
+      "toilet paper",
+      "man",
+      "woman"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/465.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 11,
+    "count": 10,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "bucket",
+        "score": 0.953125,
+        "box_xyxy": [
+          312,
+          533,
+          462,
+          640
+        ],
+        "area_pixels": 12296
+      },
+      {
+        "id": "2",
+        "prompt": "trash can",
+        "score": 0.94921875,
+        "box_xyxy": [
+          24,
+          462,
+          293,
+          640
+        ],
+        "area_pixels": 28961
+      },
+      {
+        "id": "3",
+        "prompt": "man",
+        "score": 0.90234375,
+        "box_xyxy": [
+          88,
+          4,
+          273,
+          425
+        ],
+        "area_pixels": 40658
+      },
+      {
+        "id": "4",
+        "prompt": "toilet",
+        "score": 0.8984375,
+        "box_xyxy": [
+          139,
+          364,
+          258,
+          505
+        ],
+        "area_pixels": 11195
+      },
+      {
+        "id": "5",
+        "prompt": "toilet paper",
+        "score": 0.85546875,
+        "box_xyxy": [
+          348,
+          246,
+          377,
+          280
+        ],
+        "area_pixels": 918
+      },
+      {
+        "id": "6",
+        "prompt": "man",
+        "score": 0.8359375,
+        "box_xyxy": [
+          361,
+          59,
+          480,
+          397
+        ],
+        "area_pixels": 15274
+      },
+      {
+        "id": "7",
+        "prompt": "toilet paper",
+        "score": 0.765625,
+        "box_xyxy": [
+          322,
+          248,
+          347,
+          280
+        ],
+        "area_pixels": 736
+      },
+      {
+        "id": "8",
+        "prompt": "shelves",
+        "score": 0.734375,
+        "box_xyxy": [
+          321,
+          62,
+          408,
+          92
+        ],
+        "area_pixels": 1719
+      },
+      {
+        "id": "9",
+        "prompt": "shelves",
+        "score": 0.73046875,
+        "box_xyxy": [
+          321,
+          275,
+          410,
+          325
+        ],
+        "area_pixels": 2780
+      },
+      {
+        "id": "10",
+        "prompt": "shelves",
+        "score": 0.6953125,
+        "box_xyxy": [
+          322,
+          181,
+          414,
+          218
+        ],
+        "area_pixels": 1843
+      }
+    ]
+  }
+}

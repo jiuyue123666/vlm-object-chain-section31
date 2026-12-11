@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "couch",
+    "wall",
+    "rug",
+    "lamp",
+    "curtain",
+    "plant",
+    "table",
+    "picture"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "couch": "blue couch",
+        "wall": "red walls",
+        "rug": null,
+        "lamp": null,
+        "curtain": null,
+        "plant": "decorative plants",
+        "table": null,
+        "picture": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"couch\": \"blue couch\",\n  \"wall\": \"red walls\",\n  \"rug\": null,\n  \"lamp\": null,\n  \"curtain\": null,\n  \"plant\": \"decorative plants\",\n  \"table\": null,\n  \"picture\": null\n}",
+          "generated_tokens": 60,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "couch": null,
+        "wall": null,
+        "rug": "rug",
+        "lamp": null,
+        "curtain": null,
+        "plant": null,
+        "table": "table",
+        "picture": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"couch\": null,\n  \"wall\": null,\n  \"rug\": \"rug\",\n  \"lamp\": null,\n  \"curtain\": null,\n  \"plant\": null,\n  \"table\": \"table\",\n  \"picture\": null\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "386",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "couch",
+        "label": "couch",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "rug",
+        "label": "rug",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "curtain",
+        "label": "curtain",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "plant",
+        "label": "plant",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "picture",
+        "label": "picture",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

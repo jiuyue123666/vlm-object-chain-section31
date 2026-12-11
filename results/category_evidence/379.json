@@ -1,0 +1,105 @@
+{
+  "status": "complete",
+  "categories": [
+    "fence",
+    "skateboarder",
+    "skateboard",
+    "building",
+    "ramp",
+    "trash can",
+    "pole"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "fence": "chain-link fencing",
+        "skateboarder": "A skateboarder",
+        "skateboard": null,
+        "building": "white building",
+        "ramp": "a ramp",
+        "trash can": null,
+        "pole": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"fence\": \"chain-link fencing\",\n  \"skateboarder\": \"A skateboarder\",\n  \"skateboard\": \"null\",\n  \"building\": \"white building\",\n  \"ramp\": \"a ramp\",\n  \"trash can\": \"null\",\n  \"pole\": \"null\"\n}",
+          "generated_tokens": 66,
+          "hit_token_limit": false,
+          "parse_error": "skateboard: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"fence\": \"chain-link fencing\",\n  \"skateboarder\": \"A skateboarder\",\n  \"skateboard\": \"null\",\n  \"building\": \"white building\",\n  \"ramp\": \"a ramp\",\n  \"trash can\": \"null\",\n  \"pole\": \"null\"\n}",
+          "generated_tokens": 66,
+          "hit_token_limit": false,
+          "parse_error": "skateboard: evidence must be copied from the description"
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "fence": null,
+        "skateboarder": "A skateboarder",
+        "skateboard": null,
+        "building": null,
+        "ramp": "a ramp",
+        "trash can": null,
+        "pole": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"fence\": null,\n  \"skateboarder\": \"A skateboarder\",\n  \"skateboard\": null,\n  \"building\": null,\n  \"ramp\": \"a ramp\",\n  \"trash can\": null,\n  \"pole\": null\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "379",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "skateboarder",
+        "label": "skateboarder",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "skateboard",
+        "label": "skateboard",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "ramp",
+        "label": "ramp",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "trash can",
+        "label": "trash can",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "surfboard"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "surfer",
+        "surfboard": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"surfer\", \"surfboard\":null}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "woman",
+        "surfboard": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"woman\",\"surfboard\":null}",
+          "generated_tokens": 11,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "182",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "surfboard",
+        "label": "surfboard",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

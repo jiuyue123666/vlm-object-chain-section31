@@ -1,0 +1,124 @@
+{
+  "status": "complete",
+  "categories": [
+    "train",
+    "platform",
+    "window",
+    "door",
+    "light",
+    "sign",
+    "track",
+    "roof"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "train": "A colorful train",
+        "platform": "the platform",
+        "window": null,
+        "door": null,
+        "light": null,
+        "sign": null,
+        "track": null,
+        "roof": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"A colorful train\",\n  \"platform\": \"the platform\",\n  \"window\": null,\n  \"door\": null,\n  \"light\": null,\n  \"sign\": null,\n  \"track\": null,\n  \"roof\": null\n}",
+          "generated_tokens": 56,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "train": "a train",
+        "window": null,
+        "door": null,
+        "light": null,
+        "sign": "\"Walthamstow Ltd\"",
+        "track": null,
+        "roof": null,
+        "platform": "train"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"a train\",\n  \"platform\": \"a platform\",\n  \"window\": null,\n  \"door\": null,\n  \"light\": null,\n  \"sign\": \"\\\"Walthamstow Ltd\\\"\",\n  \"track\": null,\n  \"roof\": null\n}",
+          "generated_tokens": 61,
+          "hit_token_limit": false,
+          "parse_error": "platform: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"train\": \"a train\",\n  \"platform\": \"a platform\",\n  \"window\": null,\n  \"door\": null,\n  \"light\": null,\n  \"sign\": \"\\\"Walthamstow Ltd\\\"\",\n  \"track\": null,\n  \"roof\": null\n}",
+          "generated_tokens": 61,
+          "hit_token_limit": false,
+          "parse_error": "platform: evidence must be copied from the description"
+        }
+      ],
+      "category_attempts": {
+        "platform": [
+          {
+            "text": "\"train\"",
+            "generated_tokens": 4,
+            "hit_token_limit": false,
+            "instruction": "Does the description explicitly refer to the requested object category? Accept clear synonyms and subtypes. Ignore quantities. Do not infer the object from a setting, activity, or negated mention. If present, copy one short contiguous phrase from the description that names the object. Return it as a JSON string. If absent, return JSON null. Examples: dog in 'Two puppies play' -> \"puppies\"; dog in 'A park at noon' -> null. Return only the string or null."
+          }
+        ]
+      }
+    }
+  },
+  "labels": {
+    "id": "635",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "train",
+        "label": "train",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "platform",
+        "label": "platform",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "light",
+        "label": "light",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "track",
+        "label": "track",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "roof",
+        "label": "roof",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

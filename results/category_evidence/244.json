@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "banana",
+    "backpack"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A woman",
+        "banana": "green bananas",
+        "backpack": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A woman\",\n  \"banana\": \"green bananas\",\n  \"backpack\": null\n}",
+          "generated_tokens": 26,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "banana": null,
+        "backpack": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"banana\": null,\n  \"backpack\": null\n}",
+          "generated_tokens": 24,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "244",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "banana",
+        "label": "banana",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "backpack",
+        "label": "backpack",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "input": {
+    "id": "691",
+    "prompts": [
+      "person",
+      "donut",
+      "table"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/691.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 3,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.98046875,
+        "box_xyxy": [
+          0,
+          0,
+          414,
+          640
+        ],
+        "area_pixels": 143794
+      },
+      {
+        "id": "2",
+        "prompt": "donut",
+        "score": 0.94140625,
+        "box_xyxy": [
+          298,
+          285,
+          376,
+          367
+        ],
+        "area_pixels": 4115
+      },
+      {
+        "id": "3",
+        "prompt": "table",
+        "score": 0.73046875,
+        "box_xyxy": [
+          260,
+          130,
+          480,
+          640
+        ],
+        "area_pixels": 42243
+      }
+    ]
+  }
+}

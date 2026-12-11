@@ -1,0 +1,46 @@
+{
+  "input": {
+    "id": "581",
+    "prompts": [
+      "cow"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/581.jpg"
+  },
+  "target": {
+    "width": 612,
+    "height": 612,
+    "candidates": 2,
+    "count": 2,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "cow",
+        "score": 0.9609375,
+        "box_xyxy": [
+          37,
+          31,
+          591,
+          558
+        ],
+        "area_pixels": 146438
+      },
+      {
+        "id": "2",
+        "prompt": "cow",
+        "score": 0.51171875,
+        "box_xyxy": [
+          417,
+          289,
+          462,
+          327
+        ],
+        "area_pixels": 1181
+      }
+    ]
+  }
+}

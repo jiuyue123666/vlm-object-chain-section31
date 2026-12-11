@@ -1,0 +1,227 @@
+{
+  "input": {
+    "id": "405",
+    "prompts": [
+      "person",
+      "motorcycle"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/405.jpg"
+  },
+  "target": {
+    "width": 426,
+    "height": 640,
+    "candidates": 17,
+    "count": 17,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.96875,
+        "box_xyxy": [
+          146,
+          107,
+          344,
+          640
+        ],
+        "area_pixels": 35506
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.9453125,
+        "box_xyxy": [
+          0,
+          149,
+          118,
+          620
+        ],
+        "area_pixels": 37371
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.8984375,
+        "box_xyxy": [
+          109,
+          175,
+          167,
+          361
+        ],
+        "area_pixels": 6756
+      },
+      {
+        "id": "4",
+        "prompt": "person",
+        "score": 0.88671875,
+        "box_xyxy": [
+          201,
+          172,
+          235,
+          346
+        ],
+        "area_pixels": 2797
+      },
+      {
+        "id": "5",
+        "prompt": "person",
+        "score": 0.88671875,
+        "box_xyxy": [
+          160,
+          172,
+          205,
+          357
+        ],
+        "area_pixels": 4957
+      },
+      {
+        "id": "6",
+        "prompt": "motorcycle",
+        "score": 0.875,
+        "box_xyxy": [
+          70,
+          283,
+          305,
+          640
+        ],
+        "area_pixels": 39292
+      },
+      {
+        "id": "7",
+        "prompt": "motorcycle",
+        "score": 0.84765625,
+        "box_xyxy": [
+          332,
+          346,
+          426,
+          583
+        ],
+        "area_pixels": 13409
+      },
+      {
+        "id": "8",
+        "prompt": "person",
+        "score": 0.69140625,
+        "box_xyxy": [
+          195,
+          200,
+          207,
+          237
+        ],
+        "area_pixels": 257
+      },
+      {
+        "id": "9",
+        "prompt": "person",
+        "score": 0.67578125,
+        "box_xyxy": [
+          337,
+          203,
+          352,
+          238
+        ],
+        "area_pixels": 336
+      },
+      {
+        "id": "10",
+        "prompt": "person",
+        "score": 0.66015625,
+        "box_xyxy": [
+          383,
+          189,
+          401,
+          224
+        ],
+        "area_pixels": 379
+      },
+      {
+        "id": "11",
+        "prompt": "motorcycle",
+        "score": 0.65234375,
+        "box_xyxy": [
+          322,
+          271,
+          385,
+          351
+        ],
+        "area_pixels": 3301
+      },
+      {
+        "id": "12",
+        "prompt": "person",
+        "score": 0.6484375,
+        "box_xyxy": [
+          0,
+          194,
+          8,
+          206
+        ],
+        "area_pixels": 75
+      },
+      {
+        "id": "13",
+        "prompt": "person",
+        "score": 0.6328125,
+        "box_xyxy": [
+          372,
+          205,
+          386,
+          235
+        ],
+        "area_pixels": 274
+      },
+      {
+        "id": "14",
+        "prompt": "person",
+        "score": 0.59765625,
+        "box_xyxy": [
+          399,
+          202,
+          418,
+          226
+        ],
+        "area_pixels": 345
+      },
+      {
+        "id": "15",
+        "prompt": "person",
+        "score": 0.546875,
+        "box_xyxy": [
+          73,
+          174,
+          90,
+          204
+        ],
+        "area_pixels": 293
+      },
+      {
+        "id": "16",
+        "prompt": "person",
+        "score": 0.54296875,
+        "box_xyxy": [
+          347,
+          198,
+          359,
+          237
+        ],
+        "area_pixels": 302
+      },
+      {
+        "id": "17",
+        "prompt": "person",
+        "score": 0.52734375,
+        "box_xyxy": [
+          364,
+          203,
+          377,
+          231
+        ],
+        "area_pixels": 241
+      }
+    ]
+  }
+}

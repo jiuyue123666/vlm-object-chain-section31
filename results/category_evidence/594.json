@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "figurine",
+    "candle",
+    "clock",
+    "vase",
+    "lamp",
+    "mantle",
+    "house"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "figurine": "figurines",
+        "candle": "candle",
+        "clock": "clock",
+        "vase": null,
+        "lamp": null,
+        "mantle": "mantel",
+        "house": "small house model"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"figurine\": \"figurines\",\n  \"candle\": \"candle\",\n  \"clock\": \"clock\",\n  \"vase\": null,\n  \"lamp\": null,\n  \"mantle\": \"mantel\",\n  \"house\": \"small house model\"\n}",
+          "generated_tokens": 61,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "figurine": null,
+        "candle": null,
+        "clock": "A vintage clock with ornate design and pendulum",
+        "vase": null,
+        "lamp": null,
+        "mantle": null,
+        "house": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"figurine\": null,\n  \"candle\": null,\n  \"clock\": \"A vintage clock with ornate design and pendulum\",\n  \"vase\": null,\n  \"lamp\": null,\n  \"mantle\": null,\n  \"house\": null\n}",
+          "generated_tokens": 60,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "594",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "figurine",
+        "label": "figurine",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "candle",
+        "label": "candle",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "clock",
+        "label": "clock",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "vase",
+        "label": "vase",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "mantle",
+        "label": "mantle",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "house",
+        "label": "house",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

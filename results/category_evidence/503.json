@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "bathtub",
+    "sink",
+    "floor",
+    "door",
+    "mirror",
+    "cabinet",
+    "wall",
+    "shower"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bathtub": "clawfoot tub",
+        "sink": null,
+        "floor": null,
+        "door": null,
+        "mirror": null,
+        "cabinet": "white cabinetry",
+        "wall": "exposed brick walls",
+        "shower": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bathtub\": \"clawfoot tub\",\n  \"sink\": null,\n  \"floor\": null,\n  \"door\": null,\n  \"mirror\": null,\n  \"cabinet\": \"white cabinetry\",\n  \"wall\": \"exposed brick walls\",\n  \"shower\": null\n}",
+          "generated_tokens": 65,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bathtub": null,
+        "sink": null,
+        "floor": "wooden",
+        "door": null,
+        "mirror": null,
+        "cabinet": null,
+        "wall": null,
+        "shower": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bathtub\": null,\n  \"sink\": null,\n  \"floor\": \"wooden\",\n  \"door\": null,\n  \"mirror\": null,\n  \"cabinet\": null,\n  \"wall\": null,\n  \"shower\": null\n}",
+          "generated_tokens": 56,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "503",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bathtub",
+        "label": "bathtub",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "floor",
+        "label": "floor",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "mirror",
+        "label": "mirror",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cabinet",
+        "label": "cabinet",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "shower",
+        "label": "shower",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

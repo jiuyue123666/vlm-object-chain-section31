@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "sky",
+    "roof",
+    "clock",
+    "tower",
+    "lamp"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sky": "clear blue sky",
+        "roof": "blue roof",
+        "clock": "white clock tower",
+        "tower": "white clock tower",
+        "lamp": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": \"clear blue sky\",\n  \"roof\": \"blue roof\",\n  \"clock\": \"white clock tower\",\n  \"tower\": \"white clock tower\",\n  \"lamp\": null\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sky": null,
+        "roof": null,
+        "clock": null,
+        "tower": null,
+        "lamp": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": null,\n  \"roof\": null,\n  \"clock\": null,\n  \"tower\": null,\n  \"lamp\": null\n}",
+          "generated_tokens": 33,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "131",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "roof",
+        "label": "roof",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "clock",
+        "label": "clock",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tower",
+        "label": "tower",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

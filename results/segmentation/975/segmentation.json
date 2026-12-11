@@ -1,0 +1,149 @@
+{
+  "input": {
+    "id": "975",
+    "prompts": [
+      "umbrella",
+      "grass",
+      "building",
+      "child",
+      "pants",
+      "shirt",
+      "hand",
+      "foot"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/975.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 614,
+    "candidates": 10,
+    "count": 10,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "child",
+        "score": 0.96484375,
+        "box_xyxy": [
+          265,
+          166,
+          412,
+          586
+        ],
+        "area_pixels": 35020
+      },
+      {
+        "id": "2",
+        "prompt": "umbrella",
+        "score": 0.94140625,
+        "box_xyxy": [
+          74,
+          99,
+          562,
+          363
+        ],
+        "area_pixels": 71658
+      },
+      {
+        "id": "3",
+        "prompt": "pants",
+        "score": 0.9140625,
+        "box_xyxy": [
+          284,
+          387,
+          386,
+          576
+        ],
+        "area_pixels": 12786
+      },
+      {
+        "id": "4",
+        "prompt": "grass",
+        "score": 0.89453125,
+        "box_xyxy": [
+          0,
+          220,
+          640,
+          614
+        ],
+        "area_pixels": 131701
+      },
+      {
+        "id": "5",
+        "prompt": "foot",
+        "score": 0.7890625,
+        "box_xyxy": [
+          314,
+          571,
+          344,
+          588
+        ],
+        "area_pixels": 358
+      },
+      {
+        "id": "6",
+        "prompt": "foot",
+        "score": 0.7734375,
+        "box_xyxy": [
+          293,
+          556,
+          318,
+          572
+        ],
+        "area_pixels": 313
+      },
+      {
+        "id": "7",
+        "prompt": "shirt",
+        "score": 0.75390625,
+        "box_xyxy": [
+          294,
+          253,
+          397,
+          392
+        ],
+        "area_pixels": 7139
+      },
+      {
+        "id": "8",
+        "prompt": "hand",
+        "score": 0.640625,
+        "box_xyxy": [
+          301,
+          264,
+          331,
+          293
+        ],
+        "area_pixels": 584
+      },
+      {
+        "id": "9",
+        "prompt": "building",
+        "score": 0.546875,
+        "box_xyxy": [
+          294,
+          0,
+          640,
+          319
+        ],
+        "area_pixels": 56873
+      },
+      {
+        "id": "10",
+        "prompt": "hand",
+        "score": 0.5390625,
+        "box_xyxy": [
+          300,
+          244,
+          315,
+          267
+        ],
+        "area_pixels": 196
+      }
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "status": "complete",
+  "categories": [
+    "clock",
+    "picture"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "clock": "various clocks",
+        "picture": "heart-themed piece"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"clock\": \"various clocks\",\n  \"picture\": \"heart-themed piece\"\n}",
+          "generated_tokens": 21,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "clock": "clocks",
+        "picture": null
+      },
+      "attempts": [
+        {
+          "text": "{\"clocks\": \"clocks\", \"picture\": null}",
+          "generated_tokens": 14,
+          "hit_token_limit": false,
+          "parse_error": "Expected a JSON object with exactly the supplied category keys"
+        },
+        {
+          "text": "{\n  \"clock\": \"clocks\",\n  \"picture\": null\n}",
+          "generated_tokens": 17,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "871",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "clock",
+        "label": "clock",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "picture",
+        "label": "picture",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

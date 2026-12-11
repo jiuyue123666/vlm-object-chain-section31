@@ -1,0 +1,340 @@
+{
+  "input": {
+    "id": "898",
+    "prompts": [
+      "brick wall",
+      "ivy",
+      "watering can",
+      "potted plant",
+      "flower pot",
+      "garden hose",
+      "window"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/898.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 27,
+    "count": 26,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "flower pot",
+        "score": 0.90625,
+        "box_xyxy": [
+          570,
+          345,
+          634,
+          406
+        ],
+        "area_pixels": 3098
+      },
+      {
+        "id": "2",
+        "prompt": "flower pot",
+        "score": 0.88671875,
+        "box_xyxy": [
+          295,
+          320,
+          344,
+          353
+        ],
+        "area_pixels": 1165
+      },
+      {
+        "id": "3",
+        "prompt": "flower pot",
+        "score": 0.8359375,
+        "box_xyxy": [
+          198,
+          336,
+          237,
+          361
+        ],
+        "area_pixels": 817
+      },
+      {
+        "id": "4",
+        "prompt": "flower pot",
+        "score": 0.8125,
+        "box_xyxy": [
+          237,
+          344,
+          272,
+          359
+        ],
+        "area_pixels": 319
+      },
+      {
+        "id": "5",
+        "prompt": "potted plant",
+        "score": 0.7890625,
+        "box_xyxy": [
+          88,
+          247,
+          235,
+          360
+        ],
+        "area_pixels": 10848
+      },
+      {
+        "id": "6",
+        "prompt": "potted plant",
+        "score": 0.7890625,
+        "box_xyxy": [
+          282,
+          230,
+          349,
+          353
+        ],
+        "area_pixels": 4843
+      },
+      {
+        "id": "7",
+        "prompt": "potted plant",
+        "score": 0.765625,
+        "box_xyxy": [
+          201,
+          298,
+          289,
+          359
+        ],
+        "area_pixels": 3419
+      },
+      {
+        "id": "8",
+        "prompt": "flower pot",
+        "score": 0.765625,
+        "box_xyxy": [
+          532,
+          300,
+          616,
+          386
+        ],
+        "area_pixels": 2716
+      },
+      {
+        "id": "9",
+        "prompt": "potted plant",
+        "score": 0.75,
+        "box_xyxy": [
+          531,
+          285,
+          623,
+          386
+        ],
+        "area_pixels": 5023
+      },
+      {
+        "id": "10",
+        "prompt": "flower pot",
+        "score": 0.75,
+        "box_xyxy": [
+          406,
+          339,
+          497,
+          395
+        ],
+        "area_pixels": 1553
+      },
+      {
+        "id": "11",
+        "prompt": "potted plant",
+        "score": 0.734375,
+        "box_xyxy": [
+          384,
+          279,
+          499,
+          394
+        ],
+        "area_pixels": 6529
+      },
+      {
+        "id": "12",
+        "prompt": "potted plant",
+        "score": 0.6875,
+        "box_xyxy": [
+          454,
+          163,
+          555,
+          278
+        ],
+        "area_pixels": 6405
+      },
+      {
+        "id": "13",
+        "prompt": "flower pot",
+        "score": 0.67578125,
+        "box_xyxy": [
+          271,
+          326,
+          287,
+          356
+        ],
+        "area_pixels": 372
+      },
+      {
+        "id": "14",
+        "prompt": "potted plant",
+        "score": 0.6640625,
+        "box_xyxy": [
+          569,
+          300,
+          640,
+          405
+        ],
+        "area_pixels": 4088
+      },
+      {
+        "id": "15",
+        "prompt": "flower pot",
+        "score": 0.66015625,
+        "box_xyxy": [
+          500,
+          254,
+          556,
+          281
+        ],
+        "area_pixels": 681
+      },
+      {
+        "id": "16",
+        "prompt": "ivy",
+        "score": 0.62890625,
+        "box_xyxy": [
+          185,
+          0,
+          374,
+          263
+        ],
+        "area_pixels": 18816
+      },
+      {
+        "id": "17",
+        "prompt": "potted plant",
+        "score": 0.62890625,
+        "box_xyxy": [
+          357,
+          366,
+          504,
+          480
+        ],
+        "area_pixels": 11499
+      },
+      {
+        "id": "18",
+        "prompt": "potted plant",
+        "score": 0.625,
+        "box_xyxy": [
+          0,
+          356,
+          121,
+          480
+        ],
+        "area_pixels": 10550
+      },
+      {
+        "id": "19",
+        "prompt": "flower pot",
+        "score": 0.59765625,
+        "box_xyxy": [
+          93,
+          401,
+          139,
+          440
+        ],
+        "area_pixels": 894
+      },
+      {
+        "id": "20",
+        "prompt": "potted plant",
+        "score": 0.5703125,
+        "box_xyxy": [
+          496,
+          272,
+          598,
+          359
+        ],
+        "area_pixels": 4066
+      },
+      {
+        "id": "21",
+        "prompt": "potted plant",
+        "score": 0.5625,
+        "box_xyxy": [
+          477,
+          356,
+          576,
+          480
+        ],
+        "area_pixels": 7938
+      },
+      {
+        "id": "22",
+        "prompt": "brick wall",
+        "score": 0.55859375,
+        "box_xyxy": [
+          0,
+          0,
+          503,
+          290
+        ],
+        "area_pixels": 50302
+      },
+      {
+        "id": "23",
+        "prompt": "flower pot",
+        "score": 0.53515625,
+        "box_xyxy": [
+          137,
+          348,
+          195,
+          366
+        ],
+        "area_pixels": 535
+      },
+      {
+        "id": "24",
+        "prompt": "flower pot",
+        "score": 0.52734375,
+        "box_xyxy": [
+          155,
+          350,
+          195,
+          365
+        ],
+        "area_pixels": 285
+      },
+      {
+        "id": "25",
+        "prompt": "ivy",
+        "score": 0.50390625,
+        "box_xyxy": [
+          588,
+          0,
+          634,
+          123
+        ],
+        "area_pixels": 4167
+      },
+      {
+        "id": "26",
+        "prompt": "ivy",
+        "score": 0.50390625,
+        "box_xyxy": [
+          308,
+          0,
+          375,
+          132
+        ],
+        "area_pixels": 3723
+      }
+    ]
+  }
+}

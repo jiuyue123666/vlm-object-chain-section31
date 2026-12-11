@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "child",
+    "table",
+    "bench",
+    "grass",
+    "pole"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A man",
+        "child": "a child",
+        "table": "a table",
+        "bench": null,
+        "grass": null,
+        "pole": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A man\",\n  \"child\": \"a child\",\n  \"table\": \"a table\",\n  \"bench\": null,\n  \"grass\": null,\n  \"pole\": null\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "man",
+        "child": null,
+        "table": null,
+        "bench": null,
+        "grass": null,
+        "pole": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"man\",\n  \"child\": null,\n  \"table\": null,\n  \"bench\": null,\n  \"grass\": null,\n  \"pole\": null\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "15",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "child",
+        "label": "child",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bench",
+        "label": "bench",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

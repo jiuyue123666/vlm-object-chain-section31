@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "train",
+    "signal",
+    "track",
+    "platform",
+    "sign"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "train": "freightliner locomotive",
+        "signal": null,
+        "track": "railway tracks",
+        "platform": null,
+        "sign": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"freightliner locomotive\",\n  \"signal\": null,\n  \"track\": \"railway tracks\",\n  \"platform\": null,\n  \"sign\": null\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "train": "QantasLink train",
+        "signal": null,
+        "track": "railway tracks",
+        "platform": null,
+        "sign": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"QantasLink train\",\n  \"signal\": null,\n  \"track\": \"railway tracks\",\n  \"platform\": null,\n  \"sign\": null\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "270",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "train",
+        "label": "train",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "signal",
+        "label": "signal",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "track",
+        "label": "track",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "platform",
+        "label": "platform",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

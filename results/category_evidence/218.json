@@ -1,0 +1,121 @@
+{
+  "status": "complete",
+  "categories": [
+    "toilet",
+    "bathroom cabinet",
+    "trash can",
+    "mirror",
+    "sink",
+    "soap dispenser"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "toilet": "A small bathroom with a toilet",
+        "bathroom cabinet": null,
+        "trash can": null,
+        "soap dispenser": null,
+        "mirror": "mirror",
+        "sink": "sink"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"toilet\": \"A small bathroom with a toilet\",\n  \"bathroom cabinet\": null,\n  \"trash can\": null,\n  \"mirror\": \"A small bathroom with a mirror\",\n  \"sink\": \"A small bathroom with a sink\",\n  \"soap dispenser\": null\n}",
+          "generated_tokens": 62,
+          "hit_token_limit": false,
+          "parse_error": "mirror: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"toilet\": \"A small bathroom with a toilet\",\n  \"bathroom cabinet\": null,\n  \"trash can\": null,\n  \"mirror\": \"A small bathroom with a mirror\",\n  \"sink\": \"A small bathroom with a sink\",\n  \"soap dispenser\": null\n}",
+          "generated_tokens": 62,
+          "hit_token_limit": false,
+          "parse_error": "mirror: evidence must be copied from the description"
+        }
+      ],
+      "category_attempts": {
+        "mirror": [
+          {
+            "text": "```json\n\"mirror\"\n```",
+            "generated_tokens": 8,
+            "hit_token_limit": false,
+            "instruction": "Does the description explicitly refer to the requested object category? Accept clear synonyms and subtypes. Ignore quantities. Do not infer the object from a setting, activity, or negated mention. If present, copy one short contiguous phrase from the description that names the object. Return it as a JSON string. If absent, return JSON null. Examples: dog in 'Two puppies play' -> \"puppies\"; dog in 'A park at noon' -> null. Return only the string or null."
+          }
+        ],
+        "sink": [
+          {
+            "text": "{\"object\": \"sink\"}",
+            "generated_tokens": 7,
+            "hit_token_limit": false,
+            "instruction": "Does the description explicitly refer to the requested object category? Accept clear synonyms and subtypes. Ignore quantities. Do not infer the object from a setting, activity, or negated mention. If present, copy one short contiguous phrase from the description that names the object. Return it as a JSON string. If absent, return JSON null. Examples: dog in 'Two puppies play' -> \"puppies\"; dog in 'A park at noon' -> null. Return only the string or null.",
+            "parse_error": "sink: expected a nonempty evidence phrase or null"
+          },
+          {
+            "text": "\"sink\"",
+            "generated_tokens": 4,
+            "hit_token_limit": false,
+            "instruction": "Does the description explicitly refer to the requested object category? Accept clear synonyms and subtypes. Ignore quantities. Do not infer the object from a setting, activity, or negated mention. If present, copy one short contiguous phrase from the description that names the object. Return it as a JSON string. If absent, return JSON null. Examples: dog in 'Two puppies play' -> \"puppies\"; dog in 'A park at noon' -> null. Return only the string or null. Do not rephrase, combine separate words, or echo the category or input JSON. Copy a single phrase verbatim, or return null if no phrase names the object."
+          }
+        ]
+      }
+    },
+    "generated": {
+      "mentions": {
+        "toilet": null,
+        "bathroom cabinet": null,
+        "trash can": null,
+        "mirror": null,
+        "sink": null,
+        "soap dispenser": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"toilet\": null,\n  \"bathroom cabinet\": null,\n  \"trash can\": null,\n  \"mirror\": null,\n  \"sink\": null,\n  \"soap dispenser\": null\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "218",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "toilet",
+        "label": "toilet",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bathroom cabinet",
+        "label": "bathroom cabinet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "trash can",
+        "label": "trash can",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "mirror",
+        "label": "mirror",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "soap dispenser",
+        "label": "soap dispenser",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

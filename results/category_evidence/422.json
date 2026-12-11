@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "toilet",
+    "towel",
+    "shower curtain",
+    "shelf",
+    "closet"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "toilet": "A small bathroom with a toilet",
+        "towel": null,
+        "shower curtain": null,
+        "shelf": "open closet with shelves",
+        "closet": "open closet"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"toilet\": \"A small bathroom with a toilet\",\n  \"towel\": null,\n  \"shower curtain\": null,\n  \"shelf\": \"open closet with shelves\",\n  \"closet\": \"open closet\"\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "toilet": null,
+        "towel": null,
+        "shower curtain": null,
+        "shelf": null,
+        "closet": null
+      },
+      "attempts": [
+        {
+          "text": "{\"toilet\":null,\"towel\":null,\"shower curtain\":null,\"shelf\":null,\"closet\":null}",
+          "generated_tokens": 27,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "422",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "toilet",
+        "label": "toilet",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "towel",
+        "label": "towel",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "shower curtain",
+        "label": "shower curtain",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "shelf",
+        "label": "shelf",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "closet",
+        "label": "closet",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "input": {
+    "id": "499",
+    "prompts": [
+      "person",
+      "baseball bat",
+      "baseball",
+      "baseball glove",
+      "baseball field"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/499.jpg"
+  },
+  "target": {
+    "width": 345,
+    "height": 500,
+    "candidates": 3,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.9609375,
+        "box_xyxy": [
+          167,
+          58,
+          282,
+          415
+        ],
+        "area_pixels": 17414
+      },
+      {
+        "id": "2",
+        "prompt": "baseball",
+        "score": 0.7734375,
+        "box_xyxy": [
+          71,
+          185,
+          88,
+          201
+        ],
+        "area_pixels": 215
+      },
+      {
+        "id": "3",
+        "prompt": "baseball bat",
+        "score": 0.67578125,
+        "box_xyxy": [
+          41,
+          186,
+          169,
+          203
+        ],
+        "area_pixels": 1272
+      }
+    ]
+  }
+}

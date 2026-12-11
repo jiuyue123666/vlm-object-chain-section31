@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "laptop",
+    "couch",
+    "window",
+    "wall",
+    "remote",
+    "wii controller"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "Two men",
+        "laptop": "laptop",
+        "couch": "couch",
+        "window": null,
+        "wall": null,
+        "remote": null,
+        "wii controller": "Wii"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"Two men\",\n  \"laptop\": \"laptop\",\n  \"couch\": \"couch\",\n  \"window\": null,\n  \"wall\": null,\n  \"remote\": null,\n  \"wii controller\": \"Wii\"\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A man",
+        "laptop": null,
+        "couch": "a couch",
+        "window": null,
+        "wall": null,
+        "remote": null,
+        "wii controller": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A man\",\n  \"laptop\": null,\n  \"couch\": \"a couch\",\n  \"window\": null,\n  \"wall\": null,\n  \"remote\": null,\n  \"wii controller\": null\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "941",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "laptop",
+        "label": "laptop",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "couch",
+        "label": "couch",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "remote",
+        "label": "remote",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wii controller",
+        "label": "wii controller",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

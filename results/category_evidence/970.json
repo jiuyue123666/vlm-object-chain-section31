@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "projected image",
+    "person",
+    "lamp",
+    "wii remote",
+    "couch"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "projected image": "boxing video game",
+        "person": "people",
+        "lamp": null,
+        "wii remote": "Wii console",
+        "couch": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"projected image\": \"boxing video game\",\n  \"person\": \"people\",\n  \"lamp\": null,\n  \"wii remote\": \"Wii console\",\n  \"couch\": null\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "projected image": "large screen",
+        "person": "people",
+        "lamp": null,
+        "wii remote": "motion controllers",
+        "couch": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"projected image\": \"large screen\",\n  \"person\": \"people\",\n  \"lamp\": null,\n  \"wii remote\": \"motion controllers\",\n  \"couch\": null\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "970",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "projected image",
+        "label": "projected image",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wii remote",
+        "label": "wii remote",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "couch",
+        "label": "couch",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

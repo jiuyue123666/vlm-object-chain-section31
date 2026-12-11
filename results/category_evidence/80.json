@@ -1,0 +1,56 @@
+{
+  "status": "complete",
+  "categories": [
+    "tennis racket"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "tennis racket": "Two pink and white tennis rackets"
+      },
+      "attempts": [
+        {
+          "text": "{\"tennis racket\": \"Tennis rackets\"}",
+          "generated_tokens": 12,
+          "hit_token_limit": false,
+          "parse_error": "tennis racket: evidence must be copied from the description"
+        },
+        {
+          "text": "{\"tennis racket\":\"Two pink and white tennis rackets\"}",
+          "generated_tokens": 14,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "tennis racket": "Two tennis rackets"
+      },
+      "attempts": [
+        {
+          "text": "{\"tennis racket\": \"Tennis rackets\"}",
+          "generated_tokens": 12,
+          "hit_token_limit": false,
+          "parse_error": "tennis racket: evidence must be copied from the description"
+        },
+        {
+          "text": "{\"tennis racket\":\"Two tennis rackets\"}",
+          "generated_tokens": 11,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "80",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "tennis racket",
+        "label": "tennis racket",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "dog",
+    "lampshade",
+    "couch",
+    "window"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "dog": "husky",
+        "lampshade": null,
+        "couch": "couch",
+        "window": null
+      },
+      "attempts": [
+        {
+          "text": "{\"dog\":\"husky\",\"lampshade\":null,\"couch\":\"couch\",\"window\":null}",
+          "generated_tokens": 22,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "dog": "husky dog",
+        "lampshade": null,
+        "couch": null,
+        "window": null
+      },
+      "attempts": [
+        {
+          "text": "{\"dog\":\"husky dog\",\"lampshade\":null,\"couch\":null,\"window\":null}",
+          "generated_tokens": 22,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "615",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "dog",
+        "label": "dog",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "lampshade",
+        "label": "lampshade",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "couch",
+        "label": "couch",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

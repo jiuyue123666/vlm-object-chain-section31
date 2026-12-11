@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "apple",
+    "bowl"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "apple": "apples",
+        "bowl": "small bowls"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"apple\": \"apples\",\n  \"bowl\": \"small bowls\"\n}",
+          "generated_tokens": 20,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "apple": null,
+        "bowl": "A glass bowl"
+      },
+      "attempts": [
+        {
+          "text": "{\"apple\":null,\"bowl\":\"A glass bowl\"}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "284",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "apple",
+        "label": "apple",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bowl",
+        "label": "bowl",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

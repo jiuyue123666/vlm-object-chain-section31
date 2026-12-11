@@ -1,0 +1,59 @@
+{
+  "input": {
+    "id": "855",
+    "prompts": [
+      "cat",
+      "broccoli"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/855.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 3,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "broccoli",
+        "score": 0.73828125,
+        "box_xyxy": [
+          327,
+          207,
+          480,
+          596
+        ],
+        "area_pixels": 40337
+      },
+      {
+        "id": "2",
+        "prompt": "broccoli",
+        "score": 0.63671875,
+        "box_xyxy": [
+          0,
+          208,
+          480,
+          640
+        ],
+        "area_pixels": 122583
+      },
+      {
+        "id": "3",
+        "prompt": "broccoli",
+        "score": 0.57421875,
+        "box_xyxy": [
+          6,
+          404,
+          433,
+          640
+        ],
+        "area_pixels": 70327
+      }
+    ]
+  }
+}

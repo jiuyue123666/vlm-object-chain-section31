@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "person"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "a young man"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"a young man\"}",
+          "generated_tokens": 8,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A person\"}",
+          "generated_tokens": 7,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "443",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

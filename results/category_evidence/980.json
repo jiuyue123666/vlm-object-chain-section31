@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "brick wall",
+    "door",
+    "chair",
+    "box",
+    "bed"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "brick wall": null,
+        "door": null,
+        "chair": "chairs",
+        "box": "boxes",
+        "bed": "bed"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"brick wall\": null,\n  \"door\": null,\n  \"chair\": \"chairs\",\n  \"box\": \"boxes\",\n  \"bed\": \"bed\"\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "brick wall": null,
+        "door": null,
+        "chair": null,
+        "box": null,
+        "bed": "bed"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"brick wall\": null,\n  \"door\": null,\n  \"chair\": null,\n  \"box\": null,\n  \"bed\": \"bed\"\n}",
+          "generated_tokens": 35,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "980",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "brick wall",
+        "label": "brick wall",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "box",
+        "label": "box",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bed",
+        "label": "bed",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

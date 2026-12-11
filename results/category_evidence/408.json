@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "pizza",
+    "hand",
+    "table"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "pizza": "A freshly baked pizza with melted cheese and herbs",
+        "hand": null,
+        "table": "wooden surface"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"pizza\": \"A freshly baked pizza with melted cheese and herbs\",\n  \"hand\": null,\n  \"table\": \"wooden surface\"\n}",
+          "generated_tokens": 33,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "pizza": "A close-up of a partially eaten pizza with melted cheese and spinach",
+        "hand": null,
+        "table": "wooden surface"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"pizza\": \"A close-up of a partially eaten pizza with melted cheese and spinach\",\n  \"hand\": null,\n  \"table\": \"wooden surface\"\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "408",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "pizza",
+        "label": "pizza",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "hand",
+        "label": "hand",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

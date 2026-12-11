@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "giraffe",
+    "zebra",
+    "pole"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "giraffe": "giraffes",
+        "zebra": "zebra",
+        "pole": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"giraffe\": \"giraffes\",\n  \"zebra\": \"zebra\",\n  \"pole\": null\n}",
+          "generated_tokens": 30,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "giraffe": "giraffe",
+        "zebra": null,
+        "pole": null
+      },
+      "attempts": [
+        {
+          "text": "{\"giraffe\":\"giraffe\",\"zebra\":null,\"pole\":null}",
+          "generated_tokens": 19,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "418",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "giraffe",
+        "label": "giraffe",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "zebra",
+        "label": "zebra",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

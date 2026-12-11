@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "tire",
+    "truck",
+    "soldier",
+    "ladder",
+    "antenna",
+    "cover"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "tire": null,
+        "truck": null,
+        "soldier": "A soldier",
+        "ladder": null,
+        "antenna": null,
+        "cover": "green tarp"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"tire\": null,\n  \"truck\": null,\n  \"soldier\": \"A soldier\",\n  \"ladder\": null,\n  \"antenna\": null,\n  \"cover\": \"green tarp\"\n}",
+          "generated_tokens": 48,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "tire": null,
+        "truck": null,
+        "soldier": "A soldier",
+        "ladder": null,
+        "antenna": null,
+        "cover": "camouflage-patterned tent"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"tire\": null,\n  \"truck\": null,\n  \"soldier\": \"A soldier\",\n  \"ladder\": null,\n  \"antenna\": null,\n  \"cover\": \"camouflage-patterned tent\"\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "147",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "tire",
+        "label": "tire",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "truck",
+        "label": "truck",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "soldier",
+        "label": "soldier",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "ladder",
+        "label": "ladder",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "antenna",
+        "label": "antenna",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cover",
+        "label": "cover",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

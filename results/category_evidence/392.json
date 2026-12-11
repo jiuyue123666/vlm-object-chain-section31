@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "laptop",
+    "computer monitor",
+    "keyboard",
+    "curtain",
+    "mouse",
+    "headphones",
+    "desk",
+    "flower pot"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "laptop": "laptop",
+        "computer monitor": "desktop computer",
+        "keyboard": null,
+        "curtain": null,
+        "mouse": null,
+        "headphones": null,
+        "desk": "desk",
+        "flower pot": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"laptop\": \"laptop\",\n  \"computer monitor\": \"desktop computer\",\n  \"keyboard\": null,\n  \"curtain\": null,\n  \"mouse\": null,\n  \"headphones\": null,\n  \"desk\": \"desk\",\n  \"flower pot\": null\n}",
+          "generated_tokens": 61,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "laptop": null,
+        "computer monitor": null,
+        "keyboard": "keyboard",
+        "curtain": null,
+        "mouse": null,
+        "headphones": null,
+        "desk": "desk",
+        "flower pot": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"laptop\": null,\n  \"computer monitor\": null,\n  \"keyboard\": \"keyboard\",\n  \"curtain\": null,\n  \"mouse\": null,\n  \"headphones\": null,\n  \"desk\": \"desk\",\n  \"flower pot\": null\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "392",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "laptop",
+        "label": "laptop",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "computer monitor",
+        "label": "computer monitor",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "keyboard",
+        "label": "keyboard",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "curtain",
+        "label": "curtain",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "mouse",
+        "label": "mouse",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "headphones",
+        "label": "headphones",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "desk",
+        "label": "desk",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "flower pot",
+        "label": "flower pot",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "input": {
+    "id": "124",
+    "prompts": [
+      "kite",
+      "person",
+      "sand",
+      "water",
+      "clouds",
+      "sky"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/124.jpg"
+  },
+  "target": {
+    "width": 375,
+    "height": 500,
+    "candidates": 5,
+    "count": 5,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "sky",
+        "score": 0.95703125,
+        "box_xyxy": [
+          0,
+          0,
+          375,
+          455
+        ],
+        "area_pixels": 155646
+      },
+      {
+        "id": "2",
+        "prompt": "clouds",
+        "score": 0.8828125,
+        "box_xyxy": [
+          0,
+          367,
+          375,
+          458
+        ],
+        "area_pixels": 26158
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.875,
+        "box_xyxy": [
+          295,
+          467,
+          314,
+          500
+        ],
+        "area_pixels": 255
+      },
+      {
+        "id": "4",
+        "prompt": "water",
+        "score": 0.84375,
+        "box_xyxy": [
+          0,
+          460,
+          375,
+          498
+        ],
+        "area_pixels": 8873
+      },
+      {
+        "id": "5",
+        "prompt": "sand",
+        "score": 0.73046875,
+        "box_xyxy": [
+          0,
+          486,
+          375,
+          500
+        ],
+        "area_pixels": 2404
+      }
+    ]
+  }
+}

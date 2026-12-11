@@ -1,0 +1,115 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "boat",
+    "jeans",
+    "ocean",
+    "sunglasses",
+    "sweatshirt",
+    "cap"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A person",
+        "boat": "a boat",
+        "jeans": null,
+        "ocean": null,
+        "sunglasses": null,
+        "sweatshirt": null,
+        "cap": "cap"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"boat\": \"a boat\",\n  \"jeans\": null,\n  \"ocean\": null,\n  \"sunglasses\": null,\n  \"sweatshirt\": null,\n  \"cap\": \"a cap\"\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false,
+          "parse_error": "cap: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"boat\": \"a boat\",\n  \"jeans\": null,\n  \"ocean\": null,\n  \"sunglasses\": null,\n  \"sweatshirt\": null,\n  \"cap\": \"a cap\"\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false,
+          "parse_error": "cap: evidence must be copied from the description"
+        }
+      ],
+      "category_attempts": {
+        "cap": [
+          {
+            "text": "\"cap\"",
+            "generated_tokens": 4,
+            "hit_token_limit": false,
+            "instruction": "Does the description explicitly refer to the requested object category? Accept clear synonyms and subtypes. Ignore quantities. Do not infer the object from a setting, activity, or negated mention. If present, copy one short contiguous phrase from the description that names the object. Return it as a JSON string. If absent, return JSON null. Examples: dog in 'Two puppies play' -> \"puppies\"; dog in 'A park at noon' -> null. Return only the string or null."
+          }
+        ]
+      }
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "boat": null,
+        "jeans": null,
+        "ocean": null,
+        "sunglasses": "sunglasses",
+        "sweatshirt": null,
+        "cap": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"boat\": null,\n  \"jeans\": null,\n  \"ocean\": null,\n  \"sunglasses\": \"sunglasses\",\n  \"sweatshirt\": null,\n  \"cap\": null\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "47",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "boat",
+        "label": "boat",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "jeans",
+        "label": "jeans",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "ocean",
+        "label": "ocean",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sunglasses",
+        "label": "sunglasses",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "sweatshirt",
+        "label": "sweatshirt",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cap",
+        "label": "cap",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

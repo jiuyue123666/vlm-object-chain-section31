@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "road",
+    "pole",
+    "water",
+    "building",
+    "sidewalk"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "road": null,
+        "pole": null,
+        "water": "spraying water",
+        "building": null,
+        "sidewalk": "snow-covered sidewalk"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"road\": null,\n  \"pole\": null,\n  \"water\": \"spraying water\",\n  \"building\": null,\n  \"sidewalk\": \"snow-covered sidewalk\"\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "road": null,
+        "pole": null,
+        "water": "water",
+        "building": null,
+        "sidewalk": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"road\": null,\n  \"pole\": null,\n  \"water\": \"water\",\n  \"building\": null,\n  \"sidewalk\": null\n}",
+          "generated_tokens": 36,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "693",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "road",
+        "label": "road",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "water",
+        "label": "water",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

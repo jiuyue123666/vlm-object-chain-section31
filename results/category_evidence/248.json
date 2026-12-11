@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "leaves",
+    "broccoli"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "leaves": "large green leaves",
+        "broccoli": "a broccoli plant"
+      },
+      "attempts": [
+        {
+          "text": "{\"leaves\": \"large green leaves\", \"broccoli\": \"a broccoli plant\"}",
+          "generated_tokens": 19,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "leaves": "leaves",
+        "broccoli": "broccoli"
+      },
+      "attempts": [
+        {
+          "text": "{\"leaves\":\"leaves\", \"broccoli\":\"broccoli\"}",
+          "generated_tokens": 15,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "248",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "leaves",
+        "label": "leaves",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "broccoli",
+        "label": "broccoli",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

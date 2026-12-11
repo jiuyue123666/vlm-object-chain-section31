@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "pizza",
+    "box"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "pizza": "A freshly baked pizza with melted cheese and toppings",
+        "box": "cardboard box"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"pizza\": \"A freshly baked pizza with melted cheese and toppings\",\n  \"box\": \"cardboard box\"\n}",
+          "generated_tokens": 27,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "pizza": "A close-up of a pizza with melted cheese and toppings, showcasing its texture and details.",
+        "box": null
+      },
+      "attempts": [
+        {
+          "text": "{\"pizza\":\"A close-up of a pizza with melted cheese and toppings, showcasing its texture and details.\",\"box\":null}",
+          "generated_tokens": 26,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "956",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "pizza",
+        "label": "pizza",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "box",
+        "label": "box",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

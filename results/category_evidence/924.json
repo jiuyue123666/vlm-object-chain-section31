@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "chair",
+    "bottle",
+    "refrigerator",
+    "ashtray",
+    "can",
+    "window",
+    "shelf",
+    "cabinet"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "chair": null,
+        "bottle": null,
+        "refrigerator": "old refrigerator",
+        "ashtray": null,
+        "can": null,
+        "window": null,
+        "shelf": "shelves",
+        "cabinet": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"chair\": null,\n  \"bottle\": null,\n  \"refrigerator\": \"old refrigerator\",\n  \"ashtray\": null,\n  \"can\": null,\n  \"window\": null,\n  \"shelf\": \"shelves\",\n  \"cabinet\": null\n}",
+          "generated_tokens": 61,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "chair": null,
+        "bottle": "bottles",
+        "refrigerator": null,
+        "ashtray": null,
+        "can": null,
+        "window": null,
+        "shelf": "a shelf",
+        "cabinet": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"chair\": null,\n  \"bottle\": \"bottles\",\n  \"refrigerator\": null,\n  \"ashtray\": null,\n  \"can\": null,\n  \"window\": null,\n  \"shelf\": \"a shelf\",\n  \"cabinet\": null\n}",
+          "generated_tokens": 62,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "924",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bottle",
+        "label": "bottle",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "refrigerator",
+        "label": "refrigerator",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "ashtray",
+        "label": "ashtray",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "can",
+        "label": "can",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "shelf",
+        "label": "shelf",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cabinet",
+        "label": "cabinet",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

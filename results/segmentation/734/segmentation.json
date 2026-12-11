@@ -1,0 +1,108 @@
+{
+  "input": {
+    "id": "734",
+    "prompts": [
+      "person",
+      "soccer ball",
+      "soccer field"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/734.jpg"
+  },
+  "target": {
+    "width": 453,
+    "height": 640,
+    "candidates": 7,
+    "count": 7,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.98046875,
+        "box_xyxy": [
+          77,
+          119,
+          163,
+          381
+        ],
+        "area_pixels": 11627
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.97265625,
+        "box_xyxy": [
+          232,
+          136,
+          375,
+          481
+        ],
+        "area_pixels": 24043
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.97265625,
+        "box_xyxy": [
+          132,
+          189,
+          279,
+          490
+        ],
+        "area_pixels": 19898
+      },
+      {
+        "id": "4",
+        "prompt": "soccer ball",
+        "score": 0.96875,
+        "box_xyxy": [
+          61,
+          463,
+          113,
+          516
+        ],
+        "area_pixels": 2180
+      },
+      {
+        "id": "5",
+        "prompt": "person",
+        "score": 0.953125,
+        "box_xyxy": [
+          399,
+          100,
+          444,
+          215
+        ],
+        "area_pixels": 3195
+      },
+      {
+        "id": "6",
+        "prompt": "soccer field",
+        "score": 0.9375,
+        "box_xyxy": [
+          0,
+          204,
+          453,
+          640
+        ],
+        "area_pixels": 139526
+      },
+      {
+        "id": "7",
+        "prompt": "person",
+        "score": 0.91015625,
+        "box_xyxy": [
+          254,
+          125,
+          278,
+          218
+        ],
+        "area_pixels": 1710
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "catcher",
+    "baseball glove",
+    "baseball",
+    "fence",
+    "baseball bat",
+    "umpire"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "catcher": "catcher",
+        "baseball glove": null,
+        "baseball": null,
+        "fence": null,
+        "baseball bat": null,
+        "umpire": "umpire"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"catcher\": \"catcher\",\n  \"baseball glove\": null,\n  \"baseball\": null,\n  \"fence\": null,\n  \"baseball bat\": null,\n  \"umpire\": \"umpire\"\n}",
+          "generated_tokens": 51,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "catcher": "A baseball player",
+        "baseball glove": null,
+        "baseball": null,
+        "fence": "chain-link fence",
+        "baseball bat": null,
+        "umpire": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"catcher\": \"A baseball player\",\n  \"baseball glove\": null,\n  \"baseball\": null,\n  \"fence\": \"chain-link fence\",\n  \"baseball bat\": null,\n  \"umpire\": null\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "322",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "catcher",
+        "label": "catcher",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "baseball glove",
+        "label": "baseball glove",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "baseball",
+        "label": "baseball",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "baseball bat",
+        "label": "baseball bat",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "umpire",
+        "label": "umpire",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

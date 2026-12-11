@@ -1,0 +1,105 @@
+{
+  "status": "complete",
+  "categories": [
+    "clock",
+    "bell",
+    "sky",
+    "tree",
+    "statue",
+    "arch",
+    "building"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "clock": "\"Pied Bull Yard\"",
+        "bell": null,
+        "sky": null,
+        "tree": null,
+        "statue": null,
+        "arch": null,
+        "building": "building"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"clock\": \"\\\"Pied Bull Yard\\\"\",\n  \"bell\": null,\n  \"sky\": null,\n  \"tree\": null,\n  \"statue\": null,\n  \"arch\": null,\n  \"building\": \"building\"\n}",
+          "generated_tokens": 51,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "clock": "a clock",
+        "bell": null,
+        "sky": null,
+        "tree": null,
+        "statue": null,
+        "arch": null,
+        "building": "a building"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"clock\": \"A clock\",\n  \"bell\": null,\n  \"sky\": null,\n  \"tree\": null,\n  \"statue\": null,\n  \"arch\": null,\n  \"building\": \"a building\"\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false,
+          "parse_error": "clock: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"clock\": \"A clock\",\n  \"bell\": null,\n  \"sky\": null,\n  \"tree\": null,\n  \"statue\": null,\n  \"arch\": null,\n  \"building\": \"a building\"\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false,
+          "parse_error": "clock: evidence must be copied from the description"
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "31",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "clock",
+        "label": "clock",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bell",
+        "label": "bell",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "statue",
+        "label": "statue",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "arch",
+        "label": "arch",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

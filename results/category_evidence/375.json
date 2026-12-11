@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "speaker",
+    "chair",
+    "cake",
+    "guitar",
+    "bunting",
+    "tablecloth"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "bride and groom",
+        "speaker": null,
+        "chair": null,
+        "cake": "wedding cake",
+        "guitar": null,
+        "bunting": "decorated tent with flags",
+        "tablecloth": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"bride and groom\",\n  \"speaker\": null,\n  \"chair\": null,\n  \"cake\": \"wedding cake\",\n  \"guitar\": null,\n  \"bunting\": \"decorated tent with flags\",\n  \"tablecloth\": null\n}",
+          "generated_tokens": 60,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "bride and groom",
+        "speaker": null,
+        "chair": null,
+        "cake": "wedding cake",
+        "guitar": null,
+        "bunting": null,
+        "tablecloth": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"bride and groom\",\n  \"speaker\": null,\n  \"chair\": null,\n  \"cake\": \"wedding cake\",\n  \"guitar\": null,\n  \"bunting\": null,\n  \"tablecloth\": null\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "375",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "speaker",
+        "label": "speaker",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cake",
+        "label": "cake",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "guitar",
+        "label": "guitar",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bunting",
+        "label": "bunting",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tablecloth",
+        "label": "tablecloth",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

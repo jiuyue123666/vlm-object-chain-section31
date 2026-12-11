@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "sky",
+    "clouds",
+    "person",
+    "water",
+    "sand"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sky": "clear blue sky",
+        "clouds": "scattered clouds",
+        "person": "A person",
+        "water": null,
+        "sand": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": \"clear blue sky\",\n  \"clouds\": \"scattered clouds\",\n  \"person\": \"A person\",\n  \"water\": null,\n  \"sand\": null\n}",
+          "generated_tokens": 42,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sky": "clear blue sky",
+        "clouds": "contrail",
+        "person": null,
+        "water": null,
+        "sand": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": \"clear blue sky\",\n  \"clouds\": \"contrail\",\n  \"person\": null,\n  \"water\": null,\n  \"sand\": null\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "124",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "clouds",
+        "label": "clouds",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "water",
+        "label": "water",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sand",
+        "label": "sand",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

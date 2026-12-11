@@ -1,0 +1,34 @@
+{
+  "input": {
+    "id": "469",
+    "prompts": [
+      "fence"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/469.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 429,
+    "candidates": 1,
+    "count": 1,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "fence",
+        "score": 0.8515625,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          405
+        ],
+        "area_pixels": 220921
+      }
+    ]
+  }
+}

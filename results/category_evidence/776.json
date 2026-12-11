@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "mirror",
+    "sink",
+    "spray bottle",
+    "window",
+    "bathtub",
+    "bathroom cabinet",
+    "tile",
+    "faucet"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "mirror": "mirror",
+        "sink": "sink",
+        "spray bottle": null,
+        "window": "frosted windows",
+        "bathtub": null,
+        "bathroom cabinet": null,
+        "tile": null,
+        "faucet": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"mirror\": \"mirror\",\n  \"sink\": \"sink\",\n  \"spray bottle\": null,\n  \"window\": \"frosted windows\",\n  \"bathtub\": null,\n  \"bathroom cabinet\": null,\n  \"tile\": null,\n  \"faucet\": null\n}",
+          "generated_tokens": 64,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "mirror": null,
+        "sink": "yellow",
+        "spray bottle": null,
+        "window": null,
+        "bathtub": null,
+        "bathroom cabinet": null,
+        "tile": "green",
+        "faucet": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"mirror\": null,\n  \"sink\": \"yellow\",\n  \"spray bottle\": null,\n  \"window\": null,\n  \"bathtub\": null,\n  \"bathroom cabinet\": null,\n  \"tile\": \"green\",\n  \"faucet\": null\n}",
+          "generated_tokens": 60,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "776",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "mirror",
+        "label": "mirror",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "spray bottle",
+        "label": "spray bottle",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bathtub",
+        "label": "bathtub",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bathroom cabinet",
+        "label": "bathroom cabinet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tile",
+        "label": "tile",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "faucet",
+        "label": "faucet",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

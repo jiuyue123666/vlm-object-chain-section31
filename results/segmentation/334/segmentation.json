@@ -1,0 +1,123 @@
+{
+  "input": {
+    "id": "334",
+    "prompts": [
+      "skateboard",
+      "helmet",
+      "knee pad",
+      "elbow pad",
+      "skate park",
+      "ramp"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/334.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 426,
+    "candidates": 9,
+    "count": 8,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "skate park",
+        "score": 0.9296875,
+        "box_xyxy": [
+          0,
+          0,
+          637,
+          424
+        ],
+        "area_pixels": 215060
+      },
+      {
+        "id": "2",
+        "prompt": "knee pad",
+        "score": 0.89453125,
+        "box_xyxy": [
+          309,
+          187,
+          355,
+          248
+        ],
+        "area_pixels": 2196
+      },
+      {
+        "id": "3",
+        "prompt": "skateboard",
+        "score": 0.890625,
+        "box_xyxy": [
+          247,
+          321,
+          345,
+          357
+        ],
+        "area_pixels": 1406
+      },
+      {
+        "id": "4",
+        "prompt": "helmet",
+        "score": 0.890625,
+        "box_xyxy": [
+          293,
+          83,
+          341,
+          114
+        ],
+        "area_pixels": 1029
+      },
+      {
+        "id": "5",
+        "prompt": "elbow pad",
+        "score": 0.8828125,
+        "box_xyxy": [
+          381,
+          125,
+          423,
+          161
+        ],
+        "area_pixels": 1044
+      },
+      {
+        "id": "6",
+        "prompt": "knee pad",
+        "score": 0.87890625,
+        "box_xyxy": [
+          278,
+          208,
+          314,
+          256
+        ],
+        "area_pixels": 1250
+      },
+      {
+        "id": "7",
+        "prompt": "skateboard",
+        "score": 0.7421875,
+        "box_xyxy": [
+          484,
+          17,
+          506,
+          28
+        ],
+        "area_pixels": 104
+      },
+      {
+        "id": "8",
+        "prompt": "ramp",
+        "score": 0.6171875,
+        "box_xyxy": [
+          0,
+          19,
+          635,
+          423
+        ],
+        "area_pixels": 114984
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "kite"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A woman and child",
+        "kite": "a colorful kite"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\": \"A woman and child\", \"kite\": \"a colorful kite\"}",
+          "generated_tokens": 19,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "kite": "colorful kite with a butterfly design"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A person\",\"kite\":\"colorful kite with a butterfly design\"}",
+          "generated_tokens": 18,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "978",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "kite",
+        "label": "kite",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

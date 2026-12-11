@@ -1,0 +1,159 @@
+{
+  "input": {
+    "id": "603",
+    "prompts": [
+      "giraffe",
+      "man",
+      "scale",
+      "chain link fence",
+      "camera",
+      "phone"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/603.jpg"
+  },
+  "target": {
+    "width": 300,
+    "height": 432,
+    "candidates": 11,
+    "count": 11,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "giraffe",
+        "score": 0.890625,
+        "box_xyxy": [
+          110,
+          14,
+          232,
+          383
+        ],
+        "area_pixels": 13791
+      },
+      {
+        "id": "2",
+        "prompt": "man",
+        "score": 0.87109375,
+        "box_xyxy": [
+          87,
+          88,
+          212,
+          414
+        ],
+        "area_pixels": 10835
+      },
+      {
+        "id": "3",
+        "prompt": "man",
+        "score": 0.828125,
+        "box_xyxy": [
+          2,
+          129,
+          56,
+          319
+        ],
+        "area_pixels": 5514
+      },
+      {
+        "id": "4",
+        "prompt": "scale",
+        "score": 0.65234375,
+        "box_xyxy": [
+          108,
+          390,
+          176,
+          421
+        ],
+        "area_pixels": 758
+      },
+      {
+        "id": "5",
+        "prompt": "chain link fence",
+        "score": 0.640625,
+        "box_xyxy": [
+          0,
+          67,
+          151,
+          332
+        ],
+        "area_pixels": 24890
+      },
+      {
+        "id": "6",
+        "prompt": "camera",
+        "score": 0.62109375,
+        "box_xyxy": [
+          52,
+          146,
+          64,
+          159
+        ],
+        "area_pixels": 106
+      },
+      {
+        "id": "7",
+        "prompt": "man",
+        "score": 0.5859375,
+        "box_xyxy": [
+          75,
+          134,
+          113,
+          289
+        ],
+        "area_pixels": 2243
+      },
+      {
+        "id": "8",
+        "prompt": "chain link fence",
+        "score": 0.57421875,
+        "box_xyxy": [
+          217,
+          0,
+          300,
+          288
+        ],
+        "area_pixels": 18726
+      },
+      {
+        "id": "9",
+        "prompt": "scale",
+        "score": 0.56640625,
+        "box_xyxy": [
+          56,
+          390,
+          176,
+          432
+        ],
+        "area_pixels": 1399
+      },
+      {
+        "id": "10",
+        "prompt": "scale",
+        "score": 0.5546875,
+        "box_xyxy": [
+          56,
+          414,
+          86,
+          432
+        ],
+        "area_pixels": 344
+      },
+      {
+        "id": "11",
+        "prompt": "chain link fence",
+        "score": 0.53125,
+        "box_xyxy": [
+          0,
+          0,
+          300,
+          332
+        ],
+        "area_pixels": 41976
+      }
+    ]
+  }
+}

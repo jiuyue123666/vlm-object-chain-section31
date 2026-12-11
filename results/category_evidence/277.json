@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "saucer",
+    "laptop",
+    "cup",
+    "spoon",
+    "table"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "saucer": "A cup of coffee with a spoon sits on a saucer",
+        "laptop": "A cup of coffee with a spoon sits on a saucer next to a laptop",
+        "cup": "A cup of coffee with a spoon sits on a saucer",
+        "spoon": "A cup of coffee with a spoon sits on a saucer",
+        "table": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"saucer\": \"A cup of coffee with a spoon sits on a saucer\",\n  \"laptop\": \"A cup of coffee with a spoon sits on a saucer next to a laptop\",\n  \"cup\": \"A cup of coffee with a spoon sits on a saucer\",\n  \"spoon\": \"A cup of coffee with a spoon sits on a saucer\",\n  \"table\": null\n}",
+          "generated_tokens": 88,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "saucer": null,
+        "laptop": null,
+        "cup": "coffee cup",
+        "spoon": null,
+        "table": "wooden table"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"saucer\": null,\n  \"laptop\": null,\n  \"cup\": \"coffee cup\",\n  \"spoon\": null,\n  \"table\": \"wooden table\"\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "277",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "saucer",
+        "label": "saucer",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "laptop",
+        "label": "laptop",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "cup",
+        "label": "cup",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "spoon",
+        "label": "spoon",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

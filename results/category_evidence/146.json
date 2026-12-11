@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "train",
+    "track",
+    "platform"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "train": "Two adjacent trains",
+        "track": null,
+        "platform": "station platform"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"Two adjacent trains\",\n  \"track\": null,\n  \"platform\": \"station platform\"\n}",
+          "generated_tokens": 26,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "train": "Two blue and yellow trains",
+        "track": null,
+        "platform": "tiled platform"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"Two blue and yellow trains\",\n  \"track\": null,\n  \"platform\": \"tiled platform\"\n}",
+          "generated_tokens": 29,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "146",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "train",
+        "label": "train",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "track",
+        "label": "track",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "platform",
+        "label": "platform",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "car",
+    "traffic light",
+    "sign",
+    "street",
+    "pole",
+    "sidewalk",
+    "road"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "car": "cars",
+        "traffic light": "traffic lights",
+        "sign": null,
+        "street": "city street",
+        "pole": null,
+        "sidewalk": null,
+        "road": "street"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"car\": \"cars\",\n  \"traffic light\": \"traffic lights\",\n  \"sign\": null,\n  \"street\": \"city street\",\n  \"pole\": null,\n  \"sidewalk\": null,\n  \"road\": \"street\"\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "car": "cars",
+        "traffic light": "traffic lights",
+        "sign": null,
+        "street": "street",
+        "pole": null,
+        "sidewalk": null,
+        "road": "road"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"car\": \"cars\",\n  \"traffic light\": \"traffic lights\",\n  \"sign\": null,\n  \"street\": \"street\",\n  \"pole\": null,\n  \"sidewalk\": null,\n  \"road\": \"road\"\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "644",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "car",
+        "label": "car",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "traffic light",
+        "label": "traffic light",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "street",
+        "label": "street",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "road",
+        "label": "road",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

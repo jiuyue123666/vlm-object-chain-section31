@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "bun",
+    "kitchen",
+    "bakery",
+    "utensil",
+    "oven"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A baker",
+        "bun": null,
+        "kitchen": "in a kitchen",
+        "bakery": null,
+        "utensil": null,
+        "oven": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A baker\",\n  \"bun\": null,\n  \"kitchen\": \"in a kitchen\",\n  \"bakery\": null,\n  \"utensil\": null,\n  \"oven\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "chefs",
+        "bun": null,
+        "kitchen": "professional kitchen",
+        "bakery": null,
+        "utensil": null,
+        "oven": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"chefs\",\n  \"bun\": null,\n  \"kitchen\": \"professional kitchen\",\n  \"bakery\": null,\n  \"utensil\": null,\n  \"oven\": null\n}",
+          "generated_tokens": 48,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "921",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bun",
+        "label": "bun",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "kitchen",
+        "label": "kitchen",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bakery",
+        "label": "bakery",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "utensil",
+        "label": "utensil",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "oven",
+        "label": "oven",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

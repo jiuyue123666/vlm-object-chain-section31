@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "traffic light",
+    "sign",
+    "road sign",
+    "utility pole",
+    "pole"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "traffic light": "Traffic light",
+        "sign": "\"E Cypress Creek Rd\"",
+        "road sign": "\"E Cypress Creek Rd\"",
+        "utility pole": "utility poles",
+        "pole": "utility poles"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"traffic light\": \"Traffic light\",\n  \"sign\": \"\\\"E Cypress Creek Rd\\\"\",\n  \"road sign\": \"\\\"E Cypress Creek Rd\\\"\",\n  \"utility pole\": \"utility poles\",\n  \"pole\": \"utility poles\"\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "traffic light": null,
+        "sign": "\"Creek Cypress\"",
+        "road sign": null,
+        "utility pole": null,
+        "pole": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"traffic light\": null,\n  \"sign\": \"\\\"Creek Cypress\\\"\",\n  \"road sign\": null,\n  \"utility pole\": null,\n  \"pole\": null\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "858",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "traffic light",
+        "label": "traffic light",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "road sign",
+        "label": "road sign",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "utility pole",
+        "label": "utility pole",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

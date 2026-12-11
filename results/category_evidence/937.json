@@ -1,0 +1,114 @@
+{
+  "status": "complete",
+  "categories": [
+    "car",
+    "billboard",
+    "sign",
+    "streetlight",
+    "traffic light",
+    "building",
+    "sidewalk",
+    "shopfront"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "car": "cars",
+        "billboard": null,
+        "sign": null,
+        "streetlight": null,
+        "traffic light": null,
+        "building": "shops",
+        "sidewalk": null,
+        "shopfront": "colorful storefronts"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"car\": \"cars\",\n  \"billboard\": null,\n  \"sign\": null,\n  \"streetlight\": null,\n  \"traffic light\": null,\n  \"building\": \"shops\",\n  \"sidewalk\": null,\n  \"shopfront\": \"colorful storefronts\"\n}",
+          "generated_tokens": 63,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "car": null,
+        "billboard": null,
+        "sign": "\"The Vault\"",
+        "streetlight": null,
+        "traffic light": null,
+        "building": null,
+        "sidewalk": null,
+        "shopfront": "Café Bistro"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"car\": null,\n  \"billboard\": null,\n  \"sign\": \"\\\"The Vault\\\"\",\n  \"streetlight\": null,\n  \"traffic light\": null,\n  \"building\": null,\n  \"sidewalk\": null,\n  \"shopfront\": \"\\\"Café Bistro\\\"\"\n}",
+          "generated_tokens": 65,
+          "hit_token_limit": false,
+          "parse_error": "shopfront: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"car\": null,\n  \"billboard\": null,\n  \"sign\": \"\\\"The Vault\\\"\",\n  \"streetlight\": null,\n  \"traffic light\": null,\n  \"building\": null,\n  \"sidewalk\": null,\n  \"shopfront\": \"\\\"Café Bistro\\\"\"\n}",
+          "generated_tokens": 65,
+          "hit_token_limit": false,
+          "parse_error": "shopfront: evidence must be copied from the description"
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "937",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "car",
+        "label": "car",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "billboard",
+        "label": "billboard",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "streetlight",
+        "label": "streetlight",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "traffic light",
+        "label": "traffic light",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "shopfront",
+        "label": "shopfront",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

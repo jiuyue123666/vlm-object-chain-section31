@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "wall",
+    "camera",
+    "television",
+    "mirror"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A man",
+        "wall": null,
+        "camera": "selfie",
+        "television": null,
+        "mirror": "a mirror"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A man\",\n  \"wall\": null,\n  \"camera\": \"selfie\",\n  \"television\": null,\n  \"mirror\": \"a mirror\"\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "wall": null,
+        "camera": "takes a selfie",
+        "television": null,
+        "mirror": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"wall\": null,\n  \"camera\": \"takes a selfie\",\n  \"television\": null,\n  \"mirror\": null\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "305",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "camera",
+        "label": "camera",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "television",
+        "label": "television",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "mirror",
+        "label": "mirror",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

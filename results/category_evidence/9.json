@@ -1,0 +1,68 @@
+{
+  "status": "complete",
+  "categories": [
+    "dog",
+    "snow",
+    "frisbee"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "dog": "Two dogs",
+        "snow": "in the snow",
+        "frisbee": "yellow object"
+      },
+      "attempts": [
+        {
+          "text": "{\"dog\":\"Two dogs\",\"snow\":\"in the snow\",\"frisbee\":\"yellow object\"}",
+          "generated_tokens": 20,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "dog": "Two dogs",
+        "snow": "snow-covered boot",
+        "frisbee": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"dog\": \"Dogs\",\n  \"snow\": \"snow-covered boot\",\n  \"frisbee\": null\n}",
+          "generated_tokens": 28,
+          "hit_token_limit": false,
+          "parse_error": "dog: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"dog\": \"Two dogs\",\n  \"snow\": \"snow-covered boot\",\n  \"frisbee\": null\n}",
+          "generated_tokens": 28,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "9",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "dog",
+        "label": "dog",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "snow",
+        "label": "snow",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "frisbee",
+        "label": "frisbee",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

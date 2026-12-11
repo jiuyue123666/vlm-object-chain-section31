@@ -1,0 +1,101 @@
+{
+  "input": {
+    "id": "322",
+    "prompts": [
+      "batter",
+      "catcher",
+      "umpire",
+      "baseball bat",
+      "baseball glove",
+      "baseball",
+      "home plate",
+      "fence"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/322.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 512,
+    "candidates": 6,
+    "count": 6,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "catcher",
+        "score": 0.9296875,
+        "box_xyxy": [
+          190,
+          169,
+          422,
+          359
+        ],
+        "area_pixels": 18467
+      },
+      {
+        "id": "2",
+        "prompt": "baseball glove",
+        "score": 0.921875,
+        "box_xyxy": [
+          189,
+          237,
+          229,
+          276
+        ],
+        "area_pixels": 920
+      },
+      {
+        "id": "3",
+        "prompt": "baseball",
+        "score": 0.8984375,
+        "box_xyxy": [
+          239,
+          263,
+          255,
+          279
+        ],
+        "area_pixels": 202
+      },
+      {
+        "id": "4",
+        "prompt": "fence",
+        "score": 0.875,
+        "box_xyxy": [
+          0,
+          94,
+          640,
+          247
+        ],
+        "area_pixels": 55528
+      },
+      {
+        "id": "5",
+        "prompt": "baseball bat",
+        "score": 0.859375,
+        "box_xyxy": [
+          171,
+          128,
+          201,
+          165
+        ],
+        "area_pixels": 520
+      },
+      {
+        "id": "6",
+        "prompt": "umpire",
+        "score": 0.78125,
+        "box_xyxy": [
+          440,
+          89,
+          616,
+          357
+        ],
+        "area_pixels": 25206
+      }
+    ]
+  }
+}

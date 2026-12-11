@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "toilet",
+    "tissue box",
+    "soap dispenser",
+    "faucet",
+    "mirror",
+    "sink"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "toilet": "toilet",
+        "tissue box": null,
+        "soap dispenser": null,
+        "faucet": null,
+        "mirror": null,
+        "sink": "sink"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"toilet\": \"toilet\",\n  \"tissue box\": null,\n  \"soap dispenser\": null,\n  \"faucet\": null,\n  \"mirror\": null,\n  \"sink\": \"sink\"\n}",
+          "generated_tokens": 48,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "toilet": "A cat sits on the floor next to a toilet",
+        "tissue box": null,
+        "soap dispenser": null,
+        "faucet": null,
+        "mirror": null,
+        "sink": "sink nearby"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"toilet\": \"A cat sits on the floor next to a toilet\",\n  \"tissue box\": null,\n  \"soap dispenser\": null,\n  \"faucet\": null,\n  \"mirror\": null,\n  \"sink\": \"sink nearby\"\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "276",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "toilet",
+        "label": "toilet",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tissue box",
+        "label": "tissue box",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "soap dispenser",
+        "label": "soap dispenser",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "faucet",
+        "label": "faucet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "mirror",
+        "label": "mirror",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

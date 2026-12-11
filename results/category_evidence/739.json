@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "sky",
+    "wing"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sky": "clear blue sky",
+        "wing": "plane's wing"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": \"clear blue sky\",\n  \"wing\": \"plane's wing\"\n}",
+          "generated_tokens": 21,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sky": "snow-covered mountains",
+        "wing": "plane's wing"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": \"snow-covered mountains\",\n  \"wing\": \"plane's wing\"\n}",
+          "generated_tokens": 21,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "739",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "wing",
+        "label": "wing",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

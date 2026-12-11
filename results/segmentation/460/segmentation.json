@@ -1,0 +1,48 @@
+{
+  "input": {
+    "id": "460",
+    "prompts": [
+      "wing",
+      "mountain",
+      "engine"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/460.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 2,
+    "count": 2,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "mountain",
+        "score": 0.921875,
+        "box_xyxy": [
+          212,
+          168,
+          640,
+          317
+        ],
+        "area_pixels": 40772
+      },
+      {
+        "id": "2",
+        "prompt": "wing",
+        "score": 0.859375,
+        "box_xyxy": [
+          0,
+          32,
+          250,
+          425
+        ],
+        "area_pixels": 57234
+      }
+    ]
+  }
+}

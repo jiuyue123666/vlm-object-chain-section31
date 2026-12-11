@@ -1,0 +1,113 @@
+{
+  "status": "complete",
+  "categories": [
+    "toilet",
+    "sink",
+    "mirror",
+    "soap dispenser",
+    "toilet paper",
+    "toilet brush"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "toilet": "open toilet",
+        "sink": "sink",
+        "mirror": null,
+        "soap dispenser": null,
+        "toilet paper": null,
+        "toilet brush": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"toilet\": \"open toilet\",\n  \"sink\": \"sink\",\n  \"mirror\": null,\n  \"soap dispenser\": null,\n  \"toilet paper\": null,\n  \"toilet brush\": null\n}",
+          "generated_tokens": 48,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "toilet": "A bathroom scene with a toilet",
+        "mirror": null,
+        "soap dispenser": null,
+        "toilet paper": null,
+        "toilet brush": null,
+        "sink": "sink"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"toilet\": \"A bathroom scene with a toilet\",\n  \"sink\": \"A bathroom scene with a sink\",\n  \"mirror\": \"null\",\n  \"soap dispenser\": \"null\",\n  \"toilet paper\": \"null\",\n  \"toilet brush\": \"null\"\n}",
+          "generated_tokens": 61,
+          "hit_token_limit": false,
+          "parse_error": "sink: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"toilet\": \"A bathroom scene with a toilet\",\n  \"sink\": \"A bathroom scene with a sink\",\n  \"mirror\": null,\n  \"soap dispenser\": null,\n  \"toilet paper\": null,\n  \"toilet brush\": null\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false,
+          "parse_error": "sink: evidence must be copied from the description"
+        }
+      ],
+      "category_attempts": {
+        "sink": [
+          {
+            "text": "{\"object\": \"sink\"}",
+            "generated_tokens": 7,
+            "hit_token_limit": false,
+            "instruction": "Does the description explicitly refer to the requested object category? Accept clear synonyms and subtypes. Ignore quantities. Do not infer the object from a setting, activity, or negated mention. If present, copy one short contiguous phrase from the description that names the object. Return it as a JSON string. If absent, return JSON null. Examples: dog in 'Two puppies play' -> \"puppies\"; dog in 'A park at noon' -> null. Return only the string or null.",
+            "parse_error": "sink: expected a nonempty evidence phrase or null"
+          },
+          {
+            "text": "\"sink\"",
+            "generated_tokens": 4,
+            "hit_token_limit": false,
+            "instruction": "Does the description explicitly refer to the requested object category? Accept clear synonyms and subtypes. Ignore quantities. Do not infer the object from a setting, activity, or negated mention. If present, copy one short contiguous phrase from the description that names the object. Return it as a JSON string. If absent, return JSON null. Examples: dog in 'Two puppies play' -> \"puppies\"; dog in 'A park at noon' -> null. Return only the string or null. Do not rephrase, combine separate words, or echo the category or input JSON. Copy a single phrase verbatim, or return null if no phrase names the object."
+          }
+        ]
+      }
+    }
+  },
+  "labels": {
+    "id": "112",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "toilet",
+        "label": "toilet",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "mirror",
+        "label": "mirror",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "soap dispenser",
+        "label": "soap dispenser",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "toilet paper",
+        "label": "toilet paper",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "toilet brush",
+        "label": "toilet brush",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "input": {
+    "id": "583",
+    "prompts": [
+      "person",
+      "ski pole",
+      "ski lift",
+      "mountain",
+      "building",
+      "tree",
+      "snow"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/583.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 23,
+    "count": 23,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "snow",
+        "score": 0.9296875,
+        "box_xyxy": [
+          0,
+          253,
+          640,
+          480
+        ],
+        "area_pixels": 130501
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.921875,
+        "box_xyxy": [
+          93,
+          252,
+          140,
+          359
+        ],
+        "area_pixels": 3048
+      },
+      {
+        "id": "3",
+        "prompt": "ski lift",
+        "score": 0.7890625,
+        "box_xyxy": [
+          0,
+          122,
+          17,
+          155
+        ],
+        "area_pixels": 427
+      },
+      {
+        "id": "4",
+        "prompt": "ski lift",
+        "score": 0.7578125,
+        "box_xyxy": [
+          102,
+          132,
+          121,
+          173
+        ],
+        "area_pixels": 446
+      },
+      {
+        "id": "5",
+        "prompt": "ski lift",
+        "score": 0.734375,
+        "box_xyxy": [
+          89,
+          195,
+          102,
+          221
+        ],
+        "area_pixels": 219
+      },
+      {
+        "id": "6",
+        "prompt": "ski lift",
+        "score": 0.73046875,
+        "box_xyxy": [
+          0,
+          172,
+          13,
+          197
+        ],
+        "area_pixels": 249
+      },
+      {
+        "id": "7",
+        "prompt": "ski lift",
+        "score": 0.73046875,
+        "box_xyxy": [
+          122,
+          195,
+          135,
+          221
+        ],
+        "area_pixels": 226
+      },
+      {
+        "id": "8",
+        "prompt": "ski lift",
+        "score": 0.71875,
+        "box_xyxy": [
+          57,
+          169,
+          73,
+          201
+        ],
+        "area_pixels": 325
+      },
+      {
+        "id": "9",
+        "prompt": "mountain",
+        "score": 0.71484375,
+        "box_xyxy": [
+          343,
+          172,
+          640,
+          208
+        ],
+        "area_pixels": 6250
+      },
+      {
+        "id": "10",
+        "prompt": "ski lift",
+        "score": 0.69140625,
+        "box_xyxy": [
+          138,
+          211,
+          149,
+          232
+        ],
+        "area_pixels": 161
+      },
+      {
+        "id": "11",
+        "prompt": "ski lift",
+        "score": 0.6328125,
+        "box_xyxy": [
+          166,
+          211,
+          178,
+          233
+        ],
+        "area_pixels": 175
+      },
+      {
+        "id": "12",
+        "prompt": "ski lift",
+        "score": 0.62109375,
+        "box_xyxy": [
+          217,
+          226,
+          226,
+          242
+        ],
+        "area_pixels": 114
+      },
+      {
+        "id": "13",
+        "prompt": "ski lift",
+        "score": 0.6171875,
+        "box_xyxy": [
+          197,
+          220,
+          206,
+          241
+        ],
+        "area_pixels": 127
+      },
+      {
+        "id": "14",
+        "prompt": "ski lift",
+        "score": 0.60546875,
+        "box_xyxy": [
+          103,
+          172,
+          120,
+          190
+        ],
+        "area_pixels": 276
+      },
+      {
+        "id": "15",
+        "prompt": "mountain",
+        "score": 0.60546875,
+        "box_xyxy": [
+          342,
+          178,
+          516,
+          201
+        ],
+        "area_pixels": 2528
+      },
+      {
+        "id": "16",
+        "prompt": "ski lift",
+        "score": 0.58203125,
+        "box_xyxy": [
+          201,
+          200,
+          212,
+          221
+        ],
+        "area_pixels": 165
+      },
+      {
+        "id": "17",
+        "prompt": "ski lift",
+        "score": 0.55859375,
+        "box_xyxy": [
+          209,
+          190,
+          221,
+          213
+        ],
+        "area_pixels": 183
+      },
+      {
+        "id": "18",
+        "prompt": "mountain",
+        "score": 0.5546875,
+        "box_xyxy": [
+          479,
+          172,
+          640,
+          208
+        ],
+        "area_pixels": 3711
+      },
+      {
+        "id": "19",
+        "prompt": "ski lift",
+        "score": 0.54296875,
+        "box_xyxy": [
+          163,
+          191,
+          176,
+          207
+        ],
+        "area_pixels": 160
+      },
+      {
+        "id": "20",
+        "prompt": "ski lift",
+        "score": 0.53125,
+        "box_xyxy": [
+          163,
+          169,
+          183,
+          207
+        ],
+        "area_pixels": 441
+      },
+      {
+        "id": "21",
+        "prompt": "ski lift",
+        "score": 0.52734375,
+        "box_xyxy": [
+          166,
+          168,
+          183,
+          198
+        ],
+        "area_pixels": 282
+      },
+      {
+        "id": "22",
+        "prompt": "tree",
+        "score": 0.52734375,
+        "box_xyxy": [
+          439,
+          247,
+          449,
+          264
+        ],
+        "area_pixels": 131
+      },
+      {
+        "id": "23",
+        "prompt": "ski lift",
+        "score": 0.515625,
+        "box_xyxy": [
+          173,
+          227,
+          182,
+          239
+        ],
+        "area_pixels": 81
+      }
+    ]
+  }
+}

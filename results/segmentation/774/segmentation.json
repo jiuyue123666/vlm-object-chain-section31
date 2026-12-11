@@ -1,0 +1,137 @@
+{
+  "input": {
+    "id": "774",
+    "prompts": [
+      "dog",
+      "stove",
+      "cabinet",
+      "trash can",
+      "door",
+      "wall",
+      "floor",
+      "collar"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/774.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 9,
+    "count": 9,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "dog",
+        "score": 0.9765625,
+        "box_xyxy": [
+          92,
+          137,
+          471,
+          480
+        ],
+        "area_pixels": 82449
+      },
+      {
+        "id": "2",
+        "prompt": "floor",
+        "score": 0.96875,
+        "box_xyxy": [
+          0,
+          173,
+          564,
+          480
+        ],
+        "area_pixels": 59838
+      },
+      {
+        "id": "3",
+        "prompt": "collar",
+        "score": 0.91796875,
+        "box_xyxy": [
+          196,
+          380,
+          337,
+          473
+        ],
+        "area_pixels": 3140
+      },
+      {
+        "id": "4",
+        "prompt": "cabinet",
+        "score": 0.8515625,
+        "box_xyxy": [
+          114,
+          43,
+          280,
+          158
+        ],
+        "area_pixels": 12167
+      },
+      {
+        "id": "5",
+        "prompt": "door",
+        "score": 0.66796875,
+        "box_xyxy": [
+          266,
+          0,
+          376,
+          192
+        ],
+        "area_pixels": 9117
+      },
+      {
+        "id": "6",
+        "prompt": "trash can",
+        "score": 0.58203125,
+        "box_xyxy": [
+          268,
+          87,
+          345,
+          194
+        ],
+        "area_pixels": 4341
+      },
+      {
+        "id": "7",
+        "prompt": "wall",
+        "score": 0.5625,
+        "box_xyxy": [
+          267,
+          0,
+          425,
+          198
+        ],
+        "area_pixels": 18754
+      },
+      {
+        "id": "8",
+        "prompt": "door",
+        "score": 0.546875,
+        "box_xyxy": [
+          508,
+          0,
+          582,
+          173
+        ],
+        "area_pixels": 6659
+      },
+      {
+        "id": "9",
+        "prompt": "wall",
+        "score": 0.515625,
+        "box_xyxy": [
+          0,
+          0,
+          285,
+          93
+        ],
+        "area_pixels": 5424
+      }
+    ]
+  }
+}

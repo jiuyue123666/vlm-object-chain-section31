@@ -1,0 +1,47 @@
+{
+  "input": {
+    "id": "258",
+    "prompts": [
+      "person",
+      "kite"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/258.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 2,
+    "count": 2,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.97265625,
+        "box_xyxy": [
+          298,
+          206,
+          466,
+          640
+        ],
+        "area_pixels": 27337
+      },
+      {
+        "id": "2",
+        "prompt": "kite",
+        "score": 0.9140625,
+        "box_xyxy": [
+          214,
+          58,
+          235,
+          85
+        ],
+        "area_pixels": 391
+      }
+    ]
+  }
+}

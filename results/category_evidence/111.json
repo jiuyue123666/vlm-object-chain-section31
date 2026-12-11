@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "cow",
+    "car",
+    "tree",
+    "street",
+    "sign"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cow": "cows",
+        "car": "vehicles",
+        "tree": null,
+        "street": "street scene",
+        "sign": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cow\": \"cows\",\n  \"car\": \"vehicles\",\n  \"tree\": null,\n  \"street\": \"street scene\",\n  \"sign\": null\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cow": "A cow",
+        "car": "Pennsylvania Railroad freight car",
+        "tree": null,
+        "street": null,
+        "sign": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cow\": \"A cow\",\n  \"car\": \"Pennsylvania Railroad freight car\",\n  \"tree\": null,\n  \"street\": null,\n  \"sign\": null\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "111",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "cow",
+        "label": "cow",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "street",
+        "label": "street",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

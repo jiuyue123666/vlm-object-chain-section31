@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "fan",
+    "refrigerator",
+    "cup",
+    "plate",
+    "apron",
+    "counter"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "people",
+        "fan": null,
+        "refrigerator": null,
+        "cup": null,
+        "plate": null,
+        "apron": "aprons",
+        "counter": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"people\",\n  \"fan\": null,\n  \"refrigerator\": null,\n  \"cup\": null,\n  \"plate\": null,\n  \"apron\": \"aprons\",\n  \"counter\": null\n}",
+          "generated_tokens": 51,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "people",
+        "fan": null,
+        "refrigerator": null,
+        "cup": null,
+        "plate": null,
+        "apron": null,
+        "counter": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"people\",\n  \"fan\": null,\n  \"refrigerator\": null,\n  \"cup\": null,\n  \"plate\": null,\n  \"apron\": null,\n  \"counter\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "473",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "fan",
+        "label": "fan",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "refrigerator",
+        "label": "refrigerator",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cup",
+        "label": "cup",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "apron",
+        "label": "apron",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "counter",
+        "label": "counter",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

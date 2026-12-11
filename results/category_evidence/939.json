@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "chair",
+    "refrigerator",
+    "oven",
+    "dirt",
+    "table"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "chair": "chair",
+        "refrigerator": null,
+        "oven": null,
+        "dirt": null,
+        "table": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"chair\": \"chair\",\n  \"refrigerator\": null,\n  \"oven\": null,\n  \"dirt\": null,\n  \"table\": null\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "chair": null,
+        "refrigerator": null,
+        "oven": null,
+        "dirt": null,
+        "table": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"chair\": null,\n  \"refrigerator\": null,\n  \"oven\": null,\n  \"dirt\": null,\n  \"table\": null\n}",
+          "generated_tokens": 36,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "939",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "refrigerator",
+        "label": "refrigerator",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "oven",
+        "label": "oven",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "dirt",
+        "label": "dirt",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

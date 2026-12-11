@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "dog",
+    "fire hydrant",
+    "sidewalk"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "dog": "black and brown dog",
+        "fire hydrant": "yellow fire hydrant",
+        "sidewalk": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"dog\": \"black and brown dog\",\n  \"fire hydrant\": \"yellow fire hydrant\",\n  \"sidewalk\": null\n}",
+          "generated_tokens": 33,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "dog": "black and brown dog",
+        "fire hydrant": null,
+        "sidewalk": null
+      },
+      "attempts": [
+        {
+          "text": "{\"dog\":\"black and brown dog\",\"fire hydrant\":null,\"sidewalk\":null}",
+          "generated_tokens": 21,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "701",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "dog",
+        "label": "dog",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "fire hydrant",
+        "label": "fire hydrant",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

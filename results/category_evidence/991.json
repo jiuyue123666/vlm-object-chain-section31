@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "toilet",
+    "water heater",
+    "sink",
+    "faucet",
+    "showerhead",
+    "wall",
+    "tile"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "toilet": "A compact bathroom with a toilet",
+        "water heater": "A compact bathroom with a toilet, sink, and wall-mounted water heater",
+        "sink": "A compact bathroom with a toilet, sink, and wall-mounted water heater",
+        "faucet": null,
+        "showerhead": null,
+        "wall": "A compact bathroom with a toilet, sink, and wall-mounted water heater",
+        "tile": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"toilet\": \"A compact bathroom with a toilet\",\n  \"water heater\": \"A compact bathroom with a toilet, sink, and wall-mounted water heater\",\n  \"sink\": \"A compact bathroom with a toilet, sink, and wall-mounted water heater\",\n  \"faucet\": null,\n  \"showerhead\": null,\n  \"wall\": \"A compact bathroom with a toilet, sink, and wall-mounted water heater\",\n  \"tile\": null\n}",
+          "generated_tokens": 99,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "toilet": null,
+        "water heater": null,
+        "sink": null,
+        "faucet": null,
+        "showerhead": "handheld showerhead",
+        "wall": "tiled walls",
+        "tile": "tiled walls"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"toilet\": null,\n  \"water heater\": null,\n  \"sink\": null,\n  \"faucet\": null,\n  \"showerhead\": \"handheld showerhead\",\n  \"wall\": \"tiled walls\",\n  \"tile\": \"tiled walls\"\n}",
+          "generated_tokens": 61,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "991",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "toilet",
+        "label": "toilet",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "water heater",
+        "label": "water heater",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "faucet",
+        "label": "faucet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "showerhead",
+        "label": "showerhead",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tile",
+        "label": "tile",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "elephant",
+    "person",
+    "picnic table",
+    "umbrella",
+    "bench"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "elephant": "An elephant",
+        "person": "people",
+        "picnic table": null,
+        "umbrella": null,
+        "bench": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"elephant\": \"An elephant\",\n  \"person\": \"people\",\n  \"picnic table\": null,\n  \"umbrella\": null,\n  \"bench\": null\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "elephant": "An elephant",
+        "person": "people",
+        "picnic table": null,
+        "umbrella": null,
+        "bench": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"elephant\": \"An elephant\",\n  \"person\": \"people\",\n  \"picnic table\": null,\n  \"umbrella\": null,\n  \"bench\": null\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "692",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "elephant",
+        "label": "elephant",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "picnic table",
+        "label": "picnic table",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "umbrella",
+        "label": "umbrella",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bench",
+        "label": "bench",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

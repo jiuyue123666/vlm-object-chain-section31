@@ -1,0 +1,87 @@
+{
+  "status": "complete",
+  "categories": [
+    "sign",
+    "clock",
+    "pipe",
+    "ceiling",
+    "beam"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sign": "spoor 18",
+        "clock": "A large square clock",
+        "pipe": null,
+        "ceiling": null,
+        "beam": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sign\": \"\\\"spoor 18\\\"\",\n  \"clock\": \"A large square clock\",\n  \"pipe\": null,\n  \"ceiling\": null,\n  \"beam\": null\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false,
+          "parse_error": "sign: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"sign\": \"\\\"spoor 18\\\"\",\n  \"clock\": \"A large square clock\",\n  \"pipe\": null,\n  \"ceiling\": null,\n  \"beam\": null\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false,
+          "parse_error": "sign: evidence must be copied from the description"
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sign": null,
+        "clock": "A large clock",
+        "pipe": null,
+        "ceiling": null,
+        "beam": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sign\": null,\n  \"clock\": \"A large clock\",\n  \"pipe\": null,\n  \"ceiling\": null,\n  \"beam\": null\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "621",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "clock",
+        "label": "clock",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pipe",
+        "label": "pipe",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "ceiling",
+        "label": "ceiling",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "beam",
+        "label": "beam",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

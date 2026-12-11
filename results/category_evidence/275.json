@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "train",
+    "people",
+    "suitcase",
+    "clock",
+    "platform",
+    "sign",
+    "track",
+    "roof"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "train": "steam locomotive",
+        "people": "passengers",
+        "suitcase": null,
+        "clock": null,
+        "platform": "platform",
+        "sign": null,
+        "track": null,
+        "roof": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"steam locomotive\",\n  \"people\": \"passengers\",\n  \"suitcase\": null,\n  \"clock\": null,\n  \"platform\": \"platform\",\n  \"sign\": null,\n  \"track\": null,\n  \"roof\": null\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "train": "A train",
+        "people": null,
+        "suitcase": null,
+        "clock": null,
+        "platform": null,
+        "sign": null,
+        "track": "tracks",
+        "roof": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"A train\",\n  \"people\": null,\n  \"suitcase\": null,\n  \"clock\": null,\n  \"platform\": null,\n  \"sign\": null,\n  \"track\": \"tracks\",\n  \"roof\": null\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "275",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "train",
+        "label": "train",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "people",
+        "label": "people",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "suitcase",
+        "label": "suitcase",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "clock",
+        "label": "clock",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "platform",
+        "label": "platform",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "track",
+        "label": "track",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "roof",
+        "label": "roof",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

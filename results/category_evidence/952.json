@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "plate",
+    "fork",
+    "napkin",
+    "bagel",
+    "strawberry",
+    "knife"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "plate": "orange",
+        "fork": null,
+        "napkin": null,
+        "bagel": "bagel sandwich",
+        "strawberry": "strawberry",
+        "knife": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": \"orange\",\n  \"fork\": null,\n  \"napkin\": null,\n  \"bagel\": \"bagel sandwich\",\n  \"strawberry\": \"strawberry\",\n  \"knife\": null\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "plate": null,
+        "fork": null,
+        "napkin": null,
+        "bagel": null,
+        "strawberry": null,
+        "knife": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": null,\n  \"fork\": null,\n  \"napkin\": null,\n  \"bagel\": null,\n  \"strawberry\": null,\n  \"knife\": null\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "952",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "fork",
+        "label": "fork",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "napkin",
+        "label": "napkin",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bagel",
+        "label": "bagel",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "strawberry",
+        "label": "strawberry",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "knife",
+        "label": "knife",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "chair",
+    "bicycle",
+    "umbrella",
+    "sidewalk",
+    "sign",
+    "table"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "Two men",
+        "chair": null,
+        "bicycle": null,
+        "umbrella": "umbrellas",
+        "sidewalk": null,
+        "sign": null,
+        "table": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"Two men\",\n  \"chair\": null,\n  \"bicycle\": null,\n  \"umbrella\": \"umbrellas\",\n  \"sidewalk\": null,\n  \"sign\": null,\n  \"table\": null\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A man",
+        "chair": null,
+        "bicycle": null,
+        "umbrella": "under an umbrella",
+        "sidewalk": null,
+        "sign": "red signs",
+        "table": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A man\",\n  \"chair\": null,\n  \"bicycle\": null,\n  \"umbrella\": \"under an umbrella\",\n  \"sidewalk\": null,\n  \"sign\": \"red signs\",\n  \"table\": null\n}",
+          "generated_tokens": 56,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "993",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bicycle",
+        "label": "bicycle",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "umbrella",
+        "label": "umbrella",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

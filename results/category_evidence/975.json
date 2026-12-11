@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "child",
+    "umbrella",
+    "pants",
+    "grass",
+    "foot",
+    "shirt",
+    "hand",
+    "building"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "child": "A young girl",
+        "umbrella": "a large black umbrella",
+        "pants": null,
+        "grass": null,
+        "foot": null,
+        "shirt": null,
+        "hand": "holding a large black umbrella",
+        "building": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"child\": \"A young girl\",\n  \"umbrella\": \"a large black umbrella\",\n  \"pants\": null,\n  \"grass\": null,\n  \"foot\": null,\n  \"shirt\": null,\n  \"hand\": \"holding a large black umbrella\",\n  \"building\": null\n}",
+          "generated_tokens": 64,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "child": "A child",
+        "umbrella": "holds an umbrella",
+        "pants": null,
+        "grass": null,
+        "foot": null,
+        "shirt": null,
+        "hand": "holds an umbrella",
+        "building": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"child\": \"A child\",\n  \"umbrella\": \"holds an umbrella\",\n  \"pants\": null,\n  \"grass\": null,\n  \"foot\": null,\n  \"shirt\": null,\n  \"hand\": \"holds an umbrella\",\n  \"building\": null\n}",
+          "generated_tokens": 60,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "975",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "child",
+        "label": "child",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "umbrella",
+        "label": "umbrella",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pants",
+        "label": "pants",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "foot",
+        "label": "foot",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "shirt",
+        "label": "shirt",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "hand",
+        "label": "hand",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

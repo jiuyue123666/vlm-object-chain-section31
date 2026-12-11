@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "sink",
+    "faucet",
+    "towel",
+    "trash can",
+    "mirror",
+    "wall socket",
+    "shelf",
+    "towel rack"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sink": "white sink",
+        "faucet": "chrome fixtures",
+        "towel": "towels",
+        "trash can": null,
+        "mirror": null,
+        "wall socket": null,
+        "shelf": "shelves",
+        "towel rack": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sink\": \"white sink\",\n  \"faucet\": \"chrome fixtures\",\n  \"towel\": \"towels\",\n  \"trash can\": null,\n  \"mirror\": null,\n  \"wall socket\": null,\n  \"shelf\": \"shelves\",\n  \"towel rack\": null\n}",
+          "generated_tokens": 67,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sink": "sink",
+        "faucet": null,
+        "towel": null,
+        "trash can": null,
+        "mirror": null,
+        "wall socket": null,
+        "shelf": null,
+        "towel rack": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sink\": \"sink\",\n  \"faucet\": null,\n  \"towel\": null,\n  \"trash can\": null,\n  \"mirror\": null,\n  \"wall socket\": null,\n  \"shelf\": null,\n  \"towel rack\": null\n}",
+          "generated_tokens": 59,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "563",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "faucet",
+        "label": "faucet",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "towel",
+        "label": "towel",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "trash can",
+        "label": "trash can",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "mirror",
+        "label": "mirror",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wall socket",
+        "label": "wall socket",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "shelf",
+        "label": "shelf",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "towel rack",
+        "label": "towel rack",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

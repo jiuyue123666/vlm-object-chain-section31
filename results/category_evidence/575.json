@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "skateboard"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A man",
+        "skateboard": "a skateboard"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A man\", \"skateboard\":\"a skateboard\"}",
+          "generated_tokens": 15,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": null,
+        "skateboard": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":null,\"skateboard\":null}",
+          "generated_tokens": 12,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "575",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "skateboard",
+        "label": "skateboard",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

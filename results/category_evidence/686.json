@@ -1,0 +1,114 @@
+{
+  "status": "complete",
+  "categories": [
+    "sky",
+    "tower",
+    "clock",
+    "water",
+    "fence",
+    "landmark",
+    "wall",
+    "barrier"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sky": "cloudy",
+        "tower": "clock tower",
+        "clock": null,
+        "water": null,
+        "fence": null,
+        "landmark": null,
+        "wall": null,
+        "barrier": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": \"\\\"cloudy\\\"\",\n  \"tower\": \"\\\"clock tower\\\"\",\n  \"clock\": null,\n  \"water\": null,\n  \"fence\": null,\n  \"landmark\": null,\n  \"wall\": null,\n  \"barrier\": null\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false,
+          "parse_error": "sky: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"sky\": \"\\\"cloudy\\\"\",\n  \"tower\": \"A clock tower\",\n  \"clock\": \"null\",\n  \"water\": \"null\",\n  \"fence\": \"null\",\n  \"landmark\": \"null\",\n  \"wall\": \"null\",\n  \"barrier\": \"null\"\n}",
+          "generated_tokens": 65,
+          "hit_token_limit": false,
+          "parse_error": "sky: evidence must be copied from the description"
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sky": null,
+        "tower": "clock tower",
+        "clock": "clock",
+        "water": null,
+        "fence": null,
+        "landmark": "clock tower",
+        "wall": null,
+        "barrier": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": null,\n  \"tower\": \"clock tower\",\n  \"clock\": \"clock\",\n  \"water\": null,\n  \"fence\": null,\n  \"landmark\": \"clock tower\",\n  \"wall\": null,\n  \"barrier\": null\n}",
+          "generated_tokens": 59,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "686",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tower",
+        "label": "tower",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "clock",
+        "label": "clock",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "water",
+        "label": "water",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "landmark",
+        "label": "landmark",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "barrier",
+        "label": "barrier",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "taxi",
+    "shopping bag",
+    "umbrella",
+    "street sign",
+    "sidewalk",
+    "building"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "pedestrians",
+        "taxi": "a taxi",
+        "shopping bag": null,
+        "umbrella": "an umbrella",
+        "street sign": null,
+        "sidewalk": null,
+        "building": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"pedestrians\",\n  \"taxi\": \"a taxi\",\n  \"shopping bag\": null,\n  \"umbrella\": \"an umbrella\",\n  \"street sign\": null,\n  \"sidewalk\": null,\n  \"building\": null\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "taxi": null,
+        "shopping bag": null,
+        "umbrella": null,
+        "street sign": "guitar-shaped sign",
+        "sidewalk": null,
+        "building": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"taxi\": null,\n  \"shopping bag\": null,\n  \"umbrella\": null,\n  \"street sign\": \"guitar-shaped sign\",\n  \"sidewalk\": null,\n  \"building\": null\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "634",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "taxi",
+        "label": "taxi",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "shopping bag",
+        "label": "shopping bag",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "umbrella",
+        "label": "umbrella",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "street sign",
+        "label": "street sign",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

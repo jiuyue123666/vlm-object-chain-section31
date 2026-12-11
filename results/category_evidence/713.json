@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "person"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "snowboarder"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"snowboarder\"}",
+          "generated_tokens": 8,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A skier"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A skier\"}",
+          "generated_tokens": 8,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "713",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

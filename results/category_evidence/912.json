@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "stick",
+    "hot dog",
+    "paper tray"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "people",
+        "stick": "sticks",
+        "hot dog": "corn dogs",
+        "paper tray": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"people\",\n  \"stick\": \"sticks\",\n  \"hot dog\": \"corn dogs\",\n  \"paper tray\": null\n}",
+          "generated_tokens": 33,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": null,
+        "stick": null,
+        "hot dog": "hot dogs",
+        "paper tray": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": null,\n  \"stick\": null,\n  \"hot dog\": \"hot dogs\",\n  \"paper tray\": null\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "912",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "stick",
+        "label": "stick",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "hot dog",
+        "label": "hot dog",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "paper tray",
+        "label": "paper tray",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

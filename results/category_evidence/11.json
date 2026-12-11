@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "train",
+    "tracks",
+    "light"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "train": "A train",
+        "tracks": null,
+        "light": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"A train\",\n  \"tracks\": null,\n  \"light\": null\n}",
+          "generated_tokens": 23,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "train": "a train",
+        "tracks": "a railway track",
+        "light": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"a train\",\n  \"tracks\": \"a railway track\",\n  \"light\": null\n}",
+          "generated_tokens": 26,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "11",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "train",
+        "label": "train",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tracks",
+        "label": "tracks",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "light",
+        "label": "light",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

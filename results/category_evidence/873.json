@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "dolphin",
+    "water",
+    "railing"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "woman",
+        "dolphin": "dolphins",
+        "water": "pool",
+        "railing": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"woman\",\n  \"dolphin\": \"dolphins\",\n  \"water\": \"pool\",\n  \"railing\": null\n}",
+          "generated_tokens": 35,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "dolphin": null,
+        "water": "water park",
+        "railing": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"dolphin\": null,\n  \"water\": \"water park\",\n  \"railing\": null\n}",
+          "generated_tokens": 34,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "873",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "dolphin",
+        "label": "dolphin",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "water",
+        "label": "water",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "railing",
+        "label": "railing",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

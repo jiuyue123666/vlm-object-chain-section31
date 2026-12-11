@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "fan",
+    "picture frame",
+    "rug",
+    "stone wall",
+    "side table",
+    "bed",
+    "lamp"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "fan": null,
+        "picture frame": "framed portrait",
+        "rug": null,
+        "stone wall": "stone walls",
+        "side table": null,
+        "bed": "bed",
+        "lamp": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"fan\": null,\n  \"picture frame\": \"framed portrait\",\n  \"rug\": null,\n  \"stone wall\": \"stone walls\",\n  \"side table\": null,\n  \"bed\": \"bed\",\n  \"lamp\": null\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "fan": null,
+        "picture frame": null,
+        "rug": null,
+        "stone wall": "stone walls",
+        "side table": null,
+        "bed": "wooden beds",
+        "lamp": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"fan\": null,\n  \"picture frame\": null,\n  \"rug\": null,\n  \"stone wall\": \"stone walls\",\n  \"side table\": null,\n  \"bed\": \"wooden beds\",\n  \"lamp\": null\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "519",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "fan",
+        "label": "fan",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "picture frame",
+        "label": "picture frame",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "rug",
+        "label": "rug",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "stone wall",
+        "label": "stone wall",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "side table",
+        "label": "side table",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bed",
+        "label": "bed",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

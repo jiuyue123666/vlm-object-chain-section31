@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "ski pole",
+    "fence",
+    "skis"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "skier",
+        "ski pole": null,
+        "fence": "wooden fence",
+        "skis": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"skier\",\n  \"ski pole\": null,\n  \"fence\": \"wooden fence\",\n  \"skis\": null\n}",
+          "generated_tokens": 35,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "snowboarder",
+        "ski pole": null,
+        "fence": "fence",
+        "skis": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"snowboarder\",\n  \"ski pole\": null,\n  \"fence\": \"fence\",\n  \"skis\": null\n}",
+          "generated_tokens": 35,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "293",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "ski pole",
+        "label": "ski pole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "skis",
+        "label": "skis",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

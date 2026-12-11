@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "sign",
+    "window",
+    "tree",
+    "chain",
+    "building",
+    "sidewalk",
+    "pole"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sign": "\"No Parking\"",
+        "window": null,
+        "tree": "A tree",
+        "chain": "chains",
+        "building": "brick building",
+        "sidewalk": null,
+        "pole": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sign\": \"\\\"No Parking\\\"\",\n  \"window\": null,\n  \"tree\": \"A tree\",\n  \"chain\": \"chains\",\n  \"building\": \"brick building\",\n  \"sidewalk\": null,\n  \"pole\": null\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sign": "A sign",
+        "window": null,
+        "tree": "tree",
+        "chain": null,
+        "building": null,
+        "sidewalk": null,
+        "pole": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sign\": \"A sign\",\n  \"window\": null,\n  \"tree\": \"tree\",\n  \"chain\": null,\n  \"building\": null,\n  \"sidewalk\": null,\n  \"pole\": null\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "557",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "chain",
+        "label": "chain",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

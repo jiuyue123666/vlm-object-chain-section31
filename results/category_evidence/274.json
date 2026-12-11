@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "laptop",
+    "stool",
+    "couch",
+    "coffee table"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "Three people",
+        "laptop": "laptops",
+        "stool": null,
+        "couch": null,
+        "coffee table": "coffee table"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"Three people\",\n  \"laptop\": \"laptops\",\n  \"stool\": null,\n  \"couch\": null,\n  \"coffee table\": \"coffee table\"\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "laptop": null,
+        "stool": null,
+        "couch": null,
+        "coffee table": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"laptop\": null,\n  \"stool\": null,\n  \"couch\": null,\n  \"coffee table\": null\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "274",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "laptop",
+        "label": "laptop",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "stool",
+        "label": "stool",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "couch",
+        "label": "couch",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "coffee table",
+        "label": "coffee table",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

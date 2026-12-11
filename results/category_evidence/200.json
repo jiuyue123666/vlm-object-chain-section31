@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "airplane"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "airplane": "A small airplane"
+      },
+      "attempts": [
+        {
+          "text": "{\"airplane\":\"A small airplane\"}",
+          "generated_tokens": 9,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "airplane": null
+      },
+      "attempts": [
+        {
+          "text": "{\"airplane\":null}",
+          "generated_tokens": 7,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "200",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "airplane",
+        "label": "airplane",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

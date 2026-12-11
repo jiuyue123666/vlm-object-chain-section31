@@ -1,0 +1,60 @@
+{
+  "input": {
+    "id": "590",
+    "prompts": [
+      "parking meter",
+      "car",
+      "pole"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/590.jpg"
+  },
+  "target": {
+    "width": 308,
+    "height": 500,
+    "candidates": 3,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "parking meter",
+        "score": 0.90625,
+        "box_xyxy": [
+          150,
+          7,
+          285,
+          425
+        ],
+        "area_pixels": 44678
+      },
+      {
+        "id": "2",
+        "prompt": "car",
+        "score": 0.89453125,
+        "box_xyxy": [
+          110,
+          0,
+          308,
+          434
+        ],
+        "area_pixels": 21434
+      },
+      {
+        "id": "3",
+        "prompt": "pole",
+        "score": 0.8828125,
+        "box_xyxy": [
+          183,
+          420,
+          248,
+          500
+        ],
+        "area_pixels": 4890
+      }
+    ]
+  }
+}

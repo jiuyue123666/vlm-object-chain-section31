@@ -1,0 +1,161 @@
+{
+  "input": {
+    "id": "723",
+    "prompts": [
+      "person",
+      "plate",
+      "water bottle",
+      "cup",
+      "sign",
+      "table",
+      "bag",
+      "pole"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/723.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 11,
+    "count": 11,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.98046875,
+        "box_xyxy": [
+          207,
+          18,
+          428,
+          427
+        ],
+        "area_pixels": 50488
+      },
+      {
+        "id": "2",
+        "prompt": "plate",
+        "score": 0.94921875,
+        "box_xyxy": [
+          142,
+          199,
+          289,
+          248
+        ],
+        "area_pixels": 3334
+      },
+      {
+        "id": "3",
+        "prompt": "water bottle",
+        "score": 0.9453125,
+        "box_xyxy": [
+          231,
+          93,
+          252,
+          153
+        ],
+        "area_pixels": 1050
+      },
+      {
+        "id": "4",
+        "prompt": "person",
+        "score": 0.9296875,
+        "box_xyxy": [
+          0,
+          0,
+          201,
+          330
+        ],
+        "area_pixels": 34717
+      },
+      {
+        "id": "5",
+        "prompt": "bag",
+        "score": 0.92578125,
+        "box_xyxy": [
+          142,
+          38,
+          230,
+          164
+        ],
+        "area_pixels": 8651
+      },
+      {
+        "id": "6",
+        "prompt": "water bottle",
+        "score": 0.921875,
+        "box_xyxy": [
+          278,
+          100,
+          297,
+          144
+        ],
+        "area_pixels": 479
+      },
+      {
+        "id": "7",
+        "prompt": "cup",
+        "score": 0.90625,
+        "box_xyxy": [
+          400,
+          73,
+          417,
+          95
+        ],
+        "area_pixels": 305
+      },
+      {
+        "id": "8",
+        "prompt": "bag",
+        "score": 0.84765625,
+        "box_xyxy": [
+          393,
+          45,
+          512,
+          93
+        ],
+        "area_pixels": 3624
+      },
+      {
+        "id": "9",
+        "prompt": "pole",
+        "score": 0.65234375,
+        "box_xyxy": [
+          517,
+          0,
+          610,
+          180
+        ],
+        "area_pixels": 9046
+      },
+      {
+        "id": "10",
+        "prompt": "bag",
+        "score": 0.625,
+        "box_xyxy": [
+          75,
+          102,
+          119,
+          163
+        ],
+        "area_pixels": 1292
+      },
+      {
+        "id": "11",
+        "prompt": "plate",
+        "score": 0.59765625,
+        "box_xyxy": [
+          586,
+          122,
+          640,
+          139
+        ],
+        "area_pixels": 784
+      }
+    ]
+  }
+}

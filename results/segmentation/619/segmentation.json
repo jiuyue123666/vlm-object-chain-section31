@@ -1,0 +1,97 @@
+{
+  "input": {
+    "id": "619",
+    "prompts": [
+      "skateboard",
+      "shoe",
+      "person",
+      "concrete"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/619.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 426,
+    "candidates": 6,
+    "count": 6,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.9453125,
+        "box_xyxy": [
+          40,
+          0,
+          452,
+          286
+        ],
+        "area_pixels": 64801
+      },
+      {
+        "id": "2",
+        "prompt": "skateboard",
+        "score": 0.92578125,
+        "box_xyxy": [
+          0,
+          120,
+          559,
+          274
+        ],
+        "area_pixels": 19695
+      },
+      {
+        "id": "3",
+        "prompt": "shoe",
+        "score": 0.921875,
+        "box_xyxy": [
+          39,
+          140,
+          343,
+          287
+        ],
+        "area_pixels": 30229
+      },
+      {
+        "id": "4",
+        "prompt": "shoe",
+        "score": 0.9140625,
+        "box_xyxy": [
+          303,
+          47,
+          453,
+          163
+        ],
+        "area_pixels": 11163
+      },
+      {
+        "id": "5",
+        "prompt": "concrete",
+        "score": 0.8359375,
+        "box_xyxy": [
+          0,
+          172,
+          640,
+          426
+        ],
+        "area_pixels": 111818
+      },
+      {
+        "id": "6",
+        "prompt": "person",
+        "score": 0.81640625,
+        "box_xyxy": [
+          596,
+          117,
+          633,
+          221
+        ],
+        "area_pixels": 2376
+      }
+    ]
+  }
+}

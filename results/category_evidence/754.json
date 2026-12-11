@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "cell phone",
+    "person"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cell phone": "open flip phone with a small screen and keypad",
+        "person": "A person"
+      },
+      "attempts": [
+        {
+          "text": "{\"cell phone\": \"open flip phone with a small screen and keypad\", \"person\": \"A person\"}",
+          "generated_tokens": 23,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cell phone": "Nokia phone with a keypad",
+        "person": null
+      },
+      "attempts": [
+        {
+          "text": "{\"cell phone\": \"Nokia phone with a keypad\", \"person\": null}",
+          "generated_tokens": 18,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "754",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "cell phone",
+        "label": "cell phone",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "input": {
+    "id": "271",
+    "prompts": [
+      "bathtub",
+      "toilet",
+      "shower",
+      "basket",
+      "cabinet",
+      "door",
+      "window",
+      "floor"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/271.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 8,
+    "count": 8,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "toilet",
+        "score": 0.953125,
+        "box_xyxy": [
+          20,
+          207,
+          89,
+          293
+        ],
+        "area_pixels": 3726
+      },
+      {
+        "id": "2",
+        "prompt": "bathtub",
+        "score": 0.9453125,
+        "box_xyxy": [
+          141,
+          253,
+          357,
+          391
+        ],
+        "area_pixels": 24774
+      },
+      {
+        "id": "3",
+        "prompt": "basket",
+        "score": 0.94140625,
+        "box_xyxy": [
+          434,
+          293,
+          499,
+          377
+        ],
+        "area_pixels": 4413
+      },
+      {
+        "id": "4",
+        "prompt": "shower",
+        "score": 0.859375,
+        "box_xyxy": [
+          567,
+          101,
+          586,
+          247
+        ],
+        "area_pixels": 1573
+      },
+      {
+        "id": "5",
+        "prompt": "floor",
+        "score": 0.61328125,
+        "box_xyxy": [
+          30,
+          277,
+          640,
+          384
+        ],
+        "area_pixels": 17189
+      },
+      {
+        "id": "6",
+        "prompt": "window",
+        "score": 0.58203125,
+        "box_xyxy": [
+          362,
+          86,
+          416,
+          157
+        ],
+        "area_pixels": 3138
+      },
+      {
+        "id": "7",
+        "prompt": "floor",
+        "score": 0.5703125,
+        "box_xyxy": [
+          0,
+          280,
+          640,
+          427
+        ],
+        "area_pixels": 44247
+      },
+      {
+        "id": "8",
+        "prompt": "floor",
+        "score": 0.54296875,
+        "box_xyxy": [
+          30,
+          279,
+          158,
+          366
+        ],
+        "area_pixels": 8115
+      }
+    ]
+  }
+}

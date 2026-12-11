@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "clock",
+    "flag",
+    "ceiling",
+    "sign",
+    "floor",
+    "column",
+    "staircase"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "clock": "A decorative clock tower",
+        "flag": null,
+        "ceiling": null,
+        "sign": null,
+        "floor": null,
+        "column": null,
+        "staircase": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"clock\": \"A decorative clock tower\",\n  \"flag\": null,\n  \"ceiling\": null,\n  \"sign\": null,\n  \"floor\": null,\n  \"column\": null,\n  \"staircase\": null\n}",
+          "generated_tokens": 52,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "clock": "a large clock",
+        "flag": null,
+        "ceiling": null,
+        "sign": null,
+        "floor": null,
+        "column": "mosaic columns",
+        "staircase": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"clock\": \"a large clock\",\n  \"flag\": null,\n  \"ceiling\": null,\n  \"sign\": null,\n  \"floor\": null,\n  \"column\": \"mosaic columns\",\n  \"staircase\": null\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "599",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "clock",
+        "label": "clock",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "flag",
+        "label": "flag",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "ceiling",
+        "label": "ceiling",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "floor",
+        "label": "floor",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "column",
+        "label": "column",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "staircase",
+        "label": "staircase",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

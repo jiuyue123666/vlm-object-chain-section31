@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "frisbee",
+    "portable toilet",
+    "grass",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A man",
+        "frisbee": "yellow frisbee",
+        "portable toilet": "blue portable toilets",
+        "grass": null,
+        "tree": "trees"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A man\",\n  \"frisbee\": \"yellow frisbee\",\n  \"portable toilet\": \"blue portable toilets\",\n  \"grass\": null,\n  \"tree\": \"trees\"\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "frisbee": null,
+        "portable toilet": null,
+        "grass": null,
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"frisbee\": null,\n  \"portable toilet\": null,\n  \"grass\": null,\n  \"tree\": null\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "217",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "frisbee",
+        "label": "frisbee",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "portable toilet",
+        "label": "portable toilet",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

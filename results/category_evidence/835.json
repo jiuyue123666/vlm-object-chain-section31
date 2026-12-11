@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "car",
+    "parking lot"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "woman",
+        "car": "black Porsche",
+        "parking lot": "parking lot"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"woman\",\n  \"car\": \"black Porsche\",\n  \"parking lot\": \"parking lot\"\n}",
+          "generated_tokens": 29,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "car": "black car",
+        "parking lot": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A person\",\"car\":\"black car\",\"parking lot\":null}",
+          "generated_tokens": 18,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "835",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "parking lot",
+        "label": "parking lot",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

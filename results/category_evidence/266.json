@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "chair",
+    "table",
+    "jar",
+    "pot",
+    "sink",
+    "cabinet",
+    "calendar"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "chair": null,
+        "table": null,
+        "jar": null,
+        "pot": null,
+        "sink": null,
+        "cabinet": "green cabinets",
+        "calendar": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"chair\": null,\n  \"table\": null,\n  \"jar\": null,\n  \"pot\": null,\n  \"sink\": null,\n  \"cabinet\": \"green cabinets\",\n  \"calendar\": null\n}",
+          "generated_tokens": 48,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "chair": null,
+        "table": null,
+        "jar": null,
+        "pot": null,
+        "sink": null,
+        "cabinet": null,
+        "calendar": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"chair\": null,\n  \"table\": null,\n  \"jar\": null,\n  \"pot\": null,\n  \"sink\": null,\n  \"cabinet\": null,\n  \"calendar\": null\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "266",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "jar",
+        "label": "jar",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pot",
+        "label": "pot",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cabinet",
+        "label": "cabinet",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "calendar",
+        "label": "calendar",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

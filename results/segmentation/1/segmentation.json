@@ -1,0 +1,373 @@
+{
+  "input": {
+    "id": "1",
+    "prompts": [
+      "person",
+      "ski pole",
+      "ski",
+      "backpack"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/1.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 428,
+    "candidates": 30,
+    "count": 29,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.96875,
+        "box_xyxy": [
+          221,
+          74,
+          319,
+          316
+        ],
+        "area_pixels": 12023
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.96875,
+        "box_xyxy": [
+          447,
+          90,
+          587,
+          426
+        ],
+        "area_pixels": 22583
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.96875,
+        "box_xyxy": [
+          104,
+          81,
+          209,
+          414
+        ],
+        "area_pixels": 15362
+      },
+      {
+        "id": "4",
+        "prompt": "person",
+        "score": 0.953125,
+        "box_xyxy": [
+          304,
+          102,
+          393,
+          276
+        ],
+        "area_pixels": 4721
+      },
+      {
+        "id": "5",
+        "prompt": "ski",
+        "score": 0.90625,
+        "box_xyxy": [
+          163,
+          291,
+          335,
+          352
+        ],
+        "area_pixels": 1035
+      },
+      {
+        "id": "6",
+        "prompt": "ski",
+        "score": 0.88671875,
+        "box_xyxy": [
+          161,
+          305,
+          341,
+          360
+        ],
+        "area_pixels": 1129
+      },
+      {
+        "id": "7",
+        "prompt": "ski",
+        "score": 0.8828125,
+        "box_xyxy": [
+          475,
+          365,
+          589,
+          428
+        ],
+        "area_pixels": 681
+      },
+      {
+        "id": "8",
+        "prompt": "ski",
+        "score": 0.875,
+        "box_xyxy": [
+          290,
+          249,
+          445,
+          294
+        ],
+        "area_pixels": 682
+      },
+      {
+        "id": "9",
+        "prompt": "ski",
+        "score": 0.87109375,
+        "box_xyxy": [
+          305,
+          259,
+          462,
+          316
+        ],
+        "area_pixels": 856
+      },
+      {
+        "id": "10",
+        "prompt": "ski",
+        "score": 0.86328125,
+        "box_xyxy": [
+          0,
+          390,
+          359,
+          415
+        ],
+        "area_pixels": 2273
+      },
+      {
+        "id": "11",
+        "prompt": "ski pole",
+        "score": 0.859375,
+        "box_xyxy": [
+          378,
+          193,
+          460,
+          398
+        ],
+        "area_pixels": 880
+      },
+      {
+        "id": "12",
+        "prompt": "ski",
+        "score": 0.85546875,
+        "box_xyxy": [
+          0,
+          364,
+          324,
+          398
+        ],
+        "area_pixels": 1774
+      },
+      {
+        "id": "13",
+        "prompt": "backpack",
+        "score": 0.85546875,
+        "box_xyxy": [
+          39,
+          58,
+          162,
+          253
+        ],
+        "area_pixels": 13151
+      },
+      {
+        "id": "14",
+        "prompt": "backpack",
+        "score": 0.82421875,
+        "box_xyxy": [
+          354,
+          85,
+          411,
+          175
+        ],
+        "area_pixels": 2837
+      },
+      {
+        "id": "15",
+        "prompt": "ski pole",
+        "score": 0.80859375,
+        "box_xyxy": [
+          320,
+          151,
+          349,
+          236
+        ],
+        "area_pixels": 275
+      },
+      {
+        "id": "16",
+        "prompt": "ski pole",
+        "score": 0.796875,
+        "box_xyxy": [
+          192,
+          147,
+          226,
+          428
+        ],
+        "area_pixels": 1517
+      },
+      {
+        "id": "17",
+        "prompt": "ski pole",
+        "score": 0.76953125,
+        "box_xyxy": [
+          291,
+          160,
+          313,
+          217
+        ],
+        "area_pixels": 230
+      },
+      {
+        "id": "18",
+        "prompt": "ski pole",
+        "score": 0.73828125,
+        "box_xyxy": [
+          557,
+          205,
+          567,
+          428
+        ],
+        "area_pixels": 1176
+      },
+      {
+        "id": "19",
+        "prompt": "backpack",
+        "score": 0.73828125,
+        "box_xyxy": [
+          494,
+          86,
+          602,
+          239
+        ],
+        "area_pixels": 4024
+      },
+      {
+        "id": "20",
+        "prompt": "ski pole",
+        "score": 0.625,
+        "box_xyxy": [
+          206,
+          155,
+          220,
+          221
+        ],
+        "area_pixels": 202
+      },
+      {
+        "id": "21",
+        "prompt": "backpack",
+        "score": 0.62109375,
+        "box_xyxy": [
+          494,
+          140,
+          594,
+          239
+        ],
+        "area_pixels": 1710
+      },
+      {
+        "id": "22",
+        "prompt": "ski pole",
+        "score": 0.5703125,
+        "box_xyxy": [
+          376,
+          112,
+          403,
+          314
+        ],
+        "area_pixels": 750
+      },
+      {
+        "id": "23",
+        "prompt": "person",
+        "score": 0.56640625,
+        "box_xyxy": [
+          217,
+          131,
+          237,
+          216
+        ],
+        "area_pixels": 976
+      },
+      {
+        "id": "24",
+        "prompt": "ski pole",
+        "score": 0.55859375,
+        "box_xyxy": [
+          365,
+          140,
+          402,
+          313
+        ],
+        "area_pixels": 842
+      },
+      {
+        "id": "25",
+        "prompt": "backpack",
+        "score": 0.55859375,
+        "box_xyxy": [
+          537,
+          86,
+          602,
+          162
+        ],
+        "area_pixels": 2514
+      },
+      {
+        "id": "26",
+        "prompt": "backpack",
+        "score": 0.55859375,
+        "box_xyxy": [
+          225,
+          81,
+          289,
+          196
+        ],
+        "area_pixels": 4024
+      },
+      {
+        "id": "27",
+        "prompt": "ski",
+        "score": 0.5546875,
+        "box_xyxy": [
+          163,
+          225,
+          190,
+          238
+        ],
+        "area_pixels": 108
+      },
+      {
+        "id": "28",
+        "prompt": "ski pole",
+        "score": 0.53515625,
+        "box_xyxy": [
+          40,
+          85,
+          65,
+          152
+        ],
+        "area_pixels": 476
+      },
+      {
+        "id": "29",
+        "prompt": "ski",
+        "score": 0.515625,
+        "box_xyxy": [
+          223,
+          215,
+          233,
+          235
+        ],
+        "area_pixels": 103
+      }
+    ]
+  }
+}

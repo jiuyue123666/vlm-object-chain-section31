@@ -1,0 +1,86 @@
+{
+  "input": {
+    "id": "685",
+    "prompts": [
+      "person",
+      "tie",
+      "floor lamp",
+      "television",
+      "wall"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/685.jpg"
+  },
+  "target": {
+    "width": 512,
+    "height": 640,
+    "candidates": 5,
+    "count": 5,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.98046875,
+        "box_xyxy": [
+          116,
+          91,
+          373,
+          640
+        ],
+        "area_pixels": 90798
+      },
+      {
+        "id": "2",
+        "prompt": "tie",
+        "score": 0.95703125,
+        "box_xyxy": [
+          216,
+          216,
+          284,
+          507
+        ],
+        "area_pixels": 11988
+      },
+      {
+        "id": "3",
+        "prompt": "floor lamp",
+        "score": 0.95703125,
+        "box_xyxy": [
+          384,
+          134,
+          490,
+          640
+        ],
+        "area_pixels": 10456
+      },
+      {
+        "id": "4",
+        "prompt": "television",
+        "score": 0.9296875,
+        "box_xyxy": [
+          0,
+          324,
+          128,
+          544
+        ],
+        "area_pixels": 25475
+      },
+      {
+        "id": "5",
+        "prompt": "wall",
+        "score": 0.83203125,
+        "box_xyxy": [
+          2,
+          20,
+          512,
+          638
+        ],
+        "area_pixels": 152205
+      }
+    ]
+  }
+}

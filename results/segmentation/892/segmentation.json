@@ -1,0 +1,197 @@
+{
+  "input": {
+    "id": "892",
+    "prompts": [
+      "person",
+      "pizza",
+      "kitchen counter",
+      "sink",
+      "dishwasher",
+      "kitchen sink",
+      "kitchen cabinet",
+      "kitchen utensil"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/892.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 16,
+    "count": 14,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.984375,
+        "box_xyxy": [
+          99,
+          0,
+          402,
+          365
+        ],
+        "area_pixels": 73458
+      },
+      {
+        "id": "2",
+        "prompt": "pizza",
+        "score": 0.94921875,
+        "box_xyxy": [
+          289,
+          373,
+          542,
+          427
+        ],
+        "area_pixels": 10253
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.94140625,
+        "box_xyxy": [
+          565,
+          0,
+          640,
+          151
+        ],
+        "area_pixels": 6678
+      },
+      {
+        "id": "4",
+        "prompt": "dishwasher",
+        "score": 0.921875,
+        "box_xyxy": [
+          0,
+          214,
+          67,
+          360
+        ],
+        "area_pixels": 9079
+      },
+      {
+        "id": "5",
+        "prompt": "sink",
+        "score": 0.83984375,
+        "box_xyxy": [
+          343,
+          154,
+          499,
+          191
+        ],
+        "area_pixels": 4322
+      },
+      {
+        "id": "6",
+        "prompt": "kitchen counter",
+        "score": 0.8046875,
+        "box_xyxy": [
+          0,
+          162,
+          640,
+          214
+        ],
+        "area_pixels": 9526
+      },
+      {
+        "id": "7",
+        "prompt": "kitchen counter",
+        "score": 0.6953125,
+        "box_xyxy": [
+          0,
+          360,
+          562,
+          427
+        ],
+        "area_pixels": 13627
+      },
+      {
+        "id": "8",
+        "prompt": "kitchen cabinet",
+        "score": 0.671875,
+        "box_xyxy": [
+          64,
+          211,
+          159,
+          361
+        ],
+        "area_pixels": 8056
+      },
+      {
+        "id": "9",
+        "prompt": "kitchen cabinet",
+        "score": 0.671875,
+        "box_xyxy": [
+          65,
+          211,
+          640,
+          412
+        ],
+        "area_pixels": 42384
+      },
+      {
+        "id": "10",
+        "prompt": "kitchen utensil",
+        "score": 0.60546875,
+        "box_xyxy": [
+          213,
+          348,
+          640,
+          427
+        ],
+        "area_pixels": 13744
+      },
+      {
+        "id": "11",
+        "prompt": "kitchen cabinet",
+        "score": 0.58203125,
+        "box_xyxy": [
+          508,
+          229,
+          640,
+          410
+        ],
+        "area_pixels": 18947
+      },
+      {
+        "id": "12",
+        "prompt": "kitchen cabinet",
+        "score": 0.57421875,
+        "box_xyxy": [
+          378,
+          221,
+          501,
+          354
+        ],
+        "area_pixels": 13224
+      },
+      {
+        "id": "13",
+        "prompt": "kitchen cabinet",
+        "score": 0.55859375,
+        "box_xyxy": [
+          374,
+          213,
+          640,
+          413
+        ],
+        "area_pixels": 33133
+      },
+      {
+        "id": "14",
+        "prompt": "kitchen utensil",
+        "score": 0.54296875,
+        "box_xyxy": [
+          0,
+          0,
+          93,
+          110
+        ],
+        "area_pixels": 6960
+      }
+    ]
+  }
+}

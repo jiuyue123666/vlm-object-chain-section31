@@ -1,0 +1,60 @@
+{
+  "input": {
+    "id": "552",
+    "prompts": [
+      "person",
+      "tennis racket",
+      "tennis court"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/552.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 3,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.9765625,
+        "box_xyxy": [
+          280,
+          50,
+          433,
+          405
+        ],
+        "area_pixels": 19936
+      },
+      {
+        "id": "2",
+        "prompt": "tennis racket",
+        "score": 0.94140625,
+        "box_xyxy": [
+          347,
+          249,
+          415,
+          355
+        ],
+        "area_pixels": 3161
+      },
+      {
+        "id": "3",
+        "prompt": "tennis court",
+        "score": 0.875,
+        "box_xyxy": [
+          0,
+          74,
+          640,
+          426
+        ],
+        "area_pixels": 176931
+      }
+    ]
+  }
+}

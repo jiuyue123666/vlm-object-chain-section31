@@ -1,0 +1,149 @@
+{
+  "input": {
+    "id": "287",
+    "prompts": [
+      "horse",
+      "cart",
+      "wheel",
+      "tree",
+      "house",
+      "man",
+      "woman",
+      "hat"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/287.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 383,
+    "candidates": 13,
+    "count": 10,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "horse",
+        "score": 0.953125,
+        "box_xyxy": [
+          236,
+          128,
+          531,
+          334
+        ],
+        "area_pixels": 27556
+      },
+      {
+        "id": "2",
+        "prompt": "man",
+        "score": 0.9296875,
+        "box_xyxy": [
+          0,
+          75,
+          47,
+          145
+        ],
+        "area_pixels": 2454
+      },
+      {
+        "id": "3",
+        "prompt": "wheel",
+        "score": 0.92578125,
+        "box_xyxy": [
+          47,
+          216,
+          153,
+          323
+        ],
+        "area_pixels": 8799
+      },
+      {
+        "id": "4",
+        "prompt": "man",
+        "score": 0.8984375,
+        "box_xyxy": [
+          79,
+          39,
+          156,
+          146
+        ],
+        "area_pixels": 3068
+      },
+      {
+        "id": "5",
+        "prompt": "hat",
+        "score": 0.8359375,
+        "box_xyxy": [
+          2,
+          75,
+          29,
+          93
+        ],
+        "area_pixels": 292
+      },
+      {
+        "id": "6",
+        "prompt": "hat",
+        "score": 0.75,
+        "box_xyxy": [
+          86,
+          39,
+          122,
+          61
+        ],
+        "area_pixels": 397
+      },
+      {
+        "id": "7",
+        "prompt": "wheel",
+        "score": 0.70703125,
+        "box_xyxy": [
+          107,
+          237,
+          177,
+          306
+        ],
+        "area_pixels": 1656
+      },
+      {
+        "id": "8",
+        "prompt": "cart",
+        "score": 0.69140625,
+        "box_xyxy": [
+          0,
+          132,
+          208,
+          322
+        ],
+        "area_pixels": 25727
+      },
+      {
+        "id": "9",
+        "prompt": "woman",
+        "score": 0.51171875,
+        "box_xyxy": [
+          47,
+          120,
+          66,
+          145
+        ],
+        "area_pixels": 417
+      },
+      {
+        "id": "10",
+        "prompt": "wheel",
+        "score": 0.50390625,
+        "box_xyxy": [
+          143,
+          237,
+          177,
+          305
+        ],
+        "area_pixels": 1174
+      }
+    ]
+  }
+}

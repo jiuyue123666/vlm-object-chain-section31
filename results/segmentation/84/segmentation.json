@@ -1,0 +1,61 @@
+{
+  "input": {
+    "id": "84",
+    "prompts": [
+      "train",
+      "railway car",
+      "track",
+      "building"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/84.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 426,
+    "candidates": 4,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "railway car",
+        "score": 0.90625,
+        "box_xyxy": [
+          21,
+          107,
+          580,
+          338
+        ],
+        "area_pixels": 94717
+      },
+      {
+        "id": "2",
+        "prompt": "track",
+        "score": 0.70703125,
+        "box_xyxy": [
+          0,
+          320,
+          640,
+          354
+        ],
+        "area_pixels": 8164
+      },
+      {
+        "id": "3",
+        "prompt": "railway car",
+        "score": 0.6171875,
+        "box_xyxy": [
+          525,
+          134,
+          640,
+          326
+        ],
+        "area_pixels": 14449
+      }
+    ]
+  }
+}

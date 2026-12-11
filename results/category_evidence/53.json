@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "donut",
+    "cup",
+    "saucer",
+    "basket",
+    "napkin"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "donut": "chocolate-covered donuts",
+        "cup": "A cup of coffee",
+        "saucer": null,
+        "basket": null,
+        "napkin": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"donut\": \"chocolate-covered donuts\",\n  \"cup\": \"A cup of coffee\",\n  \"saucer\": null,\n  \"basket\": null,\n  \"napkin\": null\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "donut": "donuts",
+        "cup": null,
+        "saucer": null,
+        "basket": null,
+        "napkin": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"donut\": \"donuts\",\n  \"cup\": null,\n  \"saucer\": null,\n  \"basket\": null,\n  \"napkin\": null\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "53",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "donut",
+        "label": "donut",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cup",
+        "label": "cup",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "saucer",
+        "label": "saucer",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "basket",
+        "label": "basket",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "napkin",
+        "label": "napkin",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

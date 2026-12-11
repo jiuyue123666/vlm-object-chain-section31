@@ -1,0 +1,136 @@
+{
+  "input": {
+    "id": "897",
+    "prompts": [
+      "bus",
+      "window",
+      "building",
+      "sign",
+      "street",
+      "sidewalk",
+      "reflection"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/897.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 9,
+    "count": 9,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "bus",
+        "score": 0.95703125,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "area_pixels": 267306
+      },
+      {
+        "id": "2",
+        "prompt": "window",
+        "score": 0.86328125,
+        "box_xyxy": [
+          388,
+          153,
+          520,
+          357
+        ],
+        "area_pixels": 22822
+      },
+      {
+        "id": "3",
+        "prompt": "window",
+        "score": 0.8515625,
+        "box_xyxy": [
+          12,
+          78,
+          347,
+          425
+        ],
+        "area_pixels": 94543
+      },
+      {
+        "id": "4",
+        "prompt": "window",
+        "score": 0.83203125,
+        "box_xyxy": [
+          539,
+          182,
+          612,
+          324
+        ],
+        "area_pixels": 8733
+      },
+      {
+        "id": "5",
+        "prompt": "building",
+        "score": 0.75390625,
+        "box_xyxy": [
+          280,
+          0,
+          640,
+          148
+        ],
+        "area_pixels": 28148
+      },
+      {
+        "id": "6",
+        "prompt": "sign",
+        "score": 0.73828125,
+        "box_xyxy": [
+          0,
+          346,
+          531,
+          480
+        ],
+        "area_pixels": 35863
+      },
+      {
+        "id": "7",
+        "prompt": "sidewalk",
+        "score": 0.6640625,
+        "box_xyxy": [
+          567,
+          428,
+          640,
+          480
+        ],
+        "area_pixels": 2001
+      },
+      {
+        "id": "8",
+        "prompt": "reflection",
+        "score": 0.6171875,
+        "box_xyxy": [
+          42,
+          199,
+          337,
+          398
+        ],
+        "area_pixels": 42987
+      },
+      {
+        "id": "9",
+        "prompt": "reflection",
+        "score": 0.52734375,
+        "box_xyxy": [
+          51,
+          105,
+          330,
+          199
+        ],
+        "area_pixels": 16087
+      }
+    ]
+  }
+}

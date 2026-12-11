@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "tie",
+    "floor lamp",
+    "television",
+    "wall"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "boy",
+        "tie": "tie",
+        "floor lamp": "floor lamp",
+        "television": "TV",
+        "wall": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"boy\",\n  \"tie\": \"tie\",\n  \"floor lamp\": \"floor lamp\",\n  \"television\": \"TV\",\n  \"wall\": null\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "tie": null,
+        "floor lamp": null,
+        "television": "TV",
+        "wall": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"tie\": null,\n  \"floor lamp\": null,\n  \"television\": \"TV\",\n  \"wall\": null\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "685",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tie",
+        "label": "tie",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "floor lamp",
+        "label": "floor lamp",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "television",
+        "label": "television",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

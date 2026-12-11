@@ -1,0 +1,133 @@
+{
+  "input": {
+    "id": "596",
+    "prompts": [
+      "bed",
+      "remote",
+      "paper",
+      "sheet"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/596.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 416,
+    "candidates": 15,
+    "count": 9,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "bed",
+        "score": 0.953125,
+        "box_xyxy": [
+          0,
+          23,
+          640,
+          416
+        ],
+        "area_pixels": 120485
+      },
+      {
+        "id": "2",
+        "prompt": "remote",
+        "score": 0.93359375,
+        "box_xyxy": [
+          372,
+          86,
+          446,
+          134
+        ],
+        "area_pixels": 2307
+      },
+      {
+        "id": "3",
+        "prompt": "paper",
+        "score": 0.84765625,
+        "box_xyxy": [
+          391,
+          42,
+          564,
+          93
+        ],
+        "area_pixels": 6948
+      },
+      {
+        "id": "4",
+        "prompt": "paper",
+        "score": 0.80859375,
+        "box_xyxy": [
+          0,
+          89,
+          208,
+          169
+        ],
+        "area_pixels": 12891
+      },
+      {
+        "id": "5",
+        "prompt": "paper",
+        "score": 0.8046875,
+        "box_xyxy": [
+          295,
+          197,
+          640,
+          416
+        ],
+        "area_pixels": 54860
+      },
+      {
+        "id": "6",
+        "prompt": "paper",
+        "score": 0.8046875,
+        "box_xyxy": [
+          171,
+          244,
+          428,
+          416
+        ],
+        "area_pixels": 19461
+      },
+      {
+        "id": "7",
+        "prompt": "paper",
+        "score": 0.7421875,
+        "box_xyxy": [
+          366,
+          175,
+          640,
+          228
+        ],
+        "area_pixels": 6205
+      },
+      {
+        "id": "8",
+        "prompt": "paper",
+        "score": 0.6328125,
+        "box_xyxy": [
+          94,
+          38,
+          327,
+          95
+        ],
+        "area_pixels": 10281
+      },
+      {
+        "id": "9",
+        "prompt": "paper",
+        "score": 0.52734375,
+        "box_xyxy": [
+          92,
+          43,
+          162,
+          95
+        ],
+        "area_pixels": 2332
+      }
+    ]
+  }
+}

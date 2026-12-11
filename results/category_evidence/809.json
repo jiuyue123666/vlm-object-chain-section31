@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "saucer",
+    "cup",
+    "sandwich",
+    "plate",
+    "bowl",
+    "pepper",
+    "cucumber"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "saucer": null,
+        "cup": null,
+        "sandwich": "sandwiches",
+        "plate": null,
+        "bowl": null,
+        "pepper": null,
+        "cucumber": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"saucer\": null,\n  \"cup\": null,\n  \"sandwich\": \"sandwiches\",\n  \"plate\": null,\n  \"bowl\": null,\n  \"pepper\": null,\n  \"cucumber\": null\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "saucer": null,
+        "cup": "two cups",
+        "sandwich": null,
+        "plate": "a plate of food",
+        "bowl": null,
+        "pepper": null,
+        "cucumber": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"saucer\": null,\n  \"cup\": \"two cups\",\n  \"sandwich\": null,\n  \"plate\": \"a plate of food\",\n  \"bowl\": null,\n  \"pepper\": null,\n  \"cucumber\": null\n}",
+          "generated_tokens": 56,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "809",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "saucer",
+        "label": "saucer",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cup",
+        "label": "cup",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "sandwich",
+        "label": "sandwich",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "bowl",
+        "label": "bowl",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pepper",
+        "label": "pepper",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cucumber",
+        "label": "cucumber",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

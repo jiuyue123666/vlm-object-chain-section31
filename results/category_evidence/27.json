@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "teddy bear",
+    "ribbon"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "teddy bear": "A white teddy bear",
+        "ribbon": "blue ribbons"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"teddy bear\": \"A white teddy bear\",\n  \"ribbon\": \"blue ribbons\"\n}",
+          "generated_tokens": 25,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "teddy bear": "Two teddy bears",
+        "ribbon": null
+      },
+      "attempts": [
+        {
+          "text": "{\"teddy bear\":\"Two teddy bears\",\"ribbon\":null}",
+          "generated_tokens": 15,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "27",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "teddy bear",
+        "label": "teddy bear",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "ribbon",
+        "label": "ribbon",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

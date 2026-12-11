@@ -1,0 +1,137 @@
+{
+  "input": {
+    "id": "72",
+    "prompts": [
+      "bench",
+      "dog",
+      "person",
+      "park bench",
+      "sidewalk",
+      "tree",
+      "pathway",
+      "leash"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/72.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 360,
+    "candidates": 11,
+    "count": 9,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "bench",
+        "score": 0.953125,
+        "box_xyxy": [
+          0,
+          136,
+          225,
+          360
+        ],
+        "area_pixels": 21747
+      },
+      {
+        "id": "2",
+        "prompt": "dog",
+        "score": 0.92578125,
+        "box_xyxy": [
+          180,
+          110,
+          424,
+          342
+        ],
+        "area_pixels": 24077
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.91796875,
+        "box_xyxy": [
+          69,
+          11,
+          322,
+          274
+        ],
+        "area_pixels": 12370
+      },
+      {
+        "id": "4",
+        "prompt": "person",
+        "score": 0.88671875,
+        "box_xyxy": [
+          260,
+          3,
+          320,
+          69
+        ],
+        "area_pixels": 1132
+      },
+      {
+        "id": "5",
+        "prompt": "person",
+        "score": 0.6875,
+        "box_xyxy": [
+          156,
+          20,
+          297,
+          146
+        ],
+        "area_pixels": 5705
+      },
+      {
+        "id": "6",
+        "prompt": "person",
+        "score": 0.66015625,
+        "box_xyxy": [
+          253,
+          6,
+          271,
+          30
+        ],
+        "area_pixels": 177
+      },
+      {
+        "id": "7",
+        "prompt": "leash",
+        "score": 0.64453125,
+        "box_xyxy": [
+          333,
+          123,
+          364,
+          199
+        ],
+        "area_pixels": 570
+      },
+      {
+        "id": "8",
+        "prompt": "bench",
+        "score": 0.6328125,
+        "box_xyxy": [
+          248,
+          28,
+          294,
+          75
+        ],
+        "area_pixels": 792
+      },
+      {
+        "id": "9",
+        "prompt": "person",
+        "score": 0.5546875,
+        "box_xyxy": [
+          231,
+          5,
+          253,
+          28
+        ],
+        "area_pixels": 175
+      }
+    ]
+  }
+}

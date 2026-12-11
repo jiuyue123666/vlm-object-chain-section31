@@ -1,0 +1,62 @@
+{
+  "input": {
+    "id": "606",
+    "prompts": [
+      "giraffe",
+      "jeep",
+      "tree",
+      "grass",
+      "fence"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/606.jpg"
+  },
+  "target": {
+    "width": 500,
+    "height": 375,
+    "candidates": 4,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "giraffe",
+        "score": 0.96484375,
+        "box_xyxy": [
+          234,
+          136,
+          314,
+          286
+        ],
+        "area_pixels": 3823
+      },
+      {
+        "id": "2",
+        "prompt": "grass",
+        "score": 0.7109375,
+        "box_xyxy": [
+          36,
+          241,
+          498,
+          375
+        ],
+        "area_pixels": 36786
+      },
+      {
+        "id": "3",
+        "prompt": "tree",
+        "score": 0.51171875,
+        "box_xyxy": [
+          0,
+          0,
+          481,
+          251
+        ],
+        "area_pixels": 37033
+      }
+    ]
+  }
+}

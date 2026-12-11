@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "elephant",
+    "rock",
+    "tree",
+    "branch"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "elephant": "An elephant",
+        "rock": null,
+        "tree": null,
+        "branch": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"elephant\": \"An elephant\",\n  \"rock\": null,\n  \"tree\": null,\n  \"branch\": null\n}",
+          "generated_tokens": 30,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "elephant": "An elephant",
+        "rock": null,
+        "tree": "trees",
+        "branch": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"elephant\": \"An elephant\",\n  \"rock\": null,\n  \"tree\": \"trees\",\n  \"branch\": null\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "895",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "elephant",
+        "label": "elephant",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "rock",
+        "label": "rock",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "branch",
+        "label": "branch",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

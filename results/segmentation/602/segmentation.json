@@ -1,0 +1,182 @@
+{
+  "input": {
+    "id": "602",
+    "prompts": [
+      "skateboard",
+      "person",
+      "knee pad",
+      "helmet",
+      "hat"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/602.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 425,
+    "candidates": 14,
+    "count": 13,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.98046875,
+        "box_xyxy": [
+          34,
+          63,
+          151,
+          424
+        ],
+        "area_pixels": 25480
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.9765625,
+        "box_xyxy": [
+          434,
+          35,
+          599,
+          405
+        ],
+        "area_pixels": 28877
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.9765625,
+        "box_xyxy": [
+          240,
+          2,
+          375,
+          417
+        ],
+        "area_pixels": 30487
+      },
+      {
+        "id": "4",
+        "prompt": "skateboard",
+        "score": 0.96484375,
+        "box_xyxy": [
+          183,
+          277,
+          295,
+          421
+        ],
+        "area_pixels": 6570
+      },
+      {
+        "id": "5",
+        "prompt": "skateboard",
+        "score": 0.9609375,
+        "box_xyxy": [
+          322,
+          262,
+          447,
+          410
+        ],
+        "area_pixels": 7609
+      },
+      {
+        "id": "6",
+        "prompt": "skateboard",
+        "score": 0.953125,
+        "box_xyxy": [
+          112,
+          319,
+          196,
+          425
+        ],
+        "area_pixels": 4361
+      },
+      {
+        "id": "7",
+        "prompt": "person",
+        "score": 0.953125,
+        "box_xyxy": [
+          185,
+          143,
+          267,
+          424
+        ],
+        "area_pixels": 10935
+      },
+      {
+        "id": "8",
+        "prompt": "skateboard",
+        "score": 0.94921875,
+        "box_xyxy": [
+          8,
+          327,
+          111,
+          425
+        ],
+        "area_pixels": 4356
+      },
+      {
+        "id": "9",
+        "prompt": "hat",
+        "score": 0.93359375,
+        "box_xyxy": [
+          37,
+          63,
+          104,
+          96
+        ],
+        "area_pixels": 1226
+      },
+      {
+        "id": "10",
+        "prompt": "knee pad",
+        "score": 0.9140625,
+        "box_xyxy": [
+          492,
+          291,
+          538,
+          365
+        ],
+        "area_pixels": 2457
+      },
+      {
+        "id": "11",
+        "prompt": "knee pad",
+        "score": 0.9140625,
+        "box_xyxy": [
+          434,
+          285,
+          481,
+          360
+        ],
+        "area_pixels": 2692
+      },
+      {
+        "id": "12",
+        "prompt": "helmet",
+        "score": 0.91015625,
+        "box_xyxy": [
+          469,
+          35,
+          534,
+          89
+        ],
+        "area_pixels": 1599
+      },
+      {
+        "id": "13",
+        "prompt": "helmet",
+        "score": 0.87109375,
+        "box_xyxy": [
+          201,
+          143,
+          257,
+          175
+        ],
+        "area_pixels": 1131
+      }
+    ]
+  }
+}

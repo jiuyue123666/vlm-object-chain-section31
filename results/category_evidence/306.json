@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "window",
+    "remote",
+    "tv",
+    "bed",
+    "wall",
+    "floor"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A person",
+        "window": "open window",
+        "remote": null,
+        "tv": "watching television",
+        "bed": "sits on a bed",
+        "wall": null,
+        "floor": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"window\": \"open window\",\n  \"remote\": null,\n  \"tv\": \"watching television\",\n  \"bed\": \"sits on a bed\",\n  \"wall\": null,\n  \"floor\": null\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "window": null,
+        "remote": null,
+        "tv": null,
+        "bed": "bed",
+        "wall": null,
+        "floor": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"window\": null,\n  \"remote\": null,\n  \"tv\": null,\n  \"bed\": \"bed\",\n  \"wall\": null,\n  \"floor\": null\n}",
+          "generated_tokens": 48,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "306",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "remote",
+        "label": "remote",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tv",
+        "label": "tv",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bed",
+        "label": "bed",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "floor",
+        "label": "floor",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

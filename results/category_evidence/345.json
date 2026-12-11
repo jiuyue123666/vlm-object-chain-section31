@@ -1,0 +1,104 @@
+{
+  "status": "complete",
+  "categories": [
+    "train",
+    "sign",
+    "railing",
+    "station",
+    "tracks",
+    "roof",
+    "platform"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "train": "A blue and white train",
+        "sign": null,
+        "railing": null,
+        "station": "a station",
+        "tracks": null,
+        "roof": "covered platform",
+        "platform": "a station"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"A blue and white train\",\n  \"sign\": null,\n  \"railing\": null,\n  \"station\": \"a station\",\n  \"tracks\": null,\n  \"roof\": \"covered platform\",\n  \"platform\": \"a station\"\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "train": "train illustrations",
+        "sign": "station names",
+        "railing": null,
+        "station": null,
+        "tracks": null,
+        "roof": null,
+        "platform": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"train illustrations\",\n  \"sign\": \"null\",\n  \"railing\": \"null\",\n  \"station\": \"station names\",\n  \"tracks\": \"null\",\n  \"roof\": \"null\",\n  \"platform\": \"null\"\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false,
+          "parse_error": "sign: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"train\": \"train illustrations\",\n  \"sign\": \"station names\",\n  \"railing\": null,\n  \"station\": null,\n  \"tracks\": null,\n  \"roof\": null,\n  \"platform\": null\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "345",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "train",
+        "label": "train",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "railing",
+        "label": "railing",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "station",
+        "label": "station",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tracks",
+        "label": "tracks",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "roof",
+        "label": "roof",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "platform",
+        "label": "platform",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

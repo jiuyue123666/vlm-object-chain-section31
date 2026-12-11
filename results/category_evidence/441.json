@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "sheep"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sheep": "Two sheep"
+      },
+      "attempts": [
+        {
+          "text": "{\"sheep\":\"Two sheep\"}",
+          "generated_tokens": 8,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sheep": "A sheep"
+      },
+      "attempts": [
+        {
+          "text": "{\"sheep\":\"A sheep\"}",
+          "generated_tokens": 8,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "441",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "sheep",
+        "label": "sheep",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

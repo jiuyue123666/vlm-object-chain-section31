@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "pizza",
+    "table",
+    "plate",
+    "glass"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "pizza": "A rustic pizza with tomato sauce, melted cheese, and a single basil leaf",
+        "table": null,
+        "plate": "white plate",
+        "glass": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"pizza\": \"A rustic pizza with tomato sauce, melted cheese, and a single basil leaf\",\n  \"table\": null,\n  \"plate\": \"white plate\",\n  \"glass\": null\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "pizza": "A close-up of a freshly baked pizza with melted cheese and green herbs on top.",
+        "table": null,
+        "plate": null,
+        "glass": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"pizza\": \"A close-up of a freshly baked pizza with melted cheese and green herbs on top.\",\n  \"table\": null,\n  \"plate\": null,\n  \"glass\": null\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "402",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "pizza",
+        "label": "pizza",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "glass",
+        "label": "glass",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

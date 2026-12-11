@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "kettle",
+    "shelf",
+    "stove",
+    "cupboard"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "woman",
+        "kettle": null,
+        "shelf": null,
+        "stove": "old-fashioned black stove",
+        "cupboard": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"woman\",\n  \"kettle\": null,\n  \"shelf\": null,\n  \"stove\": \"old-fashioned black stove\",\n  \"cupboard\": null\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "kettle": null,
+        "shelf": null,
+        "stove": "portable stove",
+        "cupboard": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"kettle\": null,\n  \"shelf\": null,\n  \"stove\": \"portable stove\",\n  \"cupboard\": null\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "520",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "kettle",
+        "label": "kettle",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "shelf",
+        "label": "shelf",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "stove",
+        "label": "stove",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cupboard",
+        "label": "cupboard",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

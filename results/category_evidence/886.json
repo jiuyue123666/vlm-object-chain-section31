@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "giraffe",
+    "hat",
+    "cup",
+    "people",
+    "truck",
+    "fence",
+    "umbrella"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "giraffe": "A giraffe",
+        "hat": null,
+        "cup": null,
+        "people": "people",
+        "truck": null,
+        "fence": null,
+        "umbrella": "colorful canopy"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"giraffe\": \"A giraffe\",\n  \"hat\": null,\n  \"cup\": null,\n  \"people\": \"people\",\n  \"truck\": null,\n  \"fence\": null,\n  \"umbrella\": \"colorful canopy\"\n}",
+          "generated_tokens": 56,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "giraffe": null,
+        "hat": null,
+        "cup": null,
+        "people": "people",
+        "truck": "VW van",
+        "fence": null,
+        "umbrella": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"giraffe\": null,\n  \"hat\": null,\n  \"cup\": null,\n  \"people\": \"people\",\n  \"truck\": \"VW van\",\n  \"fence\": null,\n  \"umbrella\": null\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "886",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "giraffe",
+        "label": "giraffe",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "hat",
+        "label": "hat",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cup",
+        "label": "cup",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "people",
+        "label": "people",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "truck",
+        "label": "truck",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "umbrella",
+        "label": "umbrella",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

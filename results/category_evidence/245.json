@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "plate",
+    "fork",
+    "spices",
+    "cauliflower",
+    "broccoli",
+    "carrots",
+    "asparagus"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "plate": "A plate",
+        "fork": null,
+        "spices": null,
+        "cauliflower": null,
+        "broccoli": null,
+        "carrots": null,
+        "asparagus": "asparagus"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": \"A plate\",\n  \"fork\": null,\n  \"spices\": null,\n  \"cauliflower\": null,\n  \"broccoli\": null,\n  \"carrots\": null,\n  \"asparagus\": \"asparagus\"\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "plate": "A plate",
+        "fork": null,
+        "spices": null,
+        "cauliflower": null,
+        "broccoli": null,
+        "carrots": null,
+        "asparagus": "asparagus"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": \"A plate\",\n  \"fork\": null,\n  \"spices\": null,\n  \"cauliflower\": null,\n  \"broccoli\": null,\n  \"carrots\": null,\n  \"asparagus\": \"asparagus\"\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "245",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "fork",
+        "label": "fork",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "spices",
+        "label": "spices",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cauliflower",
+        "label": "cauliflower",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "broccoli",
+        "label": "broccoli",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "carrots",
+        "label": "carrots",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "asparagus",
+        "label": "asparagus",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "bat",
+    "helmet",
+    "home plate",
+    "catcher",
+    "baseball field",
+    "umpire"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bat": "bat",
+        "helmet": null,
+        "home plate": null,
+        "catcher": null,
+        "baseball field": null,
+        "umpire": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bat\": \"bat\",\n  \"helmet\": null,\n  \"home plate\": null,\n  \"catcher\": null,\n  \"baseball field\": null,\n  \"umpire\": null\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bat": null,
+        "helmet": null,
+        "home plate": "home plate",
+        "catcher": null,
+        "baseball field": null,
+        "umpire": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bat\": null,\n  \"helmet\": null,\n  \"home plate\": \"home plate\",\n  \"catcher\": null,\n  \"baseball field\": null,\n  \"umpire\": null\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "768",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bat",
+        "label": "bat",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "helmet",
+        "label": "helmet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "home plate",
+        "label": "home plate",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "catcher",
+        "label": "catcher",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "baseball field",
+        "label": "baseball field",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "umpire",
+        "label": "umpire",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

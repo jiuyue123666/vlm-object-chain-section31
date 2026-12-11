@@ -1,0 +1,47 @@
+{
+  "input": {
+    "id": "575",
+    "prompts": [
+      "person",
+      "skateboard"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/575.jpg"
+  },
+  "target": {
+    "width": 427,
+    "height": 640,
+    "candidates": 2,
+    "count": 2,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.98828125,
+        "box_xyxy": [
+          96,
+          105,
+          258,
+          620
+        ],
+        "area_pixels": 50758
+      },
+      {
+        "id": "2",
+        "prompt": "skateboard",
+        "score": 0.94921875,
+        "box_xyxy": [
+          213,
+          381,
+          279,
+          608
+        ],
+        "area_pixels": 4941
+      }
+    ]
+  }
+}

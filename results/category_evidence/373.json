@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "train",
+    "bridge",
+    "river",
+    "mountain",
+    "house"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "train": "red train",
+        "bridge": "tall bridge",
+        "river": "river",
+        "mountain": "mountains",
+        "house": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"red train\",\n  \"bridge\": \"tall bridge\",\n  \"river\": \"river\",\n  \"mountain\": \"mountains\",\n  \"house\": null\n}",
+          "generated_tokens": 42,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "train": "train",
+        "bridge": "red bridge",
+        "river": null,
+        "mountain": null,
+        "house": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"train\",\n  \"bridge\": \"red bridge\",\n  \"river\": null,\n  \"mountain\": null,\n  \"house\": null\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "373",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "train",
+        "label": "train",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bridge",
+        "label": "bridge",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "river",
+        "label": "river",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "mountain",
+        "label": "mountain",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "house",
+        "label": "house",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

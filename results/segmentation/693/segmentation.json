@@ -1,0 +1,221 @@
+{
+  "input": {
+    "id": "693",
+    "prompts": [
+      "fire hydrant",
+      "water",
+      "street",
+      "road",
+      "building",
+      "pole",
+      "truck",
+      "sidewalk"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/693.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 424,
+    "candidates": 17,
+    "count": 16,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "road",
+        "score": 0.92578125,
+        "box_xyxy": [
+          400,
+          129,
+          640,
+          420
+        ],
+        "area_pixels": 44988
+      },
+      {
+        "id": "2",
+        "prompt": "pole",
+        "score": 0.76171875,
+        "box_xyxy": [
+          557,
+          0,
+          572,
+          135
+        ],
+        "area_pixels": 668
+      },
+      {
+        "id": "3",
+        "prompt": "pole",
+        "score": 0.76171875,
+        "box_xyxy": [
+          384,
+          0,
+          394,
+          134
+        ],
+        "area_pixels": 627
+      },
+      {
+        "id": "4",
+        "prompt": "pole",
+        "score": 0.7109375,
+        "box_xyxy": [
+          614,
+          60,
+          630,
+          130
+        ],
+        "area_pixels": 265
+      },
+      {
+        "id": "5",
+        "prompt": "pole",
+        "score": 0.65234375,
+        "box_xyxy": [
+          518,
+          50,
+          533,
+          128
+        ],
+        "area_pixels": 317
+      },
+      {
+        "id": "6",
+        "prompt": "pole",
+        "score": 0.63671875,
+        "box_xyxy": [
+          368,
+          0,
+          379,
+          122
+        ],
+        "area_pixels": 955
+      },
+      {
+        "id": "7",
+        "prompt": "water",
+        "score": 0.6171875,
+        "box_xyxy": [
+          179,
+          157,
+          548,
+          424
+        ],
+        "area_pixels": 52274
+      },
+      {
+        "id": "8",
+        "prompt": "building",
+        "score": 0.609375,
+        "box_xyxy": [
+          389,
+          91,
+          433,
+          123
+        ],
+        "area_pixels": 1078
+      },
+      {
+        "id": "9",
+        "prompt": "sidewalk",
+        "score": 0.609375,
+        "box_xyxy": [
+          107,
+          135,
+          455,
+          309
+        ],
+        "area_pixels": 17349
+      },
+      {
+        "id": "10",
+        "prompt": "building",
+        "score": 0.6015625,
+        "box_xyxy": [
+          102,
+          0,
+          326,
+          164
+        ],
+        "area_pixels": 15698
+      },
+      {
+        "id": "11",
+        "prompt": "pole",
+        "score": 0.59765625,
+        "box_xyxy": [
+          500,
+          46,
+          522,
+          129
+        ],
+        "area_pixels": 281
+      },
+      {
+        "id": "12",
+        "prompt": "water",
+        "score": 0.5625,
+        "box_xyxy": [
+          230,
+          156,
+          380,
+          423
+        ],
+        "area_pixels": 32043
+      },
+      {
+        "id": "13",
+        "prompt": "pole",
+        "score": 0.546875,
+        "box_xyxy": [
+          462,
+          70,
+          480,
+          128
+        ],
+        "area_pixels": 177
+      },
+      {
+        "id": "14",
+        "prompt": "pole",
+        "score": 0.54296875,
+        "box_xyxy": [
+          485,
+          82,
+          495,
+          118
+        ],
+        "area_pixels": 117
+      },
+      {
+        "id": "15",
+        "prompt": "sidewalk",
+        "score": 0.54296875,
+        "box_xyxy": [
+          107,
+          136,
+          615,
+          422
+        ],
+        "area_pixels": 24660
+      },
+      {
+        "id": "16",
+        "prompt": "pole",
+        "score": 0.515625,
+        "box_xyxy": [
+          427,
+          80,
+          440,
+          107
+        ],
+        "area_pixels": 77
+      }
+    ]
+  }
+}

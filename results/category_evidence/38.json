@@ -1,0 +1,96 @@
+{
+  "status": "complete",
+  "categories": [
+    "sky",
+    "train",
+    "person",
+    "tree",
+    "hill",
+    "track"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sky": null,
+        "train": "vintage train car",
+        "person": "Passengers",
+        "tree": null,
+        "hill": null,
+        "track": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": null,\n  \"train\": \"vintage train car\",\n  \"person\": \"passengers\",\n  \"tree\": null,\n  \"hill\": null,\n  \"track\": null\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false,
+          "parse_error": "person: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"sky\": null,\n  \"train\": \"vintage train car\",\n  \"person\": \"passengers\",\n  \"tree\": null,\n  \"hill\": null,\n  \"track\": null\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false,
+          "parse_error": "person: evidence must be copied from the description"
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sky": null,
+        "train": "train platform",
+        "person": "people",
+        "tree": null,
+        "hill": null,
+        "track": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": null,\n  \"train\": \"train platform\",\n  \"person\": \"people\",\n  \"tree\": null,\n  \"hill\": null,\n  \"track\": null\n}",
+          "generated_tokens": 42,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "38",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "train",
+        "label": "train",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "hill",
+        "label": "hill",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "track",
+        "label": "track",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

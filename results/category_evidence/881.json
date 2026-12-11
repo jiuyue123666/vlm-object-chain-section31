@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "teddy bear",
+    "person",
+    "window",
+    "blanket",
+    "grass",
+    "sleeve",
+    "building",
+    "door"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "teddy bear": "teddy bear",
+        "person": "child",
+        "window": null,
+        "blanket": null,
+        "grass": null,
+        "sleeve": null,
+        "building": null,
+        "door": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"teddy bear\": \"teddy bear\",\n  \"person\": \"child\",\n  \"window\": null,\n  \"blanket\": null,\n  \"grass\": null,\n  \"sleeve\": null,\n  \"building\": null,\n  \"door\": null\n}",
+          "generated_tokens": 60,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "teddy bear": "teddy bear",
+        "person": "child",
+        "window": "window",
+        "blanket": null,
+        "grass": null,
+        "sleeve": null,
+        "building": null,
+        "door": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"teddy bear\": \"teddy bear\",\n  \"person\": \"child\",\n  \"window\": \"window\",\n  \"blanket\": null,\n  \"grass\": null,\n  \"sleeve\": null,\n  \"building\": null,\n  \"door\": null\n}",
+          "generated_tokens": 61,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "881",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "teddy bear",
+        "label": "teddy bear",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "blanket",
+        "label": "blanket",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sleeve",
+        "label": "sleeve",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

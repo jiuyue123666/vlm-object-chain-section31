@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "cat",
+    "headrest",
+    "car",
+    "rearview mirror",
+    "dashboard",
+    "windshield wiper"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cat": "A cat",
+        "headrest": null,
+        "car": "car",
+        "rearview mirror": null,
+        "dashboard": "dashboard",
+        "windshield wiper": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": \"A cat\",\n  \"headrest\": null,\n  \"car\": \"car\",\n  \"rearview mirror\": null,\n  \"dashboard\": \"dashboard\",\n  \"windshield wiper\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cat": "A cat",
+        "headrest": null,
+        "car": "car",
+        "rearview mirror": null,
+        "dashboard": "dashboard",
+        "windshield wiper": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": \"A cat\",\n  \"headrest\": null,\n  \"car\": \"car\",\n  \"rearview mirror\": null,\n  \"dashboard\": \"dashboard\",\n  \"windshield wiper\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "359",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "headrest",
+        "label": "headrest",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "rearview mirror",
+        "label": "rearview mirror",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "dashboard",
+        "label": "dashboard",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "windshield wiper",
+        "label": "windshield wiper",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

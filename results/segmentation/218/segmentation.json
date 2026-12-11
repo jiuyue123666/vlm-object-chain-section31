@@ -1,0 +1,113 @@
+{
+  "input": {
+    "id": "218",
+    "prompts": [
+      "toilet",
+      "sink",
+      "mirror",
+      "bathroom cabinet",
+      "towel rack",
+      "soap dispenser",
+      "toothbrush holder",
+      "trash can"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/218.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 7,
+    "count": 7,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "toilet",
+        "score": 0.93359375,
+        "box_xyxy": [
+          102,
+          382,
+          275,
+          597
+        ],
+        "area_pixels": 18381
+      },
+      {
+        "id": "2",
+        "prompt": "bathroom cabinet",
+        "score": 0.90625,
+        "box_xyxy": [
+          266,
+          510,
+          416,
+          640
+        ],
+        "area_pixels": 10922
+      },
+      {
+        "id": "3",
+        "prompt": "trash can",
+        "score": 0.90625,
+        "box_xyxy": [
+          233,
+          501,
+          268,
+          585
+        ],
+        "area_pixels": 2043
+      },
+      {
+        "id": "4",
+        "prompt": "mirror",
+        "score": 0.89453125,
+        "box_xyxy": [
+          330,
+          14,
+          480,
+          355
+        ],
+        "area_pixels": 36876
+      },
+      {
+        "id": "5",
+        "prompt": "sink",
+        "score": 0.875,
+        "box_xyxy": [
+          259,
+          417,
+          458,
+          559
+        ],
+        "area_pixels": 17166
+      },
+      {
+        "id": "6",
+        "prompt": "soap dispenser",
+        "score": 0.78515625,
+        "box_xyxy": [
+          436,
+          431,
+          458,
+          485
+        ],
+        "area_pixels": 724
+      },
+      {
+        "id": "7",
+        "prompt": "soap dispenser",
+        "score": 0.515625,
+        "box_xyxy": [
+          290,
+          380,
+          322,
+          434
+        ],
+        "area_pixels": 1193
+      }
+    ]
+  }
+}

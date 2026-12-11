@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "broccoli",
+    "carrot",
+    "pan",
+    "stir-fry"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "broccoli": "broccoli",
+        "carrot": "carrots",
+        "pan": "pan",
+        "stir-fry": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"broccoli\": \"broccoli\",\n  \"carrot\": \"carrots\",\n  \"pan\": \"pan\",\n  \"stir-fry\": null\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "broccoli": "broccoli",
+        "carrot": "carrots",
+        "pan": null,
+        "stir-fry": "stir-fry"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"broccoli\": \"broccoli\",\n  \"carrot\": \"carrots\",\n  \"pan\": null,\n  \"stir-fry\": \"stir-fry\"\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "233",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "broccoli",
+        "label": "broccoli",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "carrot",
+        "label": "carrot",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pan",
+        "label": "pan",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "stir-fry",
+        "label": "stir-fry",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

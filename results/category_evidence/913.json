@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "plate",
+    "bowl",
+    "spoon",
+    "tomato",
+    "pancake",
+    "napkin",
+    "butter"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "plate": null,
+        "bowl": null,
+        "spoon": null,
+        "tomato": "tomatoes",
+        "pancake": "pancakes",
+        "napkin": null,
+        "butter": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": null,\n  \"bowl\": null,\n  \"spoon\": null,\n  \"tomato\": \"tomatoes\",\n  \"pancake\": \"pancakes\",\n  \"napkin\": null,\n  \"butter\": null\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "plate": null,
+        "bowl": null,
+        "spoon": null,
+        "tomato": null,
+        "pancake": null,
+        "napkin": null,
+        "butter": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": null,\n  \"bowl\": null,\n  \"spoon\": null,\n  \"tomato\": null,\n  \"pancake\": null,\n  \"napkin\": null,\n  \"butter\": null\n}",
+          "generated_tokens": 51,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "913",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bowl",
+        "label": "bowl",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "spoon",
+        "label": "spoon",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tomato",
+        "label": "tomato",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "pancake",
+        "label": "pancake",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "napkin",
+        "label": "napkin",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "butter",
+        "label": "butter",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

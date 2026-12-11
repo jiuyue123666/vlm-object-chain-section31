@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "keyboard",
+    "computer monitor",
+    "chair",
+    "wii remote",
+    "desk",
+    "shelf"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "people",
+        "keyboard": null,
+        "computer monitor": null,
+        "chair": null,
+        "wii remote": "Wii controllers",
+        "desk": null,
+        "shelf": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"people\",\n  \"keyboard\": null,\n  \"computer monitor\": null,\n  \"chair\": null,\n  \"wii remote\": \"Wii controllers\",\n  \"desk\": null,\n  \"shelf\": null\n}",
+          "generated_tokens": 52,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "people",
+        "keyboard": null,
+        "computer monitor": null,
+        "chair": null,
+        "wii remote": null,
+        "desk": null,
+        "shelf": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"people\",\n  \"keyboard\": null,\n  \"computer monitor\": null,\n  \"chair\": null,\n  \"wii remote\": null,\n  \"desk\": null,\n  \"shelf\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "537",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "keyboard",
+        "label": "keyboard",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "computer monitor",
+        "label": "computer monitor",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wii remote",
+        "label": "wii remote",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "desk",
+        "label": "desk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "shelf",
+        "label": "shelf",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

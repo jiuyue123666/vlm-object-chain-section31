@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "cat",
+    "umbrella"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cat": "tabby cat",
+        "umbrella": "purple umbrella"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": \"tabby cat\",\n  \"umbrella\": \"purple umbrella\"\n}",
+          "generated_tokens": 21,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cat": "A cat",
+        "umbrella": "small umbrella"
+      },
+      "attempts": [
+        {
+          "text": "{\"cat\":\"A cat\",\"umbrella\":\"small umbrella\"}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "902",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "umbrella",
+        "label": "umbrella",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

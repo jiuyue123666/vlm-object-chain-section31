@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "sky",
+    "snowboard",
+    "flag",
+    "snowboarder",
+    "slope"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sky": null,
+        "snowboard": null,
+        "flag": null,
+        "snowboarder": "snowboarders",
+        "slope": "slope"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": null,\n  \"snowboard\": null,\n  \"flag\": null,\n  \"snowboarder\": \"snowboarders\",\n  \"slope\": \"slope\"\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sky": null,
+        "snowboard": null,
+        "flag": null,
+        "snowboarder": "snowboarder",
+        "slope": "slope"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": null,\n  \"snowboard\": null,\n  \"flag\": null,\n  \"snowboarder\": \"snowboarder\",\n  \"slope\": \"slope\"\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "810",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "snowboard",
+        "label": "snowboard",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "flag",
+        "label": "flag",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "snowboarder",
+        "label": "snowboarder",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "slope",
+        "label": "slope",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

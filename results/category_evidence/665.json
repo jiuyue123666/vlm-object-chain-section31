@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "floor",
+    "column",
+    "wall",
+    "ceiling",
+    "escalator"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "floor": "checkered flooring",
+        "column": null,
+        "wall": "large mural of a train",
+        "ceiling": null,
+        "escalator": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"floor\": \"checkered flooring\",\n  \"column\": null,\n  \"wall\": \"large mural of a train\",\n  \"ceiling\": null,\n  \"escalator\": null\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "floor": null,
+        "column": null,
+        "wall": null,
+        "ceiling": null,
+        "escalator": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"floor\": null,\n  \"column\": null,\n  \"wall\": null,\n  \"ceiling\": null,\n  \"escalator\": null\n}",
+          "generated_tokens": 35,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "665",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "floor",
+        "label": "floor",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "column",
+        "label": "column",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "ceiling",
+        "label": "ceiling",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "escalator",
+        "label": "escalator",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

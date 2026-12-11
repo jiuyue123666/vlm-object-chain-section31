@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "train",
+    "railway track",
+    "grass"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "train": "blue and gray train",
+        "railway track": "curved tracks",
+        "grass": "lush green landscape"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"blue and gray train\",\n  \"railway track\": \"curved tracks\",\n  \"grass\": \"lush green landscape\"\n}",
+          "generated_tokens": 33,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "train": null,
+        "railway track": null,
+        "grass": null
+      },
+      "attempts": [
+        {
+          "text": "{\"train\":null,\"railway track\":null,\"grass\":null}",
+          "generated_tokens": 16,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "954",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "train",
+        "label": "train",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "railway track",
+        "label": "railway track",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

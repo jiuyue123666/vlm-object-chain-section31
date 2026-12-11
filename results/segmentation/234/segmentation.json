@@ -1,0 +1,47 @@
+{
+  "input": {
+    "id": "234",
+    "prompts": [
+      "fire hydrant",
+      "concrete block"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/234.jpg"
+  },
+  "target": {
+    "width": 427,
+    "height": 640,
+    "candidates": 2,
+    "count": 2,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "fire hydrant",
+        "score": 0.96875,
+        "box_xyxy": [
+          137,
+          107,
+          294,
+          532
+        ],
+        "area_pixels": 36260
+      },
+      {
+        "id": "2",
+        "prompt": "concrete block",
+        "score": 0.90234375,
+        "box_xyxy": [
+          95,
+          472,
+          335,
+          640
+        ],
+        "area_pixels": 31503
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "tennis racket",
+    "tennis court"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A man",
+        "tennis racket": "racket",
+        "tennis court": "tennis court"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A man\",\n  \"tennis racket\": \"racket\",\n  \"tennis court\": \"tennis court\"\n}",
+          "generated_tokens": 32,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "tennis players",
+        "tennis racket": null,
+        "tennis court": "court"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"tennis players\",\n  \"tennis racket\": null,\n  \"tennis court\": \"court\"\n}",
+          "generated_tokens": 29,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "552",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tennis racket",
+        "label": "tennis racket",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tennis court",
+        "label": "tennis court",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

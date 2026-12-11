@@ -1,0 +1,94 @@
+{
+  "input": {
+    "id": "280",
+    "prompts": [
+      "cell phone"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/280.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 6,
+    "count": 6,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "cell phone",
+        "score": 0.97265625,
+        "box_xyxy": [
+          189,
+          0,
+          351,
+          285
+        ],
+        "area_pixels": 31932
+      },
+      {
+        "id": "2",
+        "prompt": "cell phone",
+        "score": 0.91015625,
+        "box_xyxy": [
+          76,
+          149,
+          251,
+          466
+        ],
+        "area_pixels": 39500
+      },
+      {
+        "id": "3",
+        "prompt": "cell phone",
+        "score": 0.89453125,
+        "box_xyxy": [
+          346,
+          48,
+          555,
+          147
+        ],
+        "area_pixels": 12663
+      },
+      {
+        "id": "4",
+        "prompt": "cell phone",
+        "score": 0.859375,
+        "box_xyxy": [
+          283,
+          154,
+          640,
+          480
+        ],
+        "area_pixels": 59205
+      },
+      {
+        "id": "5",
+        "prompt": "cell phone",
+        "score": 0.65625,
+        "box_xyxy": [
+          430,
+          153,
+          640,
+          377
+        ],
+        "area_pixels": 27674
+      },
+      {
+        "id": "6",
+        "prompt": "cell phone",
+        "score": 0.64453125,
+        "box_xyxy": [
+          283,
+          313,
+          550,
+          480
+        ],
+        "area_pixels": 31604
+      }
+    ]
+  }
+}

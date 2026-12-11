@@ -1,0 +1,233 @@
+{
+  "input": {
+    "id": "252",
+    "prompts": [
+      "banana",
+      "strawberry",
+      "blueberry",
+      "ham",
+      "pasta",
+      "bread",
+      "date",
+      "tomato"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/252.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 499,
+    "candidates": 17,
+    "count": 17,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "bread",
+        "score": 0.953125,
+        "box_xyxy": [
+          335,
+          232,
+          617,
+          453
+        ],
+        "area_pixels": 39436
+      },
+      {
+        "id": "2",
+        "prompt": "strawberry",
+        "score": 0.94921875,
+        "box_xyxy": [
+          146,
+          394,
+          262,
+          499
+        ],
+        "area_pixels": 9112
+      },
+      {
+        "id": "3",
+        "prompt": "strawberry",
+        "score": 0.94921875,
+        "box_xyxy": [
+          40,
+          409,
+          148,
+          499
+        ],
+        "area_pixels": 6498
+      },
+      {
+        "id": "4",
+        "prompt": "tomato",
+        "score": 0.9453125,
+        "box_xyxy": [
+          218,
+          0,
+          303,
+          75
+        ],
+        "area_pixels": 4770
+      },
+      {
+        "id": "5",
+        "prompt": "banana",
+        "score": 0.9296875,
+        "box_xyxy": [
+          13,
+          273,
+          314,
+          426
+        ],
+        "area_pixels": 29290
+      },
+      {
+        "id": "6",
+        "prompt": "blueberry",
+        "score": 0.890625,
+        "box_xyxy": [
+          69,
+          225,
+          127,
+          280
+        ],
+        "area_pixels": 2491
+      },
+      {
+        "id": "7",
+        "prompt": "blueberry",
+        "score": 0.88671875,
+        "box_xyxy": [
+          205,
+          233,
+          264,
+          280
+        ],
+        "area_pixels": 2263
+      },
+      {
+        "id": "8",
+        "prompt": "blueberry",
+        "score": 0.8671875,
+        "box_xyxy": [
+          219,
+          368,
+          273,
+          430
+        ],
+        "area_pixels": 2278
+      },
+      {
+        "id": "9",
+        "prompt": "blueberry",
+        "score": 0.859375,
+        "box_xyxy": [
+          140,
+          229,
+          191,
+          274
+        ],
+        "area_pixels": 1821
+      },
+      {
+        "id": "10",
+        "prompt": "blueberry",
+        "score": 0.8515625,
+        "box_xyxy": [
+          260,
+          379,
+          312,
+          436
+        ],
+        "area_pixels": 2229
+      },
+      {
+        "id": "11",
+        "prompt": "ham",
+        "score": 0.83984375,
+        "box_xyxy": [
+          263,
+          0,
+          428,
+          159
+        ],
+        "area_pixels": 14654
+      },
+      {
+        "id": "12",
+        "prompt": "blueberry",
+        "score": 0.81640625,
+        "box_xyxy": [
+          183,
+          227,
+          215,
+          273
+        ],
+        "area_pixels": 891
+      },
+      {
+        "id": "13",
+        "prompt": "blueberry",
+        "score": 0.81640625,
+        "box_xyxy": [
+          278,
+          355,
+          322,
+          392
+        ],
+        "area_pixels": 1068
+      },
+      {
+        "id": "14",
+        "prompt": "blueberry",
+        "score": 0.8125,
+        "box_xyxy": [
+          122,
+          223,
+          159,
+          274
+        ],
+        "area_pixels": 998
+      },
+      {
+        "id": "15",
+        "prompt": "pasta",
+        "score": 0.7890625,
+        "box_xyxy": [
+          298,
+          49,
+          463,
+          222
+        ],
+        "area_pixels": 14295
+      },
+      {
+        "id": "16",
+        "prompt": "ham",
+        "score": 0.7421875,
+        "box_xyxy": [
+          194,
+          71,
+          298,
+          219
+        ],
+        "area_pixels": 10838
+      },
+      {
+        "id": "17",
+        "prompt": "blueberry",
+        "score": 0.6328125,
+        "box_xyxy": [
+          258,
+          427,
+          291,
+          463
+        ],
+        "area_pixels": 682
+      }
+    ]
+  }
+}

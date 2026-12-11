@@ -1,0 +1,47 @@
+{
+  "input": {
+    "id": "240",
+    "prompts": [
+      "person",
+      "soccer ball"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/240.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 424,
+    "candidates": 2,
+    "count": 2,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.98046875,
+        "box_xyxy": [
+          297,
+          0,
+          497,
+          424
+        ],
+        "area_pixels": 47112
+      },
+      {
+        "id": "2",
+        "prompt": "soccer ball",
+        "score": 0.9765625,
+        "box_xyxy": [
+          254,
+          331,
+          352,
+          424
+        ],
+        "area_pixels": 7342
+      }
+    ]
+  }
+}

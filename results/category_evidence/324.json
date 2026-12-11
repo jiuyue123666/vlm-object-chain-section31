@@ -1,0 +1,56 @@
+{
+  "status": "complete",
+  "categories": [
+    "orange"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "orange": "bright orange citrus fruits"
+      },
+      "attempts": [
+        {
+          "text": "{\"categories\": [\"orange\"], \"description\": \"A white bowl contains several bright orange citrus fruits with small stems.\"}",
+          "generated_tokens": 25,
+          "hit_token_limit": false,
+          "parse_error": "Expected a JSON object with exactly the supplied category keys"
+        },
+        {
+          "text": "{\"orange\":\"bright orange citrus fruits\"}",
+          "generated_tokens": 9,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "orange": "dark-skinned oranges"
+      },
+      "attempts": [
+        {
+          "text": "{\"categories\": [\"orange\"], \"description\": \"dark-skinned oranges\"}",
+          "generated_tokens": 16,
+          "hit_token_limit": false,
+          "parse_error": "Expected a JSON object with exactly the supplied category keys"
+        },
+        {
+          "text": "{\"orange\":\"dark-skinned oranges\"}",
+          "generated_tokens": 9,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "324",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "orange",
+        "label": "orange",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

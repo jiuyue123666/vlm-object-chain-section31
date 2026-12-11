@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "remote",
+    "bench"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "remote": "A remote control",
+        "bench": "wooden park bench"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"remote\": \"A remote control\",\n  \"bench\": \"wooden park bench\"\n}",
+          "generated_tokens": 22,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "remote": "A remote control",
+        "bench": "wooden bench"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"remote\": \"A remote control\",\n  \"bench\": \"wooden bench\"\n}",
+          "generated_tokens": 21,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "531",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "remote",
+        "label": "remote",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bench",
+        "label": "bench",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

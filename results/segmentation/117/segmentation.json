@@ -1,0 +1,120 @@
+{
+  "input": {
+    "id": "117",
+    "prompts": [
+      "giraffe",
+      "tree",
+      "log"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/117.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 428,
+    "candidates": 8,
+    "count": 8,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "giraffe",
+        "score": 0.98046875,
+        "box_xyxy": [
+          268,
+          124,
+          427,
+          354
+        ],
+        "area_pixels": 9650
+      },
+      {
+        "id": "2",
+        "prompt": "log",
+        "score": 0.82421875,
+        "box_xyxy": [
+          0,
+          299,
+          142,
+          398
+        ],
+        "area_pixels": 2593
+      },
+      {
+        "id": "3",
+        "prompt": "tree",
+        "score": 0.765625,
+        "box_xyxy": [
+          362,
+          0,
+          640,
+          386
+        ],
+        "area_pixels": 34059
+      },
+      {
+        "id": "4",
+        "prompt": "tree",
+        "score": 0.76171875,
+        "box_xyxy": [
+          0,
+          0,
+          256,
+          270
+        ],
+        "area_pixels": 26328
+      },
+      {
+        "id": "5",
+        "prompt": "tree",
+        "score": 0.6796875,
+        "box_xyxy": [
+          219,
+          71,
+          360,
+          219
+        ],
+        "area_pixels": 10308
+      },
+      {
+        "id": "6",
+        "prompt": "log",
+        "score": 0.6484375,
+        "box_xyxy": [
+          372,
+          384,
+          571,
+          412
+        ],
+        "area_pixels": 2286
+      },
+      {
+        "id": "7",
+        "prompt": "tree",
+        "score": 0.5390625,
+        "box_xyxy": [
+          0,
+          81,
+          112,
+          285
+        ],
+        "area_pixels": 11986
+      },
+      {
+        "id": "8",
+        "prompt": "log",
+        "score": 0.5234375,
+        "box_xyxy": [
+          445,
+          384,
+          571,
+          402
+        ],
+        "area_pixels": 1483
+      }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "input": {
+    "id": "732",
+    "prompts": [
+      "plate",
+      "broccoli",
+      "chicken",
+      "sausage"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/732.jpg"
+  },
+  "target": {
+    "width": 375,
+    "height": 500,
+    "candidates": 6,
+    "count": 6,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "plate",
+        "score": 0.9765625,
+        "box_xyxy": [
+          0,
+          31,
+          375,
+          500
+        ],
+        "area_pixels": 35692
+      },
+      {
+        "id": "2",
+        "prompt": "broccoli",
+        "score": 0.890625,
+        "box_xyxy": [
+          244,
+          0,
+          375,
+          266
+        ],
+        "area_pixels": 18238
+      },
+      {
+        "id": "3",
+        "prompt": "chicken",
+        "score": 0.87890625,
+        "box_xyxy": [
+          166,
+          245,
+          375,
+          499
+        ],
+        "area_pixels": 39692
+      },
+      {
+        "id": "4",
+        "prompt": "chicken",
+        "score": 0.875,
+        "box_xyxy": [
+          22,
+          193,
+          241,
+          400
+        ],
+        "area_pixels": 30462
+      },
+      {
+        "id": "5",
+        "prompt": "broccoli",
+        "score": 0.53515625,
+        "box_xyxy": [
+          227,
+          33,
+          297,
+          129
+        ],
+        "area_pixels": 3730
+      },
+      {
+        "id": "6",
+        "prompt": "broccoli",
+        "score": 0.50390625,
+        "box_xyxy": [
+          226,
+          2,
+          375,
+          129
+        ],
+        "area_pixels": 7377
+      }
+    ]
+  }
+}

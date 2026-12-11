@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "person"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A man"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A man\"}",
+          "generated_tokens": 7,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "a person's hand"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\": \"a person's hand\"}",
+          "generated_tokens": 10,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "294",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

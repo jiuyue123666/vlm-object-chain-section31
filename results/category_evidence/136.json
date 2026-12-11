@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "balcony",
+    "street",
+    "clock",
+    "window",
+    "door",
+    "pavement",
+    "building"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "balcony": null,
+        "street": null,
+        "clock": "clock tower",
+        "window": null,
+        "door": null,
+        "pavement": null,
+        "building": "yellow building"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"balcony\": null,\n  \"street\": null,\n  \"clock\": \"clock tower\",\n  \"window\": null,\n  \"door\": null,\n  \"pavement\": null,\n  \"building\": \"yellow building\"\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "balcony": "balconies",
+        "street": null,
+        "clock": null,
+        "window": null,
+        "door": null,
+        "pavement": null,
+        "building": "yellow building"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"balcony\": \"balconies\",\n  \"street\": null,\n  \"clock\": null,\n  \"window\": null,\n  \"door\": null,\n  \"pavement\": null,\n  \"building\": \"yellow building\"\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "136",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "balcony",
+        "label": "balcony",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "street",
+        "label": "street",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "clock",
+        "label": "clock",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pavement",
+        "label": "pavement",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

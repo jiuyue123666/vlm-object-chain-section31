@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "ski pole",
+    "ski",
+    "backpack"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A skier",
+        "ski pole": "ski poles",
+        "ski": "skis",
+        "backpack": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A skier\",\n  \"ski pole\": \"ski poles\",\n  \"ski\": \"skis\",\n  \"backpack\": null\n}",
+          "generated_tokens": 36,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A skier",
+        "ski pole": "ski poles",
+        "ski": null,
+        "backpack": "a backpack"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A skier\",\n  \"ski pole\": \"ski poles\",\n  \"ski\": null,\n  \"backpack\": \"a backpack\"\n}",
+          "generated_tokens": 36,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "291",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "ski pole",
+        "label": "ski pole",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "ski",
+        "label": "ski",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "backpack",
+        "label": "backpack",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

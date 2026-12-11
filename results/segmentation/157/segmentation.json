@@ -1,0 +1,161 @@
+{
+  "input": {
+    "id": "157",
+    "prompts": [
+      "microwave",
+      "stove",
+      "sink",
+      "cabinet",
+      "countertop",
+      "soap",
+      "dish",
+      "plastic bag"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/157.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 11,
+    "count": 11,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "microwave",
+        "score": 0.9609375,
+        "box_xyxy": [
+          90,
+          0,
+          355,
+          163
+        ],
+        "area_pixels": 40159
+      },
+      {
+        "id": "2",
+        "prompt": "sink",
+        "score": 0.92578125,
+        "box_xyxy": [
+          296,
+          299,
+          526,
+          355
+        ],
+        "area_pixels": 6930
+      },
+      {
+        "id": "3",
+        "prompt": "cabinet",
+        "score": 0.859375,
+        "box_xyxy": [
+          347,
+          0,
+          540,
+          158
+        ],
+        "area_pixels": 29072
+      },
+      {
+        "id": "4",
+        "prompt": "soap",
+        "score": 0.8203125,
+        "box_xyxy": [
+          272,
+          302,
+          325,
+          321
+        ],
+        "area_pixels": 726
+      },
+      {
+        "id": "5",
+        "prompt": "stove",
+        "score": 0.7890625,
+        "box_xyxy": [
+          94,
+          289,
+          311,
+          480
+        ],
+        "area_pixels": 29597
+      },
+      {
+        "id": "6",
+        "prompt": "cabinet",
+        "score": 0.74609375,
+        "box_xyxy": [
+          313,
+          331,
+          598,
+          480
+        ],
+        "area_pixels": 31947
+      },
+      {
+        "id": "7",
+        "prompt": "countertop",
+        "score": 0.72265625,
+        "box_xyxy": [
+          233,
+          290,
+          608,
+          387
+        ],
+        "area_pixels": 9999
+      },
+      {
+        "id": "8",
+        "prompt": "cabinet",
+        "score": 0.65234375,
+        "box_xyxy": [
+          190,
+          0,
+          346,
+          15
+        ],
+        "area_pixels": 1205
+      },
+      {
+        "id": "9",
+        "prompt": "plastic bag",
+        "score": 0.62109375,
+        "box_xyxy": [
+          516,
+          280,
+          596,
+          315
+        ],
+        "area_pixels": 1792
+      },
+      {
+        "id": "10",
+        "prompt": "cabinet",
+        "score": 0.57421875,
+        "box_xyxy": [
+          325,
+          390,
+          565,
+          480
+        ],
+        "area_pixels": 13429
+      },
+      {
+        "id": "11",
+        "prompt": "plastic bag",
+        "score": 0.5546875,
+        "box_xyxy": [
+          495,
+          252,
+          532,
+          296
+        ],
+        "area_pixels": 1202
+      }
+    ]
+  }
+}

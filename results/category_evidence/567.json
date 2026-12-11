@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "hat",
+    "cup",
+    "banana"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A person",
+        "hat": "a banana-themed headpiece",
+        "cup": null,
+        "banana": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"hat\": \"a banana-themed headpiece\",\n  \"cup\": null,\n  \"banana\": null\n}",
+          "generated_tokens": 34,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "woman",
+        "hat": "flower crown",
+        "cup": null,
+        "banana": "banana"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"woman\",\n  \"hat\": \"flower crown\",\n  \"cup\": null,\n  \"banana\": \"banana\"\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "567",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "hat",
+        "label": "hat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cup",
+        "label": "cup",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "banana",
+        "label": "banana",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

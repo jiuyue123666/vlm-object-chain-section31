@@ -1,0 +1,113 @@
+{
+  "input": {
+    "id": "560",
+    "prompts": [
+      "train car",
+      "seat",
+      "window",
+      "door",
+      "wall",
+      "teddy bear",
+      "toy car",
+      "chain"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/560.jpg"
+  },
+  "target": {
+    "width": 320,
+    "height": 480,
+    "candidates": 7,
+    "count": 7,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "window",
+        "score": 0.8515625,
+        "box_xyxy": [
+          175,
+          51,
+          292,
+          262
+        ],
+        "area_pixels": 19078
+      },
+      {
+        "id": "2",
+        "prompt": "train car",
+        "score": 0.8359375,
+        "box_xyxy": [
+          0,
+          0,
+          319,
+          480
+        ],
+        "area_pixels": 111697
+      },
+      {
+        "id": "3",
+        "prompt": "window",
+        "score": 0.8359375,
+        "box_xyxy": [
+          39,
+          71,
+          118,
+          266
+        ],
+        "area_pixels": 12702
+      },
+      {
+        "id": "4",
+        "prompt": "teddy bear",
+        "score": 0.796875,
+        "box_xyxy": [
+          119,
+          304,
+          197,
+          351
+        ],
+        "area_pixels": 2480
+      },
+      {
+        "id": "5",
+        "prompt": "wall",
+        "score": 0.6015625,
+        "box_xyxy": [
+          38,
+          42,
+          190,
+          323
+        ],
+        "area_pixels": 13138
+      },
+      {
+        "id": "6",
+        "prompt": "toy car",
+        "score": 0.5625,
+        "box_xyxy": [
+          92,
+          296,
+          132,
+          333
+        ],
+        "area_pixels": 890
+      },
+      {
+        "id": "7",
+        "prompt": "teddy bear",
+        "score": 0.54296875,
+        "box_xyxy": [
+          167,
+          316,
+          198,
+          352
+        ],
+        "area_pixels": 813
+      }
+    ]
+  }
+}

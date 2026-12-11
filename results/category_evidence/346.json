@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "tomato",
+    "onion",
+    "broccoli",
+    "mushroom",
+    "spinach",
+    "corn"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "tomato": "tomatoes",
+        "onion": null,
+        "broccoli": "broccoli",
+        "mushroom": "mushrooms",
+        "spinach": "greens",
+        "corn": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"tomato\": \"tomatoes\",\n  \"onion\": null,\n  \"broccoli\": \"broccoli\",\n  \"mushroom\": \"mushrooms\",\n  \"spinach\": \"greens\",\n  \"corn\": null\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "tomato": null,
+        "onion": null,
+        "broccoli": null,
+        "mushroom": null,
+        "spinach": null,
+        "corn": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"tomato\": null,\n  \"onion\": null,\n  \"broccoli\": null,\n  \"mushroom\": null,\n  \"spinach\": null,\n  \"corn\": null\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "346",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "tomato",
+        "label": "tomato",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "onion",
+        "label": "onion",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "broccoli",
+        "label": "broccoli",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "mushroom",
+        "label": "mushroom",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "spinach",
+        "label": "spinach",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "corn",
+        "label": "corn",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

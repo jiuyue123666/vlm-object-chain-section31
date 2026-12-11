@@ -1,0 +1,581 @@
+{
+  "input": {
+    "id": "937",
+    "prompts": [
+      "car",
+      "building",
+      "sign",
+      "streetlight",
+      "billboard",
+      "sidewalk",
+      "shopfront",
+      "traffic light"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/937.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 437,
+    "candidates": 49,
+    "count": 46,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "car",
+        "score": 0.94140625,
+        "box_xyxy": [
+          313,
+          339,
+          415,
+          393
+        ],
+        "area_pixels": 4222
+      },
+      {
+        "id": "2",
+        "prompt": "car",
+        "score": 0.93359375,
+        "box_xyxy": [
+          38,
+          366,
+          264,
+          437
+        ],
+        "area_pixels": 12379
+      },
+      {
+        "id": "3",
+        "prompt": "billboard",
+        "score": 0.91796875,
+        "box_xyxy": [
+          115,
+          161,
+          192,
+          211
+        ],
+        "area_pixels": 3527
+      },
+      {
+        "id": "4",
+        "prompt": "car",
+        "score": 0.9140625,
+        "box_xyxy": [
+          430,
+          337,
+          523,
+          396
+        ],
+        "area_pixels": 4320
+      },
+      {
+        "id": "5",
+        "prompt": "car",
+        "score": 0.91015625,
+        "box_xyxy": [
+          0,
+          350,
+          109,
+          436
+        ],
+        "area_pixels": 5126
+      },
+      {
+        "id": "6",
+        "prompt": "car",
+        "score": 0.89453125,
+        "box_xyxy": [
+          255,
+          343,
+          302,
+          381
+        ],
+        "area_pixels": 1492
+      },
+      {
+        "id": "7",
+        "prompt": "car",
+        "score": 0.890625,
+        "box_xyxy": [
+          391,
+          333,
+          448,
+          391
+        ],
+        "area_pixels": 1602
+      },
+      {
+        "id": "8",
+        "prompt": "car",
+        "score": 0.88671875,
+        "box_xyxy": [
+          139,
+          343,
+          178,
+          366
+        ],
+        "area_pixels": 746
+      },
+      {
+        "id": "9",
+        "prompt": "car",
+        "score": 0.859375,
+        "box_xyxy": [
+          178,
+          334,
+          217,
+          368
+        ],
+        "area_pixels": 1016
+      },
+      {
+        "id": "10",
+        "prompt": "car",
+        "score": 0.85546875,
+        "box_xyxy": [
+          53,
+          335,
+          114,
+          359
+        ],
+        "area_pixels": 612
+      },
+      {
+        "id": "11",
+        "prompt": "car",
+        "score": 0.83984375,
+        "box_xyxy": [
+          210,
+          331,
+          274,
+          377
+        ],
+        "area_pixels": 1516
+      },
+      {
+        "id": "12",
+        "prompt": "car",
+        "score": 0.8125,
+        "box_xyxy": [
+          3,
+          340,
+          37,
+          354
+        ],
+        "area_pixels": 360
+      },
+      {
+        "id": "13",
+        "prompt": "sign",
+        "score": 0.7890625,
+        "box_xyxy": [
+          0,
+          0,
+          47,
+          21
+        ],
+        "area_pixels": 890
+      },
+      {
+        "id": "14",
+        "prompt": "streetlight",
+        "score": 0.7890625,
+        "box_xyxy": [
+          210,
+          162,
+          252,
+          330
+        ],
+        "area_pixels": 924
+      },
+      {
+        "id": "15",
+        "prompt": "streetlight",
+        "score": 0.7734375,
+        "box_xyxy": [
+          25,
+          236,
+          49,
+          310
+        ],
+        "area_pixels": 322
+      },
+      {
+        "id": "16",
+        "prompt": "traffic light",
+        "score": 0.76953125,
+        "box_xyxy": [
+          44,
+          308,
+          51,
+          321
+        ],
+        "area_pixels": 79
+      },
+      {
+        "id": "17",
+        "prompt": "car",
+        "score": 0.75390625,
+        "box_xyxy": [
+          48,
+          340,
+          83,
+          350
+        ],
+        "area_pixels": 269
+      },
+      {
+        "id": "18",
+        "prompt": "streetlight",
+        "score": 0.75,
+        "box_xyxy": [
+          392,
+          88,
+          466,
+          322
+        ],
+        "area_pixels": 1337
+      },
+      {
+        "id": "19",
+        "prompt": "sign",
+        "score": 0.734375,
+        "box_xyxy": [
+          14,
+          282,
+          42,
+          289
+        ],
+        "area_pixels": 188
+      },
+      {
+        "id": "20",
+        "prompt": "sign",
+        "score": 0.73046875,
+        "box_xyxy": [
+          278,
+          212,
+          333,
+          231
+        ],
+        "area_pixels": 944
+      },
+      {
+        "id": "21",
+        "prompt": "sign",
+        "score": 0.7109375,
+        "box_xyxy": [
+          418,
+          142,
+          443,
+          164
+        ],
+        "area_pixels": 441
+      },
+      {
+        "id": "22",
+        "prompt": "sign",
+        "score": 0.703125,
+        "box_xyxy": [
+          220,
+          304,
+          231,
+          324
+        ],
+        "area_pixels": 201
+      },
+      {
+        "id": "23",
+        "prompt": "sign",
+        "score": 0.69140625,
+        "box_xyxy": [
+          367,
+          295,
+          381,
+          321
+        ],
+        "area_pixels": 320
+      },
+      {
+        "id": "24",
+        "prompt": "building",
+        "score": 0.6875,
+        "box_xyxy": [
+          403,
+          45,
+          640,
+          180
+        ],
+        "area_pixels": 20255
+      },
+      {
+        "id": "25",
+        "prompt": "sign",
+        "score": 0.68359375,
+        "box_xyxy": [
+          560,
+          232,
+          620,
+          260
+        ],
+        "area_pixels": 1490
+      },
+      {
+        "id": "26",
+        "prompt": "sign",
+        "score": 0.68359375,
+        "box_xyxy": [
+          473,
+          118,
+          501,
+          145
+        ],
+        "area_pixels": 572
+      },
+      {
+        "id": "27",
+        "prompt": "sign",
+        "score": 0.66015625,
+        "box_xyxy": [
+          228,
+          251,
+          246,
+          265
+        ],
+        "area_pixels": 222
+      },
+      {
+        "id": "28",
+        "prompt": "building",
+        "score": 0.6328125,
+        "box_xyxy": [
+          521,
+          110,
+          640,
+          356
+        ],
+        "area_pixels": 20725
+      },
+      {
+        "id": "29",
+        "prompt": "sidewalk",
+        "score": 0.62890625,
+        "box_xyxy": [
+          522,
+          382,
+          640,
+          402
+        ],
+        "area_pixels": 1763
+      },
+      {
+        "id": "30",
+        "prompt": "sign",
+        "score": 0.625,
+        "box_xyxy": [
+          0,
+          274,
+          9,
+          303
+        ],
+        "area_pixels": 239
+      },
+      {
+        "id": "31",
+        "prompt": "sign",
+        "score": 0.6171875,
+        "box_xyxy": [
+          123,
+          230,
+          139,
+          242
+        ],
+        "area_pixels": 161
+      },
+      {
+        "id": "32",
+        "prompt": "sign",
+        "score": 0.58984375,
+        "box_xyxy": [
+          340,
+          271,
+          409,
+          298
+        ],
+        "area_pixels": 1696
+      },
+      {
+        "id": "33",
+        "prompt": "car",
+        "score": 0.56640625,
+        "box_xyxy": [
+          33,
+          342,
+          51,
+          352
+        ],
+        "area_pixels": 112
+      },
+      {
+        "id": "34",
+        "prompt": "building",
+        "score": 0.56640625,
+        "box_xyxy": [
+          342,
+          156,
+          547,
+          338
+        ],
+        "area_pixels": 16788
+      },
+      {
+        "id": "35",
+        "prompt": "streetlight",
+        "score": 0.5625,
+        "box_xyxy": [
+          110,
+          202,
+          155,
+          341
+        ],
+        "area_pixels": 829
+      },
+      {
+        "id": "36",
+        "prompt": "building",
+        "score": 0.55859375,
+        "box_xyxy": [
+          79,
+          223,
+          223,
+          344
+        ],
+        "area_pixels": 12013
+      },
+      {
+        "id": "37",
+        "prompt": "sign",
+        "score": 0.55078125,
+        "box_xyxy": [
+          141,
+          305,
+          181,
+          320
+        ],
+        "area_pixels": 497
+      },
+      {
+        "id": "38",
+        "prompt": "sign",
+        "score": 0.54296875,
+        "box_xyxy": [
+          284,
+          262,
+          305,
+          275
+        ],
+        "area_pixels": 221
+      },
+      {
+        "id": "39",
+        "prompt": "streetlight",
+        "score": 0.54296875,
+        "box_xyxy": [
+          440,
+          215,
+          473,
+          331
+        ],
+        "area_pixels": 808
+      },
+      {
+        "id": "40",
+        "prompt": "shopfront",
+        "score": 0.54296875,
+        "box_xyxy": [
+          432,
+          213,
+          551,
+          354
+        ],
+        "area_pixels": 11854
+      },
+      {
+        "id": "41",
+        "prompt": "sign",
+        "score": 0.515625,
+        "box_xyxy": [
+          441,
+          274,
+          450,
+          292
+        ],
+        "area_pixels": 139
+      },
+      {
+        "id": "42",
+        "prompt": "sign",
+        "score": 0.51171875,
+        "box_xyxy": [
+          566,
+          223,
+          621,
+          254
+        ],
+        "area_pixels": 552
+      },
+      {
+        "id": "43",
+        "prompt": "sign",
+        "score": 0.5078125,
+        "box_xyxy": [
+          45,
+          321,
+          54,
+          330
+        ],
+        "area_pixels": 73
+      },
+      {
+        "id": "44",
+        "prompt": "shopfront",
+        "score": 0.5078125,
+        "box_xyxy": [
+          192,
+          278,
+          277,
+          335
+        ],
+        "area_pixels": 2674
+      },
+      {
+        "id": "45",
+        "prompt": "building",
+        "score": 0.50390625,
+        "box_xyxy": [
+          50,
+          220,
+          128,
+          334
+        ],
+        "area_pixels": 3792
+      },
+      {
+        "id": "46",
+        "prompt": "shopfront",
+        "score": 0.50390625,
+        "box_xyxy": [
+          339,
+          271,
+          409,
+          339
+        ],
+        "area_pixels": 4087
+      }
+    ]
+  }
+}

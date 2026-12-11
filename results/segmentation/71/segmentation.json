@@ -1,0 +1,47 @@
+{
+  "input": {
+    "id": "71",
+    "prompts": [
+      "dog",
+      "frisbee"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/71.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 361,
+    "candidates": 2,
+    "count": 2,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "dog",
+        "score": 0.96875,
+        "box_xyxy": [
+          289,
+          39,
+          426,
+          320
+        ],
+        "area_pixels": 17719
+      },
+      {
+        "id": "2",
+        "prompt": "frisbee",
+        "score": 0.9140625,
+        "box_xyxy": [
+          311,
+          119,
+          436,
+          202
+        ],
+        "area_pixels": 7912
+      }
+    ]
+  }
+}

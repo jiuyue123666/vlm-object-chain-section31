@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "forklift"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "forklift": "forklifts"
+      },
+      "attempts": [
+        {
+          "text": "{\"forklift\": \"forklifts\"}",
+          "generated_tokens": 10,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "forklift": "toy forklifts"
+      },
+      "attempts": [
+        {
+          "text": "{\"forklift\": \"toy forklifts\"}",
+          "generated_tokens": 12,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "296",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "forklift",
+        "label": "forklift",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

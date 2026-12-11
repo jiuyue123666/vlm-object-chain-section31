@@ -1,0 +1,113 @@
+{
+  "input": {
+    "id": "23",
+    "prompts": [
+      "plate",
+      "knife",
+      "fork",
+      "sandwich",
+      "lighter",
+      "book",
+      "pipe",
+      "glass"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/23.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 476,
+    "candidates": 7,
+    "count": 7,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "plate",
+        "score": 0.984375,
+        "box_xyxy": [
+          0,
+          104,
+          379,
+          469
+        ],
+        "area_pixels": 55737
+      },
+      {
+        "id": "2",
+        "prompt": "knife",
+        "score": 0.95703125,
+        "box_xyxy": [
+          129,
+          117,
+          426,
+          168
+        ],
+        "area_pixels": 8350
+      },
+      {
+        "id": "3",
+        "prompt": "fork",
+        "score": 0.9140625,
+        "box_xyxy": [
+          133,
+          151,
+          414,
+          190
+        ],
+        "area_pixels": 3851
+      },
+      {
+        "id": "4",
+        "prompt": "sandwich",
+        "score": 0.81640625,
+        "box_xyxy": [
+          0,
+          169,
+          193,
+          362
+        ],
+        "area_pixels": 22593
+      },
+      {
+        "id": "5",
+        "prompt": "sandwich",
+        "score": 0.81640625,
+        "box_xyxy": [
+          190,
+          174,
+          384,
+          374
+        ],
+        "area_pixels": 23049
+      },
+      {
+        "id": "6",
+        "prompt": "book",
+        "score": 0.80078125,
+        "box_xyxy": [
+          337,
+          126,
+          640,
+          476
+        ],
+        "area_pixels": 24400
+      },
+      {
+        "id": "7",
+        "prompt": "glass",
+        "score": 0.75390625,
+        "box_xyxy": [
+          0,
+          0,
+          93,
+          159
+        ],
+        "area_pixels": 12690
+      }
+    ]
+  }
+}

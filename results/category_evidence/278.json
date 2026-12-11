@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "streetlight",
+    "fire hydrant",
+    "tree",
+    "building",
+    "manhole cover",
+    "road"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "streetlight": "streetlights",
+        "fire hydrant": "fire hydrant",
+        "tree": null,
+        "building": null,
+        "manhole cover": null,
+        "road": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"streetlight\": \"streetlights\",\n  \"fire hydrant\": \"fire hydrant\",\n  \"tree\": null,\n  \"building\": null,\n  \"manhole cover\": null,\n  \"road\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "streetlight": "streetlights",
+        "fire hydrant": null,
+        "tree": null,
+        "building": "building sign",
+        "manhole cover": null,
+        "road": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"streetlight\": \"streetlights\",\n  \"fire hydrant\": null,\n  \"tree\": null,\n  \"building\": \"building sign\",\n  \"manhole cover\": null,\n  \"road\": null\n}",
+          "generated_tokens": 48,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "278",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "streetlight",
+        "label": "streetlight",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "fire hydrant",
+        "label": "fire hydrant",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "manhole cover",
+        "label": "manhole cover",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "road",
+        "label": "road",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

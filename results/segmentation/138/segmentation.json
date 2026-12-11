@@ -1,0 +1,173 @@
+{
+  "input": {
+    "id": "138",
+    "prompts": [
+      "house",
+      "truck",
+      "airplane",
+      "garage",
+      "tree",
+      "dirt",
+      "grass",
+      "road"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/138.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 283,
+    "candidates": 13,
+    "count": 12,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "truck",
+        "score": 0.9296875,
+        "box_xyxy": [
+          190,
+          141,
+          348,
+          204
+        ],
+        "area_pixels": 6979
+      },
+      {
+        "id": "2",
+        "prompt": "tree",
+        "score": 0.8984375,
+        "box_xyxy": [
+          319,
+          25,
+          475,
+          148
+        ],
+        "area_pixels": 14321
+      },
+      {
+        "id": "3",
+        "prompt": "house",
+        "score": 0.8828125,
+        "box_xyxy": [
+          0,
+          64,
+          233,
+          191
+        ],
+        "area_pixels": 21183
+      },
+      {
+        "id": "4",
+        "prompt": "tree",
+        "score": 0.86328125,
+        "box_xyxy": [
+          551,
+          0,
+          640,
+          82
+        ],
+        "area_pixels": 5605
+      },
+      {
+        "id": "5",
+        "prompt": "house",
+        "score": 0.796875,
+        "box_xyxy": [
+          527,
+          137,
+          562,
+          197
+        ],
+        "area_pixels": 1279
+      },
+      {
+        "id": "6",
+        "prompt": "tree",
+        "score": 0.78515625,
+        "box_xyxy": [
+          546,
+          55,
+          640,
+          247
+        ],
+        "area_pixels": 12858
+      },
+      {
+        "id": "7",
+        "prompt": "garage",
+        "score": 0.7734375,
+        "box_xyxy": [
+          39,
+          139,
+          158,
+          191
+        ],
+        "area_pixels": 5035
+      },
+      {
+        "id": "8",
+        "prompt": "airplane",
+        "score": 0.703125,
+        "box_xyxy": [
+          347,
+          135,
+          527,
+          188
+        ],
+        "area_pixels": 2443
+      },
+      {
+        "id": "9",
+        "prompt": "dirt",
+        "score": 0.65234375,
+        "box_xyxy": [
+          0,
+          192,
+          640,
+          282
+        ],
+        "area_pixels": 20938
+      },
+      {
+        "id": "10",
+        "prompt": "tree",
+        "score": 0.58203125,
+        "box_xyxy": [
+          221,
+          101,
+          323,
+          164
+        ],
+        "area_pixels": 3082
+      },
+      {
+        "id": "11",
+        "prompt": "road",
+        "score": 0.58203125,
+        "box_xyxy": [
+          0,
+          255,
+          465,
+          282
+        ],
+        "area_pixels": 11137
+      },
+      {
+        "id": "12",
+        "prompt": "airplane",
+        "score": 0.54296875,
+        "box_xyxy": [
+          528,
+          78,
+          582,
+          101
+        ],
+        "area_pixels": 402
+      }
+    ]
+  }
+}

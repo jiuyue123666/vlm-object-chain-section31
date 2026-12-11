@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "mirror"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A young man",
+        "mirror": "a mirror"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A young man\", \"mirror\":\"a mirror\"}",
+          "generated_tokens": 14,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "mirror": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\": \"A person\", \"mirror\": null}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "186",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "mirror",
+        "label": "mirror",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

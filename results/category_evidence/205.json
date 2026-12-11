@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "chair",
+    "lamp",
+    "mirror",
+    "desk",
+    "curtain",
+    "bed",
+    "table"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "chair": "chair",
+        "lamp": null,
+        "mirror": null,
+        "desk": "desk",
+        "curtain": null,
+        "bed": "bed",
+        "table": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"chair\": \"chair\",\n  \"lamp\": null,\n  \"mirror\": null,\n  \"desk\": \"desk\",\n  \"curtain\": null,\n  \"bed\": \"bed\",\n  \"table\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "chair": null,
+        "lamp": null,
+        "mirror": null,
+        "desk": null,
+        "curtain": null,
+        "bed": null,
+        "table": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"chair\": null,\n  \"lamp\": null,\n  \"mirror\": null,\n  \"desk\": null,\n  \"curtain\": null,\n  \"bed\": null,\n  \"table\": null\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "205",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "mirror",
+        "label": "mirror",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "desk",
+        "label": "desk",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "curtain",
+        "label": "curtain",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bed",
+        "label": "bed",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

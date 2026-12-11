@@ -1,0 +1,75 @@
+{
+  "input": {
+    "id": "265",
+    "prompts": [
+      "cell phone",
+      "palm pilot",
+      "flip phone",
+      "pda",
+      "antenna",
+      "charger"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/265.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 4,
+    "count": 4,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "cell phone",
+        "score": 0.82421875,
+        "box_xyxy": [
+          417,
+          7,
+          526,
+          223
+        ],
+        "area_pixels": 16568
+      },
+      {
+        "id": "2",
+        "prompt": "cell phone",
+        "score": 0.765625,
+        "box_xyxy": [
+          327,
+          214,
+          493,
+          321
+        ],
+        "area_pixels": 9603
+      },
+      {
+        "id": "3",
+        "prompt": "antenna",
+        "score": 0.671875,
+        "box_xyxy": [
+          465,
+          136,
+          516,
+          286
+        ],
+        "area_pixels": 1482
+      },
+      {
+        "id": "4",
+        "prompt": "cell phone",
+        "score": 0.625,
+        "box_xyxy": [
+          327,
+          7,
+          526,
+          321
+        ],
+        "area_pixels": 26095
+      }
+    ]
+  }
+}

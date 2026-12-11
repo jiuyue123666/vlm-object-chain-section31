@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "window",
+    "train car",
+    "teddy bear",
+    "wall",
+    "toy car"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "window": "through the window",
+        "train car": "empty train seat",
+        "teddy bear": "plush teddy bear",
+        "wall": null,
+        "toy car": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"window\": \"through the window\",\n  \"train car\": \"empty train seat\",\n  \"teddy bear\": \"plush teddy bear\",\n  \"wall\": null,\n  \"toy car\": null\n}",
+          "generated_tokens": 48,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "window": null,
+        "train car": null,
+        "teddy bear": null,
+        "wall": null,
+        "toy car": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"window\": null,\n  \"train car\": null,\n  \"teddy bear\": null,\n  \"wall\": null,\n  \"toy car\": null\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "560",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "window",
+        "label": "window",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "train car",
+        "label": "train car",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "teddy bear",
+        "label": "teddy bear",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "toy car",
+        "label": "toy car",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

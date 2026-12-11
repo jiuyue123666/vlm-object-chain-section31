@@ -1,0 +1,56 @@
+{
+  "status": "complete",
+  "categories": [
+    "bird"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bird": "A white bird with black and yellow markings"
+      },
+      "attempts": [
+        {
+          "text": "{\"categories\": [\"bird\"], \"description\": \"A white bird with black and yellow markings stands on sandy ground, its wings slightly raised.\"}",
+          "generated_tokens": 30,
+          "hit_token_limit": false,
+          "parse_error": "Expected a JSON object with exactly the supplied category keys"
+        },
+        {
+          "text": "{\"bird\":\"A white bird with black and yellow markings\"}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bird": "seagull"
+      },
+      "attempts": [
+        {
+          "text": "{\"categories\": [\"bird\"], \"description\": \"A seagull takes flight on a beach, surrounded by people and other birds.\"}",
+          "generated_tokens": 29,
+          "hit_token_limit": false,
+          "parse_error": "Expected a JSON object with exactly the supplied category keys"
+        },
+        {
+          "text": "{\"bird\":\"seagull\"}",
+          "generated_tokens": 8,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "647",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bird",
+        "label": "bird",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

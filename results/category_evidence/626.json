@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "chair",
+    "kettle",
+    "door",
+    "countertop",
+    "window",
+    "sink",
+    "jar"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "chair": null,
+        "kettle": null,
+        "door": null,
+        "countertop": "granite countertop",
+        "window": null,
+        "sink": null,
+        "jar": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"chair\": null,\n  \"kettle\": null,\n  \"door\": null,\n  \"countertop\": \"granite countertop\",\n  \"window\": null,\n  \"sink\": null,\n  \"jar\": null\n}",
+          "generated_tokens": 52,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "chair": null,
+        "kettle": null,
+        "door": null,
+        "countertop": null,
+        "window": null,
+        "sink": "A kitchen sink",
+        "jar": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"chair\": null,\n  \"kettle\": null,\n  \"door\": null,\n  \"countertop\": null,\n  \"window\": null,\n  \"sink\": \"A kitchen sink\",\n  \"jar\": null\n}",
+          "generated_tokens": 51,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "626",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "kettle",
+        "label": "kettle",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "countertop",
+        "label": "countertop",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "jar",
+        "label": "jar",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

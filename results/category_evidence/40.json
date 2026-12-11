@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "zebra",
+    "sky",
+    "water",
+    "grass",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "zebra": "Zebras",
+        "sky": null,
+        "water": "water body",
+        "grass": null,
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"zebra\": \"Zebras\",\n  \"sky\": null,\n  \"water\": \"water body\",\n  \"grass\": null,\n  \"tree\": null\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "zebra": "A zebra",
+        "sky": "sunset",
+        "water": "waterhole",
+        "grass": null,
+        "tree": "trees"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"zebra\": \"A zebra\",\n  \"sky\": \"sunset\",\n  \"water\": \"waterhole\",\n  \"grass\": null,\n  \"tree\": \"trees\"\n}",
+          "generated_tokens": 42,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "40",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "zebra",
+        "label": "zebra",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "water",
+        "label": "water",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

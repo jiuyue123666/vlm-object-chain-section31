@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "donut",
+    "trees",
+    "waterfall"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A man",
+        "donut": "a donut",
+        "trees": null,
+        "waterfall": "a scenic waterfall"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A man\",\n  \"donut\": \"a donut\",\n  \"trees\": null,\n  \"waterfall\": \"a scenic waterfall\"\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "donut": null,
+        "trees": null,
+        "waterfall": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"donut\": null,\n  \"trees\": null,\n  \"waterfall\": null\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "209",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "donut",
+        "label": "donut",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "trees",
+        "label": "trees",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "waterfall",
+        "label": "waterfall",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

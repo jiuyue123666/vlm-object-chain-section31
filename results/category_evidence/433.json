@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "giraffe",
+    "car",
+    "zebra",
+    "road",
+    "tree",
+    "fence"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "giraffe": "A giraffe",
+        "car": "parked cars",
+        "zebra": "zebra",
+        "road": null,
+        "tree": "trees",
+        "fence": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"giraffe\": \"A giraffe\",\n  \"car\": \"parked cars\",\n  \"zebra\": \"zebra\",\n  \"road\": null,\n  \"tree\": \"trees\",\n  \"fence\": null\n}",
+          "generated_tokens": 52,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "giraffe": "A giraffe",
+        "car": "purple car with a zebra-patterned cover on the hood",
+        "zebra": null,
+        "road": null,
+        "tree": null,
+        "fence": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"giraffe\": \"A giraffe\",\n  \"car\": \"purple car with a zebra-patterned cover on the hood\",\n  \"zebra\": null,\n  \"road\": null,\n  \"tree\": null,\n  \"fence\": null\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "433",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "giraffe",
+        "label": "giraffe",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "zebra",
+        "label": "zebra",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "road",
+        "label": "road",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "input": {
+    "id": "483",
+    "prompts": [
+      "tennis player",
+      "tennis racket",
+      "tennis court",
+      "fence",
+      "sign",
+      "net"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/483.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 426,
+    "candidates": 7,
+    "count": 7,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "tennis player",
+        "score": 0.9609375,
+        "box_xyxy": [
+          271,
+          150,
+          328,
+          331
+        ],
+        "area_pixels": 5244
+      },
+      {
+        "id": "2",
+        "prompt": "tennis racket",
+        "score": 0.92578125,
+        "box_xyxy": [
+          305,
+          234,
+          369,
+          266
+        ],
+        "area_pixels": 1129
+      },
+      {
+        "id": "3",
+        "prompt": "tennis court",
+        "score": 0.90625,
+        "box_xyxy": [
+          0,
+          299,
+          640,
+          425
+        ],
+        "area_pixels": 75145
+      },
+      {
+        "id": "4",
+        "prompt": "sign",
+        "score": 0.88671875,
+        "box_xyxy": [
+          176,
+          103,
+          229,
+          169
+        ],
+        "area_pixels": 2841
+      },
+      {
+        "id": "5",
+        "prompt": "fence",
+        "score": 0.83203125,
+        "box_xyxy": [
+          0,
+          17,
+          640,
+          310
+        ],
+        "area_pixels": 135543
+      },
+      {
+        "id": "6",
+        "prompt": "net",
+        "score": 0.76171875,
+        "box_xyxy": [
+          333,
+          234,
+          369,
+          266
+        ],
+        "area_pixels": 878
+      },
+      {
+        "id": "7",
+        "prompt": "sign",
+        "score": 0.74609375,
+        "box_xyxy": [
+          538,
+          46,
+          640,
+          119
+        ],
+        "area_pixels": 6497
+      }
+    ]
+  }
+}

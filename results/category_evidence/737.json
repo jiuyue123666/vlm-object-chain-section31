@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "bag",
+    "cart",
+    "truck",
+    "gate"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "people",
+        "bag": null,
+        "cart": null,
+        "truck": null,
+        "gate": "a gate"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"people\",\n  \"bag\": null,\n  \"cart\": null,\n  \"truck\": null,\n  \"gate\": \"a gate\"\n}",
+          "generated_tokens": 36,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "vendor",
+        "bag": null,
+        "cart": null,
+        "truck": null,
+        "gate": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"vendor\",\n  \"bag\": null,\n  \"cart\": null,\n  \"truck\": null,\n  \"gate\": null\n}",
+          "generated_tokens": 34,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "737",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bag",
+        "label": "bag",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cart",
+        "label": "cart",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "truck",
+        "label": "truck",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "gate",
+        "label": "gate",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

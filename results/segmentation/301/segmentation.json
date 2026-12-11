@@ -1,0 +1,147 @@
+{
+  "input": {
+    "id": "301",
+    "prompts": [
+      "person",
+      "dog",
+      "shoe",
+      "sock",
+      "sandal",
+      "tag"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/301.jpg"
+  },
+  "target": {
+    "width": 375,
+    "height": 500,
+    "candidates": 11,
+    "count": 10,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "dog",
+        "score": 0.94140625,
+        "box_xyxy": [
+          90,
+          131,
+          311,
+          449
+        ],
+        "area_pixels": 44928
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.91796875,
+        "box_xyxy": [
+          0,
+          62,
+          206,
+          500
+        ],
+        "area_pixels": 31415
+      },
+      {
+        "id": "3",
+        "prompt": "shoe",
+        "score": 0.91796875,
+        "box_xyxy": [
+          143,
+          81,
+          207,
+          142
+        ],
+        "area_pixels": 2189
+      },
+      {
+        "id": "4",
+        "prompt": "shoe",
+        "score": 0.9140625,
+        "box_xyxy": [
+          112,
+          61,
+          165,
+          135
+        ],
+        "area_pixels": 2275
+      },
+      {
+        "id": "5",
+        "prompt": "person",
+        "score": 0.8984375,
+        "box_xyxy": [
+          217,
+          0,
+          375,
+          271
+        ],
+        "area_pixels": 22467
+      },
+      {
+        "id": "6",
+        "prompt": "sock",
+        "score": 0.87890625,
+        "box_xyxy": [
+          216,
+          103,
+          254,
+          146
+        ],
+        "area_pixels": 1069
+      },
+      {
+        "id": "7",
+        "prompt": "sandal",
+        "score": 0.87890625,
+        "box_xyxy": [
+          278,
+          162,
+          344,
+          273
+        ],
+        "area_pixels": 3074
+      },
+      {
+        "id": "8",
+        "prompt": "sock",
+        "score": 0.875,
+        "box_xyxy": [
+          283,
+          118,
+          333,
+          266
+        ],
+        "area_pixels": 3132
+      },
+      {
+        "id": "9",
+        "prompt": "person",
+        "score": 0.703125,
+        "box_xyxy": [
+          158,
+          272,
+          375,
+          500
+        ],
+        "area_pixels": 25771
+      },
+      {
+        "id": "10",
+        "prompt": "sock",
+        "score": 0.5859375,
+        "box_xyxy": [
+          111,
+          118,
+          143,
+          148
+        ],
+        "area_pixels": 603
+      }
+    ]
+  }
+}

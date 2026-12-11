@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "surfboard",
+    "person",
+    "rock"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "surfboard": "surfboard",
+        "person": "surfer",
+        "rock": "rock formation"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"surfboard\": \"surfboard\",\n  \"person\": \"surfer\",\n  \"rock\": \"rock formation\"\n}",
+          "generated_tokens": 28,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "surfboard": null,
+        "person": null,
+        "rock": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"surfboard\": null,\n  \"person\": null,\n  \"rock\": null\n}",
+          "generated_tokens": 22,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "351",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "surfboard",
+        "label": "surfboard",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "rock",
+        "label": "rock",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

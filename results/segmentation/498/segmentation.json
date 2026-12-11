@@ -1,0 +1,204 @@
+{
+  "input": {
+    "id": "498",
+    "prompts": [
+      "truck",
+      "building",
+      "graffiti"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/498.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 640,
+    "candidates": 15,
+    "count": 15,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "truck",
+        "score": 0.9765625,
+        "box_xyxy": [
+          26,
+          147,
+          626,
+          521
+        ],
+        "area_pixels": 150294
+      },
+      {
+        "id": "2",
+        "prompt": "building",
+        "score": 0.73828125,
+        "box_xyxy": [
+          0,
+          32,
+          640,
+          360
+        ],
+        "area_pixels": 109518
+      },
+      {
+        "id": "3",
+        "prompt": "graffiti",
+        "score": 0.66796875,
+        "box_xyxy": [
+          539,
+          371,
+          593,
+          413
+        ],
+        "area_pixels": 1465
+      },
+      {
+        "id": "4",
+        "prompt": "graffiti",
+        "score": 0.61328125,
+        "box_xyxy": [
+          436,
+          442,
+          482,
+          469
+        ],
+        "area_pixels": 889
+      },
+      {
+        "id": "5",
+        "prompt": "graffiti",
+        "score": 0.609375,
+        "box_xyxy": [
+          388,
+          369,
+          454,
+          424
+        ],
+        "area_pixels": 1328
+      },
+      {
+        "id": "6",
+        "prompt": "graffiti",
+        "score": 0.57421875,
+        "box_xyxy": [
+          436,
+          419,
+          481,
+          445
+        ],
+        "area_pixels": 761
+      },
+      {
+        "id": "7",
+        "prompt": "graffiti",
+        "score": 0.56640625,
+        "box_xyxy": [
+          306,
+          195,
+          383,
+          251
+        ],
+        "area_pixels": 2538
+      },
+      {
+        "id": "8",
+        "prompt": "graffiti",
+        "score": 0.55859375,
+        "box_xyxy": [
+          27,
+          156,
+          437,
+          406
+        ],
+        "area_pixels": 73608
+      },
+      {
+        "id": "9",
+        "prompt": "graffiti",
+        "score": 0.55078125,
+        "box_xyxy": [
+          27,
+          203,
+          75,
+          240
+        ],
+        "area_pixels": 1318
+      },
+      {
+        "id": "10",
+        "prompt": "graffiti",
+        "score": 0.546875,
+        "box_xyxy": [
+          137,
+          172,
+          214,
+          251
+        ],
+        "area_pixels": 4838
+      },
+      {
+        "id": "11",
+        "prompt": "graffiti",
+        "score": 0.53515625,
+        "box_xyxy": [
+          487,
+          364,
+          497,
+          414
+        ],
+        "area_pixels": 413
+      },
+      {
+        "id": "12",
+        "prompt": "graffiti",
+        "score": 0.53125,
+        "box_xyxy": [
+          405,
+          199,
+          446,
+          255
+        ],
+        "area_pixels": 1766
+      },
+      {
+        "id": "13",
+        "prompt": "graffiti",
+        "score": 0.53125,
+        "box_xyxy": [
+          215,
+          190,
+          299,
+          405
+        ],
+        "area_pixels": 12327
+      },
+      {
+        "id": "14",
+        "prompt": "graffiti",
+        "score": 0.52734375,
+        "box_xyxy": [
+          362,
+          373,
+          386,
+          403
+        ],
+        "area_pixels": 430
+      },
+      {
+        "id": "15",
+        "prompt": "graffiti",
+        "score": 0.51953125,
+        "box_xyxy": [
+          320,
+          242,
+          353,
+          377
+        ],
+        "area_pixels": 1789
+      }
+    ]
+  }
+}

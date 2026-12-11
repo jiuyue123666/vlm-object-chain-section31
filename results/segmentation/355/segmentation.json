@@ -1,0 +1,220 @@
+{
+  "input": {
+    "id": "355",
+    "prompts": [
+      "bridge",
+      "overpass",
+      "road",
+      "car",
+      "streetlight",
+      "traffic light",
+      "guardrail"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/355.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 17,
+    "count": 16,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "streetlight",
+        "score": 0.94140625,
+        "box_xyxy": [
+          534,
+          176,
+          582,
+          383
+        ],
+        "area_pixels": 1076
+      },
+      {
+        "id": "2",
+        "prompt": "car",
+        "score": 0.92578125,
+        "box_xyxy": [
+          485,
+          347,
+          530,
+          384
+        ],
+        "area_pixels": 1285
+      },
+      {
+        "id": "3",
+        "prompt": "car",
+        "score": 0.921875,
+        "box_xyxy": [
+          425,
+          344,
+          468,
+          379
+        ],
+        "area_pixels": 1213
+      },
+      {
+        "id": "4",
+        "prompt": "car",
+        "score": 0.90625,
+        "box_xyxy": [
+          365,
+          343,
+          397,
+          373
+        ],
+        "area_pixels": 746
+      },
+      {
+        "id": "5",
+        "prompt": "streetlight",
+        "score": 0.90625,
+        "box_xyxy": [
+          456,
+          140,
+          486,
+          265
+        ],
+        "area_pixels": 509
+      },
+      {
+        "id": "6",
+        "prompt": "car",
+        "score": 0.89453125,
+        "box_xyxy": [
+          223,
+          336,
+          279,
+          360
+        ],
+        "area_pixels": 1042
+      },
+      {
+        "id": "7",
+        "prompt": "streetlight",
+        "score": 0.875,
+        "box_xyxy": [
+          487,
+          197,
+          510,
+          268
+        ],
+        "area_pixels": 268
+      },
+      {
+        "id": "8",
+        "prompt": "overpass",
+        "score": 0.85546875,
+        "box_xyxy": [
+          0,
+          0,
+          533,
+          358
+        ],
+        "area_pixels": 106084
+      },
+      {
+        "id": "9",
+        "prompt": "traffic light",
+        "score": 0.83203125,
+        "box_xyxy": [
+          481,
+          287,
+          490,
+          306
+        ],
+        "area_pixels": 166
+      },
+      {
+        "id": "10",
+        "prompt": "road",
+        "score": 0.80859375,
+        "box_xyxy": [
+          106,
+          363,
+          640,
+          479
+        ],
+        "area_pixels": 41751
+      },
+      {
+        "id": "11",
+        "prompt": "car",
+        "score": 0.7890625,
+        "box_xyxy": [
+          408,
+          344,
+          431,
+          363
+        ],
+        "area_pixels": 321
+      },
+      {
+        "id": "12",
+        "prompt": "traffic light",
+        "score": 0.734375,
+        "box_xyxy": [
+          558,
+          327,
+          563,
+          337
+        ],
+        "area_pixels": 48
+      },
+      {
+        "id": "13",
+        "prompt": "traffic light",
+        "score": 0.7265625,
+        "box_xyxy": [
+          63,
+          273,
+          69,
+          289
+        ],
+        "area_pixels": 67
+      },
+      {
+        "id": "14",
+        "prompt": "traffic light",
+        "score": 0.69921875,
+        "box_xyxy": [
+          391,
+          295,
+          399,
+          312
+        ],
+        "area_pixels": 115
+      },
+      {
+        "id": "15",
+        "prompt": "streetlight",
+        "score": 0.6484375,
+        "box_xyxy": [
+          509,
+          231,
+          521,
+          268
+        ],
+        "area_pixels": 118
+      },
+      {
+        "id": "16",
+        "prompt": "traffic light",
+        "score": 0.5703125,
+        "box_xyxy": [
+          547,
+          292,
+          553,
+          309
+        ],
+        "area_pixels": 77
+      }
+    ]
+  }
+}

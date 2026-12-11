@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "bus",
+    "person",
+    "wheel",
+    "tree",
+    "roof",
+    "shelter",
+    "building",
+    "sign"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bus": "A red and yellow bus",
+        "person": null,
+        "wheel": null,
+        "tree": "under a tree",
+        "roof": null,
+        "shelter": null,
+        "building": null,
+        "sign": "\"Av. India Calcutta\""
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": \"A red and yellow bus\",\n  \"person\": null,\n  \"wheel\": null,\n  \"tree\": \"under a tree\",\n  \"roof\": null,\n  \"shelter\": null,\n  \"building\": null,\n  \"sign\": \"\\\"Av. India Calcutta\\\"\"\n}",
+          "generated_tokens": 67,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bus": "An old bus",
+        "person": "a man",
+        "wheel": null,
+        "tree": "some trees",
+        "roof": "on its roof",
+        "shelter": null,
+        "building": null,
+        "sign": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": \"An old bus\",\n  \"person\": \"a man\",\n  \"wheel\": null,\n  \"tree\": \"some trees\",\n  \"roof\": \"on its roof\",\n  \"shelter\": null,\n  \"building\": null,\n  \"sign\": null\n}",
+          "generated_tokens": 62,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "772",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bus",
+        "label": "bus",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "wheel",
+        "label": "wheel",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "roof",
+        "label": "roof",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "shelter",
+        "label": "shelter",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

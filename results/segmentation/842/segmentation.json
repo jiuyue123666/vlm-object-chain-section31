@@ -1,0 +1,221 @@
+{
+  "input": {
+    "id": "842",
+    "prompts": [
+      "cabinet",
+      "fireplace",
+      "chair",
+      "ottoman",
+      "lamp",
+      "ceiling fan",
+      "picture frame",
+      "plant"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/842.jpg"
+  },
+  "target": {
+    "width": 500,
+    "height": 375,
+    "candidates": 16,
+    "count": 16,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "picture frame",
+        "score": 0.9453125,
+        "box_xyxy": [
+          237,
+          81,
+          318,
+          150
+        ],
+        "area_pixels": 5364
+      },
+      {
+        "id": "2",
+        "prompt": "cabinet",
+        "score": 0.9296875,
+        "box_xyxy": [
+          92,
+          120,
+          190,
+          273
+        ],
+        "area_pixels": 12083
+      },
+      {
+        "id": "3",
+        "prompt": "plant",
+        "score": 0.9296875,
+        "box_xyxy": [
+          349,
+          75,
+          474,
+          237
+        ],
+        "area_pixels": 11251
+      },
+      {
+        "id": "4",
+        "prompt": "ceiling fan",
+        "score": 0.875,
+        "box_xyxy": [
+          105,
+          0,
+          254,
+          67
+        ],
+        "area_pixels": 2938
+      },
+      {
+        "id": "5",
+        "prompt": "plant",
+        "score": 0.875,
+        "box_xyxy": [
+          201,
+          110,
+          232,
+          168
+        ],
+        "area_pixels": 1097
+      },
+      {
+        "id": "6",
+        "prompt": "lamp",
+        "score": 0.87109375,
+        "box_xyxy": [
+          424,
+          164,
+          461,
+          248
+        ],
+        "area_pixels": 1179
+      },
+      {
+        "id": "7",
+        "prompt": "ottoman",
+        "score": 0.83203125,
+        "box_xyxy": [
+          57,
+          299,
+          195,
+          375
+        ],
+        "area_pixels": 3863
+      },
+      {
+        "id": "8",
+        "prompt": "plant",
+        "score": 0.828125,
+        "box_xyxy": [
+          120,
+          94,
+          172,
+          125
+        ],
+        "area_pixels": 969
+      },
+      {
+        "id": "9",
+        "prompt": "lamp",
+        "score": 0.80859375,
+        "box_xyxy": [
+          450,
+          156,
+          500,
+          276
+        ],
+        "area_pixels": 2911
+      },
+      {
+        "id": "10",
+        "prompt": "lamp",
+        "score": 0.80859375,
+        "box_xyxy": [
+          160,
+          39,
+          202,
+          68
+        ],
+        "area_pixels": 737
+      },
+      {
+        "id": "11",
+        "prompt": "plant",
+        "score": 0.80859375,
+        "box_xyxy": [
+          377,
+          276,
+          500,
+          375
+        ],
+        "area_pixels": 8839
+      },
+      {
+        "id": "12",
+        "prompt": "fireplace",
+        "score": 0.73046875,
+        "box_xyxy": [
+          253,
+          216,
+          306,
+          268
+        ],
+        "area_pixels": 2507
+      },
+      {
+        "id": "13",
+        "prompt": "fireplace",
+        "score": 0.68359375,
+        "box_xyxy": [
+          237,
+          202,
+          321,
+          269
+        ],
+        "area_pixels": 3073
+      },
+      {
+        "id": "14",
+        "prompt": "fireplace",
+        "score": 0.63671875,
+        "box_xyxy": [
+          210,
+          169,
+          348,
+          276
+        ],
+        "area_pixels": 8874
+      },
+      {
+        "id": "15",
+        "prompt": "chair",
+        "score": 0.5546875,
+        "box_xyxy": [
+          0,
+          287,
+          161,
+          375
+        ],
+        "area_pixels": 8700
+      },
+      {
+        "id": "16",
+        "prompt": "picture frame",
+        "score": 0.54296875,
+        "box_xyxy": [
+          264,
+          148,
+          284,
+          169
+        ],
+        "area_pixels": 354
+      }
+    ]
+  }
+}

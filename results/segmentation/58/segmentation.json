@@ -1,0 +1,121 @@
+{
+  "input": {
+    "id": "58",
+    "prompts": [
+      "person",
+      "soccer ball",
+      "net",
+      "goalpost"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/58.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 8,
+    "count": 8,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.97265625,
+        "box_xyxy": [
+          430,
+          71,
+          521,
+          384
+        ],
+        "area_pixels": 12069
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.97265625,
+        "box_xyxy": [
+          319,
+          157,
+          472,
+          443
+        ],
+        "area_pixels": 21592
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.96484375,
+        "box_xyxy": [
+          143,
+          100,
+          278,
+          382
+        ],
+        "area_pixels": 14927
+      },
+      {
+        "id": "4",
+        "prompt": "soccer ball",
+        "score": 0.95703125,
+        "box_xyxy": [
+          246,
+          250,
+          288,
+          293
+        ],
+        "area_pixels": 1399
+      },
+      {
+        "id": "5",
+        "prompt": "person",
+        "score": 0.9453125,
+        "box_xyxy": [
+          252,
+          97,
+          338,
+          380
+        ],
+        "area_pixels": 14712
+      },
+      {
+        "id": "6",
+        "prompt": "person",
+        "score": 0.9453125,
+        "box_xyxy": [
+          329,
+          82,
+          403,
+          380
+        ],
+        "area_pixels": 10963
+      },
+      {
+        "id": "7",
+        "prompt": "person",
+        "score": 0.6484375,
+        "box_xyxy": [
+          239,
+          199,
+          259,
+          236
+        ],
+        "area_pixels": 353
+      },
+      {
+        "id": "8",
+        "prompt": "goalpost",
+        "score": 0.50390625,
+        "box_xyxy": [
+          0,
+          8,
+          121,
+          288
+        ],
+        "area_pixels": 2968
+      }
+    ]
+  }
+}

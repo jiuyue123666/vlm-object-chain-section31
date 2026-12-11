@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "roof",
+    "temple",
+    "column"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "monk",
+        "roof": null,
+        "temple": "ornate temple architecture",
+        "column": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"monk\",\n  \"roof\": null,\n  \"temple\": \"ornate temple architecture\",\n  \"column\": null\n}",
+          "generated_tokens": 34,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "monk",
+        "roof": null,
+        "temple": "temple",
+        "column": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"monk\",\n  \"roof\": null,\n  \"temple\": \"temple\",\n  \"column\": null\n}",
+          "generated_tokens": 32,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "999",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "roof",
+        "label": "roof",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "temple",
+        "label": "temple",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "column",
+        "label": "column",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

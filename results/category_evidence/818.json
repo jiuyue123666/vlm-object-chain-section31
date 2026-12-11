@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "suitcase",
+    "bag",
+    "shelf"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "People",
+        "suitcase": null,
+        "bag": null,
+        "shelf": "shelves"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"People\",\n  \"suitcase\": null,\n  \"bag\": null,\n  \"shelf\": \"shelves\"\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": null,
+        "suitcase": null,
+        "bag": null,
+        "shelf": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":null,\"suitcase\":null,\"bag\":null,\"shelf\":null}",
+          "generated_tokens": 19,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "818",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "suitcase",
+        "label": "suitcase",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bag",
+        "label": "bag",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "shelf",
+        "label": "shelf",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

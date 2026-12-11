@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "water",
+    "boat",
+    "sign",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "water": "canal",
+        "boat": "\"Metamorphosis\"",
+        "sign": null,
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"water\": \"canal\",\n  \"boat\": \"\\\"Metamorphosis\\\"\",\n  \"sign\": null,\n  \"tree\": null\n}",
+          "generated_tokens": 33,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "water": null,
+        "boat": "wooden barge",
+        "sign": "\"Hollandsche Lijn\"",
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"water\": null,\n  \"boat\": \"wooden barge\",\n  \"sign\": \"\\\"Hollandsche Lijn\\\"\",\n  \"tree\": null\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "684",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "water",
+        "label": "water",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "boat",
+        "label": "boat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

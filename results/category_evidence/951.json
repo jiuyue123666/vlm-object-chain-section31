@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "shoe",
+    "suitcase",
+    "leg"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "shoe": "high heels",
+        "suitcase": "blue suitcase",
+        "leg": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"shoe\": \"high heels\",\n  \"suitcase\": \"blue suitcase\",\n  \"leg\": null\n}",
+          "generated_tokens": 27,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "shoe": "shoes",
+        "suitcase": "suitcase",
+        "leg": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"shoe\": \"shoes\",\n  \"suitcase\": \"suitcase\",\n  \"leg\": null\n}",
+          "generated_tokens": 27,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "951",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "shoe",
+        "label": "shoe",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "suitcase",
+        "label": "suitcase",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "leg",
+        "label": "leg",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

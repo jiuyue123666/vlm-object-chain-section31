@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "skate park",
+    "knee pad",
+    "skateboard",
+    "helmet",
+    "elbow pad",
+    "ramp"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "skate park": "concrete skate bowl",
+        "knee pad": null,
+        "skateboard": "Skateboarder",
+        "helmet": null,
+        "elbow pad": null,
+        "ramp": "concrete skate bowl"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"skate park\": \"concrete skate bowl\",\n  \"knee pad\": null,\n  \"skateboard\": \"Skateboarder\",\n  \"helmet\": null,\n  \"elbow pad\": null,\n  \"ramp\": \"concrete skate bowl\"\n}",
+          "generated_tokens": 61,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "skate park": "concrete bowl",
+        "knee pad": null,
+        "skateboard": "skateboarder",
+        "helmet": "helmet",
+        "elbow pad": null,
+        "ramp": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"skate park\": \"concrete bowl\",\n  \"knee pad\": null,\n  \"skateboard\": \"skateboarder\",\n  \"helmet\": \"helmet\",\n  \"elbow pad\": null,\n  \"ramp\": null\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "334",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "skate park",
+        "label": "skate park",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "knee pad",
+        "label": "knee pad",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "skateboard",
+        "label": "skateboard",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "helmet",
+        "label": "helmet",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "elbow pad",
+        "label": "elbow pad",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "ramp",
+        "label": "ramp",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

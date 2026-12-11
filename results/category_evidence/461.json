@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "train",
+    "backpack",
+    "railway station",
+    "ceiling",
+    "platform",
+    "window",
+    "door"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A man",
+        "train": "First Great Western train",
+        "backpack": null,
+        "railway station": null,
+        "ceiling": null,
+        "platform": "a train platform",
+        "window": null,
+        "door": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A man\",\n  \"train\": \"First Great Western train\",\n  \"backpack\": null,\n  \"railway station\": null,\n  \"ceiling\": null,\n  \"platform\": \"a train platform\",\n  \"window\": null,\n  \"door\": null\n}",
+          "generated_tokens": 64,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": null,
+        "train": "train model",
+        "backpack": null,
+        "railway station": null,
+        "ceiling": null,
+        "platform": null,
+        "window": null,
+        "door": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": null,\n  \"train\": \"train model\",\n  \"backpack\": null,\n  \"railway station\": null,\n  \"ceiling\": null,\n  \"platform\": null,\n  \"window\": null,\n  \"door\": null\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "461",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "train",
+        "label": "train",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "backpack",
+        "label": "backpack",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "railway station",
+        "label": "railway station",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "ceiling",
+        "label": "ceiling",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "platform",
+        "label": "platform",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

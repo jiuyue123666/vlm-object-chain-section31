@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "clock",
+    "vent",
+    "weathervane",
+    "tower",
+    "column",
+    "window"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "clock": "A clock tower",
+        "vent": null,
+        "weathervane": "weather vane",
+        "tower": "A clock tower",
+        "column": null,
+        "window": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"clock\": \"A clock tower\",\n  \"vent\": null,\n  \"weathervane\": \"weather vane\",\n  \"tower\": \"A clock tower\",\n  \"column\": null,\n  \"window\": null\n}",
+          "generated_tokens": 51,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "clock": "A vintage car with a clock on the hood",
+        "vent": null,
+        "weathervane": null,
+        "tower": null,
+        "column": null,
+        "window": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"clock\": \"A vintage car with a clock on the hood\",\n  \"vent\": null,\n  \"weathervane\": null,\n  \"tower\": null,\n  \"column\": null,\n  \"window\": null\n}",
+          "generated_tokens": 51,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "288",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "clock",
+        "label": "clock",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "vent",
+        "label": "vent",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "weathervane",
+        "label": "weathervane",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tower",
+        "label": "tower",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "column",
+        "label": "column",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

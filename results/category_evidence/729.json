@@ -1,0 +1,111 @@
+{
+  "status": "complete",
+  "categories": [
+    "ramp",
+    "skateboard",
+    "graffiti",
+    "wall",
+    "brick wall"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "ramp": "a ramp",
+        "graffiti": "graffiti",
+        "brick wall": null,
+        "skateboard": "skateboarder",
+        "wall": "wall"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"ramp\": \"a ramp\",\n  \"skateboard\": \"a skateboard\",\n  \"graffiti\": \"graffiti\",\n  \"wall\": \"a wall\",\n  \"brick wall\": \"null\"\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false,
+          "parse_error": "skateboard: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"ramp\": \"a ramp\",\n  \"skateboard\": \"a skateboard\",\n  \"graffiti\": \"graffiti\",\n  \"wall\": \"a wall\",\n  \"brick wall\": null\n}",
+          "generated_tokens": 48,
+          "hit_token_limit": false,
+          "parse_error": "skateboard: evidence must be copied from the description"
+        }
+      ],
+      "category_attempts": {
+        "skateboard": [
+          {
+            "text": "\"skateboarder\"",
+            "generated_tokens": 7,
+            "hit_token_limit": false,
+            "instruction": "Does the description explicitly refer to the requested object category? Accept clear synonyms and subtypes. Ignore quantities. Do not infer the object from a setting, activity, or negated mention. If present, copy one short contiguous phrase from the description that names the object. Return it as a JSON string. If absent, return JSON null. Examples: dog in 'Two puppies play' -> \"puppies\"; dog in 'A park at noon' -> null. Return only the string or null."
+          }
+        ],
+        "wall": [
+          {
+            "text": "\"wall\"",
+            "generated_tokens": 4,
+            "hit_token_limit": false,
+            "instruction": "Does the description explicitly refer to the requested object category? Accept clear synonyms and subtypes. Ignore quantities. Do not infer the object from a setting, activity, or negated mention. If present, copy one short contiguous phrase from the description that names the object. Return it as a JSON string. If absent, return JSON null. Examples: dog in 'Two puppies play' -> \"puppies\"; dog in 'A park at noon' -> null. Return only the string or null."
+          }
+        ]
+      }
+    },
+    "generated": {
+      "mentions": {
+        "ramp": null,
+        "skateboard": "skateboard",
+        "graffiti": "graffiti",
+        "wall": null,
+        "brick wall": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"ramp\": null,\n  \"skateboard\": \"skateboard\",\n  \"graffiti\": \"graffiti\",\n  \"wall\": \"wall\",\n  \"brick wall\": null\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false,
+          "parse_error": "wall: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"ramp\": null,\n  \"skateboard\": \"skateboard\",\n  \"graffiti\": \"graffiti\",\n  \"wall\": null,\n  \"brick wall\": null\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "729",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "ramp",
+        "label": "ramp",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "skateboard",
+        "label": "skateboard",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "graffiti",
+        "label": "graffiti",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "brick wall",
+        "label": "brick wall",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

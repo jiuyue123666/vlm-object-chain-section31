@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "curtain",
+    "bookshelf",
+    "bed"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "curtain": null,
+        "bookshelf": "bookshelf",
+        "bed": "bed"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"curtain\": null,\n  \"bookshelf\": \"bookshelf\",\n  \"bed\": \"bed\"\n}",
+          "generated_tokens": 26,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "curtain": null,
+        "bookshelf": "bookshelf",
+        "bed": "bed"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"curtain\": null,\n  \"bookshelf\": \"bookshelf\",\n  \"bed\": \"bed\"\n}",
+          "generated_tokens": 26,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "286",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "curtain",
+        "label": "curtain",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bookshelf",
+        "label": "bookshelf",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bed",
+        "label": "bed",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "input": {
+    "id": "764",
+    "prompts": [
+      "tennis player",
+      "tennis ball",
+      "tennis racket",
+      "tennis court",
+      "line judge",
+      "umpire",
+      "tennis court surface"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/764.jpg"
+  },
+  "target": {
+    "width": 512,
+    "height": 640,
+    "candidates": 5,
+    "count": 5,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "tennis racket",
+        "score": 0.875,
+        "box_xyxy": [
+          58,
+          230,
+          119,
+          315
+        ],
+        "area_pixels": 2269
+      },
+      {
+        "id": "2",
+        "prompt": "tennis ball",
+        "score": 0.85546875,
+        "box_xyxy": [
+          280,
+          406,
+          293,
+          419
+        ],
+        "area_pixels": 126
+      },
+      {
+        "id": "3",
+        "prompt": "tennis player",
+        "score": 0.83984375,
+        "box_xyxy": [
+          113,
+          269,
+          373,
+          509
+        ],
+        "area_pixels": 14754
+      },
+      {
+        "id": "4",
+        "prompt": "umpire",
+        "score": 0.5703125,
+        "box_xyxy": [
+          195,
+          157,
+          302,
+          388
+        ],
+        "area_pixels": 8859
+      },
+      {
+        "id": "5",
+        "prompt": "tennis court",
+        "score": 0.5625,
+        "box_xyxy": [
+          0,
+          360,
+          512,
+          640
+        ],
+        "area_pixels": 122097
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "input": {
+    "id": "885",
+    "prompts": [
+      "cake",
+      "cooling rack",
+      "knife",
+      "bowl",
+      "spatula",
+      "mixer",
+      "pan",
+      "counter"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/885.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 456,
+    "candidates": 4,
+    "count": 4,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "cake",
+        "score": 0.96484375,
+        "box_xyxy": [
+          17,
+          42,
+          594,
+          425
+        ],
+        "area_pixels": 183939
+      },
+      {
+        "id": "2",
+        "prompt": "cooling rack",
+        "score": 0.953125,
+        "box_xyxy": [
+          0,
+          193,
+          640,
+          456
+        ],
+        "area_pixels": 45135
+      },
+      {
+        "id": "3",
+        "prompt": "counter",
+        "score": 0.6484375,
+        "box_xyxy": [
+          0,
+          0,
+          471,
+          193
+        ],
+        "area_pixels": 4725
+      },
+      {
+        "id": "4",
+        "prompt": "knife",
+        "score": 0.59765625,
+        "box_xyxy": [
+          365,
+          32,
+          540,
+          62
+        ],
+        "area_pixels": 2983
+      }
+    ]
+  }
+}

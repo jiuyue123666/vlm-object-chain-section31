@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "donut",
+    "bakery"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "woman",
+        "donut": "freshly fried donuts",
+        "bakery": "bakery"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"woman\",\n  \"donut\": \"freshly fried donuts\",\n  \"bakery\": \"bakery\"\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": null,
+        "donut": null,
+        "bakery": "freshly baked pastries"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": null,\n  \"donut\": null,\n  \"bakery\": \"freshly baked pastries\"\n}",
+          "generated_tokens": 28,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "67",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "donut",
+        "label": "donut",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bakery",
+        "label": "bakery",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

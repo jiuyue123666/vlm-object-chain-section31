@@ -1,0 +1,97 @@
+{
+  "input": {
+    "id": "822",
+    "prompts": [
+      "skateboard",
+      "scooter",
+      "railing",
+      "concrete"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/822.jpg"
+  },
+  "target": {
+    "width": 428,
+    "height": 640,
+    "candidates": 6,
+    "count": 6,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "skateboard",
+        "score": 0.953125,
+        "box_xyxy": [
+          130,
+          448,
+          237,
+          546
+        ],
+        "area_pixels": 3958
+      },
+      {
+        "id": "2",
+        "prompt": "concrete",
+        "score": 0.83984375,
+        "box_xyxy": [
+          0,
+          422,
+          428,
+          640
+        ],
+        "area_pixels": 79922
+      },
+      {
+        "id": "3",
+        "prompt": "railing",
+        "score": 0.82421875,
+        "box_xyxy": [
+          0,
+          124,
+          177,
+          419
+        ],
+        "area_pixels": 13800
+      },
+      {
+        "id": "4",
+        "prompt": "scooter",
+        "score": 0.765625,
+        "box_xyxy": [
+          259,
+          228,
+          428,
+          430
+        ],
+        "area_pixels": 5384
+      },
+      {
+        "id": "5",
+        "prompt": "railing",
+        "score": 0.53515625,
+        "box_xyxy": [
+          13,
+          202,
+          157,
+          253
+        ],
+        "area_pixels": 4908
+      },
+      {
+        "id": "6",
+        "prompt": "skateboard",
+        "score": 0.53125,
+        "box_xyxy": [
+          259,
+          391,
+          407,
+          430
+        ],
+        "area_pixels": 2863
+      }
+    ]
+  }
+}

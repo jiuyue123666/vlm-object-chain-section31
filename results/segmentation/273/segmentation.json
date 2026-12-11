@@ -1,0 +1,60 @@
+{
+  "input": {
+    "id": "273",
+    "prompts": [
+      "person",
+      "teddy bear",
+      "pillow"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/273.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 640,
+    "candidates": 3,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.9453125,
+        "box_xyxy": [
+          94,
+          123,
+          615,
+          528
+        ],
+        "area_pixels": 93399
+      },
+      {
+        "id": "2",
+        "prompt": "teddy bear",
+        "score": 0.9453125,
+        "box_xyxy": [
+          235,
+          221,
+          577,
+          494
+        ],
+        "area_pixels": 34222
+      },
+      {
+        "id": "3",
+        "prompt": "pillow",
+        "score": 0.9296875,
+        "box_xyxy": [
+          20,
+          136,
+          264,
+          503
+        ],
+        "area_pixels": 35913
+      }
+    ]
+  }
+}

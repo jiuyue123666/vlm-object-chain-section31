@@ -1,0 +1,115 @@
+{
+  "status": "complete",
+  "categories": [
+    "airplane",
+    "person",
+    "propeller",
+    "tail",
+    "sign",
+    "tire",
+    "wing"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "airplane": "yellow propeller plane",
+        "person": null,
+        "propeller": "propeller",
+        "tail": null,
+        "sign": "\"tobacco-free\"",
+        "tire": null,
+        "wing": "yellow propeller plane"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"airplane\": \"yellow propeller plane\",\n  \"person\": null,\n  \"propeller\": \"propeller\",\n  \"tail\": null,\n  \"sign\": \"\\\"tobacco-free\\\"\",\n  \"tire\": null,\n  \"wing\": \"yellow propeller plane\"\n}",
+          "generated_tokens": 62,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "airplane": "vintage gold airplane",
+        "person": null,
+        "propeller": "propeller",
+        "tail": null,
+        "sign": null,
+        "tire": null,
+        "wing": "airplane"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"airplane\": \"vintage gold airplane\",\n  \"person\": null,\n  \"propeller\": \"propeller\",\n  \"tail\": null,\n  \"sign\": null,\n  \"tire\": null,\n  \"wing\": \"wing\"\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false,
+          "parse_error": "wing: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"airplane\": \"A vintage gold airplane\",\n  \"person\": null,\n  \"propeller\": \"propeller\",\n  \"tail\": null,\n  \"sign\": null,\n  \"tire\": null,\n  \"wing\": \"wing\"\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false,
+          "parse_error": "wing: evidence must be copied from the description"
+        }
+      ],
+      "category_attempts": {
+        "wing": [
+          {
+            "text": "\"airplane\"",
+            "generated_tokens": 5,
+            "hit_token_limit": false,
+            "instruction": "Does the description explicitly refer to the requested object category? Accept clear synonyms and subtypes. Ignore quantities. Do not infer the object from a setting, activity, or negated mention. If present, copy one short contiguous phrase from the description that names the object. Return it as a JSON string. If absent, return JSON null. Examples: dog in 'Two puppies play' -> \"puppies\"; dog in 'A park at noon' -> null. Return only the string or null."
+          }
+        ]
+      }
+    }
+  },
+  "labels": {
+    "id": "255",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "airplane",
+        "label": "airplane",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "propeller",
+        "label": "propeller",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tail",
+        "label": "tail",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tire",
+        "label": "tire",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wing",
+        "label": "wing",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

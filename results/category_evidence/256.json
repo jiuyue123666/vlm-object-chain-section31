@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "water",
+    "mountain",
+    "rope",
+    "person",
+    "cloud"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "water": "lake",
+        "mountain": "mountains",
+        "rope": null,
+        "person": "person",
+        "cloud": "clouds"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"water\": \"lake\",\n  \"mountain\": \"mountains\",\n  \"rope\": null,\n  \"person\": \"person\",\n  \"cloud\": \"clouds\"\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "water": "spray of water",
+        "mountain": null,
+        "rope": null,
+        "person": "A person",
+        "cloud": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"water\": \"spray of water\",\n  \"mountain\": null,\n  \"rope\": null,\n  \"person\": \"A person\",\n  \"cloud\": null\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "256",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "water",
+        "label": "water",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "mountain",
+        "label": "mountain",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "rope",
+        "label": "rope",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cloud",
+        "label": "cloud",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

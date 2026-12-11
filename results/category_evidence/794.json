@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "curtain",
+    "cat"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "curtain": "sheer curtains",
+        "cat": "black cat"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"curtain\": \"sheer curtains\",\n  \"cat\": \"black cat\"\n}",
+          "generated_tokens": 21,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "curtain": "sheer curtains",
+        "cat": "black cat"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"curtain\": \"sheer curtains\",\n  \"cat\": \"black cat\"\n}",
+          "generated_tokens": 21,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "794",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "curtain",
+        "label": "curtain",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

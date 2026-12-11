@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "tree",
+    "road",
+    "lamp post",
+    "clock tower",
+    "building",
+    "street sign",
+    "sidewalk"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "tree": null,
+        "road": null,
+        "lamp post": null,
+        "clock tower": "A ornate clock tower",
+        "building": null,
+        "street sign": null,
+        "sidewalk": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"tree\": null,\n  \"road\": null,\n  \"lamp post\": null,\n  \"clock tower\": \"A ornate clock tower\",\n  \"building\": null,\n  \"street sign\": null,\n  \"sidewalk\": null\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "tree": null,
+        "road": null,
+        "lamp post": null,
+        "clock tower": "vintage clock tower",
+        "building": null,
+        "street sign": null,
+        "sidewalk": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"tree\": null,\n  \"road\": null,\n  \"lamp post\": null,\n  \"clock tower\": \"vintage clock tower\",\n  \"building\": null,\n  \"street sign\": null,\n  \"sidewalk\": null\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "998",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "road",
+        "label": "road",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "lamp post",
+        "label": "lamp post",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "clock tower",
+        "label": "clock tower",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "street sign",
+        "label": "street sign",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

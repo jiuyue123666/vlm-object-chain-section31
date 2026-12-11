@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "motorcycle",
+    "trash can",
+    "tree",
+    "building",
+    "sign",
+    "sidewalk",
+    "bench"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "motorcycle": "A motorcycle",
+        "trash can": null,
+        "tree": null,
+        "building": "restaurant",
+        "sign": null,
+        "sidewalk": null,
+        "bench": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"motorcycle\": \"A motorcycle\",\n  \"trash can\": null,\n  \"tree\": null,\n  \"building\": \"restaurant\",\n  \"sign\": null,\n  \"sidewalk\": null,\n  \"bench\": null\n}",
+          "generated_tokens": 52,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "motorcycle": "motorcycle mural",
+        "trash can": null,
+        "tree": null,
+        "building": null,
+        "sign": "text advertising motorcycle services and parts",
+        "sidewalk": null,
+        "bench": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"motorcycle\": \"motorcycle mural\",\n  \"trash can\": null,\n  \"tree\": null,\n  \"building\": null,\n  \"sign\": \"text advertising motorcycle services and parts\",\n  \"sidewalk\": null,\n  \"bench\": null\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "761",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "motorcycle",
+        "label": "motorcycle",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "trash can",
+        "label": "trash can",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bench",
+        "label": "bench",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

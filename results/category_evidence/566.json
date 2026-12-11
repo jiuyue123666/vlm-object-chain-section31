@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "car",
+    "grass",
+    "kite",
+    "house",
+    "pole"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "car": "parked cars",
+        "grass": "grassy field",
+        "kite": "flies a kite",
+        "house": "houses",
+        "pole": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"car\": \"parked cars\",\n  \"grass\": \"grassy field\",\n  \"kite\": \"flies a kite\",\n  \"house\": \"houses\",\n  \"pole\": null\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "car": "pickup truck",
+        "grass": null,
+        "kite": null,
+        "house": null,
+        "pole": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"car\": \"pickup truck\",\n  \"grass\": null,\n  \"kite\": null,\n  \"house\": null,\n  \"pole\": null\n}",
+          "generated_tokens": 36,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "566",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "car",
+        "label": "car",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "kite",
+        "label": "kite",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "house",
+        "label": "house",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

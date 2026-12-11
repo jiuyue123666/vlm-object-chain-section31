@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "sheep"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sheep": "A sheep"
+      },
+      "attempts": [
+        {
+          "text": "{\"sheep\":\"A sheep\"}",
+          "generated_tokens": 8,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sheep": "A sheep with the number \"201\" on its back"
+      },
+      "attempts": [
+        {
+          "text": "{\"sheep\":\"A sheep with the number \\\"201\\\" on its back\"}",
+          "generated_tokens": 19,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "94",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "sheep",
+        "label": "sheep",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

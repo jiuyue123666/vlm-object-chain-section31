@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "truck",
+    "tree",
+    "house",
+    "garage",
+    "airplane",
+    "dirt",
+    "road"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "truck": "red truck",
+        "tree": null,
+        "house": "garage",
+        "garage": "garage",
+        "airplane": "small airplane",
+        "dirt": null,
+        "road": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"truck\": \"red truck\",\n  \"tree\": null,\n  \"house\": \"garage\",\n  \"garage\": \"garage\",\n  \"airplane\": \"small airplane\",\n  \"dirt\": null,\n  \"road\": null\n}",
+          "generated_tokens": 56,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "truck": null,
+        "tree": "trees",
+        "house": "houses",
+        "garage": null,
+        "airplane": "A small airplane",
+        "dirt": null,
+        "road": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"truck\": null,\n  \"tree\": \"trees\",\n  \"house\": \"houses\",\n  \"garage\": null,\n  \"airplane\": \"A small airplane\",\n  \"dirt\": null,\n  \"road\": null\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "138",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "truck",
+        "label": "truck",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "house",
+        "label": "house",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "garage",
+        "label": "garage",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "airplane",
+        "label": "airplane",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "dirt",
+        "label": "dirt",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "road",
+        "label": "road",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

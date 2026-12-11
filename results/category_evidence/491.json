@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "bus",
+    "railing",
+    "water",
+    "building",
+    "pedestrian",
+    "skyline",
+    "road",
+    "bridge"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bus": "blue and yellow bus",
+        "railing": null,
+        "water": null,
+        "building": "city skyline",
+        "pedestrian": null,
+        "skyline": "city skyline",
+        "road": null,
+        "bridge": "bridge"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": \"blue and yellow bus\",\n  \"railing\": null,\n  \"water\": null,\n  \"building\": \"city skyline\",\n  \"pedestrian\": null,\n  \"skyline\": \"city skyline\",\n  \"road\": null,\n  \"bridge\": \"bridge\"\n}",
+          "generated_tokens": 64,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bus": null,
+        "railing": null,
+        "water": null,
+        "building": "modern buildings",
+        "pedestrian": null,
+        "skyline": null,
+        "road": null,
+        "bridge": "a bridge"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": null,\n  \"railing\": null,\n  \"water\": null,\n  \"building\": \"modern buildings\",\n  \"pedestrian\": null,\n  \"skyline\": null,\n  \"road\": null,\n  \"bridge\": \"a bridge\"\n}",
+          "generated_tokens": 59,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "491",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bus",
+        "label": "bus",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "railing",
+        "label": "railing",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "water",
+        "label": "water",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pedestrian",
+        "label": "pedestrian",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "skyline",
+        "label": "skyline",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "road",
+        "label": "road",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bridge",
+        "label": "bridge",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

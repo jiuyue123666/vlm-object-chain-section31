@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "picture frame",
+    "cabinet",
+    "plant",
+    "ceiling fan",
+    "lamp",
+    "ottoman",
+    "fireplace",
+    "chair"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "picture frame": null,
+        "cabinet": null,
+        "plant": null,
+        "ceiling fan": null,
+        "lamp": null,
+        "ottoman": null,
+        "fireplace": "fireplace",
+        "chair": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"picture frame\": null,\n  \"cabinet\": null,\n  \"plant\": null,\n  \"ceiling fan\": null,\n  \"lamp\": null,\n  \"ottoman\": null,\n  \"fireplace\": \"fireplace\",\n  \"chair\": null\n}",
+          "generated_tokens": 59,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "picture frame": null,
+        "cabinet": null,
+        "plant": "lush green plants",
+        "ceiling fan": null,
+        "lamp": null,
+        "ottoman": null,
+        "fireplace": "brick fireplace",
+        "chair": "comfortable seating"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"picture frame\": null,\n  \"cabinet\": null,\n  \"plant\": \"lush green plants\",\n  \"ceiling fan\": null,\n  \"lamp\": null,\n  \"ottoman\": null,\n  \"fireplace\": \"brick fireplace\",\n  \"chair\": \"comfortable seating\"\n}",
+          "generated_tokens": 65,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "842",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "picture frame",
+        "label": "picture frame",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cabinet",
+        "label": "cabinet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "plant",
+        "label": "plant",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "ceiling fan",
+        "label": "ceiling fan",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "ottoman",
+        "label": "ottoman",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "fireplace",
+        "label": "fireplace",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "snowboarder"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "snowboarder": "snowboarder"
+      },
+      "attempts": [
+        {
+          "text": "{\"snowboarder\":\"snowboarder\"}",
+          "generated_tokens": 10,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "snowboarder": "snowboarder"
+      },
+      "attempts": [
+        {
+          "text": "{\"snowboarder\":\"snowboarder\"}",
+          "generated_tokens": 10,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "367",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "snowboarder",
+        "label": "snowboarder",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

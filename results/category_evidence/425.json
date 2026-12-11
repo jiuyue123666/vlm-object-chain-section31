@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "glove",
+    "snowboard",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "Two people",
+        "glove": null,
+        "snowboard": "snowboards",
+        "tree": "trees"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"Two people\",\n  \"glove\": null,\n  \"snowboard\": \"snowboards\",\n  \"tree\": \"trees\"\n}",
+          "generated_tokens": 34,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "glove": null,
+        "snowboard": null,
+        "tree": "trees"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"glove\": null,\n  \"snowboard\": null,\n  \"tree\": \"trees\"\n}",
+          "generated_tokens": 32,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "425",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "glove",
+        "label": "glove",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "snowboard",
+        "label": "snowboard",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

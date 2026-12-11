@@ -1,0 +1,305 @@
+{
+  "input": {
+    "id": "853",
+    "prompts": [
+      "airplane",
+      "chair",
+      "table",
+      "window",
+      "person",
+      "runway",
+      "clouds",
+      "building"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/853.jpg"
+  },
+  "target": {
+    "width": 608,
+    "height": 640,
+    "candidates": 24,
+    "count": 23,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "chair",
+        "score": 0.9609375,
+        "box_xyxy": [
+          429,
+          410,
+          561,
+          628
+        ],
+        "area_pixels": 10274
+      },
+      {
+        "id": "2",
+        "prompt": "chair",
+        "score": 0.9296875,
+        "box_xyxy": [
+          0,
+          401,
+          62,
+          598
+        ],
+        "area_pixels": 5574
+      },
+      {
+        "id": "3",
+        "prompt": "chair",
+        "score": 0.9296875,
+        "box_xyxy": [
+          241,
+          429,
+          350,
+          636
+        ],
+        "area_pixels": 13680
+      },
+      {
+        "id": "4",
+        "prompt": "chair",
+        "score": 0.91796875,
+        "box_xyxy": [
+          540,
+          563,
+          598,
+          640
+        ],
+        "area_pixels": 2034
+      },
+      {
+        "id": "5",
+        "prompt": "chair",
+        "score": 0.88671875,
+        "box_xyxy": [
+          194,
+          502,
+          255,
+          640
+        ],
+        "area_pixels": 4243
+      },
+      {
+        "id": "6",
+        "prompt": "table",
+        "score": 0.8828125,
+        "box_xyxy": [
+          0,
+          598,
+          100,
+          640
+        ],
+        "area_pixels": 2662
+      },
+      {
+        "id": "7",
+        "prompt": "chair",
+        "score": 0.87109375,
+        "box_xyxy": [
+          74,
+          603,
+          162,
+          640
+        ],
+        "area_pixels": 1740
+      },
+      {
+        "id": "8",
+        "prompt": "person",
+        "score": 0.86328125,
+        "box_xyxy": [
+          0,
+          330,
+          74,
+          498
+        ],
+        "area_pixels": 5083
+      },
+      {
+        "id": "9",
+        "prompt": "table",
+        "score": 0.859375,
+        "box_xyxy": [
+          267,
+          415,
+          430,
+          614
+        ],
+        "area_pixels": 5705
+      },
+      {
+        "id": "10",
+        "prompt": "person",
+        "score": 0.82421875,
+        "box_xyxy": [
+          205,
+          394,
+          229,
+          452
+        ],
+        "area_pixels": 846
+      },
+      {
+        "id": "11",
+        "prompt": "building",
+        "score": 0.74609375,
+        "box_xyxy": [
+          16,
+          227,
+          103,
+          256
+        ],
+        "area_pixels": 2157
+      },
+      {
+        "id": "12",
+        "prompt": "airplane",
+        "score": 0.73828125,
+        "box_xyxy": [
+          121,
+          139,
+          572,
+          441
+        ],
+        "area_pixels": 29786
+      },
+      {
+        "id": "13",
+        "prompt": "building",
+        "score": 0.71875,
+        "box_xyxy": [
+          355,
+          229,
+          516,
+          261
+        ],
+        "area_pixels": 3923
+      },
+      {
+        "id": "14",
+        "prompt": "chair",
+        "score": 0.7109375,
+        "box_xyxy": [
+          216,
+          399,
+          325,
+          503
+        ],
+        "area_pixels": 2008
+      },
+      {
+        "id": "15",
+        "prompt": "building",
+        "score": 0.6796875,
+        "box_xyxy": [
+          212,
+          236,
+          254,
+          253
+        ],
+        "area_pixels": 564
+      },
+      {
+        "id": "16",
+        "prompt": "clouds",
+        "score": 0.65625,
+        "box_xyxy": [
+          15,
+          14,
+          575,
+          186
+        ],
+        "area_pixels": 75397
+      },
+      {
+        "id": "17",
+        "prompt": "window",
+        "score": 0.63671875,
+        "box_xyxy": [
+          16,
+          14,
+          572,
+          449
+        ],
+        "area_pixels": 75052
+      },
+      {
+        "id": "18",
+        "prompt": "building",
+        "score": 0.62890625,
+        "box_xyxy": [
+          141,
+          243,
+          195,
+          257
+        ],
+        "area_pixels": 574
+      },
+      {
+        "id": "19",
+        "prompt": "runway",
+        "score": 0.5703125,
+        "box_xyxy": [
+          18,
+          277,
+          490,
+          453
+        ],
+        "area_pixels": 39943
+      },
+      {
+        "id": "20",
+        "prompt": "building",
+        "score": 0.53125,
+        "box_xyxy": [
+          103,
+          242,
+          140,
+          255
+        ],
+        "area_pixels": 371
+      },
+      {
+        "id": "21",
+        "prompt": "window",
+        "score": 0.52734375,
+        "box_xyxy": [
+          446,
+          306,
+          489,
+          331
+        ],
+        "area_pixels": 959
+      },
+      {
+        "id": "22",
+        "prompt": "clouds",
+        "score": 0.5234375,
+        "box_xyxy": [
+          13,
+          34,
+          65,
+          84
+        ],
+        "area_pixels": 1911
+      },
+      {
+        "id": "23",
+        "prompt": "window",
+        "score": 0.51171875,
+        "box_xyxy": [
+          405,
+          305,
+          445,
+          331
+        ],
+        "area_pixels": 808
+      }
+    ]
+  }
+}

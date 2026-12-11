@@ -1,0 +1,145 @@
+{
+  "input": {
+    "id": "421",
+    "prompts": [
+      "motorcycle",
+      "camper",
+      "car",
+      "grass"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/421.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 484,
+    "candidates": 11,
+    "count": 10,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "motorcycle",
+        "score": 0.94140625,
+        "box_xyxy": [
+          29,
+          90,
+          608,
+          358
+        ],
+        "area_pixels": 90037
+      },
+      {
+        "id": "2",
+        "prompt": "camper",
+        "score": 0.90625,
+        "box_xyxy": [
+          0,
+          0,
+          404,
+          294
+        ],
+        "area_pixels": 69580
+      },
+      {
+        "id": "3",
+        "prompt": "car",
+        "score": 0.7421875,
+        "box_xyxy": [
+          436,
+          123,
+          519,
+          204
+        ],
+        "area_pixels": 3201
+      },
+      {
+        "id": "4",
+        "prompt": "car",
+        "score": 0.7265625,
+        "box_xyxy": [
+          524,
+          0,
+          640,
+          262
+        ],
+        "area_pixels": 22546
+      },
+      {
+        "id": "5",
+        "prompt": "grass",
+        "score": 0.6796875,
+        "box_xyxy": [
+          0,
+          277,
+          640,
+          483
+        ],
+        "area_pixels": 81444
+      },
+      {
+        "id": "6",
+        "prompt": "car",
+        "score": 0.640625,
+        "box_xyxy": [
+          446,
+          106,
+          462,
+          117
+        ],
+        "area_pixels": 143
+      },
+      {
+        "id": "7",
+        "prompt": "grass",
+        "score": 0.5546875,
+        "box_xyxy": [
+          401,
+          65,
+          538,
+          129
+        ],
+        "area_pixels": 3482
+      },
+      {
+        "id": "8",
+        "prompt": "camper",
+        "score": 0.5390625,
+        "box_xyxy": [
+          429,
+          99,
+          446,
+          114
+        ],
+        "area_pixels": 213
+      },
+      {
+        "id": "9",
+        "prompt": "car",
+        "score": 0.53125,
+        "box_xyxy": [
+          405,
+          148,
+          432,
+          161
+        ],
+        "area_pixels": 247
+      },
+      {
+        "id": "10",
+        "prompt": "car",
+        "score": 0.5234375,
+        "box_xyxy": [
+          402,
+          109,
+          414,
+          121
+        ],
+        "area_pixels": 114
+      }
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "input": {
+    "id": "828",
+    "prompts": [
+      "person",
+      "bat",
+      "home plate",
+      "catcher's mask",
+      "umpire",
+      "baseball glove"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/828.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 512,
+    "candidates": 11,
+    "count": 9,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.96484375,
+        "box_xyxy": [
+          154,
+          90,
+          346,
+          424
+        ],
+        "area_pixels": 22991
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.9609375,
+        "box_xyxy": [
+          125,
+          372,
+          294,
+          512
+        ],
+        "area_pixels": 14906
+      },
+      {
+        "id": "3",
+        "prompt": "home plate",
+        "score": 0.94140625,
+        "box_xyxy": [
+          365,
+          400,
+          457,
+          440
+        ],
+        "area_pixels": 2545
+      },
+      {
+        "id": "4",
+        "prompt": "bat",
+        "score": 0.9140625,
+        "box_xyxy": [
+          75,
+          0,
+          169,
+          92
+        ],
+        "area_pixels": 1068
+      },
+      {
+        "id": "5",
+        "prompt": "catcher's mask",
+        "score": 0.86328125,
+        "box_xyxy": [
+          309,
+          382,
+          363,
+          436
+        ],
+        "area_pixels": 2259
+      },
+      {
+        "id": "6",
+        "prompt": "catcher's mask",
+        "score": 0.84375,
+        "box_xyxy": [
+          290,
+          140,
+          346,
+          189
+        ],
+        "area_pixels": 1891
+      },
+      {
+        "id": "7",
+        "prompt": "person",
+        "score": 0.7734375,
+        "box_xyxy": [
+          279,
+          381,
+          370,
+          512
+        ],
+        "area_pixels": 8279
+      },
+      {
+        "id": "8",
+        "prompt": "catcher's mask",
+        "score": 0.75390625,
+        "box_xyxy": [
+          216,
+          372,
+          271,
+          431
+        ],
+        "area_pixels": 2331
+      },
+      {
+        "id": "9",
+        "prompt": "baseball glove",
+        "score": 0.65625,
+        "box_xyxy": [
+          362,
+          500,
+          402,
+          512
+        ],
+        "area_pixels": 339
+      }
+    ]
+  }
+}

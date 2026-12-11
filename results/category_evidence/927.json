@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "bus",
+    "person",
+    "car",
+    "potted plant",
+    "building",
+    "flagpole",
+    "bicycle rack",
+    "dog"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bus": "A red and white bus",
+        "person": "a person",
+        "car": null,
+        "potted plant": null,
+        "building": "a building",
+        "flagpole": null,
+        "bicycle rack": null,
+        "dog": "their dog"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": \"A red and white bus\",\n  \"person\": \"a person\",\n  \"car\": null,\n  \"potted plant\": null,\n  \"building\": \"a building\",\n  \"flagpole\": null,\n  \"bicycle rack\": null,\n  \"dog\": \"their dog\"\n}",
+          "generated_tokens": 67,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bus": "bus",
+        "person": null,
+        "car": null,
+        "potted plant": null,
+        "building": null,
+        "flagpole": null,
+        "bicycle rack": null,
+        "dog": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": \"bus\",\n  \"person\": null,\n  \"car\": null,\n  \"potted plant\": null,\n  \"building\": null,\n  \"flagpole\": null,\n  \"bicycle rack\": null,\n  \"dog\": null\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "927",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bus",
+        "label": "bus",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "potted plant",
+        "label": "potted plant",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "flagpole",
+        "label": "flagpole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bicycle rack",
+        "label": "bicycle rack",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "dog",
+        "label": "dog",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

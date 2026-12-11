@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "sky",
+    "water",
+    "hat",
+    "oar",
+    "boat",
+    "person"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sky": null,
+        "water": "on the water",
+        "hat": null,
+        "oar": null,
+        "boat": "boats",
+        "person": "people"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": null,\n  \"water\": \"on the water\",\n  \"hat\": null,\n  \"oar\": null,\n  \"boat\": \"boats\",\n  \"person\": \"people\"\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sky": "bright",
+        "water": "river",
+        "hat": null,
+        "oar": null,
+        "boat": "boats",
+        "person": "people"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": \"bright\",\n  \"water\": \"river\",\n  \"hat\": null,\n  \"oar\": null,\n  \"boat\": \"boats\",\n  \"person\": \"people\"\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "37",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "water",
+        "label": "water",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "hat",
+        "label": "hat",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "oar",
+        "label": "oar",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "boat",
+        "label": "boat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "train",
+    "sign",
+    "platform",
+    "roof"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "train": "Two trains",
+        "sign": null,
+        "platform": "station platform",
+        "roof": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"Two trains\",\n  \"sign\": null,\n  \"platform\": \"station platform\",\n  \"roof\": null\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "train": "A modern train",
+        "sign": null,
+        "platform": "station platform",
+        "roof": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"A modern train\",\n  \"sign\": null,\n  \"platform\": \"station platform\",\n  \"roof\": null\n}",
+          "generated_tokens": 32,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "791",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "train",
+        "label": "train",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "platform",
+        "label": "platform",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "roof",
+        "label": "roof",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "input": {
+    "id": "830",
+    "prompts": [
+      "television",
+      "cat",
+      "remote",
+      "dvd player",
+      "speaker",
+      "table",
+      "plant",
+      "wall"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/830.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 448,
+    "candidates": 8,
+    "count": 8,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "television",
+        "score": 0.9765625,
+        "box_xyxy": [
+          0,
+          21,
+          189,
+          448
+        ],
+        "area_pixels": 74293
+      },
+      {
+        "id": "2",
+        "prompt": "cat",
+        "score": 0.9609375,
+        "box_xyxy": [
+          237,
+          152,
+          322,
+          314
+        ],
+        "area_pixels": 10482
+      },
+      {
+        "id": "3",
+        "prompt": "plant",
+        "score": 0.95703125,
+        "box_xyxy": [
+          414,
+          0,
+          640,
+          396
+        ],
+        "area_pixels": 51872
+      },
+      {
+        "id": "4",
+        "prompt": "wall",
+        "score": 0.859375,
+        "box_xyxy": [
+          238,
+          0,
+          640,
+          448
+        ],
+        "area_pixels": 91751
+      },
+      {
+        "id": "5",
+        "prompt": "table",
+        "score": 0.76953125,
+        "box_xyxy": [
+          109,
+          364,
+          393,
+          448
+        ],
+        "area_pixels": 5671
+      },
+      {
+        "id": "6",
+        "prompt": "dvd player",
+        "score": 0.66796875,
+        "box_xyxy": [
+          184,
+          313,
+          374,
+          346
+        ],
+        "area_pixels": 5353
+      },
+      {
+        "id": "7",
+        "prompt": "dvd player",
+        "score": 0.6328125,
+        "box_xyxy": [
+          183,
+          341,
+          377,
+          366
+        ],
+        "area_pixels": 3728
+      },
+      {
+        "id": "8",
+        "prompt": "dvd player",
+        "score": 0.5546875,
+        "box_xyxy": [
+          180,
+          361,
+          368,
+          407
+        ],
+        "area_pixels": 6879
+      }
+    ]
+  }
+}

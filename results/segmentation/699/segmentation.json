@@ -1,0 +1,71 @@
+{
+  "input": {
+    "id": "699",
+    "prompts": [
+      "bird",
+      "bird feeder"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/699.jpg"
+  },
+  "target": {
+    "width": 456,
+    "height": 640,
+    "candidates": 4,
+    "count": 4,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "bird",
+        "score": 0.953125,
+        "box_xyxy": [
+          145,
+          423,
+          201,
+          529
+        ],
+        "area_pixels": 3132
+      },
+      {
+        "id": "2",
+        "prompt": "bird",
+        "score": 0.9453125,
+        "box_xyxy": [
+          207,
+          301,
+          294,
+          373
+        ],
+        "area_pixels": 3086
+      },
+      {
+        "id": "3",
+        "prompt": "bird",
+        "score": 0.9375,
+        "box_xyxy": [
+          145,
+          310,
+          188,
+          376
+        ],
+        "area_pixels": 1766
+      },
+      {
+        "id": "4",
+        "prompt": "bird feeder",
+        "score": 0.88671875,
+        "box_xyxy": [
+          187,
+          51,
+          264,
+          497
+        ],
+        "area_pixels": 27330
+      }
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "input": {
+    "id": "148",
+    "prompts": [
+      "person",
+      "surfboard",
+      "wetsuit",
+      "river",
+      "water",
+      "leash"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/148.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 6,
+    "count": 5,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.9765625,
+        "box_xyxy": [
+          251,
+          124,
+          383,
+          318
+        ],
+        "area_pixels": 8097
+      },
+      {
+        "id": "2",
+        "prompt": "surfboard",
+        "score": 0.9609375,
+        "box_xyxy": [
+          296,
+          267,
+          389,
+          357
+        ],
+        "area_pixels": 2797
+      },
+      {
+        "id": "3",
+        "prompt": "wetsuit",
+        "score": 0.875,
+        "box_xyxy": [
+          270,
+          144,
+          377,
+          296
+        ],
+        "area_pixels": 5888
+      },
+      {
+        "id": "4",
+        "prompt": "water",
+        "score": 0.87109375,
+        "box_xyxy": [
+          15,
+          15,
+          626,
+          422
+        ],
+        "area_pixels": 207338
+      },
+      {
+        "id": "5",
+        "prompt": "leash",
+        "score": 0.65625,
+        "box_xyxy": [
+          365,
+          176,
+          458,
+          267
+        ],
+        "area_pixels": 796
+      }
+    ]
+  }
+}

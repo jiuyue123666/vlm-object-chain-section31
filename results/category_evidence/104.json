@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "train",
+    "suitcase",
+    "sign",
+    "platform"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": null,
+        "train": "train",
+        "suitcase": null,
+        "sign": "Perron C.",
+        "platform": "platform"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": null,\n  \"train\": \"train\",\n  \"suitcase\": null,\n  \"sign\": \"Perron C.\",\n  \"platform\": \"platform\"\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": null,
+        "train": "A sleek black train",
+        "suitcase": null,
+        "sign": null,
+        "platform": "a bustling station platform"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": null,\n  \"train\": \"A sleek black train\",\n  \"suitcase\": null,\n  \"sign\": null,\n  \"platform\": \"a bustling station platform\"\n}",
+          "generated_tokens": 42,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "104",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "train",
+        "label": "train",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "suitcase",
+        "label": "suitcase",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "platform",
+        "label": "platform",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

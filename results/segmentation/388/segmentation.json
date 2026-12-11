@@ -1,0 +1,135 @@
+{
+  "input": {
+    "id": "388",
+    "prompts": [
+      "dog",
+      "suitcase",
+      "pillow",
+      "cup",
+      "plate",
+      "blanket"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/388.jpg"
+  },
+  "target": {
+    "width": 500,
+    "height": 347,
+    "candidates": 9,
+    "count": 9,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "dog",
+        "score": 0.95703125,
+        "box_xyxy": [
+          25,
+          76,
+          368,
+          341
+        ],
+        "area_pixels": 49236
+      },
+      {
+        "id": "2",
+        "prompt": "suitcase",
+        "score": 0.94921875,
+        "box_xyxy": [
+          115,
+          1,
+          454,
+          188
+        ],
+        "area_pixels": 13565
+      },
+      {
+        "id": "3",
+        "prompt": "cup",
+        "score": 0.9375,
+        "box_xyxy": [
+          465,
+          140,
+          498,
+          197
+        ],
+        "area_pixels": 1487
+      },
+      {
+        "id": "4",
+        "prompt": "plate",
+        "score": 0.9296875,
+        "box_xyxy": [
+          448,
+          114,
+          498,
+          153
+        ],
+        "area_pixels": 872
+      },
+      {
+        "id": "5",
+        "prompt": "dog",
+        "score": 0.91796875,
+        "box_xyxy": [
+          262,
+          30,
+          441,
+          121
+        ],
+        "area_pixels": 8790
+      },
+      {
+        "id": "6",
+        "prompt": "pillow",
+        "score": 0.828125,
+        "box_xyxy": [
+          3,
+          154,
+          396,
+          327
+        ],
+        "area_pixels": 19908
+      },
+      {
+        "id": "7",
+        "prompt": "blanket",
+        "score": 0.7265625,
+        "box_xyxy": [
+          315,
+          54,
+          448,
+          134
+        ],
+        "area_pixels": 5205
+      },
+      {
+        "id": "8",
+        "prompt": "pillow",
+        "score": 0.64453125,
+        "box_xyxy": [
+          170,
+          2,
+          277,
+          93
+        ],
+        "area_pixels": 6146
+      },
+      {
+        "id": "9",
+        "prompt": "blanket",
+        "score": 0.51171875,
+        "box_xyxy": [
+          2,
+          3,
+          76,
+          182
+        ],
+        "area_pixels": 9592
+      }
+    ]
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "input": {
+    "id": "501",
+    "prompts": [
+      "pizza",
+      "plate",
+      "tablecloth",
+      "person"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/501.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 400,
+    "candidates": 13,
+    "count": 13,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "pizza",
+        "score": 0.96875,
+        "box_xyxy": [
+          32,
+          102,
+          640,
+          331
+        ],
+        "area_pixels": 109410
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.95703125,
+        "box_xyxy": [
+          76,
+          0,
+          379,
+          134
+        ],
+        "area_pixels": 30034
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.94140625,
+        "box_xyxy": [
+          467,
+          0,
+          640,
+          156
+        ],
+        "area_pixels": 19454
+      },
+      {
+        "id": "4",
+        "prompt": "person",
+        "score": 0.890625,
+        "box_xyxy": [
+          33,
+          0,
+          95,
+          137
+        ],
+        "area_pixels": 3789
+      },
+      {
+        "id": "5",
+        "prompt": "plate",
+        "score": 0.84765625,
+        "box_xyxy": [
+          14,
+          187,
+          640,
+          354
+        ],
+        "area_pixels": 20260
+      },
+      {
+        "id": "6",
+        "prompt": "person",
+        "score": 0.84765625,
+        "box_xyxy": [
+          371,
+          0,
+          495,
+          73
+        ],
+        "area_pixels": 6935
+      },
+      {
+        "id": "7",
+        "prompt": "person",
+        "score": 0.74609375,
+        "box_xyxy": [
+          353,
+          0,
+          388,
+          43
+        ],
+        "area_pixels": 775
+      },
+      {
+        "id": "8",
+        "prompt": "person",
+        "score": 0.7109375,
+        "box_xyxy": [
+          0,
+          0,
+          58,
+          87
+        ],
+        "area_pixels": 2934
+      },
+      {
+        "id": "9",
+        "prompt": "tablecloth",
+        "score": 0.62890625,
+        "box_xyxy": [
+          52,
+          311,
+          616,
+          400
+        ],
+        "area_pixels": 26370
+      },
+      {
+        "id": "10",
+        "prompt": "person",
+        "score": 0.61328125,
+        "box_xyxy": [
+          488,
+          0,
+          514,
+          25
+        ],
+        "area_pixels": 484
+      },
+      {
+        "id": "11",
+        "prompt": "person",
+        "score": 0.58984375,
+        "box_xyxy": [
+          72,
+          0,
+          99,
+          25
+        ],
+        "area_pixels": 464
+      },
+      {
+        "id": "12",
+        "prompt": "person",
+        "score": 0.56640625,
+        "box_xyxy": [
+          0,
+          0,
+          58,
+          218
+        ],
+        "area_pixels": 4269
+      },
+      {
+        "id": "13",
+        "prompt": "person",
+        "score": 0.5546875,
+        "box_xyxy": [
+          20,
+          11,
+          40,
+          32
+        ],
+        "area_pixels": 257
+      }
+    ]
+  }
+}

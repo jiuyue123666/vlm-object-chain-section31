@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "plate",
+    "person",
+    "pizza",
+    "fork",
+    "table",
+    "glass",
+    "food"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "plate": "another plate",
+        "person": "A person",
+        "pizza": "pizza",
+        "fork": null,
+        "table": "a table",
+        "glass": "a glass",
+        "food": "food"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": \"another plate\",\n  \"person\": \"A person\",\n  \"pizza\": \"pizza\",\n  \"fork\": null,\n  \"table\": \"a table\",\n  \"glass\": \"a glass\",\n  \"food\": \"food\"\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "plate": "a plate",
+        "person": "A person",
+        "pizza": "pizza",
+        "fork": "fork",
+        "table": "restaurant table",
+        "glass": null,
+        "food": "pizza"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": \"a plate\",\n  \"person\": \"A person\",\n  \"pizza\": \"pizza\",\n  \"fork\": \"fork\",\n  \"table\": \"restaurant table\",\n  \"glass\": null,\n  \"food\": \"pizza\"\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "755",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pizza",
+        "label": "pizza",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "fork",
+        "label": "fork",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "glass",
+        "label": "glass",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "food",
+        "label": "food",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

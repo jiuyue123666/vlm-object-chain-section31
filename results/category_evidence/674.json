@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "baby elephant",
+    "elephant",
+    "tree branch"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "baby elephant": "calf",
+        "elephant": "elephant",
+        "tree branch": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"baby elephant\": \"calf\",\n  \"elephant\": \"elephant\",\n  \"tree branch\": null\n}",
+          "generated_tokens": 28,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "baby elephant": null,
+        "elephant": "A group of elephants",
+        "tree branch": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"baby elephant\": null,\n  \"elephant\": \"A group of elephants\",\n  \"tree branch\": null\n}",
+          "generated_tokens": 28,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "674",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "baby elephant",
+        "label": "baby elephant",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "elephant",
+        "label": "elephant",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tree branch",
+        "label": "tree branch",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

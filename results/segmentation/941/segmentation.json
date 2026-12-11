@@ -1,0 +1,220 @@
+{
+  "input": {
+    "id": "941",
+    "prompts": [
+      "person",
+      "couch",
+      "laptop",
+      "remote",
+      "wii controller",
+      "wall",
+      "window"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/941.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 18,
+    "count": 16,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.9765625,
+        "box_xyxy": [
+          253,
+          42,
+          526,
+          426
+        ],
+        "area_pixels": 40165
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.97265625,
+        "box_xyxy": [
+          10,
+          122,
+          296,
+          426
+        ],
+        "area_pixels": 48777
+      },
+      {
+        "id": "3",
+        "prompt": "laptop",
+        "score": 0.96484375,
+        "box_xyxy": [
+          452,
+          244,
+          590,
+          337
+        ],
+        "area_pixels": 7261
+      },
+      {
+        "id": "4",
+        "prompt": "couch",
+        "score": 0.94140625,
+        "box_xyxy": [
+          381,
+          186,
+          640,
+          426
+        ],
+        "area_pixels": 33610
+      },
+      {
+        "id": "5",
+        "prompt": "window",
+        "score": 0.83984375,
+        "box_xyxy": [
+          205,
+          0,
+          373,
+          223
+        ],
+        "area_pixels": 25140
+      },
+      {
+        "id": "6",
+        "prompt": "wall",
+        "score": 0.828125,
+        "box_xyxy": [
+          435,
+          0,
+          640,
+          211
+        ],
+        "area_pixels": 32933
+      },
+      {
+        "id": "7",
+        "prompt": "window",
+        "score": 0.80859375,
+        "box_xyxy": [
+          0,
+          0,
+          102,
+          262
+        ],
+        "area_pixels": 21633
+      },
+      {
+        "id": "8",
+        "prompt": "couch",
+        "score": 0.77734375,
+        "box_xyxy": [
+          168,
+          155,
+          351,
+          427
+        ],
+        "area_pixels": 17468
+      },
+      {
+        "id": "9",
+        "prompt": "remote",
+        "score": 0.7421875,
+        "box_xyxy": [
+          504,
+          143,
+          521,
+          170
+        ],
+        "area_pixels": 247
+      },
+      {
+        "id": "10",
+        "prompt": "wii controller",
+        "score": 0.7421875,
+        "box_xyxy": [
+          491,
+          143,
+          520,
+          191
+        ],
+        "area_pixels": 520
+      },
+      {
+        "id": "11",
+        "prompt": "remote",
+        "score": 0.7265625,
+        "box_xyxy": [
+          490,
+          175,
+          515,
+          191
+        ],
+        "area_pixels": 278
+      },
+      {
+        "id": "12",
+        "prompt": "remote",
+        "score": 0.7109375,
+        "box_xyxy": [
+          262,
+          178,
+          288,
+          201
+        ],
+        "area_pixels": 452
+      },
+      {
+        "id": "13",
+        "prompt": "wii controller",
+        "score": 0.65625,
+        "box_xyxy": [
+          262,
+          178,
+          288,
+          253
+        ],
+        "area_pixels": 617
+      },
+      {
+        "id": "14",
+        "prompt": "wall",
+        "score": 0.58203125,
+        "box_xyxy": [
+          104,
+          0,
+          204,
+          168
+        ],
+        "area_pixels": 14799
+      },
+      {
+        "id": "15",
+        "prompt": "wall",
+        "score": 0.5546875,
+        "box_xyxy": [
+          0,
+          0,
+          434,
+          311
+        ],
+        "area_pixels": 18956
+      },
+      {
+        "id": "16",
+        "prompt": "wall",
+        "score": 0.53515625,
+        "box_xyxy": [
+          374,
+          0,
+          434,
+          109
+        ],
+        "area_pixels": 3805
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "donut",
+    "cup",
+    "napkin"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "donut": "A glazed donut",
+        "cup": "a cup of coffee",
+        "napkin": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"donut\": \"A glazed donut\",\n  \"cup\": \"a cup of coffee\",\n  \"napkin\": null\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "donut": "powdered sugar-covered donuts",
+        "cup": null,
+        "napkin": null
+      },
+      "attempts": [
+        {
+          "text": "{\"donut\":\"powdered sugar-covered donuts\",\"cup\":null,\"napkin\":null}",
+          "generated_tokens": 22,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "134",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "donut",
+        "label": "donut",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cup",
+        "label": "cup",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "napkin",
+        "label": "napkin",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

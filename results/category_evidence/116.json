@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "stop sign",
+    "shopping cart",
+    "tree",
+    "sidewalk",
+    "street"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "stop sign": "stop sign",
+        "shopping cart": "shopping cart",
+        "tree": "trees",
+        "sidewalk": null,
+        "street": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"stop sign\": \"stop sign\",\n  \"shopping cart\": \"shopping cart\",\n  \"tree\": \"trees\",\n  \"sidewalk\": null,\n  \"street\": null\n}",
+          "generated_tokens": 42,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "stop sign": "\"STOP\"",
+        "shopping cart": "shopping carts",
+        "tree": "autumn-colored trees",
+        "sidewalk": null,
+        "street": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"stop sign\": \"\\\"STOP\\\"\",\n  \"shopping cart\": \"shopping carts\",\n  \"tree\": \"autumn-colored trees\",\n  \"sidewalk\": null,\n  \"street\": null\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "116",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "stop sign",
+        "label": "stop sign",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "shopping cart",
+        "label": "shopping cart",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "street",
+        "label": "street",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

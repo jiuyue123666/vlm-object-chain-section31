@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "street",
+    "car",
+    "sign",
+    "traffic light",
+    "tree",
+    "mountain",
+    "sidewalk",
+    "building"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "street": "A small town street",
+        "car": "cars",
+        "sign": null,
+        "traffic light": "traffic lights",
+        "tree": null,
+        "mountain": "mountains",
+        "sidewalk": null,
+        "building": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"street\": \"A small town street\",\n  \"car\": \"cars\",\n  \"sign\": null,\n  \"traffic light\": \"traffic lights\",\n  \"tree\": null,\n  \"mountain\": \"mountains\",\n  \"sidewalk\": null,\n  \"building\": null\n}",
+          "generated_tokens": 64,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "street": "A street scene",
+        "car": "cars",
+        "sign": null,
+        "traffic light": null,
+        "tree": null,
+        "mountain": "mountains",
+        "sidewalk": null,
+        "building": "buildings"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"street\": \"A street scene\",\n  \"car\": \"cars\",\n  \"sign\": null,\n  \"traffic light\": null,\n  \"tree\": null,\n  \"mountain\": \"mountains\",\n  \"sidewalk\": null,\n  \"building\": \"buildings\"\n}",
+          "generated_tokens": 63,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "702",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "street",
+        "label": "street",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "traffic light",
+        "label": "traffic light",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "mountain",
+        "label": "mountain",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

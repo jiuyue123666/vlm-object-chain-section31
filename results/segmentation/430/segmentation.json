@@ -1,0 +1,245 @@
+{
+  "input": {
+    "id": "430",
+    "prompts": [
+      "building",
+      "signboard",
+      "door",
+      "plant",
+      "trashcan",
+      "airconditioner",
+      "sidewalk",
+      "pole"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/430.jpg"
+  },
+  "target": {
+    "width": 500,
+    "height": 333,
+    "candidates": 18,
+    "count": 18,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "airconditioner",
+        "score": 0.953125,
+        "box_xyxy": [
+          175,
+          238,
+          220,
+          272
+        ],
+        "area_pixels": 1390
+      },
+      {
+        "id": "2",
+        "prompt": "trashcan",
+        "score": 0.91796875,
+        "box_xyxy": [
+          376,
+          249,
+          413,
+          299
+        ],
+        "area_pixels": 1575
+      },
+      {
+        "id": "3",
+        "prompt": "sidewalk",
+        "score": 0.90625,
+        "box_xyxy": [
+          0,
+          250,
+          500,
+          330
+        ],
+        "area_pixels": 10553
+      },
+      {
+        "id": "4",
+        "prompt": "pole",
+        "score": 0.80078125,
+        "box_xyxy": [
+          63,
+          0,
+          73,
+          262
+        ],
+        "area_pixels": 1650
+      },
+      {
+        "id": "5",
+        "prompt": "building",
+        "score": 0.78515625,
+        "box_xyxy": [
+          77,
+          0,
+          454,
+          278
+        ],
+        "area_pixels": 84884
+      },
+      {
+        "id": "6",
+        "prompt": "plant",
+        "score": 0.75,
+        "box_xyxy": [
+          348,
+          232,
+          386,
+          270
+        ],
+        "area_pixels": 835
+      },
+      {
+        "id": "7",
+        "prompt": "door",
+        "score": 0.7265625,
+        "box_xyxy": [
+          262,
+          169,
+          360,
+          278
+        ],
+        "area_pixels": 9205
+      },
+      {
+        "id": "8",
+        "prompt": "signboard",
+        "score": 0.72265625,
+        "box_xyxy": [
+          172,
+          55,
+          401,
+          151
+        ],
+        "area_pixels": 17811
+      },
+      {
+        "id": "9",
+        "prompt": "plant",
+        "score": 0.72265625,
+        "box_xyxy": [
+          25,
+          143,
+          86,
+          232
+        ],
+        "area_pixels": 2770
+      },
+      {
+        "id": "10",
+        "prompt": "building",
+        "score": 0.6953125,
+        "box_xyxy": [
+          0,
+          0,
+          87,
+          178
+        ],
+        "area_pixels": 10399
+      },
+      {
+        "id": "11",
+        "prompt": "signboard",
+        "score": 0.6953125,
+        "box_xyxy": [
+          45,
+          98,
+          73,
+          165
+        ],
+        "area_pixels": 1159
+      },
+      {
+        "id": "12",
+        "prompt": "plant",
+        "score": 0.69140625,
+        "box_xyxy": [
+          474,
+          245,
+          500,
+          286
+        ],
+        "area_pixels": 578
+      },
+      {
+        "id": "13",
+        "prompt": "plant",
+        "score": 0.6640625,
+        "box_xyxy": [
+          377,
+          156,
+          403,
+          182
+        ],
+        "area_pixels": 537
+      },
+      {
+        "id": "14",
+        "prompt": "plant",
+        "score": 0.63671875,
+        "box_xyxy": [
+          342,
+          166,
+          403,
+          244
+        ],
+        "area_pixels": 2104
+      },
+      {
+        "id": "15",
+        "prompt": "plant",
+        "score": 0.6015625,
+        "box_xyxy": [
+          342,
+          162,
+          403,
+          269
+        ],
+        "area_pixels": 2990
+      },
+      {
+        "id": "16",
+        "prompt": "signboard",
+        "score": 0.578125,
+        "box_xyxy": [
+          316,
+          214,
+          335,
+          241
+        ],
+        "area_pixels": 506
+      },
+      {
+        "id": "17",
+        "prompt": "signboard",
+        "score": 0.5625,
+        "box_xyxy": [
+          213,
+          166,
+          234,
+          184
+        ],
+        "area_pixels": 344
+      },
+      {
+        "id": "18",
+        "prompt": "door",
+        "score": 0.52734375,
+        "box_xyxy": [
+          412,
+          155,
+          421,
+          258
+        ],
+        "area_pixels": 781
+      }
+    ]
+  }
+}

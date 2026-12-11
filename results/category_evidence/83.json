@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "duck"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "duck": null
+      },
+      "attempts": [
+        {
+          "text": "{\"duck\":null}",
+          "generated_tokens": 6,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "duck": null
+      },
+      "attempts": [
+        {
+          "text": "{\"duck\":null}",
+          "generated_tokens": 6,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "83",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "duck",
+        "label": "duck",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "cat",
+    "window",
+    "porch"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cat": "A cat",
+        "window": "windowsill",
+        "porch": "wooden deck and railing"
+      },
+      "attempts": [
+        {
+          "text": "{\"cat\":\"A cat\",\"window\":\"windowsill\",\"porch\":\"wooden deck and railing\"}",
+          "generated_tokens": 21,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cat": "A spotted cat",
+        "window": null,
+        "porch": null
+      },
+      "attempts": [
+        {
+          "text": "{\"cat\":\"A spotted cat\",\"window\":null,\"porch\":null}",
+          "generated_tokens": 17,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "341",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "porch",
+        "label": "porch",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

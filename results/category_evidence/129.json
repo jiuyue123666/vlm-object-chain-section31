@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "flag",
+    "statue",
+    "person",
+    "streetlight",
+    "tram",
+    "building",
+    "pole",
+    "track"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "flag": null,
+        "statue": null,
+        "person": "people",
+        "streetlight": null,
+        "tram": "blue and cream tram numbered 169",
+        "building": "historic buildings",
+        "pole": null,
+        "track": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"flag\": null,\n  \"statue\": null,\n  \"person\": \"people\",\n  \"streetlight\": null,\n  \"tram\": \"blue and cream tram numbered 169\",\n  \"building\": \"historic buildings\",\n  \"pole\": null,\n  \"track\": null\n}",
+          "generated_tokens": 65,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "flag": null,
+        "statue": null,
+        "person": null,
+        "streetlight": "illuminated by streetlights",
+        "tram": "A blue tram",
+        "building": null,
+        "pole": null,
+        "track": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"flag\": null,\n  \"statue\": null,\n  \"person\": null,\n  \"streetlight\": \"illuminated by streetlights\",\n  \"tram\": \"A blue tram\",\n  \"building\": null,\n  \"pole\": null,\n  \"track\": null\n}",
+          "generated_tokens": 62,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "129",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "flag",
+        "label": "flag",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "statue",
+        "label": "statue",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "streetlight",
+        "label": "streetlight",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "tram",
+        "label": "tram",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "track",
+        "label": "track",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

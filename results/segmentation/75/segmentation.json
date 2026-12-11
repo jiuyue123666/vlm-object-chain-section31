@@ -1,0 +1,161 @@
+{
+  "input": {
+    "id": "75",
+    "prompts": [
+      "bridge",
+      "train",
+      "car",
+      "railway",
+      "sign",
+      "barrier",
+      "track",
+      "platform"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/75.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 12,
+    "count": 11,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "car",
+        "score": 0.9296875,
+        "box_xyxy": [
+          0,
+          258,
+          297,
+          480
+        ],
+        "area_pixels": 52799
+      },
+      {
+        "id": "2",
+        "prompt": "car",
+        "score": 0.890625,
+        "box_xyxy": [
+          187,
+          264,
+          224,
+          295
+        ],
+        "area_pixels": 645
+      },
+      {
+        "id": "3",
+        "prompt": "train",
+        "score": 0.8515625,
+        "box_xyxy": [
+          224,
+          189,
+          446,
+          348
+        ],
+        "area_pixels": 18849
+      },
+      {
+        "id": "4",
+        "prompt": "car",
+        "score": 0.8515625,
+        "box_xyxy": [
+          246,
+          255,
+          286,
+          285
+        ],
+        "area_pixels": 755
+      },
+      {
+        "id": "5",
+        "prompt": "car",
+        "score": 0.73046875,
+        "box_xyxy": [
+          190,
+          273,
+          212,
+          303
+        ],
+        "area_pixels": 243
+      },
+      {
+        "id": "6",
+        "prompt": "sign",
+        "score": 0.7109375,
+        "box_xyxy": [
+          308,
+          268,
+          327,
+          286
+        ],
+        "area_pixels": 304
+      },
+      {
+        "id": "7",
+        "prompt": "sign",
+        "score": 0.6796875,
+        "box_xyxy": [
+          253,
+          162,
+          310,
+          178
+        ],
+        "area_pixels": 846
+      },
+      {
+        "id": "8",
+        "prompt": "sign",
+        "score": 0.56640625,
+        "box_xyxy": [
+          523,
+          288,
+          546,
+          317
+        ],
+        "area_pixels": 565
+      },
+      {
+        "id": "9",
+        "prompt": "sign",
+        "score": 0.546875,
+        "box_xyxy": [
+          185,
+          217,
+          194,
+          227
+        ],
+        "area_pixels": 73
+      },
+      {
+        "id": "10",
+        "prompt": "barrier",
+        "score": 0.53515625,
+        "box_xyxy": [
+          309,
+          325,
+          640,
+          479
+        ],
+        "area_pixels": 18664
+      },
+      {
+        "id": "11",
+        "prompt": "train",
+        "score": 0.53125,
+        "box_xyxy": [
+          323,
+          244,
+          446,
+          348
+        ],
+        "area_pixels": 10508
+      }
+    ]
+  }
+}

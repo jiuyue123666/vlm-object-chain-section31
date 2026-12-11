@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "vase",
+    "blinds"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "vase": "A vase",
+        "blinds": "blinds"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"vase\": \"A vase\",\n  \"blinds\": \"blinds\"\n}",
+          "generated_tokens": 21,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "vase": "A vase",
+        "blinds": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"vase\": \"A vase\",\n  \"blinds\": null\n}",
+          "generated_tokens": 19,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "697",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "vase",
+        "label": "vase",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "blinds",
+        "label": "blinds",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

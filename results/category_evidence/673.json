@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "spoon",
+    "person",
+    "bowl"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "spoon": null,
+        "person": "A woman and child",
+        "bowl": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"spoon\": null,\n  \"person\": \"A woman and child\",\n  \"bowl\": null\n}",
+          "generated_tokens": 27,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "spoon": null,
+        "person": "child",
+        "bowl": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"spoon\": null,\n  \"person\": \"child\",\n  \"bowl\": null\n}",
+          "generated_tokens": 24,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "673",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "spoon",
+        "label": "spoon",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bowl",
+        "label": "bowl",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

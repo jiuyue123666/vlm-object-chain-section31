@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "boat"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "boat": "An old, weathered boat"
+      },
+      "attempts": [
+        {
+          "text": "{\"boat\":\"An old, weathered boat\"}",
+          "generated_tokens": 11,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "boat": "A weathered boat"
+      },
+      "attempts": [
+        {
+          "text": "{\"boat\":\"A weathered boat\"}",
+          "generated_tokens": 9,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "363",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "boat",
+        "label": "boat",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

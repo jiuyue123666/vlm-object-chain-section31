@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "elephant",
+    "bird",
+    "fence",
+    "people"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "elephant": "an elephant",
+        "bird": "a bird",
+        "fence": null,
+        "people": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"elephant\": \"an elephant\",\n  \"bird\": \"a bird\",\n  \"fence\": null,\n  \"people\": null\n}",
+          "generated_tokens": 33,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "elephant": "elephants",
+        "bird": null,
+        "fence": null,
+        "people": "person"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"elephant\": \"elephants\",\n  \"bird\": null,\n  \"fence\": null,\n  \"people\": \"person\"\n}",
+          "generated_tokens": 32,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "529",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "elephant",
+        "label": "elephant",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bird",
+        "label": "bird",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "people",
+        "label": "people",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

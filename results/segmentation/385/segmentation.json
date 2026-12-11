@@ -1,0 +1,47 @@
+{
+  "input": {
+    "id": "385",
+    "prompts": [
+      "toilet",
+      "trash can"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/385.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 2,
+    "count": 2,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "trash can",
+        "score": 0.94921875,
+        "box_xyxy": [
+          363,
+          388,
+          457,
+          542
+        ],
+        "area_pixels": 11225
+      },
+      {
+        "id": "2",
+        "prompt": "toilet",
+        "score": 0.90625,
+        "box_xyxy": [
+          63,
+          100,
+          388,
+          598
+        ],
+        "area_pixels": 95230
+      }
+    ]
+  }
+}

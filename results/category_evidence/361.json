@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "fighter jet"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "fighter jet": "fighter jets"
+      },
+      "attempts": [
+        {
+          "text": "{\"fighter jet\": \"fighter jets\"}",
+          "generated_tokens": 9,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "fighter jet": null
+      },
+      "attempts": [
+        {
+          "text": "{\"fighter jet\":null}",
+          "generated_tokens": 7,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "361",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "fighter jet",
+        "label": "fighter jet",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "input": {
+    "id": "729",
+    "prompts": [
+      "skateboard",
+      "ramp",
+      "wall",
+      "brick wall",
+      "graffiti"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/729.jpg"
+  },
+  "target": {
+    "width": 425,
+    "height": 640,
+    "candidates": 9,
+    "count": 8,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "ramp",
+        "score": 0.94921875,
+        "box_xyxy": [
+          0,
+          432,
+          407,
+          640
+        ],
+        "area_pixels": 53577
+      },
+      {
+        "id": "2",
+        "prompt": "skateboard",
+        "score": 0.88671875,
+        "box_xyxy": [
+          186,
+          396,
+          240,
+          519
+        ],
+        "area_pixels": 3521
+      },
+      {
+        "id": "3",
+        "prompt": "graffiti",
+        "score": 0.77734375,
+        "box_xyxy": [
+          43,
+          256,
+          354,
+          486
+        ],
+        "area_pixels": 35526
+      },
+      {
+        "id": "4",
+        "prompt": "wall",
+        "score": 0.74609375,
+        "box_xyxy": [
+          0,
+          38,
+          354,
+          507
+        ],
+        "area_pixels": 91219
+      },
+      {
+        "id": "5",
+        "prompt": "brick wall",
+        "score": 0.7421875,
+        "box_xyxy": [
+          342,
+          35,
+          425,
+          557
+        ],
+        "area_pixels": 35313
+      },
+      {
+        "id": "6",
+        "prompt": "graffiti",
+        "score": 0.69921875,
+        "box_xyxy": [
+          0,
+          211,
+          87,
+          291
+        ],
+        "area_pixels": 2446
+      },
+      {
+        "id": "7",
+        "prompt": "graffiti",
+        "score": 0.6953125,
+        "box_xyxy": [
+          91,
+          132,
+          208,
+          276
+        ],
+        "area_pixels": 7933
+      },
+      {
+        "id": "8",
+        "prompt": "graffiti",
+        "score": 0.69140625,
+        "box_xyxy": [
+          0,
+          308,
+          31,
+          438
+        ],
+        "area_pixels": 1675
+      }
+    ]
+  }
+}

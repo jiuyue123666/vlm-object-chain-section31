@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "pizza",
+    "person",
+    "plate",
+    "tablecloth"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "pizza": "A large pizza with tomato sauce, cheese, and toppings",
+        "person": null,
+        "plate": null,
+        "tablecloth": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"pizza\": \"A large pizza with tomato sauce, cheese, and toppings\",\n  \"person\": null,\n  \"plate\": null,\n  \"tablecloth\": null\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "pizza": "slice of pizza",
+        "person": null,
+        "plate": null,
+        "tablecloth": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"pizza\": \"slice of pizza\",\n  \"person\": null,\n  \"plate\": null,\n  \"tablecloth\": null\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "501",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "pizza",
+        "label": "pizza",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tablecloth",
+        "label": "tablecloth",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

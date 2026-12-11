@@ -1,0 +1,208 @@
+{
+  "input": {
+    "id": "726",
+    "prompts": [
+      "cat",
+      "drawer",
+      "folder",
+      "book",
+      "closet",
+      "box",
+      "shelf"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/726.jpg"
+  },
+  "target": {
+    "width": 423,
+    "height": 640,
+    "candidates": 16,
+    "count": 15,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "cat",
+        "score": 0.95703125,
+        "box_xyxy": [
+          51,
+          151,
+          286,
+          638
+        ],
+        "area_pixels": 59371
+      },
+      {
+        "id": "2",
+        "prompt": "drawer",
+        "score": 0.8828125,
+        "box_xyxy": [
+          0,
+          177,
+          122,
+          501
+        ],
+        "area_pixels": 23137
+      },
+      {
+        "id": "3",
+        "prompt": "box",
+        "score": 0.82421875,
+        "box_xyxy": [
+          332,
+          223,
+          398,
+          283
+        ],
+        "area_pixels": 3426
+      },
+      {
+        "id": "4",
+        "prompt": "book",
+        "score": 0.68359375,
+        "box_xyxy": [
+          0,
+          56,
+          152,
+          86
+        ],
+        "area_pixels": 2524
+      },
+      {
+        "id": "5",
+        "prompt": "book",
+        "score": 0.6796875,
+        "box_xyxy": [
+          0,
+          0,
+          156,
+          26
+        ],
+        "area_pixels": 2124
+      },
+      {
+        "id": "6",
+        "prompt": "book",
+        "score": 0.6484375,
+        "box_xyxy": [
+          0,
+          12,
+          157,
+          48
+        ],
+        "area_pixels": 2375
+      },
+      {
+        "id": "7",
+        "prompt": "drawer",
+        "score": 0.6328125,
+        "box_xyxy": [
+          158,
+          388,
+          380,
+          638
+        ],
+        "area_pixels": 18293
+      },
+      {
+        "id": "8",
+        "prompt": "book",
+        "score": 0.625,
+        "box_xyxy": [
+          0,
+          88,
+          145,
+          113
+        ],
+        "area_pixels": 1963
+      },
+      {
+        "id": "9",
+        "prompt": "book",
+        "score": 0.6171875,
+        "box_xyxy": [
+          0,
+          83,
+          148,
+          110
+        ],
+        "area_pixels": 1856
+      },
+      {
+        "id": "10",
+        "prompt": "book",
+        "score": 0.60546875,
+        "box_xyxy": [
+          0,
+          71,
+          132,
+          93
+        ],
+        "area_pixels": 1712
+      },
+      {
+        "id": "11",
+        "prompt": "book",
+        "score": 0.6015625,
+        "box_xyxy": [
+          0,
+          44,
+          163,
+          74
+        ],
+        "area_pixels": 1901
+      },
+      {
+        "id": "12",
+        "prompt": "book",
+        "score": 0.578125,
+        "box_xyxy": [
+          0,
+          27,
+          166,
+          72
+        ],
+        "area_pixels": 3142
+      },
+      {
+        "id": "13",
+        "prompt": "closet",
+        "score": 0.578125,
+        "box_xyxy": [
+          235,
+          0,
+          423,
+          327
+        ],
+        "area_pixels": 33435
+      },
+      {
+        "id": "14",
+        "prompt": "drawer",
+        "score": 0.5390625,
+        "box_xyxy": [
+          0,
+          388,
+          380,
+          638
+        ],
+        "area_pixels": 24625
+      },
+      {
+        "id": "15",
+        "prompt": "book",
+        "score": 0.53515625,
+        "box_xyxy": [
+          0,
+          98,
+          136,
+          118
+        ],
+        "area_pixels": 1494
+      }
+    ]
+  }
+}

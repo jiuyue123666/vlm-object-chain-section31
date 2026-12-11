@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "cow",
+    "house",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cow": "Cows",
+        "house": "houses",
+        "tree": "trees"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cow\": \"Cows\",\n  \"house\": \"houses\",\n  \"tree\": \"trees\"\n}",
+          "generated_tokens": 25,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cow": "cows",
+        "house": "house",
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cow\": \"cows\",\n  \"house\": \"house\",\n  \"tree\": null\n}",
+          "generated_tokens": 24,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "517",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "cow",
+        "label": "cow",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "house",
+        "label": "house",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

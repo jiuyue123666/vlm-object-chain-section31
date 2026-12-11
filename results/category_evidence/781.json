@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "motorcycle",
+    "car",
+    "tree",
+    "street",
+    "building"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "motorcycle": "classic black and chrome motorcycle",
+        "car": null,
+        "tree": "trees",
+        "street": "city street",
+        "building": "buildings"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"motorcycle\": \"classic black and chrome motorcycle\",\n  \"car\": null,\n  \"tree\": \"trees\",\n  \"street\": \"city street\",\n  \"building\": \"buildings\"\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "motorcycle": "A vintage motorcycle",
+        "car": "a car",
+        "tree": "trees",
+        "street": "a street",
+        "building": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"motorcycle\": \"A vintage motorcycle\",\n  \"car\": \"a car\",\n  \"tree\": \"trees\",\n  \"street\": \"a street\",\n  \"building\": null\n}",
+          "generated_tokens": 42,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "781",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "motorcycle",
+        "label": "motorcycle",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "street",
+        "label": "street",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

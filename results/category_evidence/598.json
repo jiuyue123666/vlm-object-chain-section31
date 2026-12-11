@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "fries",
+    "paper tray",
+    "hot dog",
+    "bun",
+    "cheese"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "fries": "fries",
+        "paper tray": null,
+        "hot dog": "hot dog",
+        "bun": null,
+        "cheese": "cheese"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"fries\": \"fries\",\n  \"paper tray\": null,\n  \"hot dog\": \"hot dog\",\n  \"bun\": null,\n  \"cheese\": \"cheese\"\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "fries": "fries",
+        "paper tray": null,
+        "hot dog": "gourmet hot dog",
+        "bun": null,
+        "cheese": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"fries\": \"fries\",\n  \"paper tray\": null,\n  \"hot dog\": \"gourmet hot dog\",\n  \"bun\": null,\n  \"cheese\": null\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "598",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "fries",
+        "label": "fries",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "paper tray",
+        "label": "paper tray",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "hot dog",
+        "label": "hot dog",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bun",
+        "label": "bun",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cheese",
+        "label": "cheese",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

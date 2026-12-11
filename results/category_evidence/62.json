@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "elephant",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "elephant": "An elephant",
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\"elephant\":\"An elephant\",\"tree\":null}",
+          "generated_tokens": 12,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "elephant": "A large elephant",
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\"elephant\":\"A large elephant\",\"tree\":null}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "62",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "elephant",
+        "label": "elephant",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

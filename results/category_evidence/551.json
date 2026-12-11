@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "flower",
+    "ribbon",
+    "tag",
+    "clip",
+    "label",
+    "table"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "flower": "A vibrant yellow dahlia",
+        "ribbon": "red ribbon",
+        "tag": "label",
+        "clip": null,
+        "label": "label",
+        "table": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"flower\": \"A vibrant yellow dahlia\",\n  \"ribbon\": \"red ribbon\",\n  \"tag\": \"label\",\n  \"clip\": null,\n  \"label\": \"label\",\n  \"table\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "flower": "A vibrant yellow flower arrangement",
+        "ribbon": "green ribbon",
+        "tag": "name tag",
+        "clip": null,
+        "label": null,
+        "table": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"flower\": \"A vibrant yellow flower arrangement\",\n  \"ribbon\": \"green ribbon\",\n  \"tag\": \"name tag\",\n  \"clip\": null,\n  \"label\": null,\n  \"table\": null\n}",
+          "generated_tokens": 48,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "551",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "flower",
+        "label": "flower",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "ribbon",
+        "label": "ribbon",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tag",
+        "label": "tag",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "clip",
+        "label": "clip",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "label",
+        "label": "label",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

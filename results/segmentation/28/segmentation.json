@@ -1,0 +1,98 @@
+{
+  "input": {
+    "id": "28",
+    "prompts": [
+      "baby",
+      "toothbrush",
+      "overalls",
+      "button",
+      "chair"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/28.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 7,
+    "count": 6,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "toothbrush",
+        "score": 0.95703125,
+        "box_xyxy": [
+          151,
+          207,
+          261,
+          473
+        ],
+        "area_pixels": 4856
+      },
+      {
+        "id": "2",
+        "prompt": "button",
+        "score": 0.88671875,
+        "box_xyxy": [
+          297,
+          550,
+          325,
+          579
+        ],
+        "area_pixels": 647
+      },
+      {
+        "id": "3",
+        "prompt": "overalls",
+        "score": 0.75390625,
+        "box_xyxy": [
+          84,
+          247,
+          414,
+          640
+        ],
+        "area_pixels": 63047
+      },
+      {
+        "id": "4",
+        "prompt": "baby",
+        "score": 0.7109375,
+        "box_xyxy": [
+          34,
+          0,
+          462,
+          640
+        ],
+        "area_pixels": 159601
+      },
+      {
+        "id": "5",
+        "prompt": "button",
+        "score": 0.65625,
+        "box_xyxy": [
+          237,
+          293,
+          260,
+          326
+        ],
+        "area_pixels": 647
+      },
+      {
+        "id": "6",
+        "prompt": "button",
+        "score": 0.6015625,
+        "box_xyxy": [
+          275,
+          479,
+          299,
+          497
+        ],
+        "area_pixels": 209
+      }
+    ]
+  }
+}

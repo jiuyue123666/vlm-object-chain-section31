@@ -1,0 +1,209 @@
+{
+  "input": {
+    "id": "930",
+    "prompts": [
+      "tennis player",
+      "tennis ball",
+      "tennis racket",
+      "audience",
+      "chair",
+      "stadium",
+      "grass court",
+      "net"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/930.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 15,
+    "count": 15,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "tennis player",
+        "score": 0.91796875,
+        "box_xyxy": [
+          207,
+          198,
+          240,
+          283
+        ],
+        "area_pixels": 1157
+      },
+      {
+        "id": "2",
+        "prompt": "tennis player",
+        "score": 0.91796875,
+        "box_xyxy": [
+          454,
+          157,
+          497,
+          209
+        ],
+        "area_pixels": 804
+      },
+      {
+        "id": "3",
+        "prompt": "net",
+        "score": 0.90234375,
+        "box_xyxy": [
+          0,
+          188,
+          66,
+          328
+        ],
+        "area_pixels": 3383
+      },
+      {
+        "id": "4",
+        "prompt": "chair",
+        "score": 0.84375,
+        "box_xyxy": [
+          179,
+          327,
+          208,
+          364
+        ],
+        "area_pixels": 863
+      },
+      {
+        "id": "5",
+        "prompt": "chair",
+        "score": 0.8359375,
+        "box_xyxy": [
+          207,
+          329,
+          238,
+          371
+        ],
+        "area_pixels": 827
+      },
+      {
+        "id": "6",
+        "prompt": "tennis racket",
+        "score": 0.82421875,
+        "box_xyxy": [
+          186,
+          219,
+          207,
+          232
+        ],
+        "area_pixels": 198
+      },
+      {
+        "id": "7",
+        "prompt": "stadium",
+        "score": 0.76953125,
+        "box_xyxy": [
+          1,
+          116,
+          638,
+          466
+        ],
+        "area_pixels": 137009
+      },
+      {
+        "id": "8",
+        "prompt": "tennis ball",
+        "score": 0.7109375,
+        "box_xyxy": [
+          175,
+          161,
+          182,
+          165
+        ],
+        "area_pixels": 25
+      },
+      {
+        "id": "9",
+        "prompt": "chair",
+        "score": 0.66796875,
+        "box_xyxy": [
+          0,
+          342,
+          6,
+          386
+        ],
+        "area_pixels": 247
+      },
+      {
+        "id": "10",
+        "prompt": "audience",
+        "score": 0.53125,
+        "box_xyxy": [
+          479,
+          444,
+          510,
+          480
+        ],
+        "area_pixels": 671
+      },
+      {
+        "id": "11",
+        "prompt": "audience",
+        "score": 0.51953125,
+        "box_xyxy": [
+          525,
+          387,
+          554,
+          428
+        ],
+        "area_pixels": 747
+      },
+      {
+        "id": "12",
+        "prompt": "audience",
+        "score": 0.515625,
+        "box_xyxy": [
+          527,
+          0,
+          547,
+          25
+        ],
+        "area_pixels": 368
+      },
+      {
+        "id": "13",
+        "prompt": "audience",
+        "score": 0.51171875,
+        "box_xyxy": [
+          434,
+          90,
+          487,
+          432
+        ],
+        "area_pixels": 712
+      },
+      {
+        "id": "14",
+        "prompt": "audience",
+        "score": 0.51171875,
+        "box_xyxy": [
+          207,
+          444,
+          242,
+          480
+        ],
+        "area_pixels": 607
+      },
+      {
+        "id": "15",
+        "prompt": "audience",
+        "score": 0.5078125,
+        "box_xyxy": [
+          509,
+          440,
+          535,
+          477
+        ],
+        "area_pixels": 633
+      }
+    ]
+  }
+}

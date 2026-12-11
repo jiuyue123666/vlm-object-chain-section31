@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "couch",
+    "picture frame",
+    "remote",
+    "curtain",
+    "wall",
+    "flower"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "woman",
+        "couch": null,
+        "picture frame": null,
+        "remote": null,
+        "curtain": "floral curtains",
+        "wall": null,
+        "flower": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"woman\",\n  \"couch\": null,\n  \"picture frame\": null,\n  \"remote\": null,\n  \"curtain\": \"floral curtains\",\n  \"wall\": null,\n  \"flower\": null\n}",
+          "generated_tokens": 52,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "couch": null,
+        "picture frame": null,
+        "remote": null,
+        "curtain": "curtains",
+        "wall": null,
+        "flower": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"couch\": null,\n  \"picture frame\": null,\n  \"remote\": null,\n  \"curtain\": \"curtains\",\n  \"wall\": null,\n  \"flower\": null\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "694",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "couch",
+        "label": "couch",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "picture frame",
+        "label": "picture frame",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "remote",
+        "label": "remote",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "curtain",
+        "label": "curtain",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "flower",
+        "label": "flower",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

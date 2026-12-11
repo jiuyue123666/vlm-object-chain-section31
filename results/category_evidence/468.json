@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "tv",
+    "couch",
+    "coffee table",
+    "speaker",
+    "lamp",
+    "curtain",
+    "fireplace",
+    "rug"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "tv": "TV",
+        "couch": null,
+        "coffee table": null,
+        "speaker": null,
+        "lamp": null,
+        "curtain": null,
+        "fireplace": null,
+        "rug": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"tv\": \"TV\",\n  \"couch\": null,\n  \"coffee table\": null,\n  \"speaker\": null,\n  \"lamp\": null,\n  \"curtain\": null,\n  \"fireplace\": null,\n  \"rug\": null\n}",
+          "generated_tokens": 56,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "tv": null,
+        "couch": "blue couch",
+        "coffee table": "wooden coffee table",
+        "speaker": null,
+        "lamp": null,
+        "curtain": null,
+        "fireplace": null,
+        "rug": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"tv\": null,\n  \"couch\": \"blue couch\",\n  \"coffee table\": \"wooden coffee table\",\n  \"speaker\": null,\n  \"lamp\": null,\n  \"curtain\": null,\n  \"fireplace\": null,\n  \"rug\": null\n}",
+          "generated_tokens": 61,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "468",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "tv",
+        "label": "tv",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "couch",
+        "label": "couch",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "coffee table",
+        "label": "coffee table",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "speaker",
+        "label": "speaker",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "curtain",
+        "label": "curtain",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "fireplace",
+        "label": "fireplace",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "rug",
+        "label": "rug",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

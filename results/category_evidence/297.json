@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "bed",
+    "cat",
+    "pillow",
+    "blanket"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bed": "bed",
+        "cat": "orange tabby cat",
+        "pillow": null,
+        "blanket": "green and yellow bedding"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bed\": \"bed\",\n  \"cat\": \"orange tabby cat\",\n  \"pillow\": null,\n  \"blanket\": \"green and yellow bedding\"\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bed": null,
+        "cat": "A cat",
+        "pillow": null,
+        "blanket": "colorful blanket"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bed\": null,\n  \"cat\": \"A cat\",\n  \"pillow\": null,\n  \"blanket\": \"colorful blanket\"\n}",
+          "generated_tokens": 34,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "297",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bed",
+        "label": "bed",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pillow",
+        "label": "pillow",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "blanket",
+        "label": "blanket",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

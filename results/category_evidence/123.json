@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "skateboard",
+    "railing",
+    "pole",
+    "statue",
+    "light",
+    "brick"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "skateboard": "A skateboarder",
+        "railing": null,
+        "pole": null,
+        "statue": "a statue",
+        "light": "illuminated streetlights",
+        "brick": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"skateboard\": \"A skateboarder\",\n  \"railing\": null,\n  \"pole\": null,\n  \"statue\": \"a statue\",\n  \"light\": \"illuminated streetlights\",\n  \"brick\": null\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "skateboard": "statue",
+        "railing": null,
+        "pole": null,
+        "statue": "A statue of a person",
+        "light": null,
+        "brick": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"skateboard\": \"statue\",\n  \"railing\": null,\n  \"pole\": null,\n  \"statue\": \"A statue of a person\",\n  \"light\": null,\n  \"brick\": null\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "123",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "skateboard",
+        "label": "skateboard",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "railing",
+        "label": "railing",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "statue",
+        "label": "statue",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "light",
+        "label": "light",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "brick",
+        "label": "brick",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

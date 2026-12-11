@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "catcher",
+    "helmet",
+    "baseball",
+    "bat",
+    "baseball field"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A baseball player",
+        "catcher": null,
+        "helmet": null,
+        "baseball": null,
+        "bat": "swings at a pitch",
+        "baseball field": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A baseball player\",\n  \"catcher\": null,\n  \"helmet\": null,\n  \"baseball\": null,\n  \"bat\": \"swings at a pitch\",\n  \"baseball field\": null\n}",
+          "generated_tokens": 52,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "players",
+        "catcher": null,
+        "helmet": null,
+        "baseball": null,
+        "bat": null,
+        "baseball field": "a sunny day"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"players\",\n  \"catcher\": null,\n  \"helmet\": null,\n  \"baseball\": null,\n  \"bat\": null,\n  \"baseball field\": \"a sunny day\"\n}",
+          "generated_tokens": 48,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "69",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "catcher",
+        "label": "catcher",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "helmet",
+        "label": "helmet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "baseball",
+        "label": "baseball",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bat",
+        "label": "bat",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "baseball field",
+        "label": "baseball field",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

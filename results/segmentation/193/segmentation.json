@@ -1,0 +1,72 @@
+{
+  "input": {
+    "id": "193",
+    "prompts": [
+      "clock tower",
+      "tree",
+      "sky"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/193.jpg"
+  },
+  "target": {
+    "width": 425,
+    "height": 640,
+    "candidates": 4,
+    "count": 4,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "sky",
+        "score": 0.984375,
+        "box_xyxy": [
+          0,
+          0,
+          425,
+          640
+        ],
+        "area_pixels": 186315
+      },
+      {
+        "id": "2",
+        "prompt": "clock tower",
+        "score": 0.93359375,
+        "box_xyxy": [
+          164,
+          84,
+          308,
+          640
+        ],
+        "area_pixels": 55770
+      },
+      {
+        "id": "3",
+        "prompt": "tree",
+        "score": 0.5546875,
+        "box_xyxy": [
+          0,
+          467,
+          238,
+          640
+        ],
+        "area_pixels": 26069
+      },
+      {
+        "id": "4",
+        "prompt": "tree",
+        "score": 0.55078125,
+        "box_xyxy": [
+          55,
+          466,
+          153,
+          543
+        ],
+        "area_pixels": 3892
+      }
+    ]
+  }
+}

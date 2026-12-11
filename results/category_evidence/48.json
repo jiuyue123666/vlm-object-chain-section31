@@ -1,0 +1,69 @@
+{
+  "status": "complete",
+  "categories": [
+    "giraffe",
+    "tree",
+    "grass"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "giraffe": "giraffes",
+        "tree": "trees",
+        "grass": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"giraffe\": \"giraffes\",\n  \"tree\": \"trees\",\n  \"grass\": \"null\"\n}",
+          "generated_tokens": 29,
+          "hit_token_limit": false,
+          "parse_error": "grass: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"giraffe\": \"giraffes\",\n  \"tree\": \"trees\",\n  \"grass\": \"null\"\n}",
+          "generated_tokens": 29,
+          "hit_token_limit": false,
+          "parse_error": "grass: evidence must be copied from the description"
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "giraffe": "A giraffe",
+        "tree": "tree",
+        "grass": "dry grass"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"giraffe\": \"A giraffe\",\n  \"tree\": \"tree\",\n  \"grass\": \"dry grass\"\n}",
+          "generated_tokens": 29,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "48",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "giraffe",
+        "label": "giraffe",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

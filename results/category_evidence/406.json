@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "ram"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "ram": null
+      },
+      "attempts": [
+        {
+          "text": "{\"ram\":null}",
+          "generated_tokens": 6,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "ram": null
+      },
+      "attempts": [
+        {
+          "text": "{\"ram\":null}",
+          "generated_tokens": 6,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "406",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "ram",
+        "label": "ram",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

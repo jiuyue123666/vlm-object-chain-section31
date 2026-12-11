@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "plate",
+    "table",
+    "hot dog bun",
+    "lighter"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A person",
+        "plate": "a plate",
+        "table": null,
+        "hot dog bun": null,
+        "lighter": "lighting"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"plate\": \"a plate\",\n  \"table\": null,\n  \"hot dog bun\": null,\n  \"lighter\": \"lighting\"\n}",
+          "generated_tokens": 42,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "plate": "platter",
+        "table": null,
+        "hot dog bun": null,
+        "lighter": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"plate\": \"platter\",\n  \"table\": null,\n  \"hot dog bun\": null,\n  \"lighter\": null\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "154",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "hot dog bun",
+        "label": "hot dog bun",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "lighter",
+        "label": "lighter",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

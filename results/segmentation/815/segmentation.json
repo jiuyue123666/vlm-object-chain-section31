@@ -1,0 +1,60 @@
+{
+  "input": {
+    "id": "815",
+    "prompts": [
+      "cake",
+      "plate",
+      "spatula"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/815.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 588,
+    "candidates": 3,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "plate",
+        "score": 0.94921875,
+        "box_xyxy": [
+          14,
+          205,
+          627,
+          579
+        ],
+        "area_pixels": 73510
+      },
+      {
+        "id": "2",
+        "prompt": "cake",
+        "score": 0.9453125,
+        "box_xyxy": [
+          73,
+          72,
+          554,
+          449
+        ],
+        "area_pixels": 128173
+      },
+      {
+        "id": "3",
+        "prompt": "plate",
+        "score": 0.85546875,
+        "box_xyxy": [
+          0,
+          107,
+          40,
+          231
+        ],
+        "area_pixels": 3070
+      }
+    ]
+  }
+}

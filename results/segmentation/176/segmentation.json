@@ -1,0 +1,232 @@
+{
+  "input": {
+    "id": "176",
+    "prompts": [
+      "giraffe",
+      "person",
+      "fence",
+      "building",
+      "tree",
+      "bag",
+      "pole"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/176.jpg"
+  },
+  "target": {
+    "width": 400,
+    "height": 500,
+    "candidates": 18,
+    "count": 17,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "giraffe",
+        "score": 0.96875,
+        "box_xyxy": [
+          172,
+          218,
+          255,
+          311
+        ],
+        "area_pixels": 2266
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.96484375,
+        "box_xyxy": [
+          0,
+          325,
+          49,
+          500
+        ],
+        "area_pixels": 6480
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.96484375,
+        "box_xyxy": [
+          74,
+          304,
+          136,
+          496
+        ],
+        "area_pixels": 5217
+      },
+      {
+        "id": "4",
+        "prompt": "person",
+        "score": 0.94140625,
+        "box_xyxy": [
+          182,
+          306,
+          249,
+          500
+        ],
+        "area_pixels": 7725
+      },
+      {
+        "id": "5",
+        "prompt": "person",
+        "score": 0.91796875,
+        "box_xyxy": [
+          255,
+          172,
+          400,
+          500
+        ],
+        "area_pixels": 26191
+      },
+      {
+        "id": "6",
+        "prompt": "bag",
+        "score": 0.89453125,
+        "box_xyxy": [
+          35,
+          376,
+          65,
+          444
+        ],
+        "area_pixels": 1249
+      },
+      {
+        "id": "7",
+        "prompt": "bag",
+        "score": 0.7890625,
+        "box_xyxy": [
+          185,
+          360,
+          239,
+          450
+        ],
+        "area_pixels": 1763
+      },
+      {
+        "id": "8",
+        "prompt": "tree",
+        "score": 0.7734375,
+        "box_xyxy": [
+          278,
+          0,
+          375,
+          279
+        ],
+        "area_pixels": 13695
+      },
+      {
+        "id": "9",
+        "prompt": "giraffe",
+        "score": 0.7265625,
+        "box_xyxy": [
+          5,
+          249,
+          27,
+          303
+        ],
+        "area_pixels": 471
+      },
+      {
+        "id": "10",
+        "prompt": "fence",
+        "score": 0.68359375,
+        "box_xyxy": [
+          46,
+          358,
+          310,
+          470
+        ],
+        "area_pixels": 2405
+      },
+      {
+        "id": "11",
+        "prompt": "tree",
+        "score": 0.62109375,
+        "box_xyxy": [
+          372,
+          0,
+          400,
+          29
+        ],
+        "area_pixels": 459
+      },
+      {
+        "id": "12",
+        "prompt": "tree",
+        "score": 0.609375,
+        "box_xyxy": [
+          204,
+          56,
+          243,
+          88
+        ],
+        "area_pixels": 762
+      },
+      {
+        "id": "13",
+        "prompt": "fence",
+        "score": 0.57421875,
+        "box_xyxy": [
+          10,
+          238,
+          105,
+          297
+        ],
+        "area_pixels": 4546
+      },
+      {
+        "id": "14",
+        "prompt": "person",
+        "score": 0.56640625,
+        "box_xyxy": [
+          308,
+          282,
+          340,
+          372
+        ],
+        "area_pixels": 1466
+      },
+      {
+        "id": "15",
+        "prompt": "tree",
+        "score": 0.54296875,
+        "box_xyxy": [
+          69,
+          0,
+          92,
+          238
+        ],
+        "area_pixels": 1885
+      },
+      {
+        "id": "16",
+        "prompt": "tree",
+        "score": 0.5234375,
+        "box_xyxy": [
+          86,
+          0,
+          164,
+          93
+        ],
+        "area_pixels": 4681
+      },
+      {
+        "id": "17",
+        "prompt": "tree",
+        "score": 0.51171875,
+        "box_xyxy": [
+          155,
+          41,
+          205,
+          95
+        ],
+        "area_pixels": 1582
+      }
+    ]
+  }
+}

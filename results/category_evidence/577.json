@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "bench",
+    "dress",
+    "flowers",
+    "man",
+    "grass",
+    "tree",
+    "suit",
+    "pathway"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bench": "a bench",
+        "dress": "formal attire",
+        "flowers": "flowers",
+        "man": "couple",
+        "grass": null,
+        "tree": "under a tree",
+        "suit": "formal attire",
+        "pathway": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bench\": \"a bench\",\n  \"dress\": \"formal attire\",\n  \"flowers\": \"flowers\",\n  \"man\": \"couple\",\n  \"grass\": null,\n  \"tree\": \"under a tree\",\n  \"suit\": \"formal attire\",\n  \"pathway\": null\n}",
+          "generated_tokens": 66,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bench": "wooden bench",
+        "dress": null,
+        "flowers": "bouquet of flowers",
+        "man": null,
+        "grass": null,
+        "tree": null,
+        "suit": null,
+        "pathway": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bench\": \"wooden bench\",\n  \"dress\": null,\n  \"flowers\": \"bouquet of flowers\",\n  \"man\": null,\n  \"grass\": null,\n  \"tree\": null,\n  \"suit\": null,\n  \"pathway\": null\n}",
+          "generated_tokens": 60,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "577",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "bench",
+        "label": "bench",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "dress",
+        "label": "dress",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "flowers",
+        "label": "flowers",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "man",
+        "label": "man",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "suit",
+        "label": "suit",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "pathway",
+        "label": "pathway",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

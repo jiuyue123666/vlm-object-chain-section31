@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "table",
+    "chair",
+    "person",
+    "box"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "table": "small tables",
+        "chair": null,
+        "person": null,
+        "box": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"table\": \"small tables\",\n  \"chair\": null,\n  \"person\": null,\n  \"box\": null\n}",
+          "generated_tokens": 29,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "table": null,
+        "chair": null,
+        "person": null,
+        "box": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"table\": null,\n  \"chair\": null,\n  \"person\": null,\n  \"box\": null\n}",
+          "generated_tokens": 27,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "370",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "table",
+        "label": "table",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "box",
+        "label": "box",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

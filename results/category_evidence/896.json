@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "refrigerator",
+    "toilet",
+    "door",
+    "window",
+    "towel",
+    "mat",
+    "floor"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "refrigerator": "A refrigerator",
+        "toilet": "a toilet",
+        "door": "an open doorway",
+        "window": "a window",
+        "towel": null,
+        "mat": null,
+        "floor": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"refrigerator\": \"A refrigerator\",\n  \"toilet\": \"a toilet\",\n  \"door\": \"an open doorway\",\n  \"window\": \"a window\",\n  \"towel\": null,\n  \"mat\": null,\n  \"floor\": null\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "refrigerator": null,
+        "toilet": "white toilet",
+        "door": null,
+        "window": null,
+        "towel": "towel",
+        "mat": null,
+        "floor": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"refrigerator\": null,\n  \"toilet\": \"white toilet\",\n  \"door\": null,\n  \"window\": null,\n  \"towel\": \"towel\",\n  \"mat\": null,\n  \"floor\": null\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "896",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "refrigerator",
+        "label": "refrigerator",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "toilet",
+        "label": "toilet",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "towel",
+        "label": "towel",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "mat",
+        "label": "mat",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "floor",
+        "label": "floor",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

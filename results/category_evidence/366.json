@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "chair",
+    "can",
+    "wine glass",
+    "laptop",
+    "sink",
+    "window",
+    "cabinet"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "Person",
+        "chair": null,
+        "can": null,
+        "wine glass": null,
+        "laptop": "laptop",
+        "sink": null,
+        "window": null,
+        "cabinet": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"Person\",\n  \"chair\": null,\n  \"can\": null,\n  \"wine glass\": null,\n  \"laptop\": \"laptop\",\n  \"sink\": null,\n  \"window\": null,\n  \"cabinet\": null\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "chair": null,
+        "can": null,
+        "wine glass": null,
+        "laptop": "laptop",
+        "sink": null,
+        "window": null,
+        "cabinet": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"chair\": null,\n  \"can\": null,\n  \"wine glass\": null,\n  \"laptop\": \"laptop\",\n  \"sink\": null,\n  \"window\": null,\n  \"cabinet\": null\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "366",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "can",
+        "label": "can",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wine glass",
+        "label": "wine glass",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "laptop",
+        "label": "laptop",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cabinet",
+        "label": "cabinet",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

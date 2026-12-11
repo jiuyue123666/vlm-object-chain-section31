@@ -1,0 +1,56 @@
+{
+  "status": "complete",
+  "categories": [
+    "cell phone"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cell phone": "Sony Ericsson phone"
+      },
+      "attempts": [
+        {
+          "text": "{\"categories\": [\"cell phone\", \"flip phone\"], \"description\": \"A collection of older flip phones and a Sony Ericsson phone on a wooden table.\"}",
+          "generated_tokens": 34,
+          "hit_token_limit": false,
+          "parse_error": "Expected a JSON object with exactly the supplied category keys"
+        },
+        {
+          "text": "{\"cell phone\":\"Sony Ericsson phone\"}",
+          "generated_tokens": 10,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cell phone": "old, possibly gold-plated cell phones"
+      },
+      "attempts": [
+        {
+          "text": "{\"categories\": [\"cell phone\", \"gold-plated\"], \"description\": \"A collection of old, possibly gold-plated cell phones is displayed on a patterned surface.\"}",
+          "generated_tokens": 37,
+          "hit_token_limit": false,
+          "parse_error": "Expected a JSON object with exactly the supplied category keys"
+        },
+        {
+          "text": "{\"cell phone\":\"old, possibly gold-plated cell phones\"}",
+          "generated_tokens": 14,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "280",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "cell phone",
+        "label": "cell phone",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

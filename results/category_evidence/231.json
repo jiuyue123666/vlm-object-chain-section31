@@ -1,0 +1,59 @@
+{
+  "status": "complete",
+  "categories": [
+    "sign",
+    "pole"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sign": "\"NO PARKING ON THIS STREET\" sign",
+        "pole": null
+      },
+      "attempts": [
+        {
+          "text": "{\"sign\": \"\\\"NO PARKING ON THIS STREET\\\" sign\", \"pole\": null}",
+          "generated_tokens": 19,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sign": "\"No Parking\" signs and a \"Parking\" sign",
+        "pole": null
+      },
+      "attempts": [
+        {
+          "text": "{\"sign\": \"\\\"No Parking\\\" signs and \\\"Parking\\\" sign\", \"pole\": null}",
+          "generated_tokens": 20,
+          "hit_token_limit": false,
+          "parse_error": "sign: evidence must be copied from the description"
+        },
+        {
+          "text": "{\"sign\":\"\\\"No Parking\\\" signs and a \\\"Parking\\\" sign\", \"pole\":null}",
+          "generated_tokens": 21,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "231",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

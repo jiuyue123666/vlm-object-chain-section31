@@ -1,0 +1,100 @@
+{
+  "input": {
+    "id": "300",
+    "prompts": [
+      "truck",
+      "dog",
+      "steering wheel",
+      "dashboard",
+      "window",
+      "door handle",
+      "light bar"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/300.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 6,
+    "count": 6,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "dog",
+        "score": 0.95703125,
+        "box_xyxy": [
+          352,
+          131,
+          475,
+          282
+        ],
+        "area_pixels": 9872
+      },
+      {
+        "id": "2",
+        "prompt": "truck",
+        "score": 0.93359375,
+        "box_xyxy": [
+          0,
+          92,
+          640,
+          480
+        ],
+        "area_pixels": 191996
+      },
+      {
+        "id": "3",
+        "prompt": "steering wheel",
+        "score": 0.87890625,
+        "box_xyxy": [
+          253,
+          208,
+          312,
+          285
+        ],
+        "area_pixels": 2440
+      },
+      {
+        "id": "4",
+        "prompt": "door handle",
+        "score": 0.83984375,
+        "box_xyxy": [
+          473,
+          327,
+          532,
+          356
+        ],
+        "area_pixels": 1651
+      },
+      {
+        "id": "5",
+        "prompt": "light bar",
+        "score": 0.765625,
+        "box_xyxy": [
+          358,
+          43,
+          418,
+          91
+        ],
+        "area_pixels": 2555
+      },
+      {
+        "id": "6",
+        "prompt": "window",
+        "score": 0.734375,
+        "box_xyxy": [
+          212,
+          121,
+          494,
+          285
+        ],
+        "area_pixels": 33620
+      }
+    ]
+  }
+}

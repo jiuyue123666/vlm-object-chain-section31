@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "fence",
+    "tree",
+    "clock",
+    "tower"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "fence": null,
+        "tree": null,
+        "clock": "clock tower",
+        "tower": "clock tower"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"fence\": null,\n  \"tree\": null,\n  \"clock\": \"clock tower\",\n  \"tower\": \"clock tower\"\n}",
+          "generated_tokens": 32,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "fence": null,
+        "tree": null,
+        "clock": null,
+        "tower": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"fence\": null,\n  \"tree\": null,\n  \"clock\": null,\n  \"tower\": null\n}",
+          "generated_tokens": 28,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "868",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "clock",
+        "label": "clock",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tower",
+        "label": "tower",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

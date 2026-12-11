@@ -1,0 +1,123 @@
+{
+  "input": {
+    "id": "522",
+    "prompts": [
+      "bench",
+      "sidewalk",
+      "tree",
+      "park",
+      "pathway",
+      "cityscape"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/522.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 8,
+    "count": 8,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "bench",
+        "score": 0.9765625,
+        "box_xyxy": [
+          0,
+          311,
+          213,
+          426
+        ],
+        "area_pixels": 17565
+      },
+      {
+        "id": "2",
+        "prompt": "bench",
+        "score": 0.953125,
+        "box_xyxy": [
+          402,
+          232,
+          469,
+          281
+        ],
+        "area_pixels": 1513
+      },
+      {
+        "id": "3",
+        "prompt": "sidewalk",
+        "score": 0.86328125,
+        "box_xyxy": [
+          361,
+          225,
+          640,
+          425
+        ],
+        "area_pixels": 33770
+      },
+      {
+        "id": "4",
+        "prompt": "tree",
+        "score": 0.72265625,
+        "box_xyxy": [
+          418,
+          11,
+          593,
+          253
+        ],
+        "area_pixels": 18988
+      },
+      {
+        "id": "5",
+        "prompt": "tree",
+        "score": 0.68359375,
+        "box_xyxy": [
+          255,
+          26,
+          393,
+          238
+        ],
+        "area_pixels": 14598
+      },
+      {
+        "id": "6",
+        "prompt": "tree",
+        "score": 0.6796875,
+        "box_xyxy": [
+          0,
+          0,
+          249,
+          278
+        ],
+        "area_pixels": 29425
+      },
+      {
+        "id": "7",
+        "prompt": "park",
+        "score": 0.65625,
+        "box_xyxy": [
+          0,
+          0,
+          637,
+          423
+        ],
+        "area_pixels": 162479
+      },
+      {
+        "id": "8",
+        "prompt": "tree",
+        "score": 0.5234375,
+        "box_xyxy": [
+          0,
+          121,
+          31,
+          210
+        ],
+        "area_pixels": 1647
+      }
+    ]
+  }
+}

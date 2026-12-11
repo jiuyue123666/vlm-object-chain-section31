@@ -1,0 +1,257 @@
+{
+  "input": {
+    "id": "772",
+    "prompts": [
+      "bus",
+      "person",
+      "tree",
+      "building",
+      "sign",
+      "wheel",
+      "roof",
+      "shelter"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/772.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 381,
+    "candidates": 21,
+    "count": 19,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "bus",
+        "score": 0.94921875,
+        "box_xyxy": [
+          105,
+          124,
+          526,
+          354
+        ],
+        "area_pixels": 70974
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.94921875,
+        "box_xyxy": [
+          46,
+          233,
+          74,
+          304
+        ],
+        "area_pixels": 1142
+      },
+      {
+        "id": "3",
+        "prompt": "wheel",
+        "score": 0.9453125,
+        "box_xyxy": [
+          278,
+          281,
+          341,
+          355
+        ],
+        "area_pixels": 2941
+      },
+      {
+        "id": "4",
+        "prompt": "wheel",
+        "score": 0.90625,
+        "box_xyxy": [
+          141,
+          267,
+          167,
+          317
+        ],
+        "area_pixels": 872
+      },
+      {
+        "id": "5",
+        "prompt": "wheel",
+        "score": 0.8828125,
+        "box_xyxy": [
+          404,
+          318,
+          463,
+          346
+        ],
+        "area_pixels": 1265
+      },
+      {
+        "id": "6",
+        "prompt": "tree",
+        "score": 0.859375,
+        "box_xyxy": [
+          127,
+          0,
+          640,
+          166
+        ],
+        "area_pixels": 34044
+      },
+      {
+        "id": "7",
+        "prompt": "person",
+        "score": 0.84375,
+        "box_xyxy": [
+          621,
+          257,
+          640,
+          315
+        ],
+        "area_pixels": 795
+      },
+      {
+        "id": "8",
+        "prompt": "person",
+        "score": 0.80859375,
+        "box_xyxy": [
+          562,
+          259,
+          593,
+          307
+        ],
+        "area_pixels": 837
+      },
+      {
+        "id": "9",
+        "prompt": "roof",
+        "score": 0.7734375,
+        "box_xyxy": [
+          522,
+          210,
+          640,
+          235
+        ],
+        "area_pixels": 2589
+      },
+      {
+        "id": "10",
+        "prompt": "tree",
+        "score": 0.703125,
+        "box_xyxy": [
+          15,
+          189,
+          31,
+          226
+        ],
+        "area_pixels": 260
+      },
+      {
+        "id": "11",
+        "prompt": "shelter",
+        "score": 0.6953125,
+        "box_xyxy": [
+          523,
+          210,
+          640,
+          312
+        ],
+        "area_pixels": 8226
+      },
+      {
+        "id": "12",
+        "prompt": "person",
+        "score": 0.65234375,
+        "box_xyxy": [
+          631,
+          240,
+          640,
+          258
+        ],
+        "area_pixels": 125
+      },
+      {
+        "id": "13",
+        "prompt": "wheel",
+        "score": 0.62109375,
+        "box_xyxy": [
+          165,
+          294,
+          184,
+          316
+        ],
+        "area_pixels": 349
+      },
+      {
+        "id": "14",
+        "prompt": "building",
+        "score": 0.61328125,
+        "box_xyxy": [
+          41,
+          212,
+          102,
+          242
+        ],
+        "area_pixels": 1347
+      },
+      {
+        "id": "15",
+        "prompt": "roof",
+        "score": 0.61328125,
+        "box_xyxy": [
+          38,
+          212,
+          100,
+          220
+        ],
+        "area_pixels": 255
+      },
+      {
+        "id": "16",
+        "prompt": "sign",
+        "score": 0.59375,
+        "box_xyxy": [
+          388,
+          194,
+          439,
+          215
+        ],
+        "area_pixels": 869
+      },
+      {
+        "id": "17",
+        "prompt": "tree",
+        "score": 0.57421875,
+        "box_xyxy": [
+          360,
+          36,
+          640,
+          214
+        ],
+        "area_pixels": 18725
+      },
+      {
+        "id": "18",
+        "prompt": "wheel",
+        "score": 0.55078125,
+        "box_xyxy": [
+          130,
+          288,
+          141,
+          297
+        ],
+        "area_pixels": 77
+      },
+      {
+        "id": "19",
+        "prompt": "roof",
+        "score": 0.5234375,
+        "box_xyxy": [
+          111,
+          124,
+          515,
+          199
+        ],
+        "area_pixels": 8425
+      }
+    ]
+  }
+}

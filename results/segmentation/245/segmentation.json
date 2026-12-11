@@ -1,0 +1,377 @@
+{
+  "input": {
+    "id": "245",
+    "prompts": [
+      "plate",
+      "asparagus",
+      "carrots",
+      "broccoli",
+      "cauliflower",
+      "buttered fish",
+      "spices",
+      "fork"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/245.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 426,
+    "candidates": 29,
+    "count": 29,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "plate",
+        "score": 0.9765625,
+        "box_xyxy": [
+          91,
+          101,
+          531,
+          407
+        ],
+        "area_pixels": 41442
+      },
+      {
+        "id": "2",
+        "prompt": "fork",
+        "score": 0.95703125,
+        "box_xyxy": [
+          540,
+          220,
+          640,
+          271
+        ],
+        "area_pixels": 3027
+      },
+      {
+        "id": "3",
+        "prompt": "spices",
+        "score": 0.9296875,
+        "box_xyxy": [
+          565,
+          8,
+          640,
+          174
+        ],
+        "area_pixels": 8672
+      },
+      {
+        "id": "4",
+        "prompt": "cauliflower",
+        "score": 0.91015625,
+        "box_xyxy": [
+          464,
+          234,
+          517,
+          301
+        ],
+        "area_pixels": 2049
+      },
+      {
+        "id": "5",
+        "prompt": "spices",
+        "score": 0.8828125,
+        "box_xyxy": [
+          446,
+          0,
+          542,
+          107
+        ],
+        "area_pixels": 7799
+      },
+      {
+        "id": "6",
+        "prompt": "broccoli",
+        "score": 0.85546875,
+        "box_xyxy": [
+          334,
+          291,
+          399,
+          351
+        ],
+        "area_pixels": 2883
+      },
+      {
+        "id": "7",
+        "prompt": "carrots",
+        "score": 0.81640625,
+        "box_xyxy": [
+          298,
+          268,
+          335,
+          310
+        ],
+        "area_pixels": 1192
+      },
+      {
+        "id": "8",
+        "prompt": "carrots",
+        "score": 0.78515625,
+        "box_xyxy": [
+          298,
+          219,
+          337,
+          244
+        ],
+        "area_pixels": 505
+      },
+      {
+        "id": "9",
+        "prompt": "broccoli",
+        "score": 0.7734375,
+        "box_xyxy": [
+          403,
+          313,
+          427,
+          331
+        ],
+        "area_pixels": 285
+      },
+      {
+        "id": "10",
+        "prompt": "broccoli",
+        "score": 0.76953125,
+        "box_xyxy": [
+          405,
+          205,
+          429,
+          232
+        ],
+        "area_pixels": 445
+      },
+      {
+        "id": "11",
+        "prompt": "carrots",
+        "score": 0.76171875,
+        "box_xyxy": [
+          341,
+          258,
+          389,
+          292
+        ],
+        "area_pixels": 960
+      },
+      {
+        "id": "12",
+        "prompt": "broccoli",
+        "score": 0.73828125,
+        "box_xyxy": [
+          306,
+          251,
+          348,
+          280
+        ],
+        "area_pixels": 685
+      },
+      {
+        "id": "13",
+        "prompt": "cauliflower",
+        "score": 0.73828125,
+        "box_xyxy": [
+          438,
+          262,
+          474,
+          289
+        ],
+        "area_pixels": 700
+      },
+      {
+        "id": "14",
+        "prompt": "carrots",
+        "score": 0.71484375,
+        "box_xyxy": [
+          361,
+          198,
+          401,
+          215
+        ],
+        "area_pixels": 433
+      },
+      {
+        "id": "15",
+        "prompt": "broccoli",
+        "score": 0.71484375,
+        "box_xyxy": [
+          424,
+          231,
+          451,
+          269
+        ],
+        "area_pixels": 568
+      },
+      {
+        "id": "16",
+        "prompt": "cauliflower",
+        "score": 0.703125,
+        "box_xyxy": [
+          351,
+          212,
+          424,
+          284
+        ],
+        "area_pixels": 3562
+      },
+      {
+        "id": "17",
+        "prompt": "carrots",
+        "score": 0.69140625,
+        "box_xyxy": [
+          447,
+          278,
+          488,
+          317
+        ],
+        "area_pixels": 1116
+      },
+      {
+        "id": "18",
+        "prompt": "carrots",
+        "score": 0.6640625,
+        "box_xyxy": [
+          416,
+          277,
+          455,
+          317
+        ],
+        "area_pixels": 949
+      },
+      {
+        "id": "19",
+        "prompt": "carrots",
+        "score": 0.6484375,
+        "box_xyxy": [
+          443,
+          209,
+          477,
+          264
+        ],
+        "area_pixels": 1219
+      },
+      {
+        "id": "20",
+        "prompt": "carrots",
+        "score": 0.64453125,
+        "box_xyxy": [
+          338,
+          228,
+          355,
+          258
+        ],
+        "area_pixels": 339
+      },
+      {
+        "id": "21",
+        "prompt": "carrots",
+        "score": 0.640625,
+        "box_xyxy": [
+          417,
+          277,
+          488,
+          317
+        ],
+        "area_pixels": 2045
+      },
+      {
+        "id": "22",
+        "prompt": "carrots",
+        "score": 0.6328125,
+        "box_xyxy": [
+          443,
+          227,
+          473,
+          264
+        ],
+        "area_pixels": 672
+      },
+      {
+        "id": "23",
+        "prompt": "carrots",
+        "score": 0.60546875,
+        "box_xyxy": [
+          445,
+          209,
+          477,
+          234
+        ],
+        "area_pixels": 551
+      },
+      {
+        "id": "24",
+        "prompt": "broccoli",
+        "score": 0.59765625,
+        "box_xyxy": [
+          410,
+          213,
+          446,
+          254
+        ],
+        "area_pixels": 867
+      },
+      {
+        "id": "25",
+        "prompt": "broccoli",
+        "score": 0.58203125,
+        "box_xyxy": [
+          333,
+          277,
+          365,
+          307
+        ],
+        "area_pixels": 538
+      },
+      {
+        "id": "26",
+        "prompt": "asparagus",
+        "score": 0.57421875,
+        "box_xyxy": [
+          132,
+          136,
+          328,
+          344
+        ],
+        "area_pixels": 3937
+      },
+      {
+        "id": "27",
+        "prompt": "asparagus",
+        "score": 0.52734375,
+        "box_xyxy": [
+          145,
+          137,
+          289,
+          346
+        ],
+        "area_pixels": 4278
+      },
+      {
+        "id": "28",
+        "prompt": "carrots",
+        "score": 0.52734375,
+        "box_xyxy": [
+          299,
+          198,
+          488,
+          317
+        ],
+        "area_pixels": 6479
+      },
+      {
+        "id": "29",
+        "prompt": "broccoli",
+        "score": 0.52734375,
+        "box_xyxy": [
+          334,
+          211,
+          359,
+          227
+        ],
+        "area_pixels": 283
+      }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "airplane",
+    "tarmac",
+    "person",
+    "ladder"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "airplane": "red twin-engine propeller plane",
+        "tarmac": null,
+        "person": "a person",
+        "ladder": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"airplane\": \"red twin-engine propeller plane\",\n  \"tarmac\": null,\n  \"person\": \"a person\",\n  \"ladder\": null\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "airplane": "vintage airplane",
+        "tarmac": null,
+        "person": "people",
+        "ladder": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"airplane\": \"vintage airplane\",\n  \"tarmac\": null,\n  \"person\": \"people\",\n  \"ladder\": null\n}",
+          "generated_tokens": 34,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "64",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "airplane",
+        "label": "airplane",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tarmac",
+        "label": "tarmac",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "ladder",
+        "label": "ladder",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

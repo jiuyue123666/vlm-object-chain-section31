@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "handbag",
+    "person",
+    "bed"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "handbag": "bag",
+        "person": "A person",
+        "bed": "orange bed"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"handbag\": \"bag\",\n  \"person\": \"A person\",\n  \"bed\": \"orange bed\"\n}",
+          "generated_tokens": 27,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "handbag": null,
+        "person": "A person",
+        "bed": "a bed"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"handbag\": null,\n  \"person\": \"A person\",\n  \"bed\": \"a bed\"\n}",
+          "generated_tokens": 26,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "320",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "handbag",
+        "label": "handbag",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bed",
+        "label": "bed",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

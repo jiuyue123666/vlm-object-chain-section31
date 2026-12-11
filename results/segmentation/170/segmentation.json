@@ -1,0 +1,124 @@
+{
+  "input": {
+    "id": "170",
+    "prompts": [
+      "skateboard",
+      "person",
+      "dog",
+      "tree",
+      "hill",
+      "grass",
+      "bench"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/170.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 8,
+    "count": 8,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.93359375,
+        "box_xyxy": [
+          181,
+          186,
+          234,
+          241
+        ],
+        "area_pixels": 1210
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.9296875,
+        "box_xyxy": [
+          356,
+          187,
+          381,
+          243
+        ],
+        "area_pixels": 752
+      },
+      {
+        "id": "3",
+        "prompt": "dog",
+        "score": 0.91015625,
+        "box_xyxy": [
+          364,
+          265,
+          412,
+          304
+        ],
+        "area_pixels": 475
+      },
+      {
+        "id": "4",
+        "prompt": "grass",
+        "score": 0.6328125,
+        "box_xyxy": [
+          0,
+          103,
+          639,
+          412
+        ],
+        "area_pixels": 48219
+      },
+      {
+        "id": "5",
+        "prompt": "tree",
+        "score": 0.5859375,
+        "box_xyxy": [
+          91,
+          0,
+          306,
+          146
+        ],
+        "area_pixels": 16003
+      },
+      {
+        "id": "6",
+        "prompt": "tree",
+        "score": 0.56640625,
+        "box_xyxy": [
+          275,
+          15,
+          451,
+          180
+        ],
+        "area_pixels": 16433
+      },
+      {
+        "id": "7",
+        "prompt": "person",
+        "score": 0.546875,
+        "box_xyxy": [
+          532,
+          242,
+          557,
+          263
+        ],
+        "area_pixels": 251
+      },
+      {
+        "id": "8",
+        "prompt": "grass",
+        "score": 0.53515625,
+        "box_xyxy": [
+          391,
+          216,
+          640,
+          394
+        ],
+        "area_pixels": 22544
+      }
+    ]
+  }
+}

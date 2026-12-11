@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "couch",
+    "remote",
+    "glasses",
+    "wall"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "people",
+        "couch": null,
+        "remote": "Wii controllers",
+        "glasses": null,
+        "wall": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"people\",\n  \"couch\": null,\n  \"remote\": \"Wii controllers\",\n  \"glasses\": null,\n  \"wall\": null\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "people",
+        "couch": null,
+        "remote": null,
+        "glasses": null,
+        "wall": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"people\",\n  \"couch\": null,\n  \"remote\": null,\n  \"glasses\": null,\n  \"wall\": null\n}",
+          "generated_tokens": 36,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "97",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "couch",
+        "label": "couch",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "remote",
+        "label": "remote",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "glasses",
+        "label": "glasses",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

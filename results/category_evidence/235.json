@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "fire hydrant",
+    "person",
+    "brick"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "fire hydrant": "A bright yellow fire hydrant",
+        "person": "pedestrians",
+        "brick": "brick sidewalk"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"fire hydrant\": \"A bright yellow fire hydrant\",\n  \"person\": \"pedestrians\",\n  \"brick\": \"brick sidewalk\"\n}",
+          "generated_tokens": 34,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "fire hydrant": "A fire hydrant",
+        "person": "people",
+        "brick": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"fire hydrant\": \"A fire hydrant\",\n  \"person\": \"people\",\n  \"brick\": null\n}",
+          "generated_tokens": 28,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "235",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "fire hydrant",
+        "label": "fire hydrant",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "brick",
+        "label": "brick",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

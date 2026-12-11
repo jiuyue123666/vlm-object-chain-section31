@@ -1,0 +1,401 @@
+{
+  "input": {
+    "id": "491",
+    "prompts": [
+      "bridge",
+      "bus",
+      "railing",
+      "pedestrian",
+      "building",
+      "skyline",
+      "road",
+      "water"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/491.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 32,
+    "count": 31,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "bus",
+        "score": 0.96875,
+        "box_xyxy": [
+          331,
+          197,
+          640,
+          335
+        ],
+        "area_pixels": 35059
+      },
+      {
+        "id": "2",
+        "prompt": "railing",
+        "score": 0.89453125,
+        "box_xyxy": [
+          125,
+          258,
+          640,
+          479
+        ],
+        "area_pixels": 47745
+      },
+      {
+        "id": "3",
+        "prompt": "water",
+        "score": 0.87109375,
+        "box_xyxy": [
+          0,
+          316,
+          61,
+          416
+        ],
+        "area_pixels": 3118
+      },
+      {
+        "id": "4",
+        "prompt": "building",
+        "score": 0.85546875,
+        "box_xyxy": [
+          301,
+          101,
+          357,
+          238
+        ],
+        "area_pixels": 5865
+      },
+      {
+        "id": "5",
+        "prompt": "railing",
+        "score": 0.84765625,
+        "box_xyxy": [
+          0,
+          262,
+          100,
+          480
+        ],
+        "area_pixels": 10619
+      },
+      {
+        "id": "6",
+        "prompt": "building",
+        "score": 0.84375,
+        "box_xyxy": [
+          390,
+          88,
+          455,
+          206
+        ],
+        "area_pixels": 5886
+      },
+      {
+        "id": "7",
+        "prompt": "building",
+        "score": 0.83984375,
+        "box_xyxy": [
+          481,
+          130,
+          515,
+          205
+        ],
+        "area_pixels": 1794
+      },
+      {
+        "id": "8",
+        "prompt": "pedestrian",
+        "score": 0.8359375,
+        "box_xyxy": [
+          107,
+          248,
+          124,
+          304
+        ],
+        "area_pixels": 584
+      },
+      {
+        "id": "9",
+        "prompt": "skyline",
+        "score": 0.8359375,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          224
+        ],
+        "area_pixels": 96219
+      },
+      {
+        "id": "10",
+        "prompt": "pedestrian",
+        "score": 0.828125,
+        "box_xyxy": [
+          150,
+          250,
+          162,
+          290
+        ],
+        "area_pixels": 328
+      },
+      {
+        "id": "11",
+        "prompt": "building",
+        "score": 0.8125,
+        "box_xyxy": [
+          518,
+          147,
+          609,
+          204
+        ],
+        "area_pixels": 3369
+      },
+      {
+        "id": "12",
+        "prompt": "building",
+        "score": 0.80859375,
+        "box_xyxy": [
+          197,
+          159,
+          230,
+          231
+        ],
+        "area_pixels": 2172
+      },
+      {
+        "id": "13",
+        "prompt": "building",
+        "score": 0.796875,
+        "box_xyxy": [
+          358,
+          130,
+          392,
+          192
+        ],
+        "area_pixels": 1624
+      },
+      {
+        "id": "14",
+        "prompt": "building",
+        "score": 0.79296875,
+        "box_xyxy": [
+          0,
+          140,
+          33,
+          223
+        ],
+        "area_pixels": 2457
+      },
+      {
+        "id": "15",
+        "prompt": "building",
+        "score": 0.76171875,
+        "box_xyxy": [
+          266,
+          172,
+          304,
+          214
+        ],
+        "area_pixels": 894
+      },
+      {
+        "id": "16",
+        "prompt": "building",
+        "score": 0.71484375,
+        "box_xyxy": [
+          30,
+          170,
+          50,
+          223
+        ],
+        "area_pixels": 748
+      },
+      {
+        "id": "17",
+        "prompt": "building",
+        "score": 0.71484375,
+        "box_xyxy": [
+          133,
+          158,
+          163,
+          205
+        ],
+        "area_pixels": 1065
+      },
+      {
+        "id": "18",
+        "prompt": "building",
+        "score": 0.6953125,
+        "box_xyxy": [
+          64,
+          186,
+          106,
+          244
+        ],
+        "area_pixels": 1040
+      },
+      {
+        "id": "19",
+        "prompt": "road",
+        "score": 0.6875,
+        "box_xyxy": [
+          178,
+          258,
+          640,
+          357
+        ],
+        "area_pixels": 4544
+      },
+      {
+        "id": "20",
+        "prompt": "building",
+        "score": 0.6484375,
+        "box_xyxy": [
+          461,
+          181,
+          502,
+          207
+        ],
+        "area_pixels": 869
+      },
+      {
+        "id": "21",
+        "prompt": "building",
+        "score": 0.6328125,
+        "box_xyxy": [
+          127,
+          193,
+          158,
+          227
+        ],
+        "area_pixels": 814
+      },
+      {
+        "id": "22",
+        "prompt": "building",
+        "score": 0.6328125,
+        "box_xyxy": [
+          36,
+          208,
+          74,
+          262
+        ],
+        "area_pixels": 1364
+      },
+      {
+        "id": "23",
+        "prompt": "building",
+        "score": 0.62109375,
+        "box_xyxy": [
+          148,
+          205,
+          181,
+          229
+        ],
+        "area_pixels": 688
+      },
+      {
+        "id": "24",
+        "prompt": "building",
+        "score": 0.609375,
+        "box_xyxy": [
+          361,
+          177,
+          393,
+          204
+        ],
+        "area_pixels": 600
+      },
+      {
+        "id": "25",
+        "prompt": "building",
+        "score": 0.59765625,
+        "box_xyxy": [
+          276,
+          190,
+          302,
+          216
+        ],
+        "area_pixels": 506
+      },
+      {
+        "id": "26",
+        "prompt": "building",
+        "score": 0.57421875,
+        "box_xyxy": [
+          0,
+          217,
+          39,
+          244
+        ],
+        "area_pixels": 887
+      },
+      {
+        "id": "27",
+        "prompt": "building",
+        "score": 0.5703125,
+        "box_xyxy": [
+          181,
+          192,
+          199,
+          230
+        ],
+        "area_pixels": 592
+      },
+      {
+        "id": "28",
+        "prompt": "building",
+        "score": 0.546875,
+        "box_xyxy": [
+          182,
+          192,
+          197,
+          210
+        ],
+        "area_pixels": 261
+      },
+      {
+        "id": "29",
+        "prompt": "bridge",
+        "score": 0.54296875,
+        "box_xyxy": [
+          0,
+          290,
+          73,
+          315
+        ],
+        "area_pixels": 1005
+      },
+      {
+        "id": "30",
+        "prompt": "pedestrian",
+        "score": 0.53515625,
+        "box_xyxy": [
+          104,
+          248,
+          111,
+          278
+        ],
+        "area_pixels": 138
+      },
+      {
+        "id": "31",
+        "prompt": "railing",
+        "score": 0.5078125,
+        "box_xyxy": [
+          184,
+          251,
+          331,
+          264
+        ],
+        "area_pixels": 1178
+      }
+    ]
+  }
+}

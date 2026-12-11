@@ -1,0 +1,34 @@
+{
+  "input": {
+    "id": "485",
+    "prompts": [
+      "cat"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/485.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 1,
+    "count": 1,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "cat",
+        "score": 0.953125,
+        "box_xyxy": [
+          10,
+          8,
+          640,
+          428
+        ],
+        "area_pixels": 145729
+      }
+    ]
+  }
+}

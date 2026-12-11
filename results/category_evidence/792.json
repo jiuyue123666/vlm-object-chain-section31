@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "chair",
+    "couch",
+    "table",
+    "bottle",
+    "book",
+    "remote"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A family",
+        "chair": null,
+        "couch": null,
+        "table": null,
+        "bottle": null,
+        "book": null,
+        "remote": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A family\",\n  \"chair\": null,\n  \"couch\": null,\n  \"table\": null,\n  \"bottle\": null,\n  \"book\": null,\n  \"remote\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "people",
+        "chair": "chair",
+        "couch": null,
+        "table": null,
+        "bottle": null,
+        "book": null,
+        "remote": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"people\",\n  \"chair\": \"chair\",\n  \"couch\": null,\n  \"table\": null,\n  \"bottle\": null,\n  \"book\": null,\n  \"remote\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "792",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "couch",
+        "label": "couch",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bottle",
+        "label": "bottle",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "book",
+        "label": "book",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "remote",
+        "label": "remote",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

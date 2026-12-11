@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "pedestrian crossing sign",
+    "car",
+    "no entry sign",
+    "sidewalk",
+    "entrance",
+    "column",
+    "building"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "pedestrian crossing sign": "a pedestrian crossing sign",
+        "car": null,
+        "no entry sign": "a no entry sign",
+        "sidewalk": null,
+        "entrance": null,
+        "column": null,
+        "building": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"pedestrian crossing sign\": \"a pedestrian crossing sign\",\n  \"car\": null,\n  \"no entry sign\": \"a no entry sign\",\n  \"sidewalk\": null,\n  \"entrance\": null,\n  \"column\": null,\n  \"building\": null\n}",
+          "generated_tokens": 62,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "pedestrian crossing sign": null,
+        "car": null,
+        "no entry sign": null,
+        "sidewalk": null,
+        "entrance": null,
+        "column": null,
+        "building": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"pedestrian crossing sign\": null,\n  \"car\": null,\n  \"no entry sign\": null,\n  \"sidewalk\": null,\n  \"entrance\": null,\n  \"column\": null,\n  \"building\": null\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "105",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "pedestrian crossing sign",
+        "label": "pedestrian crossing sign",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "no entry sign",
+        "label": "no entry sign",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "entrance",
+        "label": "entrance",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "column",
+        "label": "column",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

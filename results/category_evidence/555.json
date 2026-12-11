@@ -1,0 +1,56 @@
+{
+  "status": "complete",
+  "categories": [
+    "parking meter"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "parking meter": "parking meters"
+      },
+      "attempts": [
+        {
+          "text": "{\"categories\": [\"parking meter\"], \"description\": \"Two parking meters stand in the foreground as the sun sets behind a blurred cityscape.\"}",
+          "generated_tokens": 31,
+          "hit_token_limit": false,
+          "parse_error": "Expected a JSON object with exactly the supplied category keys"
+        },
+        {
+          "text": "{\"parking meter\":\"parking meters\"}",
+          "generated_tokens": 10,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "parking meter": "A parking meter"
+      },
+      "attempts": [
+        {
+          "text": "{\"categories\": [\"parking meter\": \"A parking meter\"]}",
+          "generated_tokens": 14,
+          "hit_token_limit": false,
+          "parse_error": "Expecting ',' delimiter: line 1 column 32 (char 31)"
+        },
+        {
+          "text": "{\"parking meter\":\"A parking meter\"}",
+          "generated_tokens": 10,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "555",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "parking meter",
+        "label": "parking meter",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

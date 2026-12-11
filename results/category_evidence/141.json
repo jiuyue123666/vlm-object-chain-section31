@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "catcher",
+    "umpire",
+    "home plate",
+    "helmet",
+    "baseball bat",
+    "uniform"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "catcher": "catcher",
+        "umpire": "umpire",
+        "home plate": null,
+        "helmet": null,
+        "baseball bat": "bat",
+        "uniform": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"catcher\": \"catcher\",\n  \"umpire\": \"umpire\",\n  \"home plate\": null,\n  \"helmet\": null,\n  \"baseball bat\": \"bat\",\n  \"uniform\": null\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "catcher": "catcher",
+        "umpire": "umpire",
+        "home plate": null,
+        "helmet": null,
+        "baseball bat": "swings",
+        "uniform": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"catcher\": \"catcher\",\n  \"umpire\": \"umpire\",\n  \"home plate\": null,\n  \"helmet\": null,\n  \"baseball bat\": \"swings\",\n  \"uniform\": null\n}",
+          "generated_tokens": 51,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "141",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "catcher",
+        "label": "catcher",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "umpire",
+        "label": "umpire",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "home plate",
+        "label": "home plate",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "helmet",
+        "label": "helmet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "baseball bat",
+        "label": "baseball bat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "uniform",
+        "label": "uniform",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

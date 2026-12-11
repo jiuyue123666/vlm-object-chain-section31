@@ -1,0 +1,60 @@
+{
+  "input": {
+    "id": "804",
+    "prompts": [
+      "toilet",
+      "remote",
+      "stand"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/804.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 3,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "remote",
+        "score": 0.97265625,
+        "box_xyxy": [
+          237,
+          86,
+          570,
+          268
+        ],
+        "area_pixels": 17115
+      },
+      {
+        "id": "2",
+        "prompt": "toilet",
+        "score": 0.859375,
+        "box_xyxy": [
+          0,
+          167,
+          336,
+          480
+        ],
+        "area_pixels": 81605
+      },
+      {
+        "id": "3",
+        "prompt": "stand",
+        "score": 0.79296875,
+        "box_xyxy": [
+          329,
+          217,
+          411,
+          445
+        ],
+        "area_pixels": 5722
+      }
+    ]
+  }
+}

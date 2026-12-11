@@ -1,0 +1,71 @@
+{
+  "input": {
+    "id": "568",
+    "prompts": [
+      "teddy bear",
+      "pizza box"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/568.jpg"
+  },
+  "target": {
+    "width": 500,
+    "height": 375,
+    "candidates": 4,
+    "count": 4,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "teddy bear",
+        "score": 0.9609375,
+        "box_xyxy": [
+          112,
+          0,
+          425,
+          337
+        ],
+        "area_pixels": 36119
+      },
+      {
+        "id": "2",
+        "prompt": "pizza box",
+        "score": 0.75390625,
+        "box_xyxy": [
+          103,
+          171,
+          215,
+          272
+        ],
+        "area_pixels": 9955
+      },
+      {
+        "id": "3",
+        "prompt": "pizza box",
+        "score": 0.75,
+        "box_xyxy": [
+          290,
+          167,
+          429,
+          301
+        ],
+        "area_pixels": 13698
+      },
+      {
+        "id": "4",
+        "prompt": "pizza box",
+        "score": 0.72265625,
+        "box_xyxy": [
+          199,
+          220,
+          336,
+          356
+        ],
+        "area_pixels": 14202
+      }
+    ]
+  }
+}

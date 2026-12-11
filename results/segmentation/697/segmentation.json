@@ -1,0 +1,49 @@
+{
+  "input": {
+    "id": "697",
+    "prompts": [
+      "vase",
+      "flower",
+      "window",
+      "blinds"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/697.jpg"
+  },
+  "target": {
+    "width": 424,
+    "height": 640,
+    "candidates": 2,
+    "count": 2,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "vase",
+        "score": 0.953125,
+        "box_xyxy": [
+          113,
+          328,
+          266,
+          631
+        ],
+        "area_pixels": 33149
+      },
+      {
+        "id": "2",
+        "prompt": "blinds",
+        "score": 0.8828125,
+        "box_xyxy": [
+          0,
+          0,
+          424,
+          549
+        ],
+        "area_pixels": 129398
+      }
+    ]
+  }
+}

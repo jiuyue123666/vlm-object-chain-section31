@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "wheel",
+    "umbrella",
+    "people",
+    "vehicle",
+    "tree",
+    "road"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "wheel": null,
+        "umbrella": null,
+        "people": "A group of people",
+        "vehicle": "a small tractor cart",
+        "tree": null,
+        "road": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"wheel\": null,\n  \"umbrella\": null,\n  \"people\": \"A group of people\",\n  \"vehicle\": \"a small tractor cart\",\n  \"tree\": null,\n  \"road\": null\n}",
+          "generated_tokens": 48,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "wheel": null,
+        "umbrella": null,
+        "people": "A group of people",
+        "vehicle": "truck",
+        "tree": null,
+        "road": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"wheel\": null,\n  \"umbrella\": null,\n  \"people\": \"A group of people\",\n  \"vehicle\": \"truck\",\n  \"tree\": null,\n  \"road\": null\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "398",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "wheel",
+        "label": "wheel",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "umbrella",
+        "label": "umbrella",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "people",
+        "label": "people",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "vehicle",
+        "label": "vehicle",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "road",
+        "label": "road",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "input": {
+    "id": "347",
+    "prompts": [
+      "chair",
+      "lamp",
+      "bookcase",
+      "fireplace",
+      "table",
+      "picture",
+      "plant",
+      "candle"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/347.jpg"
+  },
+  "target": {
+    "width": 500,
+    "height": 333,
+    "candidates": 19,
+    "count": 19,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "lamp",
+        "score": 0.96484375,
+        "box_xyxy": [
+          105,
+          147,
+          162,
+          244
+        ],
+        "area_pixels": 2282
+      },
+      {
+        "id": "2",
+        "prompt": "lamp",
+        "score": 0.95703125,
+        "box_xyxy": [
+          364,
+          152,
+          420,
+          246
+        ],
+        "area_pixels": 2140
+      },
+      {
+        "id": "3",
+        "prompt": "chair",
+        "score": 0.92578125,
+        "box_xyxy": [
+          191,
+          235,
+          371,
+          333
+        ],
+        "area_pixels": 13636
+      },
+      {
+        "id": "4",
+        "prompt": "table",
+        "score": 0.9140625,
+        "box_xyxy": [
+          105,
+          239,
+          161,
+          333
+        ],
+        "area_pixels": 2525
+      },
+      {
+        "id": "5",
+        "prompt": "plant",
+        "score": 0.8828125,
+        "box_xyxy": [
+          422,
+          140,
+          500,
+          247
+        ],
+        "area_pixels": 4791
+      },
+      {
+        "id": "6",
+        "prompt": "fireplace",
+        "score": 0.85546875,
+        "box_xyxy": [
+          170,
+          168,
+          362,
+          315
+        ],
+        "area_pixels": 8925
+      },
+      {
+        "id": "7",
+        "prompt": "table",
+        "score": 0.8359375,
+        "box_xyxy": [
+          362,
+          239,
+          421,
+          316
+        ],
+        "area_pixels": 1547
+      },
+      {
+        "id": "8",
+        "prompt": "bookcase",
+        "score": 0.7578125,
+        "box_xyxy": [
+          364,
+          35,
+          457,
+          292
+        ],
+        "area_pixels": 13953
+      },
+      {
+        "id": "9",
+        "prompt": "chair",
+        "score": 0.703125,
+        "box_xyxy": [
+          0,
+          284,
+          107,
+          333
+        ],
+        "area_pixels": 3460
+      },
+      {
+        "id": "10",
+        "prompt": "candle",
+        "score": 0.68359375,
+        "box_xyxy": [
+          337,
+          151,
+          341,
+          158
+        ],
+        "area_pixels": 23
+      },
+      {
+        "id": "11",
+        "prompt": "plant",
+        "score": 0.6796875,
+        "box_xyxy": [
+          61,
+          213,
+          104,
+          285
+        ],
+        "area_pixels": 2000
+      },
+      {
+        "id": "12",
+        "prompt": "bookcase",
+        "score": 0.67578125,
+        "box_xyxy": [
+          44,
+          20,
+          167,
+          318
+        ],
+        "area_pixels": 13187
+      },
+      {
+        "id": "13",
+        "prompt": "candle",
+        "score": 0.67578125,
+        "box_xyxy": [
+          190,
+          150,
+          195,
+          157
+        ],
+        "area_pixels": 23
+      },
+      {
+        "id": "14",
+        "prompt": "bookcase",
+        "score": 0.6640625,
+        "box_xyxy": [
+          52,
+          22,
+          152,
+          194
+        ],
+        "area_pixels": 13679
+      },
+      {
+        "id": "15",
+        "prompt": "plant",
+        "score": 0.62109375,
+        "box_xyxy": [
+          0,
+          73,
+          103,
+          287
+        ],
+        "area_pixels": 11289
+      },
+      {
+        "id": "16",
+        "prompt": "chair",
+        "score": 0.60546875,
+        "box_xyxy": [
+          416,
+          245,
+          500,
+          333
+        ],
+        "area_pixels": 3465
+      },
+      {
+        "id": "17",
+        "prompt": "picture",
+        "score": 0.58203125,
+        "box_xyxy": [
+          227,
+          71,
+          304,
+          134
+        ],
+        "area_pixels": 4641
+      },
+      {
+        "id": "18",
+        "prompt": "plant",
+        "score": 0.546875,
+        "box_xyxy": [
+          0,
+          72,
+          43,
+          285
+        ],
+        "area_pixels": 3630
+      },
+      {
+        "id": "19",
+        "prompt": "bookcase",
+        "score": 0.52734375,
+        "box_xyxy": [
+          367,
+          36,
+          456,
+          191
+        ],
+        "area_pixels": 10446
+      }
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "floor",
+    "towel",
+    "sink",
+    "toilet",
+    "shower",
+    "wall",
+    "door",
+    "mirror"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "floor": "black-and-white checkered",
+        "towel": "red",
+        "sink": "compact",
+        "toilet": "compact",
+        "shower": null,
+        "wall": null,
+        "door": null,
+        "mirror": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"floor\": \"black-and-white checkered\",\n  \"towel\": \"red\",\n  \"sink\": \"compact\",\n  \"toilet\": \"compact\",\n  \"shower\": null,\n  \"wall\": null,\n  \"door\": null,\n  \"mirror\": null\n}",
+          "generated_tokens": 62,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "floor": null,
+        "towel": null,
+        "sink": "sink",
+        "toilet": "toilet",
+        "shower": "shower",
+        "wall": "blue tiles",
+        "door": null,
+        "mirror": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"floor\": null,\n  \"towel\": null,\n  \"sink\": \"sink\",\n  \"toilet\": \"toilet\",\n  \"shower\": \"shower\",\n  \"wall\": \"blue tiles\",\n  \"door\": null,\n  \"mirror\": null\n}",
+          "generated_tokens": 61,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "481",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "floor",
+        "label": "floor",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "towel",
+        "label": "towel",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "toilet",
+        "label": "toilet",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "shower",
+        "label": "shower",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "mirror",
+        "label": "mirror",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "elephant",
+    "road"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "elephant": "A family of elephants, including an adult and two calves, walks along a road in a natural setting.",
+        "road": "A family of elephants, including an adult and two calves, walks along a road in a natural setting."
+      },
+      "attempts": [
+        {
+          "text": "{\"elephant\":\"A family of elephants, including an adult and two calves, walks along a road in a natural setting.\",\"road\":\"A family of elephants, including an adult and two calves, walks along a road in a natural setting.\"}",
+          "generated_tokens": 50,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "elephant": "A large elephant",
+        "road": null
+      },
+      "attempts": [
+        {
+          "text": "{\"elephant\":\"A large elephant\",\"road\":null}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "843",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "elephant",
+        "label": "elephant",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "road",
+        "label": "road",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

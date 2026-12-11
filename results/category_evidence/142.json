@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "mug",
+    "jar",
+    "fork",
+    "egg",
+    "knife",
+    "napkin",
+    "pancake"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "mug": null,
+        "jar": null,
+        "fork": null,
+        "egg": "eggs",
+        "knife": null,
+        "napkin": null,
+        "pancake": "pancakes"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"mug\": null,\n  \"jar\": null,\n  \"fork\": null,\n  \"egg\": \"eggs\",\n  \"knife\": null,\n  \"napkin\": null,\n  \"pancake\": \"pancakes\"\n}",
+          "generated_tokens": 52,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "mug": null,
+        "jar": null,
+        "fork": null,
+        "egg": null,
+        "knife": null,
+        "napkin": null,
+        "pancake": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"mug\": null,\n  \"jar\": null,\n  \"fork\": null,\n  \"egg\": null,\n  \"knife\": null,\n  \"napkin\": null,\n  \"pancake\": null\n}",
+          "generated_tokens": 48,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "142",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "mug",
+        "label": "mug",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "jar",
+        "label": "jar",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "fork",
+        "label": "fork",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "egg",
+        "label": "egg",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "knife",
+        "label": "knife",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "napkin",
+        "label": "napkin",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pancake",
+        "label": "pancake",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

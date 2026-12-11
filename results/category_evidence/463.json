@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "bird",
+    "window",
+    "hinge",
+    "handle",
+    "door"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bird": "A bird perches",
+        "window": "porthole",
+        "hinge": null,
+        "handle": null,
+        "door": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bird\": \"A bird perches\",\n  \"window\": \"porthole\",\n  \"hinge\": null,\n  \"handle\": null,\n  \"door\": null\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bird": null,
+        "window": null,
+        "hinge": null,
+        "handle": null,
+        "door": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bird\": null,\n  \"window\": null,\n  \"hinge\": null,\n  \"handle\": null,\n  \"door\": null\n}",
+          "generated_tokens": 34,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "463",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bird",
+        "label": "bird",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "hinge",
+        "label": "hinge",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "handle",
+        "label": "handle",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "clock tower",
+    "archway",
+    "building",
+    "window",
+    "roof",
+    "sign",
+    "people"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "clock tower": "A stone clock tower",
+        "archway": null,
+        "building": "stands atop a building",
+        "window": null,
+        "roof": null,
+        "sign": null,
+        "people": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"clock tower\": \"A stone clock tower\",\n  \"archway\": null,\n  \"building\": \"stands atop a building\",\n  \"window\": null,\n  \"roof\": null,\n  \"sign\": null,\n  \"people\": null\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "clock tower": "A stone building with a clock tower",
+        "archway": null,
+        "building": "A stone building with a clock tower",
+        "window": null,
+        "roof": null,
+        "sign": null,
+        "people": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"clock tower\": \"A stone building with a clock tower\",\n  \"archway\": null,\n  \"building\": \"A stone building with a clock tower\",\n  \"window\": null,\n  \"roof\": null,\n  \"sign\": null,\n  \"people\": null\n}",
+          "generated_tokens": 61,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "989",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "clock tower",
+        "label": "clock tower",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "archway",
+        "label": "archway",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "roof",
+        "label": "roof",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "people",
+        "label": "people",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

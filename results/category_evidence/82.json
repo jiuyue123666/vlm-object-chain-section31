@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "fire hydrant",
+    "bicycle",
+    "car",
+    "manhole",
+    "sidewalk",
+    "street",
+    "building",
+    "sign"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "fire hydrant": null,
+        "bicycle": "Bicyclists",
+        "car": "parked cars",
+        "manhole": null,
+        "sidewalk": null,
+        "street": null,
+        "building": "Burger King restaurant",
+        "sign": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"fire hydrant\": null,\n  \"bicycle\": \"Bicyclists\",\n  \"car\": \"parked cars\",\n  \"manhole\": null,\n  \"sidewalk\": null,\n  \"street\": null,\n  \"building\": \"Burger King restaurant\",\n  \"sign\": null\n}",
+          "generated_tokens": 68,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "fire hydrant": null,
+        "bicycle": "cyclist",
+        "car": null,
+        "manhole": null,
+        "sidewalk": null,
+        "street": null,
+        "building": "Dunkin' Donuts store",
+        "sign": "\"No Parking\" sign"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"fire hydrant\": null,\n  \"bicycle\": \"cyclist\",\n  \"car\": null,\n  \"manhole\": null,\n  \"sidewalk\": null,\n  \"street\": null,\n  \"building\": \"Dunkin' Donuts store\",\n  \"sign\": \"\\\"No Parking\\\" sign\"\n}",
+          "generated_tokens": 70,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "82",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "fire hydrant",
+        "label": "fire hydrant",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bicycle",
+        "label": "bicycle",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "manhole",
+        "label": "manhole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "street",
+        "label": "street",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

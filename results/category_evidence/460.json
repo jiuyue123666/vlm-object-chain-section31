@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "mountain",
+    "wing"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "mountain": "snow-capped mountain",
+        "wing": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"mountain\": \"snow-capped mountain\",\n  \"wing\": null\n}",
+          "generated_tokens": 20,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "mountain": "mountainous landscape",
+        "wing": "wing"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"mountain\": \"mountainous landscape\",\n  \"wing\": \"wing\"\n}",
+          "generated_tokens": 21,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "460",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "mountain",
+        "label": "mountain",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "wing",
+        "label": "wing",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "car",
+    "suitcase",
+    "grass",
+    "sidewalk",
+    "bag"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "Two people",
+        "car": "parked cars",
+        "suitcase": "luggage",
+        "grass": "grass",
+        "sidewalk": null,
+        "bag": "rolled-up item"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"Two people\",\n  \"car\": \"parked cars\",\n  \"suitcase\": \"luggage\",\n  \"grass\": \"grass\",\n  \"sidewalk\": null,\n  \"bag\": \"rolled-up item\"\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "car": null,
+        "suitcase": null,
+        "grass": null,
+        "sidewalk": null,
+        "bag": "bags"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"car\": null,\n  \"suitcase\": null,\n  \"grass\": null,\n  \"sidewalk\": null,\n  \"bag\": \"bags\"\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "866",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "suitcase",
+        "label": "suitcase",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bag",
+        "label": "bag",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

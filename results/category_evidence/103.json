@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "train",
+    "ceiling",
+    "platform",
+    "window",
+    "light"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "train": "A train",
+        "ceiling": null,
+        "platform": "a platform",
+        "window": null,
+        "light": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"A train\",\n  \"ceiling\": null,\n  \"platform\": \"a platform\",\n  \"window\": null,\n  \"light\": null\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "train": "stationary train",
+        "ceiling": null,
+        "platform": "train platform",
+        "window": null,
+        "light": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"stationary train\",\n  \"ceiling\": null,\n  \"platform\": \"train platform\",\n  \"window\": null,\n  \"light\": null\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "103",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "train",
+        "label": "train",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "ceiling",
+        "label": "ceiling",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "platform",
+        "label": "platform",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "light",
+        "label": "light",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "bench",
+    "wall",
+    "sign"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bench": "wooden bench",
+        "wall": null,
+        "sign": "\"WELCOME YOU'RE ON THE PLATFORM.\""
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bench\": \"wooden bench\",\n  \"wall\": null,\n  \"sign\": \"\\\"WELCOME YOU'RE ON THE PLATFORM.\\\"\"\n}",
+          "generated_tokens": 32,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bench": "A wooden bench",
+        "wall": null,
+        "sign": "a sign"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bench\": \"A wooden bench\",\n  \"wall\": null,\n  \"sign\": \"a sign\"\n}",
+          "generated_tokens": 26,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "212",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bench",
+        "label": "bench",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

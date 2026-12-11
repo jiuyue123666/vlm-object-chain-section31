@@ -1,0 +1,292 @@
+{
+  "input": {
+    "id": "126",
+    "prompts": [
+      "sink",
+      "towel",
+      "mirror",
+      "cabinet",
+      "bottle",
+      "soap",
+      "faucet"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/126.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 22,
+    "count": 22,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "towel",
+        "score": 0.9296875,
+        "box_xyxy": [
+          601,
+          271,
+          640,
+          426
+        ],
+        "area_pixels": 3480
+      },
+      {
+        "id": "2",
+        "prompt": "bottle",
+        "score": 0.91796875,
+        "box_xyxy": [
+          256,
+          240,
+          287,
+          289
+        ],
+        "area_pixels": 1047
+      },
+      {
+        "id": "3",
+        "prompt": "towel",
+        "score": 0.9140625,
+        "box_xyxy": [
+          363,
+          303,
+          398,
+          426
+        ],
+        "area_pixels": 2861
+      },
+      {
+        "id": "4",
+        "prompt": "mirror",
+        "score": 0.91015625,
+        "box_xyxy": [
+          148,
+          30,
+          409,
+          136
+        ],
+        "area_pixels": 24902
+      },
+      {
+        "id": "5",
+        "prompt": "towel",
+        "score": 0.90234375,
+        "box_xyxy": [
+          309,
+          302,
+          366,
+          426
+        ],
+        "area_pixels": 5357
+      },
+      {
+        "id": "6",
+        "prompt": "sink",
+        "score": 0.8984375,
+        "box_xyxy": [
+          129,
+          278,
+          331,
+          425
+        ],
+        "area_pixels": 15416
+      },
+      {
+        "id": "7",
+        "prompt": "faucet",
+        "score": 0.88671875,
+        "box_xyxy": [
+          228,
+          257,
+          248,
+          289
+        ],
+        "area_pixels": 569
+      },
+      {
+        "id": "8",
+        "prompt": "cabinet",
+        "score": 0.828125,
+        "box_xyxy": [
+          393,
+          180,
+          541,
+          425
+        ],
+        "area_pixels": 32333
+      },
+      {
+        "id": "9",
+        "prompt": "bottle",
+        "score": 0.7890625,
+        "box_xyxy": [
+          408,
+          138,
+          427,
+          178
+        ],
+        "area_pixels": 592
+      },
+      {
+        "id": "10",
+        "prompt": "bottle",
+        "score": 0.77734375,
+        "box_xyxy": [
+          427,
+          125,
+          442,
+          178
+        ],
+        "area_pixels": 729
+      },
+      {
+        "id": "11",
+        "prompt": "towel",
+        "score": 0.62109375,
+        "box_xyxy": [
+          447,
+          158,
+          509,
+          179
+        ],
+        "area_pixels": 1060
+      },
+      {
+        "id": "12",
+        "prompt": "faucet",
+        "score": 0.6171875,
+        "box_xyxy": [
+          70,
+          211,
+          84,
+          272
+        ],
+        "area_pixels": 532
+      },
+      {
+        "id": "13",
+        "prompt": "bottle",
+        "score": 0.59765625,
+        "box_xyxy": [
+          176,
+          233,
+          190,
+          281
+        ],
+        "area_pixels": 393
+      },
+      {
+        "id": "14",
+        "prompt": "towel",
+        "score": 0.58203125,
+        "box_xyxy": [
+          450,
+          170,
+          508,
+          179
+        ],
+        "area_pixels": 437
+      },
+      {
+        "id": "15",
+        "prompt": "towel",
+        "score": 0.56640625,
+        "box_xyxy": [
+          436,
+          360,
+          496,
+          375
+        ],
+        "area_pixels": 686
+      },
+      {
+        "id": "16",
+        "prompt": "towel",
+        "score": 0.5625,
+        "box_xyxy": [
+          452,
+          158,
+          505,
+          172
+        ],
+        "area_pixels": 568
+      },
+      {
+        "id": "17",
+        "prompt": "towel",
+        "score": 0.55859375,
+        "box_xyxy": [
+          438,
+          303,
+          498,
+          316
+        ],
+        "area_pixels": 711
+      },
+      {
+        "id": "18",
+        "prompt": "towel",
+        "score": 0.5546875,
+        "box_xyxy": [
+          536,
+          239,
+          574,
+          289
+        ],
+        "area_pixels": 1158
+      },
+      {
+        "id": "19",
+        "prompt": "bottle",
+        "score": 0.55078125,
+        "box_xyxy": [
+          547,
+          94,
+          569,
+          112
+        ],
+        "area_pixels": 289
+      },
+      {
+        "id": "20",
+        "prompt": "towel",
+        "score": 0.5390625,
+        "box_xyxy": [
+          435,
+          385,
+          494,
+          399
+        ],
+        "area_pixels": 722
+      },
+      {
+        "id": "21",
+        "prompt": "towel",
+        "score": 0.51953125,
+        "box_xyxy": [
+          435,
+          375,
+          495,
+          388
+        ],
+        "area_pixels": 626
+      },
+      {
+        "id": "22",
+        "prompt": "towel",
+        "score": 0.51953125,
+        "box_xyxy": [
+          438,
+          294,
+          499,
+          305
+        ],
+        "area_pixels": 563
+      }
+    ]
+  }
+}

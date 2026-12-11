@@ -1,0 +1,122 @@
+{
+  "input": {
+    "id": "463",
+    "prompts": [
+      "bird",
+      "window",
+      "door",
+      "hinge",
+      "handle"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/463.jpg"
+  },
+  "target": {
+    "width": 375,
+    "height": 500,
+    "candidates": 8,
+    "count": 8,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "bird",
+        "score": 0.9296875,
+        "box_xyxy": [
+          84,
+          353,
+          162,
+          395
+        ],
+        "area_pixels": 1257
+      },
+      {
+        "id": "2",
+        "prompt": "window",
+        "score": 0.8125,
+        "box_xyxy": [
+          21,
+          63,
+          249,
+          439
+        ],
+        "area_pixels": 63517
+      },
+      {
+        "id": "3",
+        "prompt": "hinge",
+        "score": 0.7578125,
+        "box_xyxy": [
+          2,
+          364,
+          32,
+          427
+        ],
+        "area_pixels": 1317
+      },
+      {
+        "id": "4",
+        "prompt": "handle",
+        "score": 0.74609375,
+        "box_xyxy": [
+          244,
+          326,
+          272,
+          354
+        ],
+        "area_pixels": 397
+      },
+      {
+        "id": "5",
+        "prompt": "hinge",
+        "score": 0.66796875,
+        "box_xyxy": [
+          0,
+          97,
+          20,
+          150
+        ],
+        "area_pixels": 907
+      },
+      {
+        "id": "6",
+        "prompt": "door",
+        "score": 0.6640625,
+        "box_xyxy": [
+          4,
+          2,
+          290,
+          491
+        ],
+        "area_pixels": 28461
+      },
+      {
+        "id": "7",
+        "prompt": "window",
+        "score": 0.58984375,
+        "box_xyxy": [
+          35,
+          64,
+          218,
+          416
+        ],
+        "area_pixels": 53961
+      },
+      {
+        "id": "8",
+        "prompt": "hinge",
+        "score": 0.578125,
+        "box_xyxy": [
+          132,
+          416,
+          171,
+          466
+        ],
+        "area_pixels": 1092
+      }
+    ]
+  }
+}

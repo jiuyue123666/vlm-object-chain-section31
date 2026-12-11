@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "horse",
+    "feather",
+    "bridle"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "horse": "horses",
+        "feather": null,
+        "bridle": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"horse\": \"horses\",\n  \"feather\": null,\n  \"bridle\": null\n}",
+          "generated_tokens": 25,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "horse": "horses",
+        "feather": null,
+        "bridle": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"horse\": \"horses\",\n  \"feather\": null,\n  \"bridle\": null\n}",
+          "generated_tokens": 25,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "228",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "horse",
+        "label": "horse",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "feather",
+        "label": "feather",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bridle",
+        "label": "bridle",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

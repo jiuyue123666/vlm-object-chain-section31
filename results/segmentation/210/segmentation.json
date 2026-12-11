@@ -1,0 +1,60 @@
+{
+  "input": {
+    "id": "210",
+    "prompts": [
+      "book",
+      "cat",
+      "table"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/210.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 447,
+    "candidates": 3,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "cat",
+        "score": 0.96875,
+        "box_xyxy": [
+          334,
+          0,
+          640,
+          256
+        ],
+        "area_pixels": 52517
+      },
+      {
+        "id": "2",
+        "prompt": "table",
+        "score": 0.96484375,
+        "box_xyxy": [
+          132,
+          18,
+          640,
+          447
+        ],
+        "area_pixels": 67675
+      },
+      {
+        "id": "3",
+        "prompt": "book",
+        "score": 0.9609375,
+        "box_xyxy": [
+          0,
+          144,
+          488,
+          445
+        ],
+        "area_pixels": 75462
+      }
+    ]
+  }
+}

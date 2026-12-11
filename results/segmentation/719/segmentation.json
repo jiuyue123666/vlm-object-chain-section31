@@ -1,0 +1,148 @@
+{
+  "input": {
+    "id": "719",
+    "prompts": [
+      "cat",
+      "potted plant",
+      "curb",
+      "driveway",
+      "car",
+      "door",
+      "sidewalk"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/719.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 425,
+    "candidates": 10,
+    "count": 10,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "cat",
+        "score": 0.98046875,
+        "box_xyxy": [
+          74,
+          80,
+          374,
+          182
+        ],
+        "area_pixels": 14120
+      },
+      {
+        "id": "2",
+        "prompt": "potted plant",
+        "score": 0.8828125,
+        "box_xyxy": [
+          107,
+          101,
+          150,
+          138
+        ],
+        "area_pixels": 932
+      },
+      {
+        "id": "3",
+        "prompt": "curb",
+        "score": 0.796875,
+        "box_xyxy": [
+          0,
+          150,
+          640,
+          179
+        ],
+        "area_pixels": 9384
+      },
+      {
+        "id": "4",
+        "prompt": "car",
+        "score": 0.78515625,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          63
+        ],
+        "area_pixels": 35015
+      },
+      {
+        "id": "5",
+        "prompt": "sidewalk",
+        "score": 0.75,
+        "box_xyxy": [
+          0,
+          134,
+          640,
+          179
+        ],
+        "area_pixels": 16048
+      },
+      {
+        "id": "6",
+        "prompt": "potted plant",
+        "score": 0.734375,
+        "box_xyxy": [
+          47,
+          57,
+          118,
+          141
+        ],
+        "area_pixels": 3198
+      },
+      {
+        "id": "7",
+        "prompt": "potted plant",
+        "score": 0.71484375,
+        "box_xyxy": [
+          0,
+          85,
+          35,
+          144
+        ],
+        "area_pixels": 1520
+      },
+      {
+        "id": "8",
+        "prompt": "driveway",
+        "score": 0.57421875,
+        "box_xyxy": [
+          0,
+          183,
+          640,
+          425
+        ],
+        "area_pixels": 152450
+      },
+      {
+        "id": "9",
+        "prompt": "potted plant",
+        "score": 0.5703125,
+        "box_xyxy": [
+          0,
+          55,
+          46,
+          144
+        ],
+        "area_pixels": 2687
+      },
+      {
+        "id": "10",
+        "prompt": "curb",
+        "score": 0.55859375,
+        "box_xyxy": [
+          327,
+          151,
+          640,
+          178
+        ],
+        "area_pixels": 7335
+      }
+    ]
+  }
+}

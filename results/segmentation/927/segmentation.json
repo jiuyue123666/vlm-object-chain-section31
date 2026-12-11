@@ -1,0 +1,149 @@
+{
+  "input": {
+    "id": "927",
+    "prompts": [
+      "bus",
+      "person",
+      "dog",
+      "building",
+      "flagpole",
+      "car",
+      "bicycle rack",
+      "potted plant"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/927.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 10,
+    "count": 10,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "bus",
+        "score": 0.9765625,
+        "box_xyxy": [
+          0,
+          9,
+          430,
+          393
+        ],
+        "area_pixels": 132101
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.96875,
+        "box_xyxy": [
+          549,
+          191,
+          619,
+          340
+        ],
+        "area_pixels": 5771
+      },
+      {
+        "id": "3",
+        "prompt": "car",
+        "score": 0.94140625,
+        "box_xyxy": [
+          506,
+          219,
+          560,
+          260
+        ],
+        "area_pixels": 1533
+      },
+      {
+        "id": "4",
+        "prompt": "potted plant",
+        "score": 0.8671875,
+        "box_xyxy": [
+          412,
+          210,
+          443,
+          256
+        ],
+        "area_pixels": 1114
+      },
+      {
+        "id": "5",
+        "prompt": "building",
+        "score": 0.83203125,
+        "box_xyxy": [
+          385,
+          74,
+          570,
+          241
+        ],
+        "area_pixels": 21051
+      },
+      {
+        "id": "6",
+        "prompt": "flagpole",
+        "score": 0.80078125,
+        "box_xyxy": [
+          478,
+          5,
+          486,
+          86
+        ],
+        "area_pixels": 218
+      },
+      {
+        "id": "7",
+        "prompt": "building",
+        "score": 0.78125,
+        "box_xyxy": [
+          571,
+          152,
+          640,
+          232
+        ],
+        "area_pixels": 3674
+      },
+      {
+        "id": "8",
+        "prompt": "bicycle rack",
+        "score": 0.63671875,
+        "box_xyxy": [
+          315,
+          243,
+          431,
+          353
+        ],
+        "area_pixels": 5262
+      },
+      {
+        "id": "9",
+        "prompt": "dog",
+        "score": 0.6328125,
+        "box_xyxy": [
+          621,
+          264,
+          640,
+          336
+        ],
+        "area_pixels": 987
+      },
+      {
+        "id": "10",
+        "prompt": "flagpole",
+        "score": 0.51953125,
+        "box_xyxy": [
+          634,
+          110,
+          640,
+          154
+        ],
+        "area_pixels": 105
+      }
+    ]
+  }
+}

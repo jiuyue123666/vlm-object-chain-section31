@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "tv",
+    "ceiling fan",
+    "curtain",
+    "window",
+    "door",
+    "shelf",
+    "couch",
+    "table"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "tv": "flat-screen TV",
+        "ceiling fan": null,
+        "curtain": null,
+        "window": null,
+        "door": null,
+        "shelf": "decorative shelves",
+        "couch": "beige sofa",
+        "table": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"tv\": \"flat-screen TV\",\n  \"ceiling fan\": null,\n  \"curtain\": null,\n  \"window\": null,\n  \"door\": null,\n  \"shelf\": \"decorative shelves\",\n  \"couch\": \"beige sofa\",\n  \"table\": null\n}",
+          "generated_tokens": 64,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "tv": null,
+        "ceiling fan": null,
+        "curtain": null,
+        "window": null,
+        "door": null,
+        "shelf": null,
+        "couch": "sectional sofa",
+        "table": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"tv\": null,\n  \"ceiling fan\": null,\n  \"curtain\": null,\n  \"window\": null,\n  \"door\": null,\n  \"shelf\": null,\n  \"couch\": \"sectional sofa\",\n  \"table\": null\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "534",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "tv",
+        "label": "tv",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "ceiling fan",
+        "label": "ceiling fan",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "curtain",
+        "label": "curtain",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "shelf",
+        "label": "shelf",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "couch",
+        "label": "couch",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

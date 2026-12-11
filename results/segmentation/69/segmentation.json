@@ -1,0 +1,208 @@
+{
+  "input": {
+    "id": "69",
+    "prompts": [
+      "person",
+      "bat",
+      "helmet",
+      "baseball",
+      "umpire",
+      "catcher",
+      "baseball field"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/69.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 439,
+    "candidates": 19,
+    "count": 15,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.96484375,
+        "box_xyxy": [
+          0,
+          24,
+          120,
+          439
+        ],
+        "area_pixels": 31538
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.96484375,
+        "box_xyxy": [
+          300,
+          125,
+          405,
+          360
+        ],
+        "area_pixels": 11627
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.94921875,
+        "box_xyxy": [
+          512,
+          96,
+          540,
+          146
+        ],
+        "area_pixels": 753
+      },
+      {
+        "id": "4",
+        "prompt": "catcher",
+        "score": 0.9453125,
+        "box_xyxy": [
+          39,
+          238,
+          216,
+          439
+        ],
+        "area_pixels": 15675
+      },
+      {
+        "id": "5",
+        "prompt": "person",
+        "score": 0.9375,
+        "box_xyxy": [
+          163,
+          119,
+          201,
+          160
+        ],
+        "area_pixels": 581
+      },
+      {
+        "id": "6",
+        "prompt": "helmet",
+        "score": 0.93359375,
+        "box_xyxy": [
+          310,
+          125,
+          359,
+          169
+        ],
+        "area_pixels": 1610
+      },
+      {
+        "id": "7",
+        "prompt": "person",
+        "score": 0.91015625,
+        "box_xyxy": [
+          351,
+          107,
+          402,
+          155
+        ],
+        "area_pixels": 1047
+      },
+      {
+        "id": "8",
+        "prompt": "person",
+        "score": 0.90234375,
+        "box_xyxy": [
+          602,
+          103,
+          618,
+          142
+        ],
+        "area_pixels": 404
+      },
+      {
+        "id": "9",
+        "prompt": "baseball",
+        "score": 0.875,
+        "box_xyxy": [
+          269,
+          214,
+          283,
+          229
+        ],
+        "area_pixels": 155
+      },
+      {
+        "id": "10",
+        "prompt": "bat",
+        "score": 0.82421875,
+        "box_xyxy": [
+          268,
+          220,
+          308,
+          262
+        ],
+        "area_pixels": 510
+      },
+      {
+        "id": "11",
+        "prompt": "helmet",
+        "score": 0.82421875,
+        "box_xyxy": [
+          85,
+          238,
+          150,
+          293
+        ],
+        "area_pixels": 2716
+      },
+      {
+        "id": "12",
+        "prompt": "baseball field",
+        "score": 0.8046875,
+        "box_xyxy": [
+          0,
+          143,
+          640,
+          438
+        ],
+        "area_pixels": 85112
+      },
+      {
+        "id": "13",
+        "prompt": "helmet",
+        "score": 0.796875,
+        "box_xyxy": [
+          3,
+          24,
+          99,
+          90
+        ],
+        "area_pixels": 3299
+      },
+      {
+        "id": "14",
+        "prompt": "helmet",
+        "score": 0.53515625,
+        "box_xyxy": [
+          173,
+          119,
+          181,
+          125
+        ],
+        "area_pixels": 37
+      },
+      {
+        "id": "15",
+        "prompt": "helmet",
+        "score": 0.50390625,
+        "box_xyxy": [
+          356,
+          108,
+          370,
+          118
+        ],
+        "area_pixels": 100
+      }
+    ]
+  }
+}

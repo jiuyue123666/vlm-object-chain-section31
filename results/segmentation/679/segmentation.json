@@ -1,0 +1,72 @@
+{
+  "input": {
+    "id": "679",
+    "prompts": [
+      "cake",
+      "knife",
+      "plate"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/679.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 4,
+    "count": 4,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "knife",
+        "score": 0.9375,
+        "box_xyxy": [
+          10,
+          343,
+          480,
+          561
+        ],
+        "area_pixels": 32406
+      },
+      {
+        "id": "2",
+        "prompt": "cake",
+        "score": 0.765625,
+        "box_xyxy": [
+          177,
+          87,
+          392,
+          409
+        ],
+        "area_pixels": 42137
+      },
+      {
+        "id": "3",
+        "prompt": "plate",
+        "score": 0.7265625,
+        "box_xyxy": [
+          0,
+          141,
+          452,
+          547
+        ],
+        "area_pixels": 52680
+      },
+      {
+        "id": "4",
+        "prompt": "cake",
+        "score": 0.62890625,
+        "box_xyxy": [
+          9,
+          89,
+          388,
+          410
+        ],
+        "area_pixels": 39455
+      }
+    ]
+  }
+}

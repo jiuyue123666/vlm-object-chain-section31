@@ -1,0 +1,110 @@
+{
+  "input": {
+    "id": "423",
+    "prompts": [
+      "person",
+      "baseball glove",
+      "baseball bat",
+      "baseball",
+      "home plate"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/423.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 7,
+    "count": 7,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.98046875,
+        "box_xyxy": [
+          168,
+          69,
+          354,
+          345
+        ],
+        "area_pixels": 18078
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.98046875,
+        "box_xyxy": [
+          306,
+          7,
+          479,
+          263
+        ],
+        "area_pixels": 14051
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.9609375,
+        "box_xyxy": [
+          212,
+          0,
+          336,
+          209
+        ],
+        "area_pixels": 11180
+      },
+      {
+        "id": "4",
+        "prompt": "baseball glove",
+        "score": 0.94140625,
+        "box_xyxy": [
+          310,
+          182,
+          350,
+          241
+        ],
+        "area_pixels": 1698
+      },
+      {
+        "id": "5",
+        "prompt": "baseball glove",
+        "score": 0.90234375,
+        "box_xyxy": [
+          439,
+          86,
+          473,
+          121
+        ],
+        "area_pixels": 904
+      },
+      {
+        "id": "6",
+        "prompt": "baseball",
+        "score": 0.875,
+        "box_xyxy": [
+          368,
+          334,
+          389,
+          353
+        ],
+        "area_pixels": 308
+      },
+      {
+        "id": "7",
+        "prompt": "home plate",
+        "score": 0.76953125,
+        "box_xyxy": [
+          360,
+          330,
+          479,
+          347
+        ],
+        "area_pixels": 1152
+      }
+    ]
+  }
+}

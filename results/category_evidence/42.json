@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "road",
+    "train",
+    "pole",
+    "sign",
+    "bike"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "cyclist",
+        "road": null,
+        "train": "red and white train",
+        "pole": null,
+        "sign": null,
+        "bike": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"cyclist\",\n  \"road\": null,\n  \"train\": \"red and white train\",\n  \"pole\": null,\n  \"sign\": null,\n  \"bike\": null\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A man",
+        "road": null,
+        "train": "a train",
+        "pole": null,
+        "sign": null,
+        "bike": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A man\",\n  \"road\": null,\n  \"train\": \"a train\",\n  \"pole\": null,\n  \"sign\": null,\n  \"bike\": null\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "42",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "road",
+        "label": "road",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "train",
+        "label": "train",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bike",
+        "label": "bike",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

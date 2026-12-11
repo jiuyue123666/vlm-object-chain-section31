@@ -1,0 +1,449 @@
+{
+  "input": {
+    "id": "10",
+    "prompts": [
+      "boat",
+      "anchor",
+      "dock",
+      "tree",
+      "grass",
+      "water",
+      "sky",
+      "cloud"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/10.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 424,
+    "candidates": 35,
+    "count": 35,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "sky",
+        "score": 0.96875,
+        "box_xyxy": [
+          155,
+          0,
+          640,
+          218
+        ],
+        "area_pixels": 89521
+      },
+      {
+        "id": "2",
+        "prompt": "grass",
+        "score": 0.859375,
+        "box_xyxy": [
+          0,
+          255,
+          628,
+          423
+        ],
+        "area_pixels": 41611
+      },
+      {
+        "id": "3",
+        "prompt": "water",
+        "score": 0.8515625,
+        "box_xyxy": [
+          288,
+          254,
+          640,
+          411
+        ],
+        "area_pixels": 34204
+      },
+      {
+        "id": "4",
+        "prompt": "boat",
+        "score": 0.83984375,
+        "box_xyxy": [
+          164,
+          273,
+          386,
+          339
+        ],
+        "area_pixels": 6458
+      },
+      {
+        "id": "5",
+        "prompt": "cloud",
+        "score": 0.82421875,
+        "box_xyxy": [
+          582,
+          85,
+          627,
+          116
+        ],
+        "area_pixels": 907
+      },
+      {
+        "id": "6",
+        "prompt": "boat",
+        "score": 0.80859375,
+        "box_xyxy": [
+          548,
+          232,
+          606,
+          272
+        ],
+        "area_pixels": 1813
+      },
+      {
+        "id": "7",
+        "prompt": "cloud",
+        "score": 0.8046875,
+        "box_xyxy": [
+          529,
+          120,
+          572,
+          144
+        ],
+        "area_pixels": 582
+      },
+      {
+        "id": "8",
+        "prompt": "boat",
+        "score": 0.796875,
+        "box_xyxy": [
+          442,
+          239,
+          501,
+          265
+        ],
+        "area_pixels": 1200
+      },
+      {
+        "id": "9",
+        "prompt": "tree",
+        "score": 0.7890625,
+        "box_xyxy": [
+          221,
+          156,
+          262,
+          213
+        ],
+        "area_pixels": 1585
+      },
+      {
+        "id": "10",
+        "prompt": "boat",
+        "score": 0.76953125,
+        "box_xyxy": [
+          614,
+          321,
+          640,
+          388
+        ],
+        "area_pixels": 967
+      },
+      {
+        "id": "11",
+        "prompt": "cloud",
+        "score": 0.7578125,
+        "box_xyxy": [
+          272,
+          143,
+          355,
+          162
+        ],
+        "area_pixels": 1085
+      },
+      {
+        "id": "12",
+        "prompt": "boat",
+        "score": 0.75,
+        "box_xyxy": [
+          391,
+          234,
+          449,
+          262
+        ],
+        "area_pixels": 928
+      },
+      {
+        "id": "13",
+        "prompt": "tree",
+        "score": 0.74609375,
+        "box_xyxy": [
+          171,
+          147,
+          206,
+          216
+        ],
+        "area_pixels": 1544
+      },
+      {
+        "id": "14",
+        "prompt": "boat",
+        "score": 0.73046875,
+        "box_xyxy": [
+          607,
+          247,
+          640,
+          274
+        ],
+        "area_pixels": 735
+      },
+      {
+        "id": "15",
+        "prompt": "boat",
+        "score": 0.73046875,
+        "box_xyxy": [
+          501,
+          242,
+          543,
+          266
+        ],
+        "area_pixels": 854
+      },
+      {
+        "id": "16",
+        "prompt": "cloud",
+        "score": 0.73046875,
+        "box_xyxy": [
+          351,
+          104,
+          512,
+          161
+        ],
+        "area_pixels": 5316
+      },
+      {
+        "id": "17",
+        "prompt": "cloud",
+        "score": 0.72265625,
+        "box_xyxy": [
+          180,
+          113,
+          222,
+          141
+        ],
+        "area_pixels": 706
+      },
+      {
+        "id": "18",
+        "prompt": "tree",
+        "score": 0.70703125,
+        "box_xyxy": [
+          258,
+          166,
+          284,
+          213
+        ],
+        "area_pixels": 723
+      },
+      {
+        "id": "19",
+        "prompt": "cloud",
+        "score": 0.70703125,
+        "box_xyxy": [
+          306,
+          94,
+          330,
+          110
+        ],
+        "area_pixels": 191
+      },
+      {
+        "id": "20",
+        "prompt": "boat",
+        "score": 0.6953125,
+        "box_xyxy": [
+          490,
+          229,
+          526,
+          250
+        ],
+        "area_pixels": 410
+      },
+      {
+        "id": "21",
+        "prompt": "tree",
+        "score": 0.6953125,
+        "box_xyxy": [
+          61,
+          0,
+          199,
+          251
+        ],
+        "area_pixels": 24679
+      },
+      {
+        "id": "22",
+        "prompt": "boat",
+        "score": 0.6875,
+        "box_xyxy": [
+          106,
+          275,
+          290,
+          300
+        ],
+        "area_pixels": 2840
+      },
+      {
+        "id": "23",
+        "prompt": "boat",
+        "score": 0.671875,
+        "box_xyxy": [
+          528,
+          232,
+          559,
+          250
+        ],
+        "area_pixels": 371
+      },
+      {
+        "id": "24",
+        "prompt": "tree",
+        "score": 0.671875,
+        "box_xyxy": [
+          0,
+          0,
+          90,
+          248
+        ],
+        "area_pixels": 15641
+      },
+      {
+        "id": "25",
+        "prompt": "cloud",
+        "score": 0.62890625,
+        "box_xyxy": [
+          316,
+          173,
+          407,
+          185
+        ],
+        "area_pixels": 874
+      },
+      {
+        "id": "26",
+        "prompt": "tree",
+        "score": 0.625,
+        "box_xyxy": [
+          0,
+          0,
+          199,
+          251
+        ],
+        "area_pixels": 40110
+      },
+      {
+        "id": "27",
+        "prompt": "cloud",
+        "score": 0.59765625,
+        "box_xyxy": [
+          473,
+          104,
+          500,
+          124
+        ],
+        "area_pixels": 379
+      },
+      {
+        "id": "28",
+        "prompt": "boat",
+        "score": 0.59375,
+        "box_xyxy": [
+          240,
+          228,
+          330,
+          253
+        ],
+        "area_pixels": 1306
+      },
+      {
+        "id": "29",
+        "prompt": "tree",
+        "score": 0.5703125,
+        "box_xyxy": [
+          193,
+          167,
+          222,
+          218
+        ],
+        "area_pixels": 929
+      },
+      {
+        "id": "30",
+        "prompt": "boat",
+        "score": 0.5625,
+        "box_xyxy": [
+          148,
+          238,
+          221,
+          256
+        ],
+        "area_pixels": 941
+      },
+      {
+        "id": "31",
+        "prompt": "boat",
+        "score": 0.546875,
+        "box_xyxy": [
+          100,
+          262,
+          219,
+          277
+        ],
+        "area_pixels": 1223
+      },
+      {
+        "id": "32",
+        "prompt": "cloud",
+        "score": 0.54296875,
+        "box_xyxy": [
+          220,
+          132,
+          285,
+          152
+        ],
+        "area_pixels": 757
+      },
+      {
+        "id": "33",
+        "prompt": "cloud",
+        "score": 0.53125,
+        "box_xyxy": [
+          327,
+          124,
+          348,
+          133
+        ],
+        "area_pixels": 152
+      },
+      {
+        "id": "34",
+        "prompt": "cloud",
+        "score": 0.5078125,
+        "box_xyxy": [
+          249,
+          132,
+          285,
+          145
+        ],
+        "area_pixels": 340
+      },
+      {
+        "id": "35",
+        "prompt": "boat",
+        "score": 0.50390625,
+        "box_xyxy": [
+          339,
+          227,
+          412,
+          251
+        ],
+        "area_pixels": 1052
+      }
+    ]
+  }
+}

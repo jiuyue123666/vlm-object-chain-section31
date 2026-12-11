@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "pizza",
+    "cutting board",
+    "broccoli",
+    "spices",
+    "cheese"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "pizza": "A slice of pizza",
+        "cutting board": "white cutting board",
+        "broccoli": "broccoli",
+        "spices": null,
+        "cheese": "cheese"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"pizza\": \"A slice of pizza\",\n  \"cutting board\": \"white cutting board\",\n  \"broccoli\": \"broccoli\",\n  \"spices\": null,\n  \"cheese\": \"cheese\"\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "pizza": "A hand holds a pizza",
+        "cutting board": null,
+        "broccoli": "broccoli",
+        "spices": null,
+        "cheese": "cheese"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"pizza\": \"A hand holds a pizza\",\n  \"cutting board\": null,\n  \"broccoli\": \"broccoli\",\n  \"spices\": null,\n  \"cheese\": \"cheese\"\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "800",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "pizza",
+        "label": "pizza",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cutting board",
+        "label": "cutting board",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "broccoli",
+        "label": "broccoli",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "spices",
+        "label": "spices",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cheese",
+        "label": "cheese",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

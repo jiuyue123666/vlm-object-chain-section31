@@ -1,0 +1,65 @@
+{
+  "status": "complete",
+  "categories": [
+    "zebra",
+    "grass"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "zebra": "zebras",
+        "grass": "grass"
+      },
+      "attempts": [
+        {
+          "text": "{\"categories\": [\"zebra\": \"zebras\", \"grass\": \"grass\"]}",
+          "generated_tokens": 18,
+          "hit_token_limit": false,
+          "parse_error": "Expecting ',' delimiter: line 1 column 24 (char 23)"
+        },
+        {
+          "text": "{\n  \"zebra\": \"zebras\",\n  \"grass\": \"grass\"\n}",
+          "generated_tokens": 19,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "zebra": "Zebras",
+        "grass": null
+      },
+      "attempts": [
+        {
+          "text": "{\"categories\": [\"zebra\": \"Zebras\", \"grass\": null]}",
+          "generated_tokens": 17,
+          "hit_token_limit": false,
+          "parse_error": "Expecting ',' delimiter: line 1 column 24 (char 23)"
+        },
+        {
+          "text": "{\n  \"zebra\": \"Zebras\",\n  \"grass\": null\n}",
+          "generated_tokens": 18,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "899",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "zebra",
+        "label": "zebra",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

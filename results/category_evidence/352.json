@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "chair",
+    "cup",
+    "table",
+    "napkin",
+    "bottle",
+    "plate"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "people",
+        "chair": null,
+        "cup": null,
+        "table": null,
+        "napkin": null,
+        "bottle": null,
+        "plate": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"people\",\n  \"chair\": null,\n  \"cup\": null,\n  \"table\": null,\n  \"napkin\": null,\n  \"bottle\": null,\n  \"plate\": null\n}",
+          "generated_tokens": 48,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "people",
+        "chair": null,
+        "cup": null,
+        "table": "table",
+        "napkin": null,
+        "bottle": null,
+        "plate": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"people\",\n  \"chair\": null,\n  \"cup\": null,\n  \"table\": \"table\",\n  \"napkin\": null,\n  \"bottle\": null,\n  \"plate\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "352",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cup",
+        "label": "cup",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "napkin",
+        "label": "napkin",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bottle",
+        "label": "bottle",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

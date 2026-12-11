@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "chair",
+    "umbrella"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "two people",
+        "chair": "beach chairs",
+        "umbrella": "green umbrella"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"two people\",\n  \"chair\": \"beach chairs\",\n  \"umbrella\": \"green umbrella\"\n}",
+          "generated_tokens": 29,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "People",
+        "chair": null,
+        "umbrella": "umbrellas"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"People\",\n  \"chair\": null,\n  \"umbrella\": \"umbrellas\"\n}",
+          "generated_tokens": 25,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "251",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "umbrella",
+        "label": "umbrella",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

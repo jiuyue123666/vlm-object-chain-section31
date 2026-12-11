@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "cat",
+    "suitcase",
+    "boot",
+    "floral pattern"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cat": "calico cat",
+        "suitcase": "open suitcase",
+        "boot": null,
+        "floral pattern": "patterned bedding"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": \"calico cat\",\n  \"suitcase\": \"open suitcase\",\n  \"boot\": null,\n  \"floral pattern\": \"patterned bedding\"\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cat": "calico cat",
+        "suitcase": null,
+        "boot": null,
+        "floral pattern": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": \"calico cat\",\n  \"suitcase\": null,\n  \"boot\": null,\n  \"floral pattern\": null\n}",
+          "generated_tokens": 33,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "399",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "suitcase",
+        "label": "suitcase",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "boot",
+        "label": "boot",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "floral pattern",
+        "label": "floral pattern",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "input": {
+    "id": "961",
+    "prompts": [
+      "kite",
+      "water",
+      "mountain",
+      "person"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/961.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 5,
+    "count": 4,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "water",
+        "score": 0.93359375,
+        "box_xyxy": [
+          0,
+          467,
+          480,
+          640
+        ],
+        "area_pixels": 80064
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.828125,
+        "box_xyxy": [
+          280,
+          488,
+          289,
+          507
+        ],
+        "area_pixels": 114
+      },
+      {
+        "id": "3",
+        "prompt": "mountain",
+        "score": 0.78125,
+        "box_xyxy": [
+          0,
+          411,
+          476,
+          466
+        ],
+        "area_pixels": 11406
+      },
+      {
+        "id": "4",
+        "prompt": "kite",
+        "score": 0.6875,
+        "box_xyxy": [
+          147,
+          283,
+          172,
+          334
+        ],
+        "area_pixels": 969
+      }
+    ]
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "input": {
+    "id": "758",
+    "prompts": [
+      "building",
+      "boat",
+      "water",
+      "flagpole",
+      "clock",
+      "tower",
+      "river",
+      "dock"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/758.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 361,
+    "candidates": 17,
+    "count": 16,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "water",
+        "score": 0.92578125,
+        "box_xyxy": [
+          0,
+          246,
+          640,
+          360
+        ],
+        "area_pixels": 55627
+      },
+      {
+        "id": "2",
+        "prompt": "boat",
+        "score": 0.875,
+        "box_xyxy": [
+          0,
+          236,
+          268,
+          297
+        ],
+        "area_pixels": 11891
+      },
+      {
+        "id": "3",
+        "prompt": "boat",
+        "score": 0.828125,
+        "box_xyxy": [
+          588,
+          236,
+          628,
+          260
+        ],
+        "area_pixels": 602
+      },
+      {
+        "id": "4",
+        "prompt": "tower",
+        "score": 0.828125,
+        "box_xyxy": [
+          443,
+          141,
+          463,
+          207
+        ],
+        "area_pixels": 966
+      },
+      {
+        "id": "5",
+        "prompt": "boat",
+        "score": 0.8046875,
+        "box_xyxy": [
+          502,
+          240,
+          578,
+          267
+        ],
+        "area_pixels": 1656
+      },
+      {
+        "id": "6",
+        "prompt": "tower",
+        "score": 0.80078125,
+        "box_xyxy": [
+          130,
+          85,
+          179,
+          198
+        ],
+        "area_pixels": 4532
+      },
+      {
+        "id": "7",
+        "prompt": "clock",
+        "score": 0.77734375,
+        "box_xyxy": [
+          444,
+          173,
+          452,
+          181
+        ],
+        "area_pixels": 50
+      },
+      {
+        "id": "8",
+        "prompt": "boat",
+        "score": 0.7578125,
+        "box_xyxy": [
+          418,
+          238,
+          501,
+          267
+        ],
+        "area_pixels": 1415
+      },
+      {
+        "id": "9",
+        "prompt": "clock",
+        "score": 0.7578125,
+        "box_xyxy": [
+          455,
+          173,
+          462,
+          181
+        ],
+        "area_pixels": 43
+      },
+      {
+        "id": "10",
+        "prompt": "tower",
+        "score": 0.69140625,
+        "box_xyxy": [
+          316,
+          137,
+          340,
+          204
+        ],
+        "area_pixels": 934
+      },
+      {
+        "id": "11",
+        "prompt": "building",
+        "score": 0.6875,
+        "box_xyxy": [
+          130,
+          87,
+          243,
+          236
+        ],
+        "area_pixels": 9625
+      },
+      {
+        "id": "12",
+        "prompt": "building",
+        "score": 0.671875,
+        "box_xyxy": [
+          243,
+          139,
+          509,
+          238
+        ],
+        "area_pixels": 12343
+      },
+      {
+        "id": "13",
+        "prompt": "flagpole",
+        "score": 0.6484375,
+        "box_xyxy": [
+          155,
+          59,
+          158,
+          98
+        ],
+        "area_pixels": 79
+      },
+      {
+        "id": "14",
+        "prompt": "tower",
+        "score": 0.63671875,
+        "box_xyxy": [
+          278,
+          169,
+          290,
+          200
+        ],
+        "area_pixels": 277
+      },
+      {
+        "id": "15",
+        "prompt": "tower",
+        "score": 0.6171875,
+        "box_xyxy": [
+          356,
+          169,
+          367,
+          198
+        ],
+        "area_pixels": 216
+      },
+      {
+        "id": "16",
+        "prompt": "building",
+        "score": 0.57421875,
+        "box_xyxy": [
+          131,
+          88,
+          508,
+          238
+        ],
+        "area_pixels": 22040
+      }
+    ]
+  }
+}

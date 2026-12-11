@@ -1,0 +1,149 @@
+{
+  "input": {
+    "id": "162",
+    "prompts": [
+      "building",
+      "door",
+      "grate",
+      "bicycle",
+      "post",
+      "mural",
+      "vase",
+      "smiley"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/162.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 10,
+    "count": 10,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "bicycle",
+        "score": 0.96484375,
+        "box_xyxy": [
+          263,
+          209,
+          436,
+          330
+        ],
+        "area_pixels": 9664
+      },
+      {
+        "id": "2",
+        "prompt": "door",
+        "score": 0.91796875,
+        "box_xyxy": [
+          167,
+          77,
+          263,
+          304
+        ],
+        "area_pixels": 19640
+      },
+      {
+        "id": "3",
+        "prompt": "mural",
+        "score": 0.8828125,
+        "box_xyxy": [
+          511,
+          45,
+          637,
+          319
+        ],
+        "area_pixels": 26930
+      },
+      {
+        "id": "4",
+        "prompt": "post",
+        "score": 0.87890625,
+        "box_xyxy": [
+          232,
+          214,
+          250,
+          373
+        ],
+        "area_pixels": 2174
+      },
+      {
+        "id": "5",
+        "prompt": "vase",
+        "score": 0.7734375,
+        "box_xyxy": [
+          38,
+          157,
+          71,
+          213
+        ],
+        "area_pixels": 1397
+      },
+      {
+        "id": "6",
+        "prompt": "mural",
+        "score": 0.69921875,
+        "box_xyxy": [
+          109,
+          67,
+          163,
+          326
+        ],
+        "area_pixels": 10038
+      },
+      {
+        "id": "7",
+        "prompt": "building",
+        "score": 0.69140625,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          325
+        ],
+        "area_pixels": 133417
+      },
+      {
+        "id": "8",
+        "prompt": "smiley",
+        "score": 0.64453125,
+        "box_xyxy": [
+          36,
+          68,
+          73,
+          103
+        ],
+        "area_pixels": 1038
+      },
+      {
+        "id": "9",
+        "prompt": "mural",
+        "score": 0.58984375,
+        "box_xyxy": [
+          33,
+          67,
+          163,
+          326
+        ],
+        "area_pixels": 31692
+      },
+      {
+        "id": "10",
+        "prompt": "mural",
+        "score": 0.57421875,
+        "box_xyxy": [
+          33,
+          67,
+          88,
+          326
+        ],
+        "area_pixels": 11446
+      }
+    ]
+  }
+}

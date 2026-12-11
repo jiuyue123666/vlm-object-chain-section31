@@ -1,0 +1,219 @@
+{
+  "input": {
+    "id": "295",
+    "prompts": [
+      "person",
+      "wig",
+      "cake",
+      "watch",
+      "number",
+      "photo"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/295.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 16,
+    "count": 16,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.9765625,
+        "box_xyxy": [
+          345,
+          7,
+          638,
+          477
+        ],
+        "area_pixels": 74630
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.97265625,
+        "box_xyxy": [
+          58,
+          20,
+          349,
+          478
+        ],
+        "area_pixels": 77630
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.93359375,
+        "box_xyxy": [
+          369,
+          322,
+          433,
+          418
+        ],
+        "area_pixels": 4648
+      },
+      {
+        "id": "4",
+        "prompt": "person",
+        "score": 0.90234375,
+        "box_xyxy": [
+          304,
+          319,
+          374,
+          414
+        ],
+        "area_pixels": 4756
+      },
+      {
+        "id": "5",
+        "prompt": "cake",
+        "score": 0.84765625,
+        "box_xyxy": [
+          190,
+          266,
+          553,
+          478
+        ],
+        "area_pixels": 48501
+      },
+      {
+        "id": "6",
+        "prompt": "watch",
+        "score": 0.83984375,
+        "box_xyxy": [
+          551,
+          392,
+          586,
+          433
+        ],
+        "area_pixels": 536
+      },
+      {
+        "id": "7",
+        "prompt": "wig",
+        "score": 0.81640625,
+        "box_xyxy": [
+          89,
+          20,
+          349,
+          327
+        ],
+        "area_pixels": 33632
+      },
+      {
+        "id": "8",
+        "prompt": "wig",
+        "score": 0.80078125,
+        "box_xyxy": [
+          343,
+          7,
+          621,
+          293
+        ],
+        "area_pixels": 34646
+      },
+      {
+        "id": "9",
+        "prompt": "photo",
+        "score": 0.78125,
+        "box_xyxy": [
+          254,
+          299,
+          486,
+          421
+        ],
+        "area_pixels": 15925
+      },
+      {
+        "id": "10",
+        "prompt": "person",
+        "score": 0.75,
+        "box_xyxy": [
+          265,
+          322,
+          280,
+          353
+        ],
+        "area_pixels": 349
+      },
+      {
+        "id": "11",
+        "prompt": "person",
+        "score": 0.74609375,
+        "box_xyxy": [
+          277,
+          319,
+          298,
+          349
+        ],
+        "area_pixels": 323
+      },
+      {
+        "id": "12",
+        "prompt": "wig",
+        "score": 0.671875,
+        "box_xyxy": [
+          373,
+          322,
+          414,
+          359
+        ],
+        "area_pixels": 819
+      },
+      {
+        "id": "13",
+        "prompt": "wig",
+        "score": 0.62109375,
+        "box_xyxy": [
+          335,
+          319,
+          370,
+          346
+        ],
+        "area_pixels": 480
+      },
+      {
+        "id": "14",
+        "prompt": "person",
+        "score": 0.5546875,
+        "box_xyxy": [
+          437,
+          324,
+          446,
+          344
+        ],
+        "area_pixels": 117
+      },
+      {
+        "id": "15",
+        "prompt": "person",
+        "score": 0.52734375,
+        "box_xyxy": [
+          445,
+          324,
+          456,
+          345
+        ],
+        "area_pixels": 158
+      },
+      {
+        "id": "16",
+        "prompt": "number",
+        "score": 0.5078125,
+        "box_xyxy": [
+          449,
+          265,
+          489,
+          314
+        ],
+        "area_pixels": 1282
+      }
+    ]
+  }
+}

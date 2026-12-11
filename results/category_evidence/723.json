@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "plate",
+    "water bottle",
+    "bag",
+    "cup",
+    "pole"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A young boy",
+        "plate": "a plate",
+        "water bottle": null,
+        "bag": null,
+        "cup": null,
+        "pole": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A young boy\",\n  \"plate\": \"a plate\",\n  \"water bottle\": null,\n  \"bag\": null,\n  \"cup\": null,\n  \"pole\": null\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "child",
+        "plate": null,
+        "water bottle": null,
+        "bag": null,
+        "cup": "drink",
+        "pole": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"child\",\n  \"plate\": null,\n  \"water bottle\": null,\n  \"bag\": null,\n  \"cup\": \"drink\",\n  \"pole\": null\n}",
+          "generated_tokens": 42,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "723",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "water bottle",
+        "label": "water bottle",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bag",
+        "label": "bag",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cup",
+        "label": "cup",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

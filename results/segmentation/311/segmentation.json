@@ -1,0 +1,113 @@
+{
+  "input": {
+    "id": "311",
+    "prompts": [
+      "bench",
+      "parking meter",
+      "sleeping bag",
+      "backpack",
+      "grass",
+      "sidewalk",
+      "tree",
+      "fence"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/311.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 7,
+    "count": 7,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "bench",
+        "score": 0.96484375,
+        "box_xyxy": [
+          64,
+          157,
+          598,
+          334
+        ],
+        "area_pixels": 22235
+      },
+      {
+        "id": "2",
+        "prompt": "parking meter",
+        "score": 0.90625,
+        "box_xyxy": [
+          220,
+          77,
+          294,
+          161
+        ],
+        "area_pixels": 4795
+      },
+      {
+        "id": "3",
+        "prompt": "backpack",
+        "score": 0.85546875,
+        "box_xyxy": [
+          78,
+          194,
+          236,
+          237
+        ],
+        "area_pixels": 4586
+      },
+      {
+        "id": "4",
+        "prompt": "grass",
+        "score": 0.78515625,
+        "box_xyxy": [
+          0,
+          325,
+          640,
+          426
+        ],
+        "area_pixels": 59258
+      },
+      {
+        "id": "5",
+        "prompt": "fence",
+        "score": 0.74609375,
+        "box_xyxy": [
+          0,
+          71,
+          640,
+          277
+        ],
+        "area_pixels": 59928
+      },
+      {
+        "id": "6",
+        "prompt": "grass",
+        "score": 0.63671875,
+        "box_xyxy": [
+          0,
+          272,
+          640,
+          294
+        ],
+        "area_pixels": 6671
+      },
+      {
+        "id": "7",
+        "prompt": "sidewalk",
+        "score": 0.578125,
+        "box_xyxy": [
+          0,
+          276,
+          640,
+          312
+        ],
+        "area_pixels": 10177
+      }
+    ]
+  }
+}

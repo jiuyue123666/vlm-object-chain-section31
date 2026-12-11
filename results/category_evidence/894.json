@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "bench"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bench": "A wooden bench"
+      },
+      "attempts": [
+        {
+          "text": "{\"bench\":\"A wooden bench\"}",
+          "generated_tokens": 8,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bench": null
+      },
+      "attempts": [
+        {
+          "text": "{\"bench\":null}",
+          "generated_tokens": 6,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "894",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bench",
+        "label": "bench",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

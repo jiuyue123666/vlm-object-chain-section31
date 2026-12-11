@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "sofa",
+    "chair",
+    "television",
+    "lamp",
+    "table",
+    "curtain",
+    "picture"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sofa": "red couch",
+        "chair": null,
+        "television": null,
+        "lamp": null,
+        "table": "dining table",
+        "curtain": "large window with curtains",
+        "picture": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sofa\": \"red couch\",\n  \"chair\": null,\n  \"television\": null,\n  \"lamp\": null,\n  \"table\": \"dining table\",\n  \"curtain\": \"large window with curtains\",\n  \"picture\": null\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sofa": null,
+        "chair": null,
+        "television": null,
+        "lamp": null,
+        "table": null,
+        "curtain": null,
+        "picture": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sofa\": null,\n  \"chair\": null,\n  \"television\": null,\n  \"lamp\": null,\n  \"table\": null,\n  \"curtain\": null,\n  \"picture\": null\n}",
+          "generated_tokens": 48,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "232",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "sofa",
+        "label": "sofa",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "television",
+        "label": "television",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "curtain",
+        "label": "curtain",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "picture",
+        "label": "picture",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

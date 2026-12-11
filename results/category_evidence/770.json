@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "cat",
+    "keyboard",
+    "pillow",
+    "couch",
+    "person"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cat": "black cat",
+        "keyboard": "keyboard",
+        "pillow": null,
+        "couch": "plaid couch",
+        "person": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": \"black cat\",\n  \"keyboard\": \"keyboard\",\n  \"pillow\": null,\n  \"couch\": \"plaid couch\",\n  \"person\": null\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cat": "black and white cat",
+        "keyboard": "keyboard",
+        "pillow": null,
+        "couch": null,
+        "person": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": \"black and white cat\",\n  \"keyboard\": \"keyboard\",\n  \"pillow\": null,\n  \"couch\": null,\n  \"person\": null\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "770",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "keyboard",
+        "label": "keyboard",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pillow",
+        "label": "pillow",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "couch",
+        "label": "couch",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

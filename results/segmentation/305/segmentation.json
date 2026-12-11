@@ -1,0 +1,123 @@
+{
+  "input": {
+    "id": "305",
+    "prompts": [
+      "person",
+      "mirror",
+      "camera",
+      "door",
+      "wall",
+      "television"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/305.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 8,
+    "count": 8,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.9765625,
+        "box_xyxy": [
+          0,
+          130,
+          318,
+          480
+        ],
+        "area_pixels": 75050
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.97265625,
+        "box_xyxy": [
+          441,
+          167,
+          640,
+          480
+        ],
+        "area_pixels": 44070
+      },
+      {
+        "id": "3",
+        "prompt": "wall",
+        "score": 0.78515625,
+        "box_xyxy": [
+          304,
+          111,
+          458,
+          480
+        ],
+        "area_pixels": 23595
+      },
+      {
+        "id": "4",
+        "prompt": "wall",
+        "score": 0.74609375,
+        "box_xyxy": [
+          0,
+          65,
+          303,
+          358
+        ],
+        "area_pixels": 39363
+      },
+      {
+        "id": "5",
+        "prompt": "camera",
+        "score": 0.6875,
+        "box_xyxy": [
+          20,
+          182,
+          73,
+          238
+        ],
+        "area_pixels": 2365
+      },
+      {
+        "id": "6",
+        "prompt": "television",
+        "score": 0.640625,
+        "box_xyxy": [
+          302,
+          257,
+          330,
+          292
+        ],
+        "area_pixels": 835
+      },
+      {
+        "id": "7",
+        "prompt": "mirror",
+        "score": 0.59765625,
+        "box_xyxy": [
+          444,
+          157,
+          640,
+          479
+        ],
+        "area_pixels": 52813
+      },
+      {
+        "id": "8",
+        "prompt": "wall",
+        "score": 0.546875,
+        "box_xyxy": [
+          302,
+          143,
+          386,
+          355
+        ],
+        "area_pixels": 11127
+      }
+    ]
+  }
+}

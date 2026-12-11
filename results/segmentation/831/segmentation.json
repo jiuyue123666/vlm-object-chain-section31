@@ -1,0 +1,47 @@
+{
+  "input": {
+    "id": "831",
+    "prompts": [
+      "person",
+      "toothbrush"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/831.jpg"
+  },
+  "target": {
+    "width": 406,
+    "height": 640,
+    "candidates": 2,
+    "count": 2,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.9453125,
+        "box_xyxy": [
+          1,
+          25,
+          375,
+          638
+        ],
+        "area_pixels": 159041
+      },
+      {
+        "id": "2",
+        "prompt": "toothbrush",
+        "score": 0.93359375,
+        "box_xyxy": [
+          104,
+          320,
+          176,
+          622
+        ],
+        "area_pixels": 7334
+      }
+    ]
+  }
+}

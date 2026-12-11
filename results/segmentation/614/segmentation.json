@@ -1,0 +1,209 @@
+{
+  "input": {
+    "id": "614",
+    "prompts": [
+      "sink",
+      "toilet",
+      "shower",
+      "bathroom",
+      "mirror",
+      "cabinet",
+      "door",
+      "faucet"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/614.jpg"
+  },
+  "target": {
+    "width": 426,
+    "height": 640,
+    "candidates": 18,
+    "count": 15,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "sink",
+        "score": 0.96484375,
+        "box_xyxy": [
+          0,
+          407,
+          130,
+          508
+        ],
+        "area_pixels": 9350
+      },
+      {
+        "id": "2",
+        "prompt": "toilet",
+        "score": 0.95703125,
+        "box_xyxy": [
+          210,
+          374,
+          256,
+          459
+        ],
+        "area_pixels": 3040
+      },
+      {
+        "id": "3",
+        "prompt": "mirror",
+        "score": 0.91796875,
+        "box_xyxy": [
+          0,
+          94,
+          98,
+          377
+        ],
+        "area_pixels": 13907
+      },
+      {
+        "id": "4",
+        "prompt": "faucet",
+        "score": 0.9140625,
+        "box_xyxy": [
+          0,
+          398,
+          49,
+          454
+        ],
+        "area_pixels": 1089
+      },
+      {
+        "id": "5",
+        "prompt": "shower",
+        "score": 0.8828125,
+        "box_xyxy": [
+          179,
+          152,
+          227,
+          271
+        ],
+        "area_pixels": 1120
+      },
+      {
+        "id": "6",
+        "prompt": "bathroom",
+        "score": 0.8828125,
+        "box_xyxy": [
+          1,
+          3,
+          426,
+          484
+        ],
+        "area_pixels": 28840
+      },
+      {
+        "id": "7",
+        "prompt": "door",
+        "score": 0.8046875,
+        "box_xyxy": [
+          378,
+          309,
+          426,
+          640
+        ],
+        "area_pixels": 7085
+      },
+      {
+        "id": "8",
+        "prompt": "cabinet",
+        "score": 0.640625,
+        "box_xyxy": [
+          181,
+          375,
+          212,
+          540
+        ],
+        "area_pixels": 3381
+      },
+      {
+        "id": "9",
+        "prompt": "cabinet",
+        "score": 0.62890625,
+        "box_xyxy": [
+          55,
+          376,
+          212,
+          640
+        ],
+        "area_pixels": 17038
+      },
+      {
+        "id": "10",
+        "prompt": "faucet",
+        "score": 0.59375,
+        "box_xyxy": [
+          184,
+          326,
+          203,
+          335
+        ],
+        "area_pixels": 139
+      },
+      {
+        "id": "11",
+        "prompt": "door",
+        "score": 0.57421875,
+        "box_xyxy": [
+          76,
+          526,
+          151,
+          640
+        ],
+        "area_pixels": 4479
+      },
+      {
+        "id": "12",
+        "prompt": "door",
+        "score": 0.55078125,
+        "box_xyxy": [
+          182,
+          405,
+          212,
+          539
+        ],
+        "area_pixels": 2622
+      },
+      {
+        "id": "13",
+        "prompt": "cabinet",
+        "score": 0.5390625,
+        "box_xyxy": [
+          56,
+          427,
+          186,
+          640
+        ],
+        "area_pixels": 13405
+      },
+      {
+        "id": "14",
+        "prompt": "door",
+        "score": 0.5390625,
+        "box_xyxy": [
+          141,
+          452,
+          186,
+          632
+        ],
+        "area_pixels": 4532
+      },
+      {
+        "id": "15",
+        "prompt": "faucet",
+        "score": 0.52734375,
+        "box_xyxy": [
+          179,
+          294,
+          199,
+          308
+        ],
+        "area_pixels": 186
+      }
+    ]
+  }
+}

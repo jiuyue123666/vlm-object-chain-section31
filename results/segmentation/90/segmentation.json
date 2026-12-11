@@ -1,0 +1,377 @@
+{
+  "input": {
+    "id": "90",
+    "prompts": [
+      "traffic light",
+      "sign",
+      "car",
+      "building",
+      "tree",
+      "pole",
+      "road",
+      "bicycle"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/90.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 453,
+    "candidates": 30,
+    "count": 29,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "road",
+        "score": 0.9140625,
+        "box_xyxy": [
+          0,
+          279,
+          640,
+          452
+        ],
+        "area_pixels": 105810
+      },
+      {
+        "id": "2",
+        "prompt": "car",
+        "score": 0.890625,
+        "box_xyxy": [
+          0,
+          229,
+          93,
+          294
+        ],
+        "area_pixels": 5283
+      },
+      {
+        "id": "3",
+        "prompt": "sign",
+        "score": 0.87890625,
+        "box_xyxy": [
+          288,
+          155,
+          333,
+          210
+        ],
+        "area_pixels": 2402
+      },
+      {
+        "id": "4",
+        "prompt": "car",
+        "score": 0.8671875,
+        "box_xyxy": [
+          80,
+          233,
+          121,
+          289
+        ],
+        "area_pixels": 1501
+      },
+      {
+        "id": "5",
+        "prompt": "sign",
+        "score": 0.86328125,
+        "box_xyxy": [
+          294,
+          210,
+          329,
+          245
+        ],
+        "area_pixels": 1094
+      },
+      {
+        "id": "6",
+        "prompt": "car",
+        "score": 0.84375,
+        "box_xyxy": [
+          152,
+          248,
+          182,
+          287
+        ],
+        "area_pixels": 824
+      },
+      {
+        "id": "7",
+        "prompt": "car",
+        "score": 0.828125,
+        "box_xyxy": [
+          233,
+          267,
+          251,
+          281
+        ],
+        "area_pixels": 216
+      },
+      {
+        "id": "8",
+        "prompt": "car",
+        "score": 0.8125,
+        "box_xyxy": [
+          368,
+          254,
+          394,
+          280
+        ],
+        "area_pixels": 564
+      },
+      {
+        "id": "9",
+        "prompt": "building",
+        "score": 0.796875,
+        "box_xyxy": [
+          117,
+          17,
+          205,
+          178
+        ],
+        "area_pixels": 5058
+      },
+      {
+        "id": "10",
+        "prompt": "car",
+        "score": 0.79296875,
+        "box_xyxy": [
+          154,
+          242,
+          196,
+          285
+        ],
+        "area_pixels": 738
+      },
+      {
+        "id": "11",
+        "prompt": "car",
+        "score": 0.765625,
+        "box_xyxy": [
+          358,
+          263,
+          369,
+          279
+        ],
+        "area_pixels": 149
+      },
+      {
+        "id": "12",
+        "prompt": "car",
+        "score": 0.75390625,
+        "box_xyxy": [
+          116,
+          244,
+          158,
+          287
+        ],
+        "area_pixels": 1384
+      },
+      {
+        "id": "13",
+        "prompt": "traffic light",
+        "score": 0.75,
+        "box_xyxy": [
+          288,
+          19,
+          332,
+          91
+        ],
+        "area_pixels": 2708
+      },
+      {
+        "id": "14",
+        "prompt": "car",
+        "score": 0.71875,
+        "box_xyxy": [
+          214,
+          257,
+          233,
+          282
+        ],
+        "area_pixels": 324
+      },
+      {
+        "id": "15",
+        "prompt": "building",
+        "score": 0.70703125,
+        "box_xyxy": [
+          0,
+          42,
+          56,
+          96
+        ],
+        "area_pixels": 1260
+      },
+      {
+        "id": "16",
+        "prompt": "car",
+        "score": 0.69140625,
+        "box_xyxy": [
+          193,
+          253,
+          208,
+          284
+        ],
+        "area_pixels": 338
+      },
+      {
+        "id": "17",
+        "prompt": "car",
+        "score": 0.6875,
+        "box_xyxy": [
+          454,
+          249,
+          475,
+          280
+        ],
+        "area_pixels": 479
+      },
+      {
+        "id": "18",
+        "prompt": "building",
+        "score": 0.6796875,
+        "box_xyxy": [
+          345,
+          155,
+          408,
+          211
+        ],
+        "area_pixels": 2303
+      },
+      {
+        "id": "19",
+        "prompt": "car",
+        "score": 0.6640625,
+        "box_xyxy": [
+          202,
+          254,
+          217,
+          283
+        ],
+        "area_pixels": 280
+      },
+      {
+        "id": "20",
+        "prompt": "traffic light",
+        "score": 0.66015625,
+        "box_xyxy": [
+          285,
+          106,
+          303,
+          152
+        ],
+        "area_pixels": 604
+      },
+      {
+        "id": "21",
+        "prompt": "traffic light",
+        "score": 0.66015625,
+        "box_xyxy": [
+          286,
+          102,
+          333,
+          152
+        ],
+        "area_pixels": 1966
+      },
+      {
+        "id": "22",
+        "prompt": "building",
+        "score": 0.65625,
+        "box_xyxy": [
+          471,
+          0,
+          640,
+          184
+        ],
+        "area_pixels": 13612
+      },
+      {
+        "id": "23",
+        "prompt": "traffic light",
+        "score": 0.64453125,
+        "box_xyxy": [
+          310,
+          21,
+          332,
+          87
+        ],
+        "area_pixels": 1242
+      },
+      {
+        "id": "24",
+        "prompt": "building",
+        "score": 0.609375,
+        "box_xyxy": [
+          397,
+          100,
+          486,
+          193
+        ],
+        "area_pixels": 2852
+      },
+      {
+        "id": "25",
+        "prompt": "traffic light",
+        "score": 0.578125,
+        "box_xyxy": [
+          288,
+          23,
+          313,
+          91
+        ],
+        "area_pixels": 1314
+      },
+      {
+        "id": "26",
+        "prompt": "traffic light",
+        "score": 0.52734375,
+        "box_xyxy": [
+          272,
+          249,
+          278,
+          264
+        ],
+        "area_pixels": 70
+      },
+      {
+        "id": "27",
+        "prompt": "traffic light",
+        "score": 0.52734375,
+        "box_xyxy": [
+          301,
+          103,
+          333,
+          150
+        ],
+        "area_pixels": 1270
+      },
+      {
+        "id": "28",
+        "prompt": "tree",
+        "score": 0.5234375,
+        "box_xyxy": [
+          543,
+          27,
+          640,
+          198
+        ],
+        "area_pixels": 11526
+      },
+      {
+        "id": "29",
+        "prompt": "car",
+        "score": 0.5078125,
+        "box_xyxy": [
+          342,
+          264,
+          358,
+          280
+        ],
+        "area_pixels": 120
+      }
+    ]
+  }
+}

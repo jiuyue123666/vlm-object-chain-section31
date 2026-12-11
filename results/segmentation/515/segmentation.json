@@ -1,0 +1,35 @@
+{
+  "input": {
+    "id": "515",
+    "prompts": [
+      "bird",
+      "branch"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/515.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 412,
+    "candidates": 1,
+    "count": 1,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "bird",
+        "score": 0.9375,
+        "box_xyxy": [
+          26,
+          67,
+          540,
+          363
+        ],
+        "area_pixels": 82579
+      }
+    ]
+  }
+}

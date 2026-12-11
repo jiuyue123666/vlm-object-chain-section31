@@ -1,0 +1,124 @@
+{
+  "input": {
+    "id": "350",
+    "prompts": [
+      "bed",
+      "lamp",
+      "curtain",
+      "window",
+      "frame",
+      "sheet",
+      "pillow"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/350.jpg"
+  },
+  "target": {
+    "width": 333,
+    "height": 500,
+    "candidates": 8,
+    "count": 8,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "lamp",
+        "score": 0.93359375,
+        "box_xyxy": [
+          205,
+          227,
+          244,
+          281
+        ],
+        "area_pixels": 1238
+      },
+      {
+        "id": "2",
+        "prompt": "pillow",
+        "score": 0.91796875,
+        "box_xyxy": [
+          84,
+          240,
+          212,
+          291
+        ],
+        "area_pixels": 5478
+      },
+      {
+        "id": "3",
+        "prompt": "bed",
+        "score": 0.90625,
+        "box_xyxy": [
+          0,
+          239,
+          332,
+          495
+        ],
+        "area_pixels": 58588
+      },
+      {
+        "id": "4",
+        "prompt": "pillow",
+        "score": 0.90625,
+        "box_xyxy": [
+          0,
+          238,
+          85,
+          292
+        ],
+        "area_pixels": 4167
+      },
+      {
+        "id": "5",
+        "prompt": "curtain",
+        "score": 0.875,
+        "box_xyxy": [
+          258,
+          0,
+          333,
+          316
+        ],
+        "area_pixels": 19325
+      },
+      {
+        "id": "6",
+        "prompt": "window",
+        "score": 0.8359375,
+        "box_xyxy": [
+          0,
+          67,
+          149,
+          241
+        ],
+        "area_pixels": 24206
+      },
+      {
+        "id": "7",
+        "prompt": "sheet",
+        "score": 0.65625,
+        "box_xyxy": [
+          0,
+          283,
+          331,
+          457
+        ],
+        "area_pixels": 33826
+      },
+      {
+        "id": "8",
+        "prompt": "sheet",
+        "score": 0.53125,
+        "box_xyxy": [
+          0,
+          284,
+          330,
+          382
+        ],
+        "area_pixels": 23181
+      }
+    ]
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "input": {
+    "id": "382",
+    "prompts": [
+      "person",
+      "truck",
+      "surfboard",
+      "house",
+      "palm tree",
+      "street sign",
+      "car",
+      "sidewalk"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/382.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 424,
+    "candidates": 18,
+    "count": 17,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.97265625,
+        "box_xyxy": [
+          326,
+          2,
+          614,
+          351
+        ],
+        "area_pixels": 52974
+      },
+      {
+        "id": "2",
+        "prompt": "surfboard",
+        "score": 0.953125,
+        "box_xyxy": [
+          83,
+          202,
+          488,
+          423
+        ],
+        "area_pixels": 26666
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.94140625,
+        "box_xyxy": [
+          21,
+          54,
+          64,
+          139
+        ],
+        "area_pixels": 1699
+      },
+      {
+        "id": "4",
+        "prompt": "truck",
+        "score": 0.89453125,
+        "box_xyxy": [
+          0,
+          131,
+          640,
+          423
+        ],
+        "area_pixels": 66570
+      },
+      {
+        "id": "5",
+        "prompt": "car",
+        "score": 0.859375,
+        "box_xyxy": [
+          0,
+          113,
+          48,
+          164
+        ],
+        "area_pixels": 1675
+      },
+      {
+        "id": "6",
+        "prompt": "person",
+        "score": 0.85546875,
+        "box_xyxy": [
+          93,
+          70,
+          107,
+          107
+        ],
+        "area_pixels": 295
+      },
+      {
+        "id": "7",
+        "prompt": "car",
+        "score": 0.84765625,
+        "box_xyxy": [
+          187,
+          58,
+          347,
+          132
+        ],
+        "area_pixels": 8147
+      },
+      {
+        "id": "8",
+        "prompt": "person",
+        "score": 0.84375,
+        "box_xyxy": [
+          0,
+          72,
+          20,
+          113
+        ],
+        "area_pixels": 241
+      },
+      {
+        "id": "9",
+        "prompt": "house",
+        "score": 0.83203125,
+        "box_xyxy": [
+          477,
+          0,
+          640,
+          113
+        ],
+        "area_pixels": 9919
+      },
+      {
+        "id": "10",
+        "prompt": "palm tree",
+        "score": 0.79296875,
+        "box_xyxy": [
+          432,
+          0,
+          495,
+          40
+        ],
+        "area_pixels": 1622
+      },
+      {
+        "id": "11",
+        "prompt": "person",
+        "score": 0.75,
+        "box_xyxy": [
+          103,
+          68,
+          115,
+          106
+        ],
+        "area_pixels": 228
+      },
+      {
+        "id": "12",
+        "prompt": "car",
+        "score": 0.7109375,
+        "box_xyxy": [
+          198,
+          71,
+          222,
+          83
+        ],
+        "area_pixels": 205
+      },
+      {
+        "id": "13",
+        "prompt": "house",
+        "score": 0.6796875,
+        "box_xyxy": [
+          278,
+          12,
+          395,
+          102
+        ],
+        "area_pixels": 4327
+      },
+      {
+        "id": "14",
+        "prompt": "person",
+        "score": 0.609375,
+        "box_xyxy": [
+          107,
+          81,
+          117,
+          107
+        ],
+        "area_pixels": 183
+      },
+      {
+        "id": "15",
+        "prompt": "sidewalk",
+        "score": 0.5859375,
+        "box_xyxy": [
+          13,
+          89,
+          640,
+          155
+        ],
+        "area_pixels": 2724
+      },
+      {
+        "id": "16",
+        "prompt": "car",
+        "score": 0.5703125,
+        "box_xyxy": [
+          590,
+          110,
+          616,
+          135
+        ],
+        "area_pixels": 457
+      },
+      {
+        "id": "17",
+        "prompt": "street sign",
+        "score": 0.546875,
+        "box_xyxy": [
+          193,
+          41,
+          200,
+          53
+        ],
+        "area_pixels": 68
+      }
+    ]
+  }
+}

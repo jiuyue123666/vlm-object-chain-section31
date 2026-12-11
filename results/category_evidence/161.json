@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "hot dog",
+    "hand",
+    "ketchup",
+    "fence",
+    "bun"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "hot dog": "hot dog",
+        "hand": "A hand",
+        "ketchup": "ketchup",
+        "fence": null,
+        "bun": "bun"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"hot dog\": \"hot dog\",\n  \"hand\": \"A hand\",\n  \"ketchup\": \"ketchup\",\n  \"fence\": null,\n  \"bun\": \"bun\"\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "hot dog": "hot dog",
+        "hand": "A person",
+        "ketchup": "ketchup",
+        "fence": null,
+        "bun": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"hot dog\": \"hot dog\",\n  \"hand\": \"A person\",\n  \"ketchup\": \"ketchup\",\n  \"fence\": null,\n  \"bun\": null\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "161",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "hot dog",
+        "label": "hot dog",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "hand",
+        "label": "hand",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "ketchup",
+        "label": "ketchup",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bun",
+        "label": "bun",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

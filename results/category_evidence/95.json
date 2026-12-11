@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "remote",
+    "ferret"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "remote": "remote control",
+        "ferret": "ferret"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"remote\": \"remote control\",\n  \"ferret\": \"ferret\"\n}",
+          "generated_tokens": 20,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "remote": "remote control",
+        "ferret": "ferret"
+      },
+      "attempts": [
+        {
+          "text": "{\"remote\": \"remote control\", \"ferret\": \"ferret\"}",
+          "generated_tokens": 16,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "95",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "remote",
+        "label": "remote",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "ferret",
+        "label": "ferret",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

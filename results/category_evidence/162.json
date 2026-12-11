@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "bicycle",
+    "door",
+    "mural",
+    "post",
+    "vase",
+    "building",
+    "smiley"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bicycle": "A bicycle",
+        "door": "barred door",
+        "mural": "colorful murals",
+        "post": null,
+        "vase": null,
+        "building": "building",
+        "smiley": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bicycle\": \"A bicycle\",\n  \"door\": \"barred door\",\n  \"mural\": \"colorful murals\",\n  \"post\": null,\n  \"vase\": null,\n  \"building\": \"building\",\n  \"smiley\": null\n}",
+          "generated_tokens": 59,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bicycle": "bicycles",
+        "door": "doors",
+        "mural": "colorful mural of bicycles",
+        "post": null,
+        "vase": null,
+        "building": null,
+        "smiley": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bicycle\": \"bicycles\",\n  \"door\": \"doors\",\n  \"mural\": \"colorful mural of bicycles\",\n  \"post\": null,\n  \"vase\": null,\n  \"building\": null,\n  \"smiley\": null\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "162",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bicycle",
+        "label": "bicycle",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "mural",
+        "label": "mural",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "post",
+        "label": "post",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "vase",
+        "label": "vase",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "smiley",
+        "label": "smiley",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

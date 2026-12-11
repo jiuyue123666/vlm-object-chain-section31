@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "road",
+    "horse",
+    "castle",
+    "grass",
+    "tree",
+    "rock",
+    "power line"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "road": "a road",
+        "horse": "Horses",
+        "castle": null,
+        "grass": "greenery",
+        "tree": null,
+        "rock": "stone structure",
+        "power line": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"road\": \"a road\",\n  \"horse\": \"Horses\",\n  \"castle\": null,\n  \"grass\": \"greenery\",\n  \"tree\": null,\n  \"rock\": \"stone structure\",\n  \"power line\": null\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "road": "rural road",
+        "horse": null,
+        "castle": null,
+        "grass": "greenery",
+        "tree": null,
+        "rock": null,
+        "power line": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"road\": \"rural road\",\n  \"horse\": null,\n  \"castle\": null,\n  \"grass\": \"greenery\",\n  \"tree\": null,\n  \"rock\": null,\n  \"power line\": null\n}",
+          "generated_tokens": 51,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "908",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "road",
+        "label": "road",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "horse",
+        "label": "horse",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "castle",
+        "label": "castle",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "rock",
+        "label": "rock",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "power line",
+        "label": "power line",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

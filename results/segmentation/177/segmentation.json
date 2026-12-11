@@ -1,0 +1,89 @@
+{
+  "input": {
+    "id": "177",
+    "prompts": [
+      "toilet",
+      "cat",
+      "cabinet",
+      "sink",
+      "mirror",
+      "towel",
+      "plunger",
+      "cord"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/177.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 640,
+    "candidates": 5,
+    "count": 5,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "toilet",
+        "score": 0.93359375,
+        "box_xyxy": [
+          221,
+          273,
+          423,
+          537
+        ],
+        "area_pixels": 30657
+      },
+      {
+        "id": "2",
+        "prompt": "cat",
+        "score": 0.92578125,
+        "box_xyxy": [
+          219,
+          101,
+          392,
+          348
+        ],
+        "area_pixels": 19363
+      },
+      {
+        "id": "3",
+        "prompt": "cabinet",
+        "score": 0.80078125,
+        "box_xyxy": [
+          62,
+          288,
+          247,
+          609
+        ],
+        "area_pixels": 32015
+      },
+      {
+        "id": "4",
+        "prompt": "cord",
+        "score": 0.765625,
+        "box_xyxy": [
+          240,
+          250,
+          404,
+          600
+        ],
+        "area_pixels": 2403
+      },
+      {
+        "id": "5",
+        "prompt": "sink",
+        "score": 0.61328125,
+        "box_xyxy": [
+          20,
+          265,
+          95,
+          404
+        ],
+        "area_pixels": 5344
+      }
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "input": {
+    "id": "293",
+    "prompts": [
+      "person",
+      "ski pole",
+      "skis",
+      "fence"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/293.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 8,
+    "count": 8,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.96875,
+        "box_xyxy": [
+          87,
+          41,
+          226,
+          283
+        ],
+        "area_pixels": 15268
+      },
+      {
+        "id": "2",
+        "prompt": "ski pole",
+        "score": 0.890625,
+        "box_xyxy": [
+          0,
+          70,
+          137,
+          201
+        ],
+        "area_pixels": 827
+      },
+      {
+        "id": "3",
+        "prompt": "ski pole",
+        "score": 0.8125,
+        "box_xyxy": [
+          170,
+          137,
+          215,
+          201
+        ],
+        "area_pixels": 264
+      },
+      {
+        "id": "4",
+        "prompt": "fence",
+        "score": 0.75,
+        "box_xyxy": [
+          41,
+          242,
+          624,
+          376
+        ],
+        "area_pixels": 26054
+      },
+      {
+        "id": "5",
+        "prompt": "skis",
+        "score": 0.70703125,
+        "box_xyxy": [
+          16,
+          282,
+          288,
+          310
+        ],
+        "area_pixels": 3206
+      },
+      {
+        "id": "6",
+        "prompt": "fence",
+        "score": 0.6015625,
+        "box_xyxy": [
+          42,
+          243,
+          422,
+          363
+        ],
+        "area_pixels": 18346
+      },
+      {
+        "id": "7",
+        "prompt": "fence",
+        "score": 0.5625,
+        "box_xyxy": [
+          490,
+          332,
+          625,
+          377
+        ],
+        "area_pixels": 4539
+      },
+      {
+        "id": "8",
+        "prompt": "fence",
+        "score": 0.51171875,
+        "box_xyxy": [
+          402,
+          313,
+          506,
+          377
+        ],
+        "area_pixels": 4926
+      }
+    ]
+  }
+}

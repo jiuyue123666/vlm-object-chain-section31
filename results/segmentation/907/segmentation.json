@@ -1,0 +1,233 @@
+{
+  "input": {
+    "id": "907",
+    "prompts": [
+      "person",
+      "chair",
+      "bookshelf",
+      "book",
+      "christmas stocking",
+      "computer monitor",
+      "keyboard",
+      "mouse"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/907.jpg"
+  },
+  "target": {
+    "width": 500,
+    "height": 375,
+    "candidates": 17,
+    "count": 17,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.9765625,
+        "box_xyxy": [
+          166,
+          16,
+          336,
+          375
+        ],
+        "area_pixels": 41549
+      },
+      {
+        "id": "2",
+        "prompt": "book",
+        "score": 0.8828125,
+        "box_xyxy": [
+          89,
+          206,
+          164,
+          251
+        ],
+        "area_pixels": 2101
+      },
+      {
+        "id": "3",
+        "prompt": "chair",
+        "score": 0.83984375,
+        "box_xyxy": [
+          282,
+          0,
+          461,
+          271
+        ],
+        "area_pixels": 20968
+      },
+      {
+        "id": "4",
+        "prompt": "bookshelf",
+        "score": 0.796875,
+        "box_xyxy": [
+          0,
+          0,
+          70,
+          238
+        ],
+        "area_pixels": 6470
+      },
+      {
+        "id": "5",
+        "prompt": "book",
+        "score": 0.75,
+        "box_xyxy": [
+          0,
+          17,
+          24,
+          119
+        ],
+        "area_pixels": 1223
+      },
+      {
+        "id": "6",
+        "prompt": "bookshelf",
+        "score": 0.73828125,
+        "box_xyxy": [
+          55,
+          0,
+          193,
+          220
+        ],
+        "area_pixels": 5861
+      },
+      {
+        "id": "7",
+        "prompt": "book",
+        "score": 0.69921875,
+        "box_xyxy": [
+          0,
+          50,
+          12,
+          112
+        ],
+        "area_pixels": 502
+      },
+      {
+        "id": "8",
+        "prompt": "book",
+        "score": 0.67578125,
+        "box_xyxy": [
+          11,
+          7,
+          33,
+          120
+        ],
+        "area_pixels": 999
+      },
+      {
+        "id": "9",
+        "prompt": "book",
+        "score": 0.671875,
+        "box_xyxy": [
+          14,
+          207,
+          89,
+          253
+        ],
+        "area_pixels": 2241
+      },
+      {
+        "id": "10",
+        "prompt": "book",
+        "score": 0.66796875,
+        "box_xyxy": [
+          30,
+          25,
+          43,
+          120
+        ],
+        "area_pixels": 820
+      },
+      {
+        "id": "11",
+        "prompt": "book",
+        "score": 0.65234375,
+        "box_xyxy": [
+          0,
+          163,
+          62,
+          197
+        ],
+        "area_pixels": 1441
+      },
+      {
+        "id": "12",
+        "prompt": "book",
+        "score": 0.64453125,
+        "box_xyxy": [
+          165,
+          0,
+          216,
+          45
+        ],
+        "area_pixels": 953
+      },
+      {
+        "id": "13",
+        "prompt": "book",
+        "score": 0.640625,
+        "box_xyxy": [
+          95,
+          0,
+          110,
+          66
+        ],
+        "area_pixels": 702
+      },
+      {
+        "id": "14",
+        "prompt": "book",
+        "score": 0.59375,
+        "box_xyxy": [
+          0,
+          192,
+          62,
+          209
+        ],
+        "area_pixels": 826
+      },
+      {
+        "id": "15",
+        "prompt": "book",
+        "score": 0.58984375,
+        "box_xyxy": [
+          0,
+          209,
+          20,
+          227
+        ],
+        "area_pixels": 250
+      },
+      {
+        "id": "16",
+        "prompt": "book",
+        "score": 0.5703125,
+        "box_xyxy": [
+          86,
+          0,
+          100,
+          53
+        ],
+        "area_pixels": 477
+      },
+      {
+        "id": "17",
+        "prompt": "book",
+        "score": 0.546875,
+        "box_xyxy": [
+          127,
+          75,
+          186,
+          184
+        ],
+        "area_pixels": 2928
+      }
+    ]
+  }
+}

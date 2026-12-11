@@ -1,0 +1,50 @@
+{
+  "status": "complete",
+  "categories": [
+    "person"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A young man"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A young man\"}",
+          "generated_tokens": 8,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A person\",\"smartphone\":\"smartphone\"}",
+          "generated_tokens": 13,
+          "hit_token_limit": false,
+          "parse_error": "Expected a JSON object with exactly the supplied category keys"
+        },
+        {
+          "text": "{\"person\":\"A person\"}",
+          "generated_tokens": 7,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "411",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

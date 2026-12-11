@@ -1,0 +1,257 @@
+{
+  "input": {
+    "id": "675",
+    "prompts": [
+      "table",
+      "chair",
+      "umbrella",
+      "potted plant",
+      "car",
+      "building",
+      "sidewalk",
+      "tree"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/675.jpg"
+  },
+  "target": {
+    "width": 447,
+    "height": 640,
+    "candidates": 22,
+    "count": 19,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "chair",
+        "score": 0.9453125,
+        "box_xyxy": [
+          70,
+          395,
+          208,
+          454
+        ],
+        "area_pixels": 4615
+      },
+      {
+        "id": "2",
+        "prompt": "chair",
+        "score": 0.9296875,
+        "box_xyxy": [
+          196,
+          345,
+          306,
+          429
+        ],
+        "area_pixels": 6086
+      },
+      {
+        "id": "3",
+        "prompt": "chair",
+        "score": 0.92578125,
+        "box_xyxy": [
+          156,
+          536,
+          405,
+          640
+        ],
+        "area_pixels": 15796
+      },
+      {
+        "id": "4",
+        "prompt": "chair",
+        "score": 0.921875,
+        "box_xyxy": [
+          275,
+          420,
+          386,
+          536
+        ],
+        "area_pixels": 4414
+      },
+      {
+        "id": "5",
+        "prompt": "chair",
+        "score": 0.8984375,
+        "box_xyxy": [
+          315,
+          363,
+          437,
+          496
+        ],
+        "area_pixels": 6833
+      },
+      {
+        "id": "6",
+        "prompt": "car",
+        "score": 0.8984375,
+        "box_xyxy": [
+          48,
+          191,
+          128,
+          253
+        ],
+        "area_pixels": 1942
+      },
+      {
+        "id": "7",
+        "prompt": "table",
+        "score": 0.89453125,
+        "box_xyxy": [
+          27,
+          429,
+          353,
+          628
+        ],
+        "area_pixels": 36206
+      },
+      {
+        "id": "8",
+        "prompt": "chair",
+        "score": 0.875,
+        "box_xyxy": [
+          253,
+          310,
+          326,
+          329
+        ],
+        "area_pixels": 857
+      },
+      {
+        "id": "9",
+        "prompt": "chair",
+        "score": 0.859375,
+        "box_xyxy": [
+          0,
+          512,
+          124,
+          640
+        ],
+        "area_pixels": 9833
+      },
+      {
+        "id": "10",
+        "prompt": "table",
+        "score": 0.7890625,
+        "box_xyxy": [
+          241,
+          322,
+          408,
+          404
+        ],
+        "area_pixels": 6250
+      },
+      {
+        "id": "11",
+        "prompt": "chair",
+        "score": 0.765625,
+        "box_xyxy": [
+          398,
+          318,
+          447,
+          422
+        ],
+        "area_pixels": 2054
+      },
+      {
+        "id": "12",
+        "prompt": "umbrella",
+        "score": 0.734375,
+        "box_xyxy": [
+          0,
+          0,
+          369,
+          495
+        ],
+        "area_pixels": 28707
+      },
+      {
+        "id": "13",
+        "prompt": "potted plant",
+        "score": 0.703125,
+        "box_xyxy": [
+          63,
+          175,
+          242,
+          398
+        ],
+        "area_pixels": 23404
+      },
+      {
+        "id": "14",
+        "prompt": "potted plant",
+        "score": 0.65625,
+        "box_xyxy": [
+          334,
+          1,
+          447,
+          301
+        ],
+        "area_pixels": 19392
+      },
+      {
+        "id": "15",
+        "prompt": "chair",
+        "score": 0.6171875,
+        "box_xyxy": [
+          0,
+          420,
+          25,
+          513
+        ],
+        "area_pixels": 1911
+      },
+      {
+        "id": "16",
+        "prompt": "umbrella",
+        "score": 0.5859375,
+        "box_xyxy": [
+          119,
+          89,
+          447,
+          143
+        ],
+        "area_pixels": 9316
+      },
+      {
+        "id": "17",
+        "prompt": "potted plant",
+        "score": 0.5625,
+        "box_xyxy": [
+          335,
+          143,
+          441,
+          301
+        ],
+        "area_pixels": 11192
+      },
+      {
+        "id": "18",
+        "prompt": "umbrella",
+        "score": 0.54296875,
+        "box_xyxy": [
+          23,
+          0,
+          369,
+          139
+        ],
+        "area_pixels": 26944
+      },
+      {
+        "id": "19",
+        "prompt": "tree",
+        "score": 0.5234375,
+        "box_xyxy": [
+          166,
+          135,
+          332,
+          315
+        ],
+        "area_pixels": 12691
+      }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "water",
+    "person",
+    "mountain",
+    "kite"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "water": "calm waters",
+        "person": "kite surfer",
+        "mountain": "distant mountains",
+        "kite": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"water\": \"calm waters\",\n  \"person\": \"kite surfer\",\n  \"mountain\": \"distant mountains\",\n  \"kite\": null\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "water": "the water",
+        "person": "A person",
+        "mountain": null,
+        "kite": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"water\": \"the water\",\n  \"person\": \"A person\",\n  \"mountain\": null,\n  \"kite\": null\n}",
+          "generated_tokens": 33,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "961",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "water",
+        "label": "water",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "mountain",
+        "label": "mountain",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "kite",
+        "label": "kite",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

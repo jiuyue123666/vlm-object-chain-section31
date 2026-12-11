@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "bench",
+    "camper",
+    "person",
+    "hill",
+    "house"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bench": "A person sits on a bench",
+        "camper": null,
+        "person": "A person",
+        "hill": null,
+        "house": "houses"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bench\": \"A person sits on a bench\",\n  \"camper\": null,\n  \"person\": \"A person\",\n  \"hill\": null,\n  \"house\": \"houses\"\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bench": "a bench",
+        "camper": null,
+        "person": "A person",
+        "hill": null,
+        "house": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bench\": \"a bench\",\n  \"camper\": null,\n  \"person\": \"A person\",\n  \"hill\": null,\n  \"house\": null\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "109",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bench",
+        "label": "bench",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "camper",
+        "label": "camper",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "hill",
+        "label": "hill",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "house",
+        "label": "house",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "input": {
+    "id": "817",
+    "prompts": [
+      "vase",
+      "cat",
+      "bottle",
+      "pumpkin",
+      "flower",
+      "glass",
+      "corker",
+      "table"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/817.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 15,
+    "count": 14,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "cat",
+        "score": 0.97265625,
+        "box_xyxy": [
+          262,
+          107,
+          477,
+          338
+        ],
+        "area_pixels": 27130
+      },
+      {
+        "id": "2",
+        "prompt": "bottle",
+        "score": 0.96875,
+        "box_xyxy": [
+          425,
+          49,
+          555,
+          480
+        ],
+        "area_pixels": 25558
+      },
+      {
+        "id": "3",
+        "prompt": "pumpkin",
+        "score": 0.96875,
+        "box_xyxy": [
+          213,
+          339,
+          384,
+          480
+        ],
+        "area_pixels": 20223
+      },
+      {
+        "id": "4",
+        "prompt": "pumpkin",
+        "score": 0.96484375,
+        "box_xyxy": [
+          304,
+          301,
+          439,
+          430
+        ],
+        "area_pixels": 8997
+      },
+      {
+        "id": "5",
+        "prompt": "vase",
+        "score": 0.94921875,
+        "box_xyxy": [
+          123,
+          162,
+          296,
+          436
+        ],
+        "area_pixels": 33057
+      },
+      {
+        "id": "6",
+        "prompt": "table",
+        "score": 0.9453125,
+        "box_xyxy": [
+          0,
+          373,
+          640,
+          480
+        ],
+        "area_pixels": 20203
+      },
+      {
+        "id": "7",
+        "prompt": "glass",
+        "score": 0.9140625,
+        "box_xyxy": [
+          507,
+          290,
+          637,
+          480
+        ],
+        "area_pixels": 20563
+      },
+      {
+        "id": "8",
+        "prompt": "flower",
+        "score": 0.75,
+        "box_xyxy": [
+          51,
+          0,
+          448,
+          169
+        ],
+        "area_pixels": 39789
+      },
+      {
+        "id": "9",
+        "prompt": "flower",
+        "score": 0.67578125,
+        "box_xyxy": [
+          593,
+          224,
+          613,
+          255
+        ],
+        "area_pixels": 483
+      },
+      {
+        "id": "10",
+        "prompt": "flower",
+        "score": 0.6484375,
+        "box_xyxy": [
+          614,
+          234,
+          634,
+          263
+        ],
+        "area_pixels": 429
+      },
+      {
+        "id": "11",
+        "prompt": "flower",
+        "score": 0.59375,
+        "box_xyxy": [
+          587,
+          196,
+          601,
+          223
+        ],
+        "area_pixels": 283
+      },
+      {
+        "id": "12",
+        "prompt": "flower",
+        "score": 0.5546875,
+        "box_xyxy": [
+          572,
+          258,
+          588,
+          282
+        ],
+        "area_pixels": 273
+      },
+      {
+        "id": "13",
+        "prompt": "flower",
+        "score": 0.5234375,
+        "box_xyxy": [
+          109,
+          0,
+          304,
+          159
+        ],
+        "area_pixels": 13353
+      },
+      {
+        "id": "14",
+        "prompt": "vase",
+        "score": 0.50390625,
+        "box_xyxy": [
+          0,
+          125,
+          120,
+          296
+        ],
+        "area_pixels": 16510
+      }
+    ]
+  }
+}

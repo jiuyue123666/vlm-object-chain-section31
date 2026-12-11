@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "sky",
+    "tower",
+    "clock",
+    "building",
+    "spire"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sky": null,
+        "tower": "Elizabeth Tower",
+        "clock": null,
+        "building": "Houses of Parliament",
+        "spire": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": null,\n  \"tower\": \"Elizabeth Tower\",\n  \"clock\": null,\n  \"building\": \"Houses of Parliament\",\n  \"spire\": null\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sky": null,
+        "tower": "Big Ben",
+        "clock": "Big Ben",
+        "building": "Houses of Parliament",
+        "spire": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": null,\n  \"tower\": \"Big Ben\",\n  \"clock\": \"Big Ben\",\n  \"building\": \"Houses of Parliament\",\n  \"spire\": null\n}",
+          "generated_tokens": 42,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "184",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tower",
+        "label": "tower",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "clock",
+        "label": "clock",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "spire",
+        "label": "spire",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "sky",
+    "snowboard",
+    "snow",
+    "mountain"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A person",
+        "sky": null,
+        "snowboard": "snowboards",
+        "snow": "snowy",
+        "mountain": "mountains"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"sky\": null,\n  \"snowboard\": \"snowboards\",\n  \"snow\": \"snowy\",\n  \"mountain\": \"mountains\"\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "sky": null,
+        "snowboard": null,
+        "snow": null,
+        "mountain": "mountain"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"sky\": null,\n  \"snowboard\": null,\n  \"snow\": null,\n  \"mountain\": \"mountain\"\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "906",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "snowboard",
+        "label": "snowboard",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "snow",
+        "label": "snow",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "mountain",
+        "label": "mountain",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

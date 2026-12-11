@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "horse",
+    "hat",
+    "saddle"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "women",
+        "horse": "white horse",
+        "hat": "cowboy hats",
+        "saddle": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"women\",\n  \"horse\": \"white horse\",\n  \"hat\": \"cowboy hats\",\n  \"saddle\": null\n}",
+          "generated_tokens": 34,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "people",
+        "horse": "A horse",
+        "hat": null,
+        "saddle": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"people\",\n  \"horse\": \"A horse\",\n  \"hat\": null,\n  \"saddle\": null\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "340",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "horse",
+        "label": "horse",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "hat",
+        "label": "hat",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "saddle",
+        "label": "saddle",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

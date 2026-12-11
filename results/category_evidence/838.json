@@ -1,0 +1,59 @@
+{
+  "status": "complete",
+  "categories": [
+    "zebra",
+    "fence"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "zebra": "Two zebras",
+        "fence": "wooden fence"
+      },
+      "attempts": [
+        {
+          "text": "{\"categories\": [\"zebra\": \"Two zebras\", \"fence\": \"wooden fence\"]}",
+          "generated_tokens": 22,
+          "hit_token_limit": false,
+          "parse_error": "Expecting ',' delimiter: line 1 column 24 (char 23)"
+        },
+        {
+          "text": "{\n  \"zebra\": \"Two zebras\",\n  \"fence\": \"wooden fence\"\n}",
+          "generated_tokens": 23,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "zebra": "Two zebras",
+        "fence": null
+      },
+      "attempts": [
+        {
+          "text": "{\"zebra\":\"Two zebras\",\"fence\":null}",
+          "generated_tokens": 14,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "838",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "zebra",
+        "label": "zebra",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

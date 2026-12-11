@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "bed",
+    "speaker",
+    "desk",
+    "lamp",
+    "headphones",
+    "shelf"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bed": "bed",
+        "speaker": null,
+        "desk": "desk",
+        "lamp": null,
+        "headphones": null,
+        "shelf": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bed\": \"bed\",\n  \"speaker\": null,\n  \"desk\": \"desk\",\n  \"lamp\": null,\n  \"headphones\": null,\n  \"shelf\": null\n}",
+          "generated_tokens": 42,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bed": null,
+        "speaker": null,
+        "desk": "desk",
+        "lamp": null,
+        "headphones": null,
+        "shelf": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bed\": null,\n  \"speaker\": null,\n  \"desk\": \"desk\",\n  \"lamp\": null,\n  \"headphones\": null,\n  \"shelf\": null\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "982",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "bed",
+        "label": "bed",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "speaker",
+        "label": "speaker",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "desk",
+        "label": "desk",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "headphones",
+        "label": "headphones",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "shelf",
+        "label": "shelf",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

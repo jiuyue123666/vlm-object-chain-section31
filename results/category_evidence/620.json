@@ -1,0 +1,104 @@
+{
+  "status": "complete",
+  "categories": [
+    "bus",
+    "traffic light",
+    "truck",
+    "construction worker",
+    "street",
+    "building",
+    "ladder"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bus": "a bus",
+        "traffic light": "traffic lights",
+        "truck": null,
+        "construction worker": null,
+        "street": null,
+        "building": null,
+        "ladder": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": \"bus\",\n  \"traffic light\": \"traffic lights\",\n  \"truck\": null,\n  \"construction worker\": \"utility workers\",\n  \"street\": null,\n  \"building\": null,\n  \"ladder\": null\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false,
+          "parse_error": "construction worker: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"bus\": \"a bus\",\n  \"traffic light\": \"traffic lights\",\n  \"truck\": null,\n  \"construction worker\": null,\n  \"street\": null,\n  \"building\": null,\n  \"ladder\": null\n}",
+          "generated_tokens": 52,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bus": null,
+        "traffic light": null,
+        "truck": null,
+        "construction worker": "Construction workers",
+        "street": "city street",
+        "building": "buildings",
+        "ladder": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": null,\n  \"traffic light\": null,\n  \"truck\": null,\n  \"construction worker\": \"Construction workers\",\n  \"street\": \"city street\",\n  \"building\": \"buildings\",\n  \"ladder\": null\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "620",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "bus",
+        "label": "bus",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "traffic light",
+        "label": "traffic light",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "truck",
+        "label": "truck",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "construction worker",
+        "label": "construction worker",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "street",
+        "label": "street",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "ladder",
+        "label": "ladder",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

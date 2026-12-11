@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "rug",
+    "toilet",
+    "sink",
+    "towel"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "woman",
+        "rug": null,
+        "toilet": null,
+        "sink": null,
+        "towel": "cloth"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"woman\",\n  \"rug\": null,\n  \"toilet\": null,\n  \"sink\": null,\n  \"towel\": \"cloth\"\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "woman",
+        "rug": null,
+        "toilet": "toilet",
+        "sink": null,
+        "towel": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"woman\",\n  \"rug\": null,\n  \"toilet\": \"toilet\",\n  \"sink\": null,\n  \"towel\": null\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "476",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "rug",
+        "label": "rug",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "toilet",
+        "label": "toilet",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "towel",
+        "label": "towel",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

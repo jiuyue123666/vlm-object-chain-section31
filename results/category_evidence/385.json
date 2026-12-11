@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "trash can",
+    "toilet"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "trash can": "trash can",
+        "toilet": "A toilet with a silver foil cover on the seat and lid"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"trash can\": \"trash can\",\n  \"toilet\": \"A toilet with a silver foil cover on the seat and lid\"\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "trash can": null,
+        "toilet": "A modern toilet with a bidet attachment"
+      },
+      "attempts": [
+        {
+          "text": "{\"trash can\": null, \"toilet\": \"A modern toilet with a bidet attachment\"}",
+          "generated_tokens": 21,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "385",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "trash can",
+        "label": "trash can",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "toilet",
+        "label": "toilet",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

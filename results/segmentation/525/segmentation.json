@@ -1,0 +1,85 @@
+{
+  "input": {
+    "id": "525",
+    "prompts": [
+      "horse",
+      "saddle",
+      "helmet",
+      "fence"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/525.jpg"
+  },
+  "target": {
+    "width": 452,
+    "height": 640,
+    "candidates": 5,
+    "count": 5,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "horse",
+        "score": 0.9296875,
+        "box_xyxy": [
+          106,
+          200,
+          320,
+          611
+        ],
+        "area_pixels": 39740
+      },
+      {
+        "id": "2",
+        "prompt": "helmet",
+        "score": 0.8828125,
+        "box_xyxy": [
+          193,
+          18,
+          246,
+          51
+        ],
+        "area_pixels": 1419
+      },
+      {
+        "id": "3",
+        "prompt": "fence",
+        "score": 0.7265625,
+        "box_xyxy": [
+          0,
+          271,
+          63,
+          400
+        ],
+        "area_pixels": 7273
+      },
+      {
+        "id": "4",
+        "prompt": "fence",
+        "score": 0.69140625,
+        "box_xyxy": [
+          81,
+          263,
+          452,
+          376
+        ],
+        "area_pixels": 10024
+      },
+      {
+        "id": "5",
+        "prompt": "saddle",
+        "score": 0.56640625,
+        "box_xyxy": [
+          82,
+          181,
+          257,
+          384
+        ],
+        "area_pixels": 5285
+      }
+    ]
+  }
+}

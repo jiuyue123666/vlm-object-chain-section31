@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "teddy bear",
+    "person"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "teddy bear": "teddy bear",
+        "person": "young girl"
+      },
+      "attempts": [
+        {
+          "text": "{\"teddy bear\": \"teddy bear\", \"person\": \"young girl\"}",
+          "generated_tokens": 18,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "teddy bear": "teddy bears",
+        "person": "A young girl"
+      },
+      "attempts": [
+        {
+          "text": "{\"teddy bear\": \"teddy bears\", \"person\": \"A young girl\"}",
+          "generated_tokens": 19,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "541",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "teddy bear",
+        "label": "teddy bear",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

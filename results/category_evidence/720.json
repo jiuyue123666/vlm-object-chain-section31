@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "stroller",
+    "person",
+    "chair",
+    "clock",
+    "lamp",
+    "table",
+    "bookcase"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "stroller": null,
+        "person": "Two men",
+        "chair": null,
+        "clock": null,
+        "lamp": null,
+        "table": "a table",
+        "bookcase": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"stroller\": null,\n  \"person\": \"Two men\",\n  \"chair\": null,\n  \"clock\": null,\n  \"lamp\": null,\n  \"table\": \"a table\",\n  \"bookcase\": null\n}",
+          "generated_tokens": 51,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "stroller": null,
+        "person": "Two people",
+        "chair": null,
+        "clock": null,
+        "lamp": null,
+        "table": "at a table",
+        "bookcase": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"stroller\": null,\n  \"person\": \"Two people\",\n  \"chair\": null,\n  \"clock\": null,\n  \"lamp\": null,\n  \"table\": \"at a table\",\n  \"bookcase\": null\n}",
+          "generated_tokens": 52,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "720",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "stroller",
+        "label": "stroller",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "clock",
+        "label": "clock",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bookcase",
+        "label": "bookcase",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

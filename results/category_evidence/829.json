@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "cell phone",
+    "pen",
+    "button",
+    "notebook"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cell phone": "phone",
+        "pen": "pen",
+        "button": null,
+        "notebook": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cell phone\": \"phone\",\n  \"pen\": \"pen\",\n  \"button\": null,\n  \"notebook\": null\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cell phone": "phone",
+        "pen": null,
+        "button": null,
+        "notebook": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cell phone\": \"phone\",\n  \"pen\": null,\n  \"button\": null,\n  \"notebook\": null\n}",
+          "generated_tokens": 30,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "829",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "cell phone",
+        "label": "cell phone",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pen",
+        "label": "pen",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "button",
+        "label": "button",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "notebook",
+        "label": "notebook",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

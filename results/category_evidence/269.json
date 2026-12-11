@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "water",
+    "boat",
+    "passenger",
+    "bridge"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "water": null,
+        "boat": "boat",
+        "passenger": "people",
+        "bridge": "large bridge"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"water\": null,\n  \"boat\": \"boat\",\n  \"passenger\": \"people\",\n  \"bridge\": \"large bridge\"\n}",
+          "generated_tokens": 32,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "water": null,
+        "boat": null,
+        "passenger": null,
+        "bridge": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"water\": null,\n  \"boat\": null,\n  \"passenger\": null,\n  \"bridge\": null\n}",
+          "generated_tokens": 28,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "269",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "water",
+        "label": "water",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "boat",
+        "label": "boat",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "passenger",
+        "label": "passenger",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bridge",
+        "label": "bridge",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

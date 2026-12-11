@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "banner",
+    "signpost",
+    "pole"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "banner": null,
+        "signpost": "Main Street",
+        "pole": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"banner\": null,\n  \"signpost\": \"Main Street\",\n  \"pole\": null\n}",
+          "generated_tokens": 24,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "banner": null,
+        "signpost": null,
+        "pole": null
+      },
+      "attempts": [
+        {
+          "text": "{\"banner\":null,\"signpost\":null,\"pole\":null}",
+          "generated_tokens": 15,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "188",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "banner",
+        "label": "banner",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "signpost",
+        "label": "signpost",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "horse",
+    "sign",
+    "truck",
+    "sidewalk"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A man",
+        "horse": "a horse",
+        "sign": null,
+        "truck": null,
+        "sidewalk": "a sidewalk"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A man\",\n  \"horse\": \"a horse\",\n  \"sign\": null,\n  \"truck\": null,\n  \"sidewalk\": \"a sidewalk\"\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A man",
+        "horse": "a horse",
+        "sign": "Horse Show",
+        "truck": null,
+        "sidewalk": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A man\",\n  \"horse\": \"a horse\",\n  \"sign\": \"\\\"Horse Show\\\"\",\n  \"truck\": null,\n  \"sidewalk\": null\n}",
+          "generated_tokens": 42,
+          "hit_token_limit": false,
+          "parse_error": "sign: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"person\": \"A man\",\n  \"horse\": \"a horse\",\n  \"sign\": \"\\\"Horse Show\\\"\",\n  \"truck\": null,\n  \"sidewalk\": null\n}",
+          "generated_tokens": 42,
+          "hit_token_limit": false,
+          "parse_error": "sign: evidence must be copied from the description"
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "14",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "horse",
+        "label": "horse",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "truck",
+        "label": "truck",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

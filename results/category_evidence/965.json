@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "sky",
+    "train",
+    "grass",
+    "smokestack",
+    "tracks"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sky": null,
+        "train": "passenger train",
+        "grass": null,
+        "smokestack": null,
+        "tracks": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": null,\n  \"train\": \"passenger train\",\n  \"grass\": null,\n  \"smokestack\": null,\n  \"tracks\": null\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sky": null,
+        "train": "a long train",
+        "grass": null,
+        "smokestack": null,
+        "tracks": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": null,\n  \"train\": \"a long train\",\n  \"grass\": null,\n  \"smokestack\": null,\n  \"tracks\": null\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "965",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "train",
+        "label": "train",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "smokestack",
+        "label": "smokestack",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tracks",
+        "label": "tracks",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

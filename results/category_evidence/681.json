@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "pizza"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "pizza": "Close-up of a pizza topped with cheese, bacon, mushrooms, and onions."
+      },
+      "attempts": [
+        {
+          "text": "{\"pizza\":\"Close-up of a pizza topped with cheese, bacon, mushrooms, and onions.\"}",
+          "generated_tokens": 21,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "pizza": "A close-up of a pizza with melted cheese and toppings"
+      },
+      "attempts": [
+        {
+          "text": "{\"pizza\":\"A close-up of a pizza with melted cheese and toppings\"}",
+          "generated_tokens": 16,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "681",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "pizza",
+        "label": "pizza",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

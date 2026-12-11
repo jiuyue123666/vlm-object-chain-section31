@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "giraffe"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "giraffe": "A large giraffe sculpture"
+      },
+      "attempts": [
+        {
+          "text": "{\"giraffe\":\"A large giraffe sculpture\"}",
+          "generated_tokens": 12,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "giraffe": "giraffe statues"
+      },
+      "attempts": [
+        {
+          "text": "{\"giraffe\":\"giraffe statues\"}",
+          "generated_tokens": 11,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "453",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "giraffe",
+        "label": "giraffe",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

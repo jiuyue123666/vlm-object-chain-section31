@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "sheep",
+    "tree",
+    "fence"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sheep": "Sheep",
+        "tree": "trees",
+        "fence": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sheep\": \"Sheep\",\n  \"tree\": \"trees\",\n  \"fence\": null\n}",
+          "generated_tokens": 26,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sheep": "sheep grazing",
+        "tree": null,
+        "fence": null
+      },
+      "attempts": [
+        {
+          "text": "{\"sheep\":\"sheep grazing\", \"tree\":null, \"fence\":null}",
+          "generated_tokens": 20,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "96",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "sheep",
+        "label": "sheep",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

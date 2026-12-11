@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "mountain",
+    "ski pole",
+    "ski"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A skier",
+        "mountain": "snowy mountain",
+        "ski pole": null,
+        "ski": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A skier\",\n  \"mountain\": \"snowy mountain\",\n  \"ski pole\": null,\n  \"ski\": null\n}",
+          "generated_tokens": 35,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "skier",
+        "mountain": "snowy mountain slope",
+        "ski pole": null,
+        "ski": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"skier\",\n  \"mountain\": \"snowy mountain slope\",\n  \"ski pole\": null,\n  \"ski\": null\n}",
+          "generated_tokens": 35,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "844",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "mountain",
+        "label": "mountain",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "ski pole",
+        "label": "ski pole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "ski",
+        "label": "ski",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

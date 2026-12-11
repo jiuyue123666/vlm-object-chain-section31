@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "orange",
+    "lemon",
+    "kiwi",
+    "basket"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "orange": "oranges",
+        "lemon": "a lemon",
+        "kiwi": null,
+        "basket": "basket"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"orange\": \"oranges\",\n  \"lemon\": \"a lemon\",\n  \"kiwi\": null,\n  \"basket\": \"basket\"\n}",
+          "generated_tokens": 34,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "orange": "oranges",
+        "lemon": null,
+        "kiwi": null,
+        "basket": "basket"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"orange\": \"oranges\",\n  \"lemon\": null,\n  \"kiwi\": null,\n  \"basket\": \"basket\"\n}",
+          "generated_tokens": 32,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "16",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "orange",
+        "label": "orange",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "lemon",
+        "label": "lemon",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "kiwi",
+        "label": "kiwi",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "basket",
+        "label": "basket",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

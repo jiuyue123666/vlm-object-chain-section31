@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "lamp",
+    "pillow",
+    "bed",
+    "curtain",
+    "window",
+    "sheet"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "lamp": "a lamp",
+        "pillow": "pillows",
+        "bed": "bed",
+        "curtain": null,
+        "window": "by the window",
+        "sheet": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"lamp\": \"a lamp\",\n  \"pillow\": \"pillows\",\n  \"bed\": \"bed\",\n  \"curtain\": null,\n  \"window\": \"by the window\",\n  \"sheet\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "lamp": null,
+        "pillow": null,
+        "bed": "bed",
+        "curtain": null,
+        "window": null,
+        "sheet": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"lamp\": null,\n  \"pillow\": null,\n  \"bed\": \"bed\",\n  \"curtain\": null,\n  \"window\": null,\n  \"sheet\": null\n}",
+          "generated_tokens": 42,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "350",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "pillow",
+        "label": "pillow",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bed",
+        "label": "bed",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "curtain",
+        "label": "curtain",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sheet",
+        "label": "sheet",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

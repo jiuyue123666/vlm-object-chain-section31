@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "bird",
+    "mirror",
+    "vehicle",
+    "seat"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bird": "A bird perches on a vehicle's side mirror",
+        "mirror": "the mirror",
+        "vehicle": "a vehicle's side mirror",
+        "seat": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bird\": \"A bird perches on a vehicle's side mirror\",\n  \"mirror\": \"the mirror\",\n  \"vehicle\": \"a vehicle's side mirror\",\n  \"seat\": null\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bird": "A bird",
+        "mirror": null,
+        "vehicle": "vehicle",
+        "seat": "seat"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bird\": \"A bird\",\n  \"mirror\": null,\n  \"vehicle\": \"vehicle\",\n  \"seat\": \"seat\"\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "733",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bird",
+        "label": "bird",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "mirror",
+        "label": "mirror",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "vehicle",
+        "label": "vehicle",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "seat",
+        "label": "seat",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

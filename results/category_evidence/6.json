@@ -1,0 +1,106 @@
+{
+  "status": "complete",
+  "categories": [
+    "hat",
+    "elephant",
+    "people",
+    "bench",
+    "water",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "hat": null,
+        "elephant": "elephant",
+        "people": "family",
+        "bench": null,
+        "water": "river",
+        "tree": "greenery"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"hat\": null,\n  \"elephant\": \"elephant\",\n  \"people\": \"family\",\n  \"bench\": null,\n  \"water\": \"river\",\n  \"tree\": \"greenery\"\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "hat": null,
+        "elephant": "elephant",
+        "bench": null,
+        "water": null,
+        "tree": null,
+        "people": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"hat\": null,\n  \"elephant\": \"elephant\",\n  \"people\": \"man, woman\",\n  \"bench\": null,\n  \"water\": null,\n  \"tree\": null\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false,
+          "parse_error": "people: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"hat\": null,\n  \"elephant\": \"elephant\",\n  \"people\": \"man, woman\",\n  \"bench\": null,\n  \"water\": null,\n  \"tree\": null\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false,
+          "parse_error": "people: evidence must be copied from the description"
+        }
+      ],
+      "category_attempts": {
+        "people": [
+          {
+            "text": "null",
+            "generated_tokens": 2,
+            "hit_token_limit": false,
+            "instruction": "Does the description explicitly refer to the requested object category? Accept clear synonyms and subtypes. Ignore quantities. Do not infer the object from a setting, activity, or negated mention. If present, copy one short contiguous phrase from the description that names the object. Return it as a JSON string. If absent, return JSON null. Examples: dog in 'Two puppies play' -> \"puppies\"; dog in 'A park at noon' -> null. Return only the string or null."
+          }
+        ]
+      }
+    }
+  },
+  "labels": {
+    "id": "6",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "hat",
+        "label": "hat",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "elephant",
+        "label": "elephant",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "people",
+        "label": "people",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bench",
+        "label": "bench",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "water",
+        "label": "water",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

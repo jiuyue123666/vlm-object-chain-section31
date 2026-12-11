@@ -1,0 +1,72 @@
+{
+  "input": {
+    "id": "959",
+    "prompts": [
+      "skateboard",
+      "ramp",
+      "fence"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/959.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 413,
+    "candidates": 4,
+    "count": 4,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "fence",
+        "score": 0.921875,
+        "box_xyxy": [
+          87,
+          94,
+          640,
+          325
+        ],
+        "area_pixels": 47705
+      },
+      {
+        "id": "2",
+        "prompt": "skateboard",
+        "score": 0.8203125,
+        "box_xyxy": [
+          107,
+          306,
+          243,
+          342
+        ],
+        "area_pixels": 1339
+      },
+      {
+        "id": "3",
+        "prompt": "ramp",
+        "score": 0.79296875,
+        "box_xyxy": [
+          120,
+          205,
+          640,
+          408
+        ],
+        "area_pixels": 54272
+      },
+      {
+        "id": "4",
+        "prompt": "fence",
+        "score": 0.69140625,
+        "box_xyxy": [
+          0,
+          229,
+          55,
+          310
+        ],
+        "area_pixels": 2657
+      }
+    ]
+  }
+}

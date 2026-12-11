@@ -1,0 +1,95 @@
+{
+  "status": "complete",
+  "categories": [
+    "horse",
+    "person",
+    "bridle",
+    "door",
+    "hay",
+    "reins"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "horse": "A horse",
+        "person": "a person",
+        "bridle": "a bridle",
+        "door": null,
+        "hay": "hay",
+        "reins": "a lead rope"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"horse\": \"A horse\",\n  \"person\": \"a person\",\n  \"bridle\": \"a bridle\",\n  \"door\": null,\n  \"hay\": \"hay\",\n  \"reins\": \"a lead rope\"\n}",
+          "generated_tokens": 52,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "horse": "mechanical horse",
+        "person": "A person",
+        "bridle": null,
+        "door": null,
+        "hay": null,
+        "reins": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"horse\": \"mechanical horse\",\n  \"person\": \"a person\",\n  \"bridle\": null,\n  \"door\": null,\n  \"hay\": null,\n  \"reins\": null\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false,
+          "parse_error": "person: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"horse\": \"mechanical horse\",\n  \"person\": \"A person\",\n  \"bridle\": null,\n  \"door\": null,\n  \"hay\": null,\n  \"reins\": null\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "173",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "horse",
+        "label": "horse",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bridle",
+        "label": "bridle",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "hay",
+        "label": "hay",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "reins",
+        "label": "reins",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "tv",
+    "chair",
+    "cabinet",
+    "pillow",
+    "curtain",
+    "bookshelf",
+    "drawer"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "tv": "TV",
+        "chair": "white chair",
+        "cabinet": null,
+        "pillow": null,
+        "curtain": "patterned curtains",
+        "bookshelf": "bookshelves",
+        "drawer": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"tv\": \"TV\",\n  \"chair\": \"white chair\",\n  \"cabinet\": null,\n  \"pillow\": null,\n  \"curtain\": \"patterned curtains\",\n  \"bookshelf\": \"bookshelves\",\n  \"drawer\": null\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "tv": "TV",
+        "chair": null,
+        "cabinet": null,
+        "pillow": null,
+        "curtain": "floral curtains",
+        "bookshelf": null,
+        "drawer": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"tv\": \"TV\",\n  \"chair\": null,\n  \"cabinet\": null,\n  \"pillow\": null,\n  \"curtain\": \"floral curtains\",\n  \"bookshelf\": null,\n  \"drawer\": null\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "41",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "tv",
+        "label": "tv",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "cabinet",
+        "label": "cabinet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pillow",
+        "label": "pillow",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "curtain",
+        "label": "curtain",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bookshelf",
+        "label": "bookshelf",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "drawer",
+        "label": "drawer",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

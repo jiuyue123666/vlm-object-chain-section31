@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "train",
+    "railroad track"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "train": "BNSF locomotive",
+        "railroad track": "tracks"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"BNSF locomotive\",\n  \"railroad track\": \"tracks\"\n}",
+          "generated_tokens": 23,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "train": "A train",
+        "railroad track": null
+      },
+      "attempts": [
+        {
+          "text": "{\"train\":\"A train\",\"railroad track\":null}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "303",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "train",
+        "label": "train",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "railroad track",
+        "label": "railroad track",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

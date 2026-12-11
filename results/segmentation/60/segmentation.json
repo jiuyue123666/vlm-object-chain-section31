@@ -1,0 +1,122 @@
+{
+  "input": {
+    "id": "60",
+    "prompts": [
+      "stop sign",
+      "street sign",
+      "pole",
+      "tree",
+      "leaf"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/60.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 9,
+    "count": 8,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "stop sign",
+        "score": 0.9375,
+        "box_xyxy": [
+          240,
+          145,
+          428,
+          340
+        ],
+        "area_pixels": 29445
+      },
+      {
+        "id": "2",
+        "prompt": "street sign",
+        "score": 0.90234375,
+        "box_xyxy": [
+          291,
+          74,
+          372,
+          144
+        ],
+        "area_pixels": 2923
+      },
+      {
+        "id": "3",
+        "prompt": "street sign",
+        "score": 0.90234375,
+        "box_xyxy": [
+          254,
+          51,
+          395,
+          95
+        ],
+        "area_pixels": 4779
+      },
+      {
+        "id": "4",
+        "prompt": "pole",
+        "score": 0.8671875,
+        "box_xyxy": [
+          239,
+          0,
+          295,
+          427
+        ],
+        "area_pixels": 12341
+      },
+      {
+        "id": "5",
+        "prompt": "tree",
+        "score": 0.82421875,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          425
+        ],
+        "area_pixels": 191147
+      },
+      {
+        "id": "6",
+        "prompt": "pole",
+        "score": 0.6328125,
+        "box_xyxy": [
+          549,
+          55,
+          570,
+          427
+        ],
+        "area_pixels": 1688
+      },
+      {
+        "id": "7",
+        "prompt": "street sign",
+        "score": 0.56640625,
+        "box_xyxy": [
+          298,
+          339,
+          376,
+          378
+        ],
+        "area_pixels": 2858
+      },
+      {
+        "id": "8",
+        "prompt": "street sign",
+        "score": 0.51171875,
+        "box_xyxy": [
+          312,
+          388,
+          365,
+          427
+        ],
+        "area_pixels": 1943
+      }
+    ]
+  }
+}

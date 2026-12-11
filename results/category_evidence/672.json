@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "mirror",
+    "rug",
+    "bathtub",
+    "towel",
+    "shower",
+    "cabinet"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "mirror": null,
+        "rug": null,
+        "bathtub": "bathtub",
+        "towel": null,
+        "shower": "shower",
+        "cabinet": "vanity"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"mirror\": null,\n  \"rug\": null,\n  \"bathtub\": \"bathtub\",\n  \"towel\": null,\n  \"shower\": \"shower\",\n  \"cabinet\": \"vanity\"\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "mirror": null,
+        "rug": null,
+        "bathtub": "black bathtub",
+        "towel": null,
+        "shower": null,
+        "cabinet": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"mirror\": null,\n  \"rug\": null,\n  \"bathtub\": \"black bathtub\",\n  \"towel\": null,\n  \"shower\": null,\n  \"cabinet\": null\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "672",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "mirror",
+        "label": "mirror",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "rug",
+        "label": "rug",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bathtub",
+        "label": "bathtub",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "towel",
+        "label": "towel",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "shower",
+        "label": "shower",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "cabinet",
+        "label": "cabinet",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

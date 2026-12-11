@@ -1,0 +1,113 @@
+{
+  "input": {
+    "id": "771",
+    "prompts": [
+      "chair",
+      "cat",
+      "television",
+      "curtain",
+      "cabinet",
+      "table",
+      "remote",
+      "door"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/771.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 7,
+    "count": 7,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "chair",
+        "score": 0.984375,
+        "box_xyxy": [
+          0,
+          374,
+          210,
+          640
+        ],
+        "area_pixels": 30517
+      },
+      {
+        "id": "2",
+        "prompt": "television",
+        "score": 0.98046875,
+        "box_xyxy": [
+          275,
+          280,
+          480,
+          540
+        ],
+        "area_pixels": 48922
+      },
+      {
+        "id": "3",
+        "prompt": "cat",
+        "score": 0.97265625,
+        "box_xyxy": [
+          217,
+          186,
+          366,
+          354
+        ],
+        "area_pixels": 12946
+      },
+      {
+        "id": "4",
+        "prompt": "curtain",
+        "score": 0.95703125,
+        "box_xyxy": [
+          5,
+          17,
+          225,
+          604
+        ],
+        "area_pixels": 96232
+      },
+      {
+        "id": "5",
+        "prompt": "table",
+        "score": 0.875,
+        "box_xyxy": [
+          265,
+          498,
+          480,
+          640
+        ],
+        "area_pixels": 10648
+      },
+      {
+        "id": "6",
+        "prompt": "door",
+        "score": 0.57421875,
+        "box_xyxy": [
+          184,
+          3,
+          257,
+          640
+        ],
+        "area_pixels": 18563
+      },
+      {
+        "id": "7",
+        "prompt": "cabinet",
+        "score": 0.5546875,
+        "box_xyxy": [
+          428,
+          0,
+          480,
+          121
+        ],
+        "area_pixels": 2229
+      }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "stop sign",
+    "street sign",
+    "pole",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "stop sign": "A stop sign",
+        "street sign": null,
+        "pole": null,
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"stop sign\": \"A stop sign\",\n  \"street sign\": null,\n  \"pole\": null,\n  \"tree\": null\n}",
+          "generated_tokens": 32,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "stop sign": "A stop sign",
+        "street sign": "street signs",
+        "pole": null,
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"stop sign\": \"A stop sign\",\n  \"street sign\": \"street signs\",\n  \"pole\": null,\n  \"tree\": null\n}",
+          "generated_tokens": 34,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "60",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "stop sign",
+        "label": "stop sign",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "street sign",
+        "label": "street sign",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

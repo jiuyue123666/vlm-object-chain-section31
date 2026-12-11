@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "shelf",
+    "vase",
+    "sign",
+    "floor",
+    "glass case",
+    "wall"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "shelf": null,
+        "vase": null,
+        "sign": null,
+        "floor": null,
+        "glass case": "glass cases",
+        "wall": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"shelf\": null,\n  \"vase\": null,\n  \"sign\": null,\n  \"floor\": null,\n  \"glass case\": \"glass cases\",\n  \"wall\": null\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "shelf": null,
+        "vase": "vases",
+        "sign": null,
+        "floor": null,
+        "glass case": null,
+        "wall": "glass"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"shelf\": null,\n  \"vase\": \"vases\",\n  \"sign\": null,\n  \"floor\": null,\n  \"glass case\": null,\n  \"wall\": \"glass\"\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "779",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "shelf",
+        "label": "shelf",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "vase",
+        "label": "vase",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "floor",
+        "label": "floor",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "glass case",
+        "label": "glass case",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "input": {
+    "id": "714",
+    "prompts": [
+      "person",
+      "train",
+      "railway track",
+      "signal light",
+      "concrete slab",
+      "concrete ballast",
+      "concrete sleeper"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/714.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 426,
+    "candidates": 8,
+    "count": 8,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.95703125,
+        "box_xyxy": [
+          212,
+          149,
+          274,
+          338
+        ],
+        "area_pixels": 5996
+      },
+      {
+        "id": "2",
+        "prompt": "train",
+        "score": 0.90234375,
+        "box_xyxy": [
+          16,
+          0,
+          525,
+          221
+        ],
+        "area_pixels": 68052
+      },
+      {
+        "id": "3",
+        "prompt": "train",
+        "score": 0.84375,
+        "box_xyxy": [
+          525,
+          7,
+          640,
+          153
+        ],
+        "area_pixels": 14450
+      },
+      {
+        "id": "4",
+        "prompt": "person",
+        "score": 0.828125,
+        "box_xyxy": [
+          316,
+          194,
+          368,
+          263
+        ],
+        "area_pixels": 2223
+      },
+      {
+        "id": "5",
+        "prompt": "railway track",
+        "score": 0.70703125,
+        "box_xyxy": [
+          199,
+          265,
+          512,
+          414
+        ],
+        "area_pixels": 306
+      },
+      {
+        "id": "6",
+        "prompt": "signal light",
+        "score": 0.640625,
+        "box_xyxy": [
+          150,
+          53,
+          163,
+          99
+        ],
+        "area_pixels": 466
+      },
+      {
+        "id": "7",
+        "prompt": "signal light",
+        "score": 0.640625,
+        "box_xyxy": [
+          298,
+          3,
+          327,
+          85
+        ],
+        "area_pixels": 1601
+      },
+      {
+        "id": "8",
+        "prompt": "railway track",
+        "score": 0.58203125,
+        "box_xyxy": [
+          3,
+          145,
+          494,
+          424
+        ],
+        "area_pixels": 15519
+      }
+    ]
+  }
+}

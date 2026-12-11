@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "pizza",
+    "plate",
+    "fork",
+    "knife",
+    "napkin",
+    "clams"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "pizza": "pepperoni pizza",
+        "plate": null,
+        "fork": null,
+        "knife": null,
+        "napkin": null,
+        "clams": "clams"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"pizza\": \"pepperoni pizza\",\n  \"plate\": null,\n  \"fork\": null,\n  \"knife\": null,\n  \"napkin\": null,\n  \"clams\": \"clams\"\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "pizza": null,
+        "plate": "green plate",
+        "fork": null,
+        "knife": null,
+        "napkin": null,
+        "clams": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"pizza\": null,\n  \"plate\": \"green plate\",\n  \"fork\": null,\n  \"knife\": null,\n  \"napkin\": null,\n  \"clams\": null\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "643",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "pizza",
+        "label": "pizza",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "fork",
+        "label": "fork",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "knife",
+        "label": "knife",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "napkin",
+        "label": "napkin",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "clams",
+        "label": "clams",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

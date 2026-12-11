@@ -1,0 +1,50 @@
+{
+  "status": "complete",
+  "categories": [
+    "bird"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bird": "Sanderling"
+      },
+      "attempts": [
+        {
+          "text": "{\"categories\": [\"bird\"], \"description\": \"A Sanderling\"}",
+          "generated_tokens": 16,
+          "hit_token_limit": false,
+          "parse_error": "Expected a JSON object with exactly the supplied category keys"
+        },
+        {
+          "text": "{\"bird\":\"Sanderling\"}",
+          "generated_tokens": 8,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bird": "sandpiper"
+      },
+      "attempts": [
+        {
+          "text": "{\"bird\":\"sandpiper\"}",
+          "generated_tokens": 8,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "197",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "bird",
+        "label": "bird",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

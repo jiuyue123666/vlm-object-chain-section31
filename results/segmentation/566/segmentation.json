@@ -1,0 +1,230 @@
+{
+  "input": {
+    "id": "566",
+    "prompts": [
+      "kite",
+      "car",
+      "house",
+      "pole",
+      "grass"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/566.jpg"
+  },
+  "target": {
+    "width": 478,
+    "height": 640,
+    "candidates": 18,
+    "count": 17,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "car",
+        "score": 0.90625,
+        "box_xyxy": [
+          338,
+          309,
+          388,
+          331
+        ],
+        "area_pixels": 842
+      },
+      {
+        "id": "2",
+        "prompt": "car",
+        "score": 0.90234375,
+        "box_xyxy": [
+          266,
+          311,
+          306,
+          331
+        ],
+        "area_pixels": 592
+      },
+      {
+        "id": "3",
+        "prompt": "grass",
+        "score": 0.90234375,
+        "box_xyxy": [
+          0,
+          326,
+          478,
+          640
+        ],
+        "area_pixels": 136065
+      },
+      {
+        "id": "4",
+        "prompt": "car",
+        "score": 0.875,
+        "box_xyxy": [
+          14,
+          315,
+          105,
+          355
+        ],
+        "area_pixels": 2447
+      },
+      {
+        "id": "5",
+        "prompt": "car",
+        "score": 0.87109375,
+        "box_xyxy": [
+          379,
+          307,
+          410,
+          327
+        ],
+        "area_pixels": 401
+      },
+      {
+        "id": "6",
+        "prompt": "kite",
+        "score": 0.8671875,
+        "box_xyxy": [
+          193,
+          94,
+          229,
+          167
+        ],
+        "area_pixels": 386
+      },
+      {
+        "id": "7",
+        "prompt": "kite",
+        "score": 0.84375,
+        "box_xyxy": [
+          188,
+          228,
+          217,
+          254
+        ],
+        "area_pixels": 397
+      },
+      {
+        "id": "8",
+        "prompt": "car",
+        "score": 0.81640625,
+        "box_xyxy": [
+          0,
+          319,
+          15,
+          357
+        ],
+        "area_pixels": 399
+      },
+      {
+        "id": "9",
+        "prompt": "kite",
+        "score": 0.80078125,
+        "box_xyxy": [
+          192,
+          258,
+          208,
+          290
+        ],
+        "area_pixels": 297
+      },
+      {
+        "id": "10",
+        "prompt": "house",
+        "score": 0.79296875,
+        "box_xyxy": [
+          121,
+          265,
+          295,
+          322
+        ],
+        "area_pixels": 4549
+      },
+      {
+        "id": "11",
+        "prompt": "kite",
+        "score": 0.76953125,
+        "box_xyxy": [
+          201,
+          284,
+          230,
+          299
+        ],
+        "area_pixels": 227
+      },
+      {
+        "id": "12",
+        "prompt": "pole",
+        "score": 0.734375,
+        "box_xyxy": [
+          322,
+          121,
+          330,
+          340
+        ],
+        "area_pixels": 1176
+      },
+      {
+        "id": "13",
+        "prompt": "house",
+        "score": 0.73046875,
+        "box_xyxy": [
+          3,
+          239,
+          177,
+          322
+        ],
+        "area_pixels": 5053
+      },
+      {
+        "id": "14",
+        "prompt": "car",
+        "score": 0.7109375,
+        "box_xyxy": [
+          78,
+          313,
+          110,
+          328
+        ],
+        "area_pixels": 177
+      },
+      {
+        "id": "15",
+        "prompt": "car",
+        "score": 0.67578125,
+        "box_xyxy": [
+          23,
+          313,
+          58,
+          331
+        ],
+        "area_pixels": 301
+      },
+      {
+        "id": "16",
+        "prompt": "car",
+        "score": 0.60546875,
+        "box_xyxy": [
+          17,
+          314,
+          37,
+          331
+        ],
+        "area_pixels": 176
+      },
+      {
+        "id": "17",
+        "prompt": "car",
+        "score": 0.51171875,
+        "box_xyxy": [
+          305,
+          305,
+          343,
+          326
+        ],
+        "area_pixels": 500
+      }
+    ]
+  }
+}

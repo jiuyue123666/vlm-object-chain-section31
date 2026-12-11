@@ -1,0 +1,86 @@
+{
+  "status": "complete",
+  "categories": [
+    "toilet",
+    "cat",
+    "cabinet",
+    "cord",
+    "sink"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "toilet": "toilet",
+        "cat": "cat",
+        "cabinet": null,
+        "cord": null,
+        "sink": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"toilet\": \"toilet\",\n  \"cat\": \"cat\",\n  \"cabinet\": null,\n  \"cord\": null,\n  \"sink\": null\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "toilet": "A cat sits on a toilet",
+        "cat": "A cat sits on a toilet",
+        "cabinet": null,
+        "cord": null,
+        "sink": "with a sink"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"toilet\": \"a toilet\",\n  \"cat\": \"a cat\",\n  \"cabinet\": null,\n  \"cord\": null,\n  \"sink\": \"a sink\"\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false,
+          "parse_error": "cat: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"toilet\": \"A cat sits on a toilet\",\n  \"cat\": \"A cat sits on a toilet\",\n  \"cabinet\": null,\n  \"cord\": null,\n  \"sink\": \"with a sink\"\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "177",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "toilet",
+        "label": "toilet",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cabinet",
+        "label": "cabinet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cord",
+        "label": "cord",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

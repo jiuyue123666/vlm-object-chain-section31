@@ -1,0 +1,158 @@
+{
+  "input": {
+    "id": "914",
+    "prompts": [
+      "pole",
+      "sign",
+      "tree",
+      "building",
+      "street"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/914.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 11,
+    "count": 11,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "sign",
+        "score": 0.94921875,
+        "box_xyxy": [
+          8,
+          124,
+          189,
+          334
+        ],
+        "area_pixels": 9933
+      },
+      {
+        "id": "2",
+        "prompt": "sign",
+        "score": 0.9453125,
+        "box_xyxy": [
+          223,
+          245,
+          469,
+          377
+        ],
+        "area_pixels": 12132
+      },
+      {
+        "id": "3",
+        "prompt": "pole",
+        "score": 0.91796875,
+        "box_xyxy": [
+          167,
+          0,
+          225,
+          640
+        ],
+        "area_pixels": 23465
+      },
+      {
+        "id": "4",
+        "prompt": "sign",
+        "score": 0.875,
+        "box_xyxy": [
+          288,
+          257,
+          366,
+          304
+        ],
+        "area_pixels": 1610
+      },
+      {
+        "id": "5",
+        "prompt": "pole",
+        "score": 0.87109375,
+        "box_xyxy": [
+          446,
+          402,
+          480,
+          535
+        ],
+        "area_pixels": 1032
+      },
+      {
+        "id": "6",
+        "prompt": "building",
+        "score": 0.87109375,
+        "box_xyxy": [
+          0,
+          520,
+          90,
+          640
+        ],
+        "area_pixels": 8993
+      },
+      {
+        "id": "7",
+        "prompt": "sign",
+        "score": 0.859375,
+        "box_xyxy": [
+          94,
+          172,
+          151,
+          244
+        ],
+        "area_pixels": 1240
+      },
+      {
+        "id": "8",
+        "prompt": "tree",
+        "score": 0.84765625,
+        "box_xyxy": [
+          3,
+          0,
+          474,
+          640
+        ],
+        "area_pixels": 108925
+      },
+      {
+        "id": "9",
+        "prompt": "building",
+        "score": 0.83984375,
+        "box_xyxy": [
+          81,
+          556,
+          169,
+          640
+        ],
+        "area_pixels": 6231
+      },
+      {
+        "id": "10",
+        "prompt": "building",
+        "score": 0.75390625,
+        "box_xyxy": [
+          438,
+          0,
+          480,
+          168
+        ],
+        "area_pixels": 5024
+      },
+      {
+        "id": "11",
+        "prompt": "tree",
+        "score": 0.61328125,
+        "box_xyxy": [
+          394,
+          493,
+          480,
+          640
+        ],
+        "area_pixels": 8503
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "seagull",
+    "concrete block"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "seagull": "A seagull spreads its wings while perched on a concrete ledge near a body of water.",
+        "concrete block": null
+      },
+      "attempts": [
+        {
+          "text": "{\"seagull\":\"A seagull spreads its wings while perched on a concrete ledge near a body of water.\",\"concrete block\":null}",
+          "generated_tokens": 32,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "seagull": "A seagull perches on a railing near a body of water with buildings in the background.",
+        "concrete block": null
+      },
+      "attempts": [
+        {
+          "text": "{\"seagull\":\"A seagull perches on a railing near a body of water with buildings in the background.\",\"concrete block\":null}",
+          "generated_tokens": 32,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "966",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "seagull",
+        "label": "seagull",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "concrete block",
+        "label": "concrete block",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

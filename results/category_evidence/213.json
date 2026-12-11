@@ -1,0 +1,97 @@
+{
+  "status": "complete",
+  "categories": [
+    "bench",
+    "tree",
+    "bush",
+    "grass",
+    "building"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bench": "A wooden bench",
+        "tree": null,
+        "building": "building",
+        "bush": "shrubs",
+        "grass": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bench\": \"A wooden bench\",\n  \"tree\": null,\n  \"bush\": \"shrub\",\n  \"grass\": \"grass\",\n  \"building\": \"building\"\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false,
+          "parse_error": "bush: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"bench\": \"A wooden bench\",\n  \"tree\": null,\n  \"bush\": \"shrubs\",\n  \"grass\": \"grass\",\n  \"building\": \"a building\"\n}",
+          "generated_tokens": 42,
+          "hit_token_limit": false,
+          "parse_error": "grass: evidence must be copied from the description"
+        }
+      ],
+      "category_attempts": {
+        "grass": [
+          {
+            "text": "null",
+            "generated_tokens": 2,
+            "hit_token_limit": false,
+            "instruction": "Does the description explicitly refer to the requested object category? Accept clear synonyms and subtypes. Ignore quantities. Do not infer the object from a setting, activity, or negated mention. If present, copy one short contiguous phrase from the description that names the object. Return it as a JSON string. If absent, return JSON null. Examples: dog in 'Two puppies play' -> \"puppies\"; dog in 'A park at noon' -> null. Return only the string or null."
+          }
+        ]
+      }
+    },
+    "generated": {
+      "mentions": {
+        "bench": "A wooden bench",
+        "tree": null,
+        "bush": null,
+        "grass": null,
+        "building": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bench\": \"A wooden bench\",\n  \"tree\": null,\n  \"bush\": null,\n  \"grass\": null,\n  \"building\": null\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "213",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "bench",
+        "label": "bench",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bush",
+        "label": "bush",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

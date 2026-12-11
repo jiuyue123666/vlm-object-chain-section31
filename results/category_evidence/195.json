@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "ski pole",
+    "helmet",
+    "goggles",
+    "ski"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "people",
+        "ski pole": null,
+        "helmet": null,
+        "goggles": null,
+        "ski": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"people\",\n  \"ski pole\": null,\n  \"helmet\": null,\n  \"goggles\": null,\n  \"ski\": null\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "people",
+        "ski pole": null,
+        "helmet": null,
+        "goggles": null,
+        "ski": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"people\",\n  \"ski pole\": null,\n  \"helmet\": null,\n  \"goggles\": null,\n  \"ski\": null\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "195",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "ski pole",
+        "label": "ski pole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "helmet",
+        "label": "helmet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "goggles",
+        "label": "goggles",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "ski",
+        "label": "ski",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

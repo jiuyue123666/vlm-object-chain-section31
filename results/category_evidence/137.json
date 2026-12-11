@@ -1,0 +1,96 @@
+{
+  "status": "complete",
+  "categories": [
+    "sky",
+    "dock",
+    "person",
+    "boat",
+    "water",
+    "building"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sky": "clear blue sky",
+        "dock": "docked",
+        "person": null,
+        "boat": "Boats",
+        "water": null,
+        "building": "buildings"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": \"clear blue sky\",\n  \"dock\": \"docked\",\n  \"person\": null,\n  \"boat\": \"boats\",\n  \"water\": null,\n  \"building\": \"buildings\"\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false,
+          "parse_error": "boat: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"sky\": \"clear blue sky\",\n  \"dock\": \"docked\",\n  \"person\": null,\n  \"boat\": \"boats\",\n  \"water\": null,\n  \"building\": \"buildings\"\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false,
+          "parse_error": "boat: evidence must be copied from the description"
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sky": "clear",
+        "dock": null,
+        "person": null,
+        "boat": "boats",
+        "water": null,
+        "building": "buildings"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": \"clear\",\n  \"dock\": null,\n  \"person\": null,\n  \"boat\": \"boats\",\n  \"water\": null,\n  \"building\": \"buildings\"\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "137",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "dock",
+        "label": "dock",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "boat",
+        "label": "boat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "water",
+        "label": "water",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

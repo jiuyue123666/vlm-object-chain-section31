@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "baseball",
+    "baseball bat"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "Vintage baseball player",
+        "baseball": "ball mid-air",
+        "baseball bat": "bat"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"Vintage baseball player\",\n  \"baseball\": \"ball mid-air\",\n  \"baseball bat\": \"bat\"\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "a man",
+        "baseball": "ball",
+        "baseball bat": "wooden bat"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"a man\",\n  \"baseball\": \"ball\",\n  \"baseball bat\": \"wooden bat\"\n}",
+          "generated_tokens": 30,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "499",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "baseball",
+        "label": "baseball",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "baseball bat",
+        "label": "baseball bat",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

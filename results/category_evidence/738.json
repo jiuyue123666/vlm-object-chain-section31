@@ -1,0 +1,50 @@
+{
+  "status": "complete",
+  "categories": [
+    "banana"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "banana": "A bunch of ripe yellow bananas with some green ones mixed in."
+      },
+      "attempts": [
+        {
+          "text": "{\"categories\": [\"banana\"], \"description\": \"A bunch of ripe yellow bananas with some green ones mixed in.\"}",
+          "generated_tokens": 25,
+          "hit_token_limit": false,
+          "parse_error": "Expected a JSON object with exactly the supplied category keys"
+        },
+        {
+          "text": "{\"banana\":\"A bunch of ripe yellow bananas with some green ones mixed in.\"}",
+          "generated_tokens": 18,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "banana": "bananas"
+      },
+      "attempts": [
+        {
+          "text": "{\"banana\":\"bananas\"}",
+          "generated_tokens": 7,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "738",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "banana",
+        "label": "banana",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

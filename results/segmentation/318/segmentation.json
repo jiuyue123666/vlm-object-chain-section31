@@ -1,0 +1,46 @@
+{
+  "input": {
+    "id": "318",
+    "prompts": [
+      "motorcycle"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/318.jpg"
+  },
+  "target": {
+    "width": 612,
+    "height": 612,
+    "candidates": 2,
+    "count": 2,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "motorcycle",
+        "score": 0.96484375,
+        "box_xyxy": [
+          272,
+          72,
+          612,
+          530
+        ],
+        "area_pixels": 54481
+      },
+      {
+        "id": "2",
+        "prompt": "motorcycle",
+        "score": 0.9453125,
+        "box_xyxy": [
+          29,
+          64,
+          363,
+          428
+        ],
+        "area_pixels": 41445
+      }
+    ]
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "status": "complete",
+  "categories": [
+    "bus",
+    "car",
+    "person",
+    "awning",
+    "road",
+    "suitcase",
+    "building",
+    "luggage"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bus": "Cardinal Bus",
+        "car": null,
+        "person": null,
+        "awning": null,
+        "road": null,
+        "suitcase": "luggage",
+        "building": null,
+        "luggage": "luggage"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": \"Cardinal Bus\",\n  \"car\": null,\n  \"person\": null,\n  \"awning\": null,\n  \"road\": null,\n  \"suitcase\": \"luggage\",\n  \"building\": null,\n  \"luggage\": \"luggage\"\n}",
+          "generated_tokens": 60,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bus": "a red bus",
+        "car": null,
+        "person": null,
+        "awning": null,
+        "road": "a street",
+        "suitcase": "luggage",
+        "building": null,
+        "luggage": "luggage"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": \"a red bus\",\n  \"car\": null,\n  \"person\": \"Passengers\",\n  \"awning\": null,\n  \"road\": \"painted on a street\",\n  \"suitcase\": \"luggage on the ground\",\n  \"building\": null,\n  \"luggage\": \"luggage on the ground\"\n}",
+          "generated_tokens": 73,
+          "hit_token_limit": false,
+          "parse_error": "road: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"bus\": \"a red bus\",\n  \"car\": null,\n  \"person\": null,\n  \"awning\": null,\n  \"road\": \"a street\",\n  \"suitcase\": \"luggage\",\n  \"building\": null,\n  \"luggage\": \"luggage\"\n}",
+          "generated_tokens": 62,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "747",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "bus",
+        "label": "bus",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "awning",
+        "label": "awning",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "road",
+        "label": "road",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "suitcase",
+        "label": "suitcase",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "luggage",
+        "label": "luggage",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

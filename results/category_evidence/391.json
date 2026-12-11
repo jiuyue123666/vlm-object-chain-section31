@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "clock",
+    "doll"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "clock": "clock",
+        "doll": "A doll with red hair"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"clock\": \"clock\",\n  \"doll\": \"A doll with red hair\"\n}",
+          "generated_tokens": 21,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "clock": "clocks",
+        "doll": null
+      },
+      "attempts": [
+        {
+          "text": "{\"clock\": \"clocks\", \"doll\": null}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "391",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "clock",
+        "label": "clock",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "doll",
+        "label": "doll",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

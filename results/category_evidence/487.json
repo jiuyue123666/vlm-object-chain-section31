@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "picture frame",
+    "coffee table",
+    "cabinet",
+    "vase",
+    "lamp",
+    "sofa",
+    "fireplace"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "picture frame": null,
+        "coffee table": null,
+        "cabinet": "wooden cabinet",
+        "vase": null,
+        "lamp": null,
+        "sofa": null,
+        "fireplace": "fireplace"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"picture frame\": null,\n  \"coffee table\": null,\n  \"cabinet\": \"wooden cabinet\",\n  \"vase\": null,\n  \"lamp\": null,\n  \"sofa\": null,\n  \"fireplace\": \"fireplace\"\n}",
+          "generated_tokens": 56,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "picture frame": null,
+        "coffee table": null,
+        "cabinet": null,
+        "vase": null,
+        "lamp": null,
+        "sofa": null,
+        "fireplace": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"picture frame\": null,\n  \"coffee table\": null,\n  \"cabinet\": null,\n  \"vase\": null,\n  \"lamp\": null,\n  \"sofa\": null,\n  \"fireplace\": null\n}",
+          "generated_tokens": 51,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "487",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "picture frame",
+        "label": "picture frame",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "coffee table",
+        "label": "coffee table",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cabinet",
+        "label": "cabinet",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "vase",
+        "label": "vase",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sofa",
+        "label": "sofa",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "fireplace",
+        "label": "fireplace",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

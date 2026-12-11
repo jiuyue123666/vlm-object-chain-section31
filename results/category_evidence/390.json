@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "bus",
+    "car",
+    "building",
+    "street",
+    "tree",
+    "window",
+    "sidewalk",
+    "sign"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bus": "A red bus",
+        "car": null,
+        "building": "historic buildings",
+        "street": "black-and-white city street",
+        "tree": null,
+        "window": null,
+        "sidewalk": null,
+        "sign": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": \"A red bus\",\n  \"car\": null,\n  \"building\": \"historic buildings\",\n  \"street\": \"black-and-white city street\",\n  \"tree\": null,\n  \"window\": null,\n  \"sidewalk\": null,\n  \"sign\": null\n}",
+          "generated_tokens": 63,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bus": "A white bus",
+        "car": null,
+        "building": "buildings",
+        "street": "the side of a street",
+        "tree": "trees",
+        "window": null,
+        "sidewalk": null,
+        "sign": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": \"A white bus\",\n  \"car\": null,\n  \"building\": \"buildings\",\n  \"street\": \"the side of a street\",\n  \"tree\": \"trees\",\n  \"window\": null,\n  \"sidewalk\": null,\n  \"sign\": null\n}",
+          "generated_tokens": 64,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "390",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bus",
+        "label": "bus",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "street",
+        "label": "street",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

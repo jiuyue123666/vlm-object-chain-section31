@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "stop sign",
+    "grass",
+    "curb",
+    "road",
+    "tree",
+    "building",
+    "seatbelt sign"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "stop sign": "A stop sign",
+        "grass": null,
+        "curb": null,
+        "road": null,
+        "tree": null,
+        "building": null,
+        "seatbelt sign": "\"STOP FASTEN YOUR SEATBELTS.\""
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"stop sign\": \"A stop sign\",\n  \"grass\": null,\n  \"curb\": null,\n  \"road\": null,\n  \"tree\": null,\n  \"building\": null,\n  \"seatbelt sign\": \"\\\"STOP FASTEN YOUR SEATBELTS.\\\"\"\n}",
+          "generated_tokens": 61,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "stop sign": "\"STOP\"",
+        "grass": null,
+        "curb": null,
+        "road": null,
+        "tree": null,
+        "building": null,
+        "seatbelt sign": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"stop sign\": \"\\\"STOP\\\"\",\n  \"grass\": null,\n  \"curb\": null,\n  \"road\": null,\n  \"tree\": null,\n  \"building\": null,\n  \"seatbelt sign\": null\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "180",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "stop sign",
+        "label": "stop sign",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "curb",
+        "label": "curb",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "road",
+        "label": "road",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "seatbelt sign",
+        "label": "seatbelt sign",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "tie",
+    "dog",
+    "curtain",
+    "leash"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "child",
+        "tie": "a tie",
+        "dog": "A dog",
+        "curtain": null,
+        "leash": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"child\",\n  \"tie\": \"a tie\",\n  \"dog\": \"A dog\",\n  \"curtain\": null,\n  \"leash\": null\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "tie": null,
+        "dog": "dog's coat",
+        "curtain": null,
+        "leash": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"tie\": null,\n  \"dog\": \"dog's coat\",\n  \"curtain\": null,\n  \"leash\": null\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "608",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tie",
+        "label": "tie",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "dog",
+        "label": "dog",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "curtain",
+        "label": "curtain",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "leash",
+        "label": "leash",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "remote",
+    "toilet",
+    "stand"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "remote": "remote control",
+        "toilet": "toilet",
+        "stand": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"remote\": \"remote control\",\n  \"toilet\": \"toilet\",\n  \"stand\": null\n}",
+          "generated_tokens": 26,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "remote": null,
+        "toilet": null,
+        "stand": "A person"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"remote\": null,\n  \"toilet\": null,\n  \"stand\": \"A person\"\n}",
+          "generated_tokens": 24,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "804",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "remote",
+        "label": "remote",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "toilet",
+        "label": "toilet",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "stand",
+        "label": "stand",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

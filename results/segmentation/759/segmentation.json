@@ -1,0 +1,173 @@
+{
+  "input": {
+    "id": "759",
+    "prompts": [
+      "table",
+      "basket",
+      "box",
+      "trash can",
+      "wall",
+      "door",
+      "flower",
+      "cardboard box"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/759.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 428,
+    "candidates": 17,
+    "count": 12,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "basket",
+        "score": 0.9609375,
+        "box_xyxy": [
+          121,
+          112,
+          234,
+          209
+        ],
+        "area_pixels": 4047
+      },
+      {
+        "id": "2",
+        "prompt": "trash can",
+        "score": 0.94921875,
+        "box_xyxy": [
+          401,
+          286,
+          547,
+          428
+        ],
+        "area_pixels": 12164
+      },
+      {
+        "id": "3",
+        "prompt": "table",
+        "score": 0.93359375,
+        "box_xyxy": [
+          77,
+          191,
+          368,
+          427
+        ],
+        "area_pixels": 16962
+      },
+      {
+        "id": "4",
+        "prompt": "box",
+        "score": 0.9296875,
+        "box_xyxy": [
+          223,
+          330,
+          313,
+          418
+        ],
+        "area_pixels": 5382
+      },
+      {
+        "id": "5",
+        "prompt": "trash can",
+        "score": 0.90234375,
+        "box_xyxy": [
+          82,
+          247,
+          142,
+          314
+        ],
+        "area_pixels": 2750
+      },
+      {
+        "id": "6",
+        "prompt": "door",
+        "score": 0.90234375,
+        "box_xyxy": [
+          0,
+          0,
+          98,
+          300
+        ],
+        "area_pixels": 22906
+      },
+      {
+        "id": "7",
+        "prompt": "wall",
+        "score": 0.890625,
+        "box_xyxy": [
+          80,
+          0,
+          595,
+          354
+        ],
+        "area_pixels": 90091
+      },
+      {
+        "id": "8",
+        "prompt": "box",
+        "score": 0.8671875,
+        "box_xyxy": [
+          278,
+          133,
+          432,
+          271
+        ],
+        "area_pixels": 9603
+      },
+      {
+        "id": "9",
+        "prompt": "door",
+        "score": 0.8671875,
+        "box_xyxy": [
+          537,
+          0,
+          630,
+          419
+        ],
+        "area_pixels": 12919
+      },
+      {
+        "id": "10",
+        "prompt": "box",
+        "score": 0.86328125,
+        "box_xyxy": [
+          178,
+          299,
+          242,
+          368
+        ],
+        "area_pixels": 1997
+      },
+      {
+        "id": "11",
+        "prompt": "box",
+        "score": 0.81640625,
+        "box_xyxy": [
+          209,
+          230,
+          366,
+          313
+        ],
+        "area_pixels": 4218
+      },
+      {
+        "id": "12",
+        "prompt": "flower",
+        "score": 0.53125,
+        "box_xyxy": [
+          283,
+          107,
+          324,
+          168
+        ],
+        "area_pixels": 1198
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "clock",
+    "chair",
+    "person",
+    "light fixture",
+    "bar counter",
+    "wall",
+    "table"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "clock": "large clock face",
+        "chair": null,
+        "person": "patrons",
+        "light fixture": null,
+        "bar counter": null,
+        "wall": null,
+        "table": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"clock\": \"large clock face\",\n  \"chair\": null,\n  \"person\": \"patrons\",\n  \"light fixture\": null,\n  \"bar counter\": null,\n  \"wall\": null,\n  \"table\": null\n}",
+          "generated_tokens": 52,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "clock": "chandeliers",
+        "chair": null,
+        "person": "patrons",
+        "light fixture": "chandeliers",
+        "bar counter": null,
+        "wall": null,
+        "table": "tables"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"clock\": \"chandeliers\",\n  \"chair\": null,\n  \"person\": \"patrons\",\n  \"light fixture\": \"chandeliers\",\n  \"bar counter\": null,\n  \"wall\": null,\n  \"table\": \"tables\"\n}",
+          "generated_tokens": 56,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "744",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "clock",
+        "label": "clock",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "light fixture",
+        "label": "light fixture",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "bar counter",
+        "label": "bar counter",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "input": {
+    "id": "260",
+    "prompts": [
+      "aircraft",
+      "runway",
+      "grass",
+      "trees",
+      "mountain"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/260.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 389,
+    "candidates": 7,
+    "count": 7,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "aircraft",
+        "score": 0.984375,
+        "box_xyxy": [
+          204,
+          160,
+          551,
+          284
+        ],
+        "area_pixels": 16739
+      },
+      {
+        "id": "2",
+        "prompt": "runway",
+        "score": 0.9140625,
+        "box_xyxy": [
+          0,
+          283,
+          640,
+          331
+        ],
+        "area_pixels": 19753
+      },
+      {
+        "id": "3",
+        "prompt": "grass",
+        "score": 0.75,
+        "box_xyxy": [
+          0,
+          315,
+          640,
+          388
+        ],
+        "area_pixels": 38327
+      },
+      {
+        "id": "4",
+        "prompt": "grass",
+        "score": 0.68359375,
+        "box_xyxy": [
+          436,
+          287,
+          640,
+          320
+        ],
+        "area_pixels": 4289
+      },
+      {
+        "id": "5",
+        "prompt": "mountain",
+        "score": 0.68359375,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          194
+        ],
+        "area_pixels": 110132
+      },
+      {
+        "id": "6",
+        "prompt": "grass",
+        "score": 0.6015625,
+        "box_xyxy": [
+          373,
+          188,
+          640,
+          219
+        ],
+        "area_pixels": 3611
+      },
+      {
+        "id": "7",
+        "prompt": "grass",
+        "score": 0.5390625,
+        "box_xyxy": [
+          0,
+          226,
+          640,
+          283
+        ],
+        "area_pixels": 21906
+      }
+    ]
+  }
+}

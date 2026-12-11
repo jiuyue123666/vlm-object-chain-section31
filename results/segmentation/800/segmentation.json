@@ -1,0 +1,255 @@
+{
+  "input": {
+    "id": "800",
+    "prompts": [
+      "pizza",
+      "broccoli",
+      "cheese",
+      "tomato sauce",
+      "cutting board",
+      "spices"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/800.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 19,
+    "count": 19,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "pizza",
+        "score": 0.96875,
+        "box_xyxy": [
+          4,
+          155,
+          609,
+          398
+        ],
+        "area_pixels": 85447
+      },
+      {
+        "id": "2",
+        "prompt": "cutting board",
+        "score": 0.9375,
+        "box_xyxy": [
+          0,
+          85,
+          640,
+          480
+        ],
+        "area_pixels": 109288
+      },
+      {
+        "id": "3",
+        "prompt": "broccoli",
+        "score": 0.921875,
+        "box_xyxy": [
+          88,
+          210,
+          170,
+          283
+        ],
+        "area_pixels": 4420
+      },
+      {
+        "id": "4",
+        "prompt": "broccoli",
+        "score": 0.91015625,
+        "box_xyxy": [
+          451,
+          260,
+          535,
+          334
+        ],
+        "area_pixels": 4211
+      },
+      {
+        "id": "5",
+        "prompt": "broccoli",
+        "score": 0.89453125,
+        "box_xyxy": [
+          418,
+          181,
+          494,
+          234
+        ],
+        "area_pixels": 2230
+      },
+      {
+        "id": "6",
+        "prompt": "broccoli",
+        "score": 0.8671875,
+        "box_xyxy": [
+          306,
+          274,
+          361,
+          323
+        ],
+        "area_pixels": 1767
+      },
+      {
+        "id": "7",
+        "prompt": "broccoli",
+        "score": 0.86328125,
+        "box_xyxy": [
+          342,
+          283,
+          419,
+          337
+        ],
+        "area_pixels": 2805
+      },
+      {
+        "id": "8",
+        "prompt": "broccoli",
+        "score": 0.8203125,
+        "box_xyxy": [
+          330,
+          184,
+          363,
+          216
+        ],
+        "area_pixels": 707
+      },
+      {
+        "id": "9",
+        "prompt": "broccoli",
+        "score": 0.8125,
+        "box_xyxy": [
+          332,
+          225,
+          386,
+          261
+        ],
+        "area_pixels": 1316
+      },
+      {
+        "id": "10",
+        "prompt": "broccoli",
+        "score": 0.78515625,
+        "box_xyxy": [
+          419,
+          219,
+          489,
+          267
+        ],
+        "area_pixels": 1944
+      },
+      {
+        "id": "11",
+        "prompt": "broccoli",
+        "score": 0.7734375,
+        "box_xyxy": [
+          259,
+          292,
+          304,
+          325
+        ],
+        "area_pixels": 1005
+      },
+      {
+        "id": "12",
+        "prompt": "broccoli",
+        "score": 0.7421875,
+        "box_xyxy": [
+          173,
+          234,
+          218,
+          268
+        ],
+        "area_pixels": 983
+      },
+      {
+        "id": "13",
+        "prompt": "broccoli",
+        "score": 0.7265625,
+        "box_xyxy": [
+          260,
+          179,
+          334,
+          218
+        ],
+        "area_pixels": 2177
+      },
+      {
+        "id": "14",
+        "prompt": "broccoli",
+        "score": 0.65625,
+        "box_xyxy": [
+          209,
+          265,
+          245,
+          315
+        ],
+        "area_pixels": 1330
+      },
+      {
+        "id": "15",
+        "prompt": "spices",
+        "score": 0.5546875,
+        "box_xyxy": [
+          0,
+          279,
+          277,
+          479
+        ],
+        "area_pixels": 42532
+      },
+      {
+        "id": "16",
+        "prompt": "broccoli",
+        "score": 0.53125,
+        "box_xyxy": [
+          262,
+          160,
+          290,
+          176
+        ],
+        "area_pixels": 272
+      },
+      {
+        "id": "17",
+        "prompt": "broccoli",
+        "score": 0.51171875,
+        "box_xyxy": [
+          260,
+          179,
+          303,
+          215
+        ],
+        "area_pixels": 1199
+      },
+      {
+        "id": "18",
+        "prompt": "cheese",
+        "score": 0.5078125,
+        "box_xyxy": [
+          139,
+          177,
+          526,
+          378
+        ],
+        "area_pixels": 30290
+      },
+      {
+        "id": "19",
+        "prompt": "cheese",
+        "score": 0.5078125,
+        "box_xyxy": [
+          361,
+          183,
+          430,
+          222
+        ],
+        "area_pixels": 1934
+      }
+    ]
+  }
+}

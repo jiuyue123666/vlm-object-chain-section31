@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "bus",
+    "crosswalk",
+    "staircase",
+    "building",
+    "railing"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bus": "a bus",
+        "crosswalk": "crosswalks",
+        "staircase": "a staircase",
+        "building": null,
+        "railing": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": \"a bus\",\n  \"crosswalk\": \"crosswalks\",\n  \"staircase\": \"a staircase\",\n  \"building\": null,\n  \"railing\": null\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bus": null,
+        "crosswalk": null,
+        "staircase": "a staircase",
+        "building": null,
+        "railing": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": null,\n  \"crosswalk\": null,\n  \"staircase\": \"a staircase\",\n  \"building\": null,\n  \"railing\": null\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "658",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bus",
+        "label": "bus",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "crosswalk",
+        "label": "crosswalk",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "staircase",
+        "label": "staircase",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "railing",
+        "label": "railing",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

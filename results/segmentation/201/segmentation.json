@@ -1,0 +1,73 @@
+{
+  "input": {
+    "id": "201",
+    "prompts": [
+      "toilet",
+      "bathtub",
+      "shower curtain",
+      "tile floor"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/201.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 4,
+    "count": 4,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "toilet",
+        "score": 0.96875,
+        "box_xyxy": [
+          45,
+          370,
+          251,
+          613
+        ],
+        "area_pixels": 24441
+      },
+      {
+        "id": "2",
+        "prompt": "tile floor",
+        "score": 0.96875,
+        "box_xyxy": [
+          100,
+          518,
+          480,
+          640
+        ],
+        "area_pixels": 29795
+      },
+      {
+        "id": "3",
+        "prompt": "bathtub",
+        "score": 0.95703125,
+        "box_xyxy": [
+          162,
+          398,
+          480,
+          560
+        ],
+        "area_pixels": 25606
+      },
+      {
+        "id": "4",
+        "prompt": "shower curtain",
+        "score": 0.94140625,
+        "box_xyxy": [
+          202,
+          44,
+          480,
+          451
+        ],
+        "area_pixels": 106337
+      }
+    ]
+  }
+}

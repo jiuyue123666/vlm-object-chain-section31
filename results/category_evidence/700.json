@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "traffic light",
+    "cone",
+    "building",
+    "street",
+    "sign",
+    "sidewalk",
+    "crosswalk"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "Pedestrians",
+        "traffic light": null,
+        "cone": null,
+        "building": "urban shops",
+        "street": "a street",
+        "sign": "\"Mason St Closed\"",
+        "sidewalk": null,
+        "crosswalk": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"Pedestrians\",\n  \"traffic light\": null,\n  \"cone\": null,\n  \"building\": \"urban shops\",\n  \"street\": \"a street\",\n  \"sign\": \"\\\"Mason St Closed\\\"\",\n  \"sidewalk\": null,\n  \"crosswalk\": null\n}",
+          "generated_tokens": 66,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": null,
+        "traffic light": null,
+        "cone": null,
+        "building": null,
+        "street": null,
+        "sign": "\"Jackson Closure\"",
+        "sidewalk": null,
+        "crosswalk": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": null,\n  \"traffic light\": null,\n  \"cone\": null,\n  \"building\": null,\n  \"street\": null,\n  \"sign\": \"\\\"Jackson Closure\\\"\",\n  \"sidewalk\": null,\n  \"crosswalk\": null\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "700",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "traffic light",
+        "label": "traffic light",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cone",
+        "label": "cone",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "street",
+        "label": "street",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "crosswalk",
+        "label": "crosswalk",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

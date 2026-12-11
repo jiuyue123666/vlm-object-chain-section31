@@ -1,0 +1,73 @@
+{
+  "input": {
+    "id": "548",
+    "prompts": [
+      "person",
+      "ski",
+      "helmet",
+      "snowboard"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/548.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 4,
+    "count": 4,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "helmet",
+        "score": 0.92578125,
+        "box_xyxy": [
+          194,
+          242,
+          249,
+          297
+        ],
+        "area_pixels": 2029
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.859375,
+        "box_xyxy": [
+          194,
+          163,
+          386,
+          367
+        ],
+        "area_pixels": 19714
+      },
+      {
+        "id": "3",
+        "prompt": "ski",
+        "score": 0.81640625,
+        "box_xyxy": [
+          284,
+          47,
+          473,
+          287
+        ],
+        "area_pixels": 3983
+      },
+      {
+        "id": "4",
+        "prompt": "ski",
+        "score": 0.59375,
+        "box_xyxy": [
+          283,
+          47,
+          401,
+          285
+        ],
+        "area_pixels": 2818
+      }
+    ]
+  }
+}

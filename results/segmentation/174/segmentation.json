@@ -1,0 +1,60 @@
+{
+  "input": {
+    "id": "174",
+    "prompts": [
+      "dog",
+      "chair",
+      "rug"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/174.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 3,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "dog",
+        "score": 0.94140625,
+        "box_xyxy": [
+          14,
+          28,
+          640,
+          470
+        ],
+        "area_pixels": 159984
+      },
+      {
+        "id": "2",
+        "prompt": "chair",
+        "score": 0.80078125,
+        "box_xyxy": [
+          0,
+          206,
+          86,
+          467
+        ],
+        "area_pixels": 15417
+      },
+      {
+        "id": "3",
+        "prompt": "rug",
+        "score": 0.765625,
+        "box_xyxy": [
+          96,
+          356,
+          640,
+          477
+        ],
+        "area_pixels": 36795
+      }
+    ]
+  }
+}

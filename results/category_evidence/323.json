@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "doughnut"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "doughnut": "golden-brown fried dough balls"
+      },
+      "attempts": [
+        {
+          "text": "{\"doughnut\":\"golden-brown fried dough balls\"}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "doughnut": "donut"
+      },
+      "attempts": [
+        {
+          "text": "{\"doughnut\":\"donut\"}",
+          "generated_tokens": 9,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "323",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "doughnut",
+        "label": "doughnut",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

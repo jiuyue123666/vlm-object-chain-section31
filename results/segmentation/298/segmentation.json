@@ -1,0 +1,112 @@
+{
+  "input": {
+    "id": "298",
+    "prompts": [
+      "dog",
+      "chair",
+      "curtain",
+      "door",
+      "painting easel",
+      "box",
+      "window"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/298.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 7,
+    "count": 7,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "dog",
+        "score": 0.97265625,
+        "box_xyxy": [
+          131,
+          335,
+          259,
+          640
+        ],
+        "area_pixels": 19971
+      },
+      {
+        "id": "2",
+        "prompt": "box",
+        "score": 0.93359375,
+        "box_xyxy": [
+          0,
+          265,
+          99,
+          406
+        ],
+        "area_pixels": 9435
+      },
+      {
+        "id": "3",
+        "prompt": "curtain",
+        "score": 0.87890625,
+        "box_xyxy": [
+          275,
+          0,
+          480,
+          479
+        ],
+        "area_pixels": 42946
+      },
+      {
+        "id": "4",
+        "prompt": "chair",
+        "score": 0.7890625,
+        "box_xyxy": [
+          0,
+          386,
+          139,
+          629
+        ],
+        "area_pixels": 12561
+      },
+      {
+        "id": "5",
+        "prompt": "door",
+        "score": 0.7109375,
+        "box_xyxy": [
+          77,
+          0,
+          319,
+          478
+        ],
+        "area_pixels": 20298
+      },
+      {
+        "id": "6",
+        "prompt": "box",
+        "score": 0.671875,
+        "box_xyxy": [
+          439,
+          477,
+          480,
+          550
+        ],
+        "area_pixels": 2584
+      },
+      {
+        "id": "7",
+        "prompt": "painting easel",
+        "score": 0.5546875,
+        "box_xyxy": [
+          356,
+          42,
+          464,
+          474
+        ],
+        "area_pixels": 26568
+      }
+    ]
+  }
+}

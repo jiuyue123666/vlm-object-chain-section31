@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "truck",
+    "traffic light",
+    "building",
+    "street sign",
+    "window",
+    "sidewalk"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "truck": "vintage green truck",
+        "traffic light": null,
+        "building": null,
+        "street sign": null,
+        "window": null,
+        "sidewalk": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"truck\": \"vintage green truck\",\n  \"traffic light\": null,\n  \"building\": null,\n  \"street sign\": null,\n  \"window\": null,\n  \"sidewalk\": null\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "truck": "A weathered truck",
+        "traffic light": null,
+        "building": null,
+        "street sign": null,
+        "window": null,
+        "sidewalk": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"truck\": \"A weathered truck\",\n  \"traffic light\": null,\n  \"building\": null,\n  \"street sign\": null,\n  \"window\": null,\n  \"sidewalk\": null\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "133",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "truck",
+        "label": "truck",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "traffic light",
+        "label": "traffic light",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "street sign",
+        "label": "street sign",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

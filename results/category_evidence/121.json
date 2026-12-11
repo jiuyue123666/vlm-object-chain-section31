@@ -1,0 +1,96 @@
+{
+  "status": "complete",
+  "categories": [
+    "signpost",
+    "railing",
+    "fence",
+    "grass",
+    "tree",
+    "wall"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "signpost": "A blue street sign",
+        "railing": null,
+        "fence": null,
+        "grass": "lush greenery",
+        "tree": null,
+        "wall": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"signpost\": \"\\\"A blue street sign\\\"\",\n  \"railing\": null,\n  \"fence\": null,\n  \"grass\": \"lush greenery\",\n  \"tree\": null,\n  \"wall\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false,
+          "parse_error": "signpost: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"signpost\": \"\\\"A blue street sign\\\"\",\n  \"railing\": null,\n  \"fence\": null,\n  \"grass\": \"lush greenery\",\n  \"tree\": null,\n  \"wall\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false,
+          "parse_error": "signpost: evidence must be copied from the description"
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "signpost": "A signpost",
+        "railing": null,
+        "fence": null,
+        "grass": "tall grass",
+        "tree": null,
+        "wall": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"signpost\": \"A signpost\",\n  \"railing\": null,\n  \"fence\": null,\n  \"grass\": \"tall grass\",\n  \"tree\": null,\n  \"wall\": null\n}",
+          "generated_tokens": 48,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "121",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "signpost",
+        "label": "signpost",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "railing",
+        "label": "railing",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

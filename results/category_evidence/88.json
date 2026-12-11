@@ -1,0 +1,59 @@
+{
+  "status": "complete",
+  "categories": [
+    "sheep",
+    "field"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sheep": "Three sheep",
+        "field": "grassy field"
+      },
+      "attempts": [
+        {
+          "text": "{\"sheep\":\"Three sheep\",\"field\":\"grass\"}",
+          "generated_tokens": 12,
+          "hit_token_limit": false,
+          "parse_error": "field: evidence must be copied from the description"
+        },
+        {
+          "text": "{\"sheep\":\"Three sheep\",\"field\":\"grassy field\"}",
+          "generated_tokens": 14,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sheep": "Two sheep",
+        "field": null
+      },
+      "attempts": [
+        {
+          "text": "{\"sheep\":\"Two sheep\",\"field\":null}",
+          "generated_tokens": 12,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "88",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "sheep",
+        "label": "sheep",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "field",
+        "label": "field",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "sand",
+    "kite",
+    "water"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": null,
+        "sand": null,
+        "kite": "kites",
+        "water": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": null,\n  \"sand\": null,\n  \"kite\": \"kites\",\n  \"water\": null\n}",
+          "generated_tokens": 30,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "sand": null,
+        "kite": null,
+        "water": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"sand\": null,\n  \"kite\": null,\n  \"water\": null\n}",
+          "generated_tokens": 30,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "888",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "sand",
+        "label": "sand",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "kite",
+        "label": "kite",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "water",
+        "label": "water",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

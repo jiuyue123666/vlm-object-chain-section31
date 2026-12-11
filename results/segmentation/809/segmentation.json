@@ -1,0 +1,257 @@
+{
+  "input": {
+    "id": "809",
+    "prompts": [
+      "cup",
+      "saucer",
+      "bowl",
+      "plate",
+      "sandwich",
+      "pepper",
+      "cucumber",
+      "glass"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/809.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 26,
+    "count": 19,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "saucer",
+        "score": 0.9609375,
+        "box_xyxy": [
+          148,
+          241,
+          440,
+          388
+        ],
+        "area_pixels": 20018
+      },
+      {
+        "id": "2",
+        "prompt": "cup",
+        "score": 0.95703125,
+        "box_xyxy": [
+          188,
+          159,
+          445,
+          336
+        ],
+        "area_pixels": 30240
+      },
+      {
+        "id": "3",
+        "prompt": "saucer",
+        "score": 0.95703125,
+        "box_xyxy": [
+          191,
+          114,
+          384,
+          171
+        ],
+        "area_pixels": 4180
+      },
+      {
+        "id": "4",
+        "prompt": "cup",
+        "score": 0.9453125,
+        "box_xyxy": [
+          0,
+          22,
+          134,
+          343
+        ],
+        "area_pixels": 32364
+      },
+      {
+        "id": "5",
+        "prompt": "cup",
+        "score": 0.921875,
+        "box_xyxy": [
+          32,
+          0,
+          154,
+          228
+        ],
+        "area_pixels": 9478
+      },
+      {
+        "id": "6",
+        "prompt": "sandwich",
+        "score": 0.91796875,
+        "box_xyxy": [
+          416,
+          72,
+          640,
+          166
+        ],
+        "area_pixels": 15753
+      },
+      {
+        "id": "7",
+        "prompt": "plate",
+        "score": 0.91015625,
+        "box_xyxy": [
+          378,
+          119,
+          640,
+          241
+        ],
+        "area_pixels": 4515
+      },
+      {
+        "id": "8",
+        "prompt": "bowl",
+        "score": 0.90625,
+        "box_xyxy": [
+          211,
+          54,
+          369,
+          158
+        ],
+        "area_pixels": 12649
+      },
+      {
+        "id": "9",
+        "prompt": "plate",
+        "score": 0.8828125,
+        "box_xyxy": [
+          163,
+          364,
+          640,
+          480
+        ],
+        "area_pixels": 9751
+      },
+      {
+        "id": "10",
+        "prompt": "plate",
+        "score": 0.85546875,
+        "box_xyxy": [
+          449,
+          163,
+          640,
+          220
+        ],
+        "area_pixels": 3577
+      },
+      {
+        "id": "11",
+        "prompt": "plate",
+        "score": 0.84375,
+        "box_xyxy": [
+          198,
+          363,
+          570,
+          480
+        ],
+        "area_pixels": 8352
+      },
+      {
+        "id": "12",
+        "prompt": "pepper",
+        "score": 0.83984375,
+        "box_xyxy": [
+          217,
+          384,
+          398,
+          480
+        ],
+        "area_pixels": 9257
+      },
+      {
+        "id": "13",
+        "prompt": "cup",
+        "score": 0.8359375,
+        "box_xyxy": [
+          0,
+          330,
+          34,
+          480
+        ],
+        "area_pixels": 3177
+      },
+      {
+        "id": "14",
+        "prompt": "pepper",
+        "score": 0.83203125,
+        "box_xyxy": [
+          541,
+          152,
+          638,
+          203
+        ],
+        "area_pixels": 2737
+      },
+      {
+        "id": "15",
+        "prompt": "cucumber",
+        "score": 0.7734375,
+        "box_xyxy": [
+          512,
+          163,
+          582,
+          201
+        ],
+        "area_pixels": 979
+      },
+      {
+        "id": "16",
+        "prompt": "cucumber",
+        "score": 0.7734375,
+        "box_xyxy": [
+          387,
+          406,
+          491,
+          480
+        ],
+        "area_pixels": 3661
+      },
+      {
+        "id": "17",
+        "prompt": "pepper",
+        "score": 0.71875,
+        "box_xyxy": [
+          392,
+          421,
+          446,
+          480
+        ],
+        "area_pixels": 1648
+      },
+      {
+        "id": "18",
+        "prompt": "cucumber",
+        "score": 0.6796875,
+        "box_xyxy": [
+          289,
+          406,
+          491,
+          480
+        ],
+        "area_pixels": 7206
+      },
+      {
+        "id": "19",
+        "prompt": "cucumber",
+        "score": 0.625,
+        "box_xyxy": [
+          289,
+          425,
+          371,
+          480
+        ],
+        "area_pixels": 3191
+      }
+    ]
+  }
+}

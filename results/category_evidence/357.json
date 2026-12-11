@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "bottle",
+    "plate",
+    "person",
+    "egg",
+    "table",
+    "fork",
+    "sausage",
+    "ketchup"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bottle": "ketchup",
+        "plate": "breakfast plate",
+        "person": "man",
+        "egg": null,
+        "table": null,
+        "fork": null,
+        "sausage": null,
+        "ketchup": "ketchup"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bottle\": \"ketchup\",\n  \"plate\": \"breakfast plate\",\n  \"person\": \"man\",\n  \"egg\": null,\n  \"table\": null,\n  \"fork\": null,\n  \"sausage\": null,\n  \"ketchup\": \"ketchup\"\n}",
+          "generated_tokens": 62,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bottle": null,
+        "plate": null,
+        "person": "A person",
+        "egg": null,
+        "table": "a table",
+        "fork": null,
+        "sausage": null,
+        "ketchup": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bottle\": null,\n  \"plate\": null,\n  \"person\": \"A person\",\n  \"egg\": null,\n  \"table\": \"a table\",\n  \"fork\": null,\n  \"sausage\": null,\n  \"ketchup\": null\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "357",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bottle",
+        "label": "bottle",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "egg",
+        "label": "egg",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "fork",
+        "label": "fork",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sausage",
+        "label": "sausage",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "ketchup",
+        "label": "ketchup",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

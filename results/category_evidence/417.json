@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "car",
+    "horse",
+    "building",
+    "sidewalk",
+    "sign",
+    "pole",
+    "street"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "car": null,
+        "horse": "toy horse",
+        "building": "small town storefront",
+        "sidewalk": null,
+        "sign": null,
+        "pole": null,
+        "street": "street corner"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"car\": null,\n  \"horse\": \"toy horse\",\n  \"building\": \"small town storefront\",\n  \"sidewalk\": null,\n  \"sign\": null,\n  \"pole\": null,\n  \"street\": \"street corner\"\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "car": "speedometer",
+        "horse": null,
+        "building": null,
+        "sidewalk": null,
+        "sign": null,
+        "pole": null,
+        "street": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"car\": \"speedometer\",\n  \"horse\": null,\n  \"building\": null,\n  \"sidewalk\": null,\n  \"sign\": null,\n  \"pole\": null,\n  \"street\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "417",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "car",
+        "label": "car",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "horse",
+        "label": "horse",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "street",
+        "label": "street",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "pizza",
+    "chair"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A young girl",
+        "pizza": "a slice of pepperoni pizza",
+        "chair": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A young girl\",\"pizza\":\"a slice of pepperoni pizza\",\"chair\":null}",
+          "generated_tokens": 21,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "child",
+        "pizza": "slice of pizza",
+        "chair": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\": \"child\", \"pizza\": \"slice of pizza\", \"chair\": null}",
+          "generated_tokens": 20,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "43",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pizza",
+        "label": "pizza",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

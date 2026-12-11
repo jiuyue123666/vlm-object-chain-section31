@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "dog",
+    "ski pole",
+    "ski",
+    "rock"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A person",
+        "dog": "dogs",
+        "ski pole": null,
+        "ski": "skis",
+        "rock": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"dog\": \"dogs\",\n  \"ski pole\": null,\n  \"ski\": \"skis\",\n  \"rock\": null\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person in a yellow jacket",
+        "dog": "dogs",
+        "ski pole": null,
+        "ski": null,
+        "rock": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person in a yellow jacket\",\n  \"dog\": \"dogs\",\n  \"ski pole\": null,\n  \"ski\": null,\n  \"rock\": null\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "542",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "dog",
+        "label": "dog",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "ski pole",
+        "label": "ski pole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "ski",
+        "label": "ski",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "rock",
+        "label": "rock",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

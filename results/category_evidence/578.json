@@ -1,0 +1,59 @@
+{
+  "status": "complete",
+  "categories": [
+    "dog",
+    "teddy bear"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "dog": "A small dog",
+        "teddy bear": "a teddy bear"
+      },
+      "attempts": [
+        {
+          "text": "{\"dog\":\"A small dog\",\"teddy bear\":\"a teddy bear\"}",
+          "generated_tokens": 17,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "dog": "A small dog with a flower in its ear",
+        "teddy bear": null
+      },
+      "attempts": [
+        {
+          "text": "{\"dog\":\"A small dog with a flower in its ear\",\"teddy bear\":\"null\"}",
+          "generated_tokens": 20,
+          "hit_token_limit": false,
+          "parse_error": "teddy bear: evidence must be copied from the description"
+        },
+        {
+          "text": "{\"dog\":\"A small dog with a flower in its ear\",\"teddy bear\":null}",
+          "generated_tokens": 20,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "578",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "dog",
+        "label": "dog",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "teddy bear",
+        "label": "teddy bear",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

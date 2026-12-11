@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "pizza",
+    "plate",
+    "fork",
+    "glass",
+    "napkin"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "pizza": "A collage of three different pizzas",
+        "plate": null,
+        "fork": null,
+        "glass": null,
+        "napkin": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"pizza\": \"A collage of three different pizzas\",\n  \"plate\": null,\n  \"fork\": null,\n  \"glass\": null,\n  \"napkin\": null\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "pizza": null,
+        "plate": null,
+        "fork": null,
+        "glass": null,
+        "napkin": null
+      },
+      "attempts": [
+        {
+          "text": "{\"pizza\":null,\"plate\":null,\"fork\":null,\"glass\":null,\"napkin\":null}",
+          "generated_tokens": 23,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "983",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "pizza",
+        "label": "pizza",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "fork",
+        "label": "fork",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "glass",
+        "label": "glass",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "napkin",
+        "label": "napkin",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

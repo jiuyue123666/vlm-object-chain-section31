@@ -1,0 +1,52 @@
+{
+  "input": {
+    "id": "739",
+    "prompts": [
+      "wing",
+      "clouds",
+      "land",
+      "mountains",
+      "ice",
+      "water",
+      "sky"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/739.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 2,
+    "count": 2,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "sky",
+        "score": 0.953125,
+        "box_xyxy": [
+          0,
+          0,
+          480,
+          230
+        ],
+        "area_pixels": 102739
+      },
+      {
+        "id": "2",
+        "prompt": "wing",
+        "score": 0.9296875,
+        "box_xyxy": [
+          0,
+          113,
+          316,
+          184
+        ],
+        "area_pixels": 4119
+      }
+    ]
+  }
+}

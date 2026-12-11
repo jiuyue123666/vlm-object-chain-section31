@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "dog",
+    "frisbee"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "dog": "A dog",
+        "frisbee": "purple frisbee"
+      },
+      "attempts": [
+        {
+          "text": "{\"dog\":\"A dog\",\"frisbee\":\"purple frisbee\"}",
+          "generated_tokens": 16,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "dog": "Two dogs",
+        "frisbee": "frisbee"
+      },
+      "attempts": [
+        {
+          "text": "{\"dog\":\"Two dogs\",\"frisbee\":\"frisbee\"}",
+          "generated_tokens": 15,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "71",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "dog",
+        "label": "dog",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "frisbee",
+        "label": "frisbee",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

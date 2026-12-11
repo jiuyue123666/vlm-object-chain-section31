@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "television",
+    "cat",
+    "plant",
+    "wall",
+    "table",
+    "dvd player"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "television": "a television",
+        "cat": "A cat",
+        "plant": "a bonsai tree",
+        "wall": null,
+        "table": null,
+        "dvd player": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"television\": \"a television\",\n  \"cat\": \"A cat\",\n  \"plant\": \"a bonsai tree\",\n  \"wall\": null,\n  \"table\": null,\n  \"dvd player\": null\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "television": null,
+        "cat": "fluffy black and white cat",
+        "plant": "plants",
+        "wall": null,
+        "table": "desk",
+        "dvd player": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"television\": null,\n  \"cat\": \"fluffy black and white cat\",\n  \"plant\": \"plants\",\n  \"wall\": null,\n  \"table\": \"desk\",\n  \"dvd player\": null\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "830",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "television",
+        "label": "television",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "plant",
+        "label": "plant",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "dvd player",
+        "label": "dvd player",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "fire truck",
+    "people",
+    "flag",
+    "street",
+    "santa claus"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "fire truck": "A festive fire truck",
+        "people": null,
+        "flag": null,
+        "street": null,
+        "santa claus": "Santa"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"fire truck\": \"A festive fire truck\",\n  \"people\": null,\n  \"flag\": null,\n  \"street\": null,\n  \"santa claus\": \"Santa\"\n}",
+          "generated_tokens": 42,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "fire truck": "A festive fire truck",
+        "people": null,
+        "flag": null,
+        "street": null,
+        "santa claus": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"fire truck\": \"A festive fire truck\",\n  \"people\": null,\n  \"flag\": null,\n  \"street\": null,\n  \"santa claus\": null\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "52",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "fire truck",
+        "label": "fire truck",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "people",
+        "label": "people",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "flag",
+        "label": "flag",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "street",
+        "label": "street",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "santa claus",
+        "label": "santa claus",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "hat",
+    "cat",
+    "jacket",
+    "storefront"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "man",
+        "hat": null,
+        "cat": "black and white cat",
+        "jacket": null,
+        "storefront": "Sonoma"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"man\",\n  \"hat\": null,\n  \"cat\": \"black and white cat\",\n  \"jacket\": null,\n  \"storefront\": \"Sonoma\"\n}",
+          "generated_tokens": 42,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "hat": "hat",
+        "cat": null,
+        "jacket": null,
+        "storefront": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"hat\": \"hat\",\n  \"cat\": null,\n  \"jacket\": null,\n  \"storefront\": null\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "229",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "hat",
+        "label": "hat",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "jacket",
+        "label": "jacket",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "storefront",
+        "label": "storefront",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

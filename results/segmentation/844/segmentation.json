@@ -1,0 +1,109 @@
+{
+  "input": {
+    "id": "844",
+    "prompts": [
+      "person",
+      "ski pole",
+      "ski",
+      "mountain"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/844.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 7,
+    "count": 7,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.9140625,
+        "box_xyxy": [
+          127,
+          221,
+          214,
+          347
+        ],
+        "area_pixels": 4553
+      },
+      {
+        "id": "2",
+        "prompt": "mountain",
+        "score": 0.85546875,
+        "box_xyxy": [
+          83,
+          104,
+          494,
+          215
+        ],
+        "area_pixels": 9829
+      },
+      {
+        "id": "3",
+        "prompt": "ski pole",
+        "score": 0.8046875,
+        "box_xyxy": [
+          205,
+          279,
+          224,
+          347
+        ],
+        "area_pixels": 207
+      },
+      {
+        "id": "4",
+        "prompt": "ski pole",
+        "score": 0.7109375,
+        "box_xyxy": [
+          98,
+          274,
+          142,
+          364
+        ],
+        "area_pixels": 399
+      },
+      {
+        "id": "5",
+        "prompt": "ski",
+        "score": 0.609375,
+        "box_xyxy": [
+          139,
+          343,
+          170,
+          372
+        ],
+        "area_pixels": 566
+      },
+      {
+        "id": "6",
+        "prompt": "mountain",
+        "score": 0.5859375,
+        "box_xyxy": [
+          0,
+          82,
+          640,
+          427
+        ],
+        "area_pixels": 155187
+      },
+      {
+        "id": "7",
+        "prompt": "ski pole",
+        "score": 0.57421875,
+        "box_xyxy": [
+          98,
+          307,
+          127,
+          364
+        ],
+        "area_pixels": 185
+      }
+    ]
+  }
+}

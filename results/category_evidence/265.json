@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "cell phone",
+    "antenna"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cell phone": "old mobile phones",
+        "antenna": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cell phone\": \"old mobile phones\",\n  \"antenna\": null\n}",
+          "generated_tokens": 20,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cell phone": null,
+        "antenna": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cell phone\": null,\n  \"antenna\": null\n}",
+          "generated_tokens": 17,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "265",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "cell phone",
+        "label": "cell phone",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "antenna",
+        "label": "antenna",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

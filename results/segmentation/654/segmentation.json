@@ -1,0 +1,173 @@
+{
+  "input": {
+    "id": "654",
+    "prompts": [
+      "laptop",
+      "camera",
+      "phone",
+      "book",
+      "badminton racket",
+      "key",
+      "water bottle",
+      "notebook"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/654.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 463,
+    "candidates": 13,
+    "count": 12,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "laptop",
+        "score": 0.97265625,
+        "box_xyxy": [
+          170,
+          0,
+          404,
+          229
+        ],
+        "area_pixels": 48228
+      },
+      {
+        "id": "2",
+        "prompt": "book",
+        "score": 0.96875,
+        "box_xyxy": [
+          465,
+          243,
+          628,
+          413
+        ],
+        "area_pixels": 17841
+      },
+      {
+        "id": "3",
+        "prompt": "phone",
+        "score": 0.94921875,
+        "box_xyxy": [
+          326,
+          229,
+          401,
+          305
+        ],
+        "area_pixels": 3788
+      },
+      {
+        "id": "4",
+        "prompt": "key",
+        "score": 0.94921875,
+        "box_xyxy": [
+          435,
+          356,
+          470,
+          417
+        ],
+        "area_pixels": 988
+      },
+      {
+        "id": "5",
+        "prompt": "water bottle",
+        "score": 0.9375,
+        "box_xyxy": [
+          447,
+          64,
+          526,
+          215
+        ],
+        "area_pixels": 9298
+      },
+      {
+        "id": "6",
+        "prompt": "book",
+        "score": 0.90625,
+        "box_xyxy": [
+          97,
+          228,
+          336,
+          387
+        ],
+        "area_pixels": 26667
+      },
+      {
+        "id": "7",
+        "prompt": "phone",
+        "score": 0.90234375,
+        "box_xyxy": [
+          405,
+          195,
+          507,
+          267
+        ],
+        "area_pixels": 3925
+      },
+      {
+        "id": "8",
+        "prompt": "book",
+        "score": 0.88671875,
+        "box_xyxy": [
+          0,
+          92,
+          170,
+          229
+        ],
+        "area_pixels": 12380
+      },
+      {
+        "id": "9",
+        "prompt": "badminton racket",
+        "score": 0.87890625,
+        "box_xyxy": [
+          243,
+          306,
+          472,
+          463
+        ],
+        "area_pixels": 15737
+      },
+      {
+        "id": "10",
+        "prompt": "camera",
+        "score": 0.6484375,
+        "box_xyxy": [
+          396,
+          232,
+          451,
+          306
+        ],
+        "area_pixels": 3312
+      },
+      {
+        "id": "11",
+        "prompt": "camera",
+        "score": 0.625,
+        "box_xyxy": [
+          397,
+          196,
+          507,
+          306
+        ],
+        "area_pixels": 7178
+      },
+      {
+        "id": "12",
+        "prompt": "camera",
+        "score": 0.5625,
+        "box_xyxy": [
+          108,
+          149,
+          163,
+          248
+        ],
+        "area_pixels": 4590
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "fire hydrant"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "fire hydrant": "A bright yellow fire hydrant"
+      },
+      "attempts": [
+        {
+          "text": "{\"fire hydrant\":\"A bright yellow fire hydrant\"}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "fire hydrant": "A weathered red fire hydrant"
+      },
+      "attempts": [
+        {
+          "text": "{\"fire hydrant\":\"A weathered red fire hydrant\"}",
+          "generated_tokens": 14,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "994",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "fire hydrant",
+        "label": "fire hydrant",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

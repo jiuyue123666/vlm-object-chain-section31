@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "plate",
+    "person",
+    "knife",
+    "chair",
+    "napkin",
+    "table",
+    "food"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "plate": null,
+        "person": "A young boy",
+        "knife": null,
+        "chair": null,
+        "napkin": null,
+        "table": "a table",
+        "food": "a chocolate-covered graham cracker"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": null,\n  \"person\": \"A young boy\",\n  \"knife\": null,\n  \"chair\": null,\n  \"napkin\": null,\n  \"table\": \"a table\",\n  \"food\": \"a chocolate-covered graham cracker\"\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "plate": null,
+        "person": null,
+        "knife": null,
+        "chair": null,
+        "napkin": null,
+        "table": "table",
+        "food": "chocolate bar"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": null,\n  \"person\": null,\n  \"knife\": null,\n  \"chair\": null,\n  \"napkin\": null,\n  \"table\": \"table\",\n  \"food\": \"chocolate bar\"\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "816",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "knife",
+        "label": "knife",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "napkin",
+        "label": "napkin",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "food",
+        "label": "food",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

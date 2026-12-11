@@ -1,0 +1,50 @@
+{
+  "status": "complete",
+  "categories": [
+    "kayak"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "kayak": "Two kayaks"
+      },
+      "attempts": [
+        {
+          "text": "{\"kayak\": \"kayak\"}",
+          "generated_tokens": 11,
+          "hit_token_limit": false,
+          "parse_error": "kayak: evidence must be copied from the description"
+        },
+        {
+          "text": "{\"kayak\":\"Two kayaks\"}",
+          "generated_tokens": 10,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "kayak": "kayaks"
+      },
+      "attempts": [
+        {
+          "text": "{\"kayak\": \"kayaks\"}",
+          "generated_tokens": 11,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "22",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "kayak",
+        "label": "kayak",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

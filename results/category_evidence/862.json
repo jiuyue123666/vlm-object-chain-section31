@@ -1,0 +1,56 @@
+{
+  "status": "complete",
+  "categories": [
+    "bird"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bird": "A black bird with red and white markings"
+      },
+      "attempts": [
+        {
+          "text": "{\"categories\": [\"bird\"], \"description\": \"A black bird with red and white markings perches on a wooden railing.\"}",
+          "generated_tokens": 27,
+          "hit_token_limit": false,
+          "parse_error": "Expected a JSON object with exactly the supplied category keys"
+        },
+        {
+          "text": "{\"bird\":\"A black bird with red and white markings\"}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bird": "red-winged blackbirds"
+      },
+      "attempts": [
+        {
+          "text": "{\"categories\": [\"bird\"], \"description\": \"red-winged blackbirds\"}",
+          "generated_tokens": 17,
+          "hit_token_limit": false,
+          "parse_error": "Expected a JSON object with exactly the supplied category keys"
+        },
+        {
+          "text": "{\"bird\":\"red-winged blackbirds\"}",
+          "generated_tokens": 10,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "862",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "bird",
+        "label": "bird",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

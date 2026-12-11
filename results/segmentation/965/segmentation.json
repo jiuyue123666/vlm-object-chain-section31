@@ -1,0 +1,87 @@
+{
+  "input": {
+    "id": "965",
+    "prompts": [
+      "train",
+      "smokestack",
+      "tracks",
+      "grass",
+      "power lines",
+      "sky"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/965.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 444,
+    "candidates": 5,
+    "count": 5,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "sky",
+        "score": 0.953125,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          257
+        ],
+        "area_pixels": 114911
+      },
+      {
+        "id": "2",
+        "prompt": "train",
+        "score": 0.9375,
+        "box_xyxy": [
+          27,
+          189,
+          444,
+          272
+        ],
+        "area_pixels": 19105
+      },
+      {
+        "id": "3",
+        "prompt": "grass",
+        "score": 0.84375,
+        "box_xyxy": [
+          0,
+          259,
+          640,
+          443
+        ],
+        "area_pixels": 107207
+      },
+      {
+        "id": "4",
+        "prompt": "smokestack",
+        "score": 0.7421875,
+        "box_xyxy": [
+          30,
+          110,
+          414,
+          231
+        ],
+        "area_pixels": 23576
+      },
+      {
+        "id": "5",
+        "prompt": "tracks",
+        "score": 0.58984375,
+        "box_xyxy": [
+          430,
+          272,
+          640,
+          288
+        ],
+        "area_pixels": 1148
+      }
+    ]
+  }
+}

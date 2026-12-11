@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "bookshelf"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "Three people",
+        "bookshelf": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"Three people\",\n  \"bookshelf\": null\n}",
+          "generated_tokens": 18,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "bookshelf": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A person\",\"bookshelf\":null}",
+          "generated_tokens": 12,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "484",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bookshelf",
+        "label": "bookshelf",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

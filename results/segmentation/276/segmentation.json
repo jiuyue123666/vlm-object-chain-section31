@@ -1,0 +1,136 @@
+{
+  "input": {
+    "id": "276",
+    "prompts": [
+      "toilet",
+      "sink",
+      "mirror",
+      "tissue box",
+      "faucet",
+      "soap dispenser",
+      "rug"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/276.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 9,
+    "count": 9,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "toilet",
+        "score": 0.96875,
+        "box_xyxy": [
+          0,
+          263,
+          284,
+          640
+        ],
+        "area_pixels": 39180
+      },
+      {
+        "id": "2",
+        "prompt": "tissue box",
+        "score": 0.96875,
+        "box_xyxy": [
+          0,
+          216,
+          78,
+          304
+        ],
+        "area_pixels": 5842
+      },
+      {
+        "id": "3",
+        "prompt": "soap dispenser",
+        "score": 0.921875,
+        "box_xyxy": [
+          323,
+          129,
+          350,
+          193
+        ],
+        "area_pixels": 1108
+      },
+      {
+        "id": "4",
+        "prompt": "faucet",
+        "score": 0.88671875,
+        "box_xyxy": [
+          257,
+          156,
+          310,
+          198
+        ],
+        "area_pixels": 976
+      },
+      {
+        "id": "5",
+        "prompt": "mirror",
+        "score": 0.87890625,
+        "box_xyxy": [
+          162,
+          0,
+          418,
+          93
+        ],
+        "area_pixels": 14083
+      },
+      {
+        "id": "6",
+        "prompt": "sink",
+        "score": 0.765625,
+        "box_xyxy": [
+          154,
+          186,
+          457,
+          489
+        ],
+        "area_pixels": 30040
+      },
+      {
+        "id": "7",
+        "prompt": "sink",
+        "score": 0.7421875,
+        "box_xyxy": [
+          154,
+          185,
+          456,
+          292
+        ],
+        "area_pixels": 21236
+      },
+      {
+        "id": "8",
+        "prompt": "sink",
+        "score": 0.71875,
+        "box_xyxy": [
+          238,
+          197,
+          409,
+          252
+        ],
+        "area_pixels": 6495
+      },
+      {
+        "id": "9",
+        "prompt": "mirror",
+        "score": 0.5625,
+        "box_xyxy": [
+          212,
+          0,
+          405,
+          75
+        ],
+        "area_pixels": 13415
+      }
+    ]
+  }
+}

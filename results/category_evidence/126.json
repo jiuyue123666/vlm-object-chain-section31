@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "towel",
+    "bottle",
+    "mirror",
+    "sink",
+    "faucet",
+    "cabinet"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "towel": null,
+        "bottle": null,
+        "mirror": "mirror",
+        "sink": "sink",
+        "faucet": null,
+        "cabinet": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"towel\": null,\n  \"bottle\": null,\n  \"mirror\": \"mirror\",\n  \"sink\": \"sink\",\n  \"faucet\": null,\n  \"cabinet\": null\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "towel": null,
+        "bottle": null,
+        "mirror": null,
+        "sink": null,
+        "faucet": null,
+        "cabinet": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"towel\": null,\n  \"bottle\": null,\n  \"mirror\": null,\n  \"sink\": null,\n  \"faucet\": null,\n  \"cabinet\": null\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "126",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "towel",
+        "label": "towel",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bottle",
+        "label": "bottle",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "mirror",
+        "label": "mirror",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "faucet",
+        "label": "faucet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cabinet",
+        "label": "cabinet",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

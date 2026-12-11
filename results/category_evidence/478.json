@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "train",
+    "steam",
+    "track",
+    "window",
+    "tree",
+    "sign"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "train": "vintage red steam locomotive",
+        "steam": "steam",
+        "track": "tracks",
+        "window": null,
+        "tree": null,
+        "sign": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"vintage red steam locomotive\",\n  \"steam\": \"steam\",\n  \"track\": \"tracks\",\n  \"window\": null,\n  \"tree\": null,\n  \"sign\": null\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "train": "vintage steam locomotive",
+        "steam": "vintage steam locomotive",
+        "track": null,
+        "window": null,
+        "tree": null,
+        "sign": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"vintage steam locomotive\",\n  \"steam\": \"vintage steam locomotive\",\n  \"track\": null,\n  \"window\": null,\n  \"tree\": null,\n  \"sign\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "478",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "train",
+        "label": "train",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "steam",
+        "label": "steam",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "track",
+        "label": "track",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

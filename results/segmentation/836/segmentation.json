@@ -1,0 +1,137 @@
+{
+  "input": {
+    "id": "836",
+    "prompts": [
+      "computer",
+      "keyboard",
+      "mouse",
+      "printer",
+      "desk",
+      "chair",
+      "ipod",
+      "monitor"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/836.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 11,
+    "count": 9,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "keyboard",
+        "score": 0.95703125,
+        "box_xyxy": [
+          251,
+          311,
+          429,
+          372
+        ],
+        "area_pixels": 5352
+      },
+      {
+        "id": "2",
+        "prompt": "monitor",
+        "score": 0.9375,
+        "box_xyxy": [
+          190,
+          135,
+          375,
+          307
+        ],
+        "area_pixels": 26943
+      },
+      {
+        "id": "3",
+        "prompt": "mouse",
+        "score": 0.90625,
+        "box_xyxy": [
+          449,
+          316,
+          487,
+          337
+        ],
+        "area_pixels": 548
+      },
+      {
+        "id": "4",
+        "prompt": "printer",
+        "score": 0.87109375,
+        "box_xyxy": [
+          470,
+          197,
+          607,
+          266
+        ],
+        "area_pixels": 7508
+      },
+      {
+        "id": "5",
+        "prompt": "chair",
+        "score": 0.85546875,
+        "box_xyxy": [
+          477,
+          394,
+          626,
+          480
+        ],
+        "area_pixels": 6552
+      },
+      {
+        "id": "6",
+        "prompt": "ipod",
+        "score": 0.78515625,
+        "box_xyxy": [
+          248,
+          294,
+          275,
+          337
+        ],
+        "area_pixels": 901
+      },
+      {
+        "id": "7",
+        "prompt": "mouse",
+        "score": 0.76953125,
+        "box_xyxy": [
+          199,
+          309,
+          238,
+          342
+        ],
+        "area_pixels": 723
+      },
+      {
+        "id": "8",
+        "prompt": "desk",
+        "score": 0.7578125,
+        "box_xyxy": [
+          106,
+          298,
+          549,
+          480
+        ],
+        "area_pixels": 18507
+      },
+      {
+        "id": "9",
+        "prompt": "desk",
+        "score": 0.515625,
+        "box_xyxy": [
+          499,
+          345,
+          640,
+          432
+        ],
+        "area_pixels": 7304
+      }
+    ]
+  }
+}

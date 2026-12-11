@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "remote"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "remote": "remote controls"
+      },
+      "attempts": [
+        {
+          "text": "{\"remote\": \"remote controls\"}",
+          "generated_tokens": 8,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "remote": "remote control"
+      },
+      "attempts": [
+        {
+          "text": "{\"remote\": \"remote control\"}",
+          "generated_tokens": 8,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "586",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "remote",
+        "label": "remote",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

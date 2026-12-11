@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "fridge"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "fridge": "An empty refrigerator"
+      },
+      "attempts": [
+        {
+          "text": "{\"fridge\":\"An empty refrigerator\"}",
+          "generated_tokens": 9,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "fridge": "An open refrigerator"
+      },
+      "attempts": [
+        {
+          "text": "{\"fridge\":\"An open refrigerator\"}",
+          "generated_tokens": 9,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "140",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "fridge",
+        "label": "fridge",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

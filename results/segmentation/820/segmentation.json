@@ -1,0 +1,185 @@
+{
+  "input": {
+    "id": "820",
+    "prompts": [
+      "motorcycle",
+      "person",
+      "helmet",
+      "glove",
+      "road",
+      "hill",
+      "sky",
+      "cloud"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/820.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 16,
+    "count": 13,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "sky",
+        "score": 0.98828125,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          215
+        ],
+        "area_pixels": 111293
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.921875,
+        "box_xyxy": [
+          278,
+          198,
+          337,
+          300
+        ],
+        "area_pixels": 2158
+      },
+      {
+        "id": "3",
+        "prompt": "glove",
+        "score": 0.921875,
+        "box_xyxy": [
+          252,
+          404,
+          346,
+          480
+        ],
+        "area_pixels": 4911
+      },
+      {
+        "id": "4",
+        "prompt": "helmet",
+        "score": 0.86328125,
+        "box_xyxy": [
+          297,
+          198,
+          316,
+          216
+        ],
+        "area_pixels": 249
+      },
+      {
+        "id": "5",
+        "prompt": "motorcycle",
+        "score": 0.80859375,
+        "box_xyxy": [
+          366,
+          373,
+          537,
+          480
+        ],
+        "area_pixels": 5797
+      },
+      {
+        "id": "6",
+        "prompt": "cloud",
+        "score": 0.70703125,
+        "box_xyxy": [
+          0,
+          0,
+          162,
+          99
+        ],
+        "area_pixels": 10215
+      },
+      {
+        "id": "7",
+        "prompt": "motorcycle",
+        "score": 0.6953125,
+        "box_xyxy": [
+          291,
+          242,
+          326,
+          313
+        ],
+        "area_pixels": 1397
+      },
+      {
+        "id": "8",
+        "prompt": "hill",
+        "score": 0.6328125,
+        "box_xyxy": [
+          388,
+          185,
+          640,
+          311
+        ],
+        "area_pixels": 15789
+      },
+      {
+        "id": "9",
+        "prompt": "cloud",
+        "score": 0.6015625,
+        "box_xyxy": [
+          0,
+          100,
+          33,
+          121
+        ],
+        "area_pixels": 555
+      },
+      {
+        "id": "10",
+        "prompt": "cloud",
+        "score": 0.58984375,
+        "box_xyxy": [
+          37,
+          86,
+          237,
+          160
+        ],
+        "area_pixels": 9914
+      },
+      {
+        "id": "11",
+        "prompt": "hill",
+        "score": 0.578125,
+        "box_xyxy": [
+          0,
+          142,
+          640,
+          311
+        ],
+        "area_pixels": 31859
+      },
+      {
+        "id": "12",
+        "prompt": "cloud",
+        "score": 0.55859375,
+        "box_xyxy": [
+          582,
+          0,
+          640,
+          26
+        ],
+        "area_pixels": 1097
+      },
+      {
+        "id": "13",
+        "prompt": "cloud",
+        "score": 0.51953125,
+        "box_xyxy": [
+          265,
+          147,
+          326,
+          166
+        ],
+        "area_pixels": 863
+      }
+    ]
+  }
+}

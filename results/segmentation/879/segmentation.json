@@ -1,0 +1,101 @@
+{
+  "input": {
+    "id": "879",
+    "prompts": [
+      "umbrella",
+      "pot",
+      "chair",
+      "railing",
+      "deck",
+      "plant",
+      "container",
+      "ladder"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/879.jpg"
+  },
+  "target": {
+    "width": 478,
+    "height": 640,
+    "candidates": 6,
+    "count": 6,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "chair",
+        "score": 0.9375,
+        "box_xyxy": [
+          403,
+          401,
+          478,
+          572
+        ],
+        "area_pixels": 3189
+      },
+      {
+        "id": "2",
+        "prompt": "deck",
+        "score": 0.9375,
+        "box_xyxy": [
+          0,
+          447,
+          478,
+          640
+        ],
+        "area_pixels": 73193
+      },
+      {
+        "id": "3",
+        "prompt": "umbrella",
+        "score": 0.93359375,
+        "box_xyxy": [
+          22,
+          92,
+          478,
+          429
+        ],
+        "area_pixels": 26116
+      },
+      {
+        "id": "4",
+        "prompt": "railing",
+        "score": 0.921875,
+        "box_xyxy": [
+          0,
+          296,
+          478,
+          479
+        ],
+        "area_pixels": 63216
+      },
+      {
+        "id": "5",
+        "prompt": "plant",
+        "score": 0.7578125,
+        "box_xyxy": [
+          191,
+          414,
+          291,
+          453
+        ],
+        "area_pixels": 2568
+      },
+      {
+        "id": "6",
+        "prompt": "pot",
+        "score": 0.625,
+        "box_xyxy": [
+          189,
+          435,
+          290,
+          523
+        ],
+        "area_pixels": 5178
+      }
+    ]
+  }
+}

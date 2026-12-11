@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "cat",
+    "bag"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cat": "kitten",
+        "bag": "brown bag"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": \"kitten\",\n  \"bag\": \"brown bag\"\n}",
+          "generated_tokens": 19,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cat": "kitten",
+        "bag": "leather bag"
+      },
+      "attempts": [
+        {
+          "text": "{\"cat\":\"kitten\",\"bag\":\"leather bag\"}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "130",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bag",
+        "label": "bag",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "input": {
+    "id": "367",
+    "prompts": [
+      "snowboarder",
+      "snowboard"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/367.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 322,
+    "candidates": 1,
+    "count": 1,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "snowboarder",
+        "score": 0.86328125,
+        "box_xyxy": [
+          161,
+          47,
+          442,
+          249
+        ],
+        "area_pixels": 23877
+      }
+    ]
+  }
+}

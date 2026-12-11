@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "motorcycle"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "motorcycle": null
+      },
+      "attempts": [
+        {
+          "text": "{\"motorcycle\":null}",
+          "generated_tokens": 7,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "motorcycle": null
+      },
+      "attempts": [
+        {
+          "text": "{\"motorcycle\":null}",
+          "generated_tokens": 7,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "705",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "motorcycle",
+        "label": "motorcycle",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

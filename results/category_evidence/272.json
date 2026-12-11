@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "plate",
+    "bottle",
+    "omelette",
+    "toaster",
+    "toast",
+    "plastic bag",
+    "garlic",
+    "basket"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "plate": "A plate",
+        "bottle": "Ribena light drink",
+        "omelette": "omelette",
+        "toaster": null,
+        "toast": "toast",
+        "plastic bag": null,
+        "garlic": null,
+        "basket": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": \"A plate\",\n  \"bottle\": \"Ribena light drink\",\n  \"omelette\": \"omelette\",\n  \"toaster\": null,\n  \"toast\": \"toast\",\n  \"plastic bag\": null,\n  \"garlic\": null,\n  \"basket\": null\n}",
+          "generated_tokens": 66,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "plate": null,
+        "bottle": null,
+        "omelette": null,
+        "toaster": null,
+        "toast": null,
+        "plastic bag": null,
+        "garlic": null,
+        "basket": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": null,\n  \"bottle\": null,\n  \"omelette\": null,\n  \"toaster\": null,\n  \"toast\": null,\n  \"plastic bag\": null,\n  \"garlic\": null,\n  \"basket\": null\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "272",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bottle",
+        "label": "bottle",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "omelette",
+        "label": "omelette",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "toaster",
+        "label": "toaster",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "toast",
+        "label": "toast",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "plastic bag",
+        "label": "plastic bag",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "garlic",
+        "label": "garlic",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "basket",
+        "label": "basket",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

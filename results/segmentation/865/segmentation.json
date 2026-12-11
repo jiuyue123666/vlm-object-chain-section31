@@ -1,0 +1,113 @@
+{
+  "input": {
+    "id": "865",
+    "prompts": [
+      "batter",
+      "catcher",
+      "baseball bat",
+      "home plate",
+      "umpire",
+      "baseball glove",
+      "baseball",
+      "baseball field"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/865.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 7,
+    "count": 7,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "baseball field",
+        "score": 0.87890625,
+        "box_xyxy": [
+          0,
+          162,
+          640,
+          480
+        ],
+        "area_pixels": 103121
+      },
+      {
+        "id": "2",
+        "prompt": "catcher",
+        "score": 0.81640625,
+        "box_xyxy": [
+          396,
+          181,
+          476,
+          324
+        ],
+        "area_pixels": 6949
+      },
+      {
+        "id": "3",
+        "prompt": "catcher",
+        "score": 0.8046875,
+        "box_xyxy": [
+          222,
+          294,
+          298,
+          480
+        ],
+        "area_pixels": 8088
+      },
+      {
+        "id": "4",
+        "prompt": "umpire",
+        "score": 0.74609375,
+        "box_xyxy": [
+          303,
+          129,
+          371,
+          378
+        ],
+        "area_pixels": 10313
+      },
+      {
+        "id": "5",
+        "prompt": "baseball bat",
+        "score": 0.7265625,
+        "box_xyxy": [
+          390,
+          139,
+          441,
+          226
+        ],
+        "area_pixels": 775
+      },
+      {
+        "id": "6",
+        "prompt": "umpire",
+        "score": 0.70703125,
+        "box_xyxy": [
+          358,
+          88,
+          459,
+          336
+        ],
+        "area_pixels": 8324
+      },
+      {
+        "id": "7",
+        "prompt": "baseball glove",
+        "score": 0.546875,
+        "box_xyxy": [
+          269,
+          388,
+          299,
+          413
+        ],
+        "area_pixels": 509
+      }
+    ]
+  }
+}

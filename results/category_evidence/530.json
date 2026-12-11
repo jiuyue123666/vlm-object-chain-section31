@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "skateboard",
+    "person",
+    "boulder",
+    "traffic light",
+    "streetlight",
+    "sidewalk",
+    "street",
+    "building"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "skateboard": "A skateboarder",
+        "person": "A skateboarder",
+        "boulder": "a rock",
+        "traffic light": null,
+        "streetlight": null,
+        "sidewalk": null,
+        "street": "a city street",
+        "building": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"skateboard\": \"A skateboarder\",\n  \"person\": \"A skateboarder\",\n  \"boulder\": \"a rock\",\n  \"traffic light\": null,\n  \"streetlight\": null,\n  \"sidewalk\": null,\n  \"street\": \"a city street\",\n  \"building\": null\n}",
+          "generated_tokens": 69,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "skateboard": null,
+        "person": null,
+        "boulder": null,
+        "traffic light": null,
+        "streetlight": null,
+        "sidewalk": null,
+        "street": null,
+        "building": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"skateboard\": null,\n  \"person\": null,\n  \"boulder\": null,\n  \"traffic light\": null,\n  \"streetlight\": null,\n  \"sidewalk\": null,\n  \"street\": null,\n  \"building\": null\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "530",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "skateboard",
+        "label": "skateboard",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "boulder",
+        "label": "boulder",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "traffic light",
+        "label": "traffic light",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "streetlight",
+        "label": "streetlight",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "street",
+        "label": "street",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

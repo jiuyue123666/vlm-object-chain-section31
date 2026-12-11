@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "camera"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A person with long, curly hair",
+        "camera": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\": \"A person with long, curly hair\", \"camera\": null}",
+          "generated_tokens": 18,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "camera": "takes a selfie"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A person\",\"camera\":\"takes a selfie\"}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "313",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "camera",
+        "label": "camera",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "input": {
+    "id": "422",
+    "prompts": [
+      "toilet",
+      "towel",
+      "shower curtain",
+      "closet",
+      "shelf"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/422.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 423,
+    "candidates": 10,
+    "count": 10,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "toilet",
+        "score": 0.96484375,
+        "box_xyxy": [
+          73,
+          230,
+          165,
+          402
+        ],
+        "area_pixels": 11820
+      },
+      {
+        "id": "2",
+        "prompt": "towel",
+        "score": 0.9140625,
+        "box_xyxy": [
+          76,
+          33,
+          125,
+          108
+        ],
+        "area_pixels": 2989
+      },
+      {
+        "id": "3",
+        "prompt": "shower curtain",
+        "score": 0.90234375,
+        "box_xyxy": [
+          242,
+          0,
+          292,
+          422
+        ],
+        "area_pixels": 12910
+      },
+      {
+        "id": "4",
+        "prompt": "towel",
+        "score": 0.8984375,
+        "box_xyxy": [
+          225,
+          0,
+          273,
+          140
+        ],
+        "area_pixels": 5372
+      },
+      {
+        "id": "5",
+        "prompt": "shelf",
+        "score": 0.8359375,
+        "box_xyxy": [
+          426,
+          184,
+          560,
+          199
+        ],
+        "area_pixels": 1893
+      },
+      {
+        "id": "6",
+        "prompt": "shelf",
+        "score": 0.83203125,
+        "box_xyxy": [
+          428,
+          70,
+          563,
+          100
+        ],
+        "area_pixels": 2721
+      },
+      {
+        "id": "7",
+        "prompt": "shelf",
+        "score": 0.828125,
+        "box_xyxy": [
+          424,
+          284,
+          556,
+          310
+        ],
+        "area_pixels": 2228
+      },
+      {
+        "id": "8",
+        "prompt": "shelf",
+        "score": 0.80078125,
+        "box_xyxy": [
+          422,
+          376,
+          550,
+          420
+        ],
+        "area_pixels": 3074
+      },
+      {
+        "id": "9",
+        "prompt": "closet",
+        "score": 0.78515625,
+        "box_xyxy": [
+          422,
+          0,
+          564,
+          422
+        ],
+        "area_pixels": 41628
+      },
+      {
+        "id": "10",
+        "prompt": "shelf",
+        "score": 0.75390625,
+        "box_xyxy": [
+          429,
+          0,
+          511,
+          13
+        ],
+        "area_pixels": 712
+      }
+    ]
+  }
+}

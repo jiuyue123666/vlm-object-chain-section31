@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "horse",
+    "man",
+    "wheel",
+    "hat",
+    "cart",
+    "woman"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "horse": "white horse",
+        "man": null,
+        "wheel": null,
+        "hat": null,
+        "cart": "green carriage",
+        "woman": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"horse\": \"white horse\",\n  \"man\": null,\n  \"wheel\": null,\n  \"hat\": null,\n  \"cart\": \"green carriage\",\n  \"woman\": null\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "horse": "A horse",
+        "man": null,
+        "wheel": null,
+        "hat": null,
+        "cart": "a carriage",
+        "woman": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"horse\": \"A horse\",\n  \"man\": null,\n  \"wheel\": null,\n  \"hat\": null,\n  \"cart\": \"a carriage\",\n  \"woman\": null\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "287",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "horse",
+        "label": "horse",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "man",
+        "label": "man",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wheel",
+        "label": "wheel",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "hat",
+        "label": "hat",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cart",
+        "label": "cart",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "woman",
+        "label": "woman",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

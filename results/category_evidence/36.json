@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "bird",
+    "pot",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bird": "blackbird",
+        "pot": "terracotta pot",
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bird\": \"blackbird\",\n  \"pot\": \"terracotta pot\",\n  \"tree\": null\n}",
+          "generated_tokens": 27,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bird": "black bird",
+        "pot": "green bucket",
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bird\": \"black bird\",\n  \"pot\": \"green bucket\",\n  \"tree\": null\n}",
+          "generated_tokens": 25,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "36",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bird",
+        "label": "bird",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pot",
+        "label": "pot",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

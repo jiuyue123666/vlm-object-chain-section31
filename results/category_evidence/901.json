@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "motorcycle",
+    "bicycle"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "young men",
+        "motorcycle": "motorbikes",
+        "bicycle": "green bicycle"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"young men\",\n  \"motorcycle\": \"motorbikes\",\n  \"bicycle\": \"green bicycle\"\n}",
+          "generated_tokens": 30,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "pedestrians",
+        "motorcycle": null,
+        "bicycle": "cyclists"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"pedestrians\",\n  \"motorcycle\": null,\n  \"bicycle\": \"cyclists\"\n}",
+          "generated_tokens": 28,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "901",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "motorcycle",
+        "label": "motorcycle",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bicycle",
+        "label": "bicycle",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

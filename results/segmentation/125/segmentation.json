@@ -1,0 +1,47 @@
+{
+  "input": {
+    "id": "125",
+    "prompts": [
+      "person",
+      "surfboard"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/125.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 2,
+    "count": 2,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.9765625,
+        "box_xyxy": [
+          167,
+          35,
+          337,
+          335
+        ],
+        "area_pixels": 16060
+      },
+      {
+        "id": "2",
+        "prompt": "surfboard",
+        "score": 0.859375,
+        "box_xyxy": [
+          158,
+          340,
+          311,
+          383
+        ],
+        "area_pixels": 4753
+      }
+    ]
+  }
+}

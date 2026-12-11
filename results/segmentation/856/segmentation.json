@@ -1,0 +1,60 @@
+{
+  "input": {
+    "id": "856",
+    "prompts": [
+      "person",
+      "wii remote",
+      "cable"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/856.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 3,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.98046875,
+        "box_xyxy": [
+          29,
+          0,
+          478,
+          426
+        ],
+        "area_pixels": 125810
+      },
+      {
+        "id": "2",
+        "prompt": "cable",
+        "score": 0.80078125,
+        "box_xyxy": [
+          116,
+          131,
+          454,
+          396
+        ],
+        "area_pixels": 2876
+      },
+      {
+        "id": "3",
+        "prompt": "wii remote",
+        "score": 0.7578125,
+        "box_xyxy": [
+          168,
+          70,
+          215,
+          106
+        ],
+        "area_pixels": 674
+      }
+    ]
+  }
+}

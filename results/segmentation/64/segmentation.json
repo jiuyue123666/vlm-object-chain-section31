@@ -1,0 +1,86 @@
+{
+  "input": {
+    "id": "64",
+    "prompts": [
+      "airplane",
+      "ladder",
+      "chair",
+      "person",
+      "tarmac"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/64.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 304,
+    "candidates": 5,
+    "count": 5,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "airplane",
+        "score": 0.98046875,
+        "box_xyxy": [
+          22,
+          32,
+          585,
+          240
+        ],
+        "area_pixels": 30740
+      },
+      {
+        "id": "2",
+        "prompt": "tarmac",
+        "score": 0.94140625,
+        "box_xyxy": [
+          0,
+          206,
+          640,
+          303
+        ],
+        "area_pixels": 22888
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.9140625,
+        "box_xyxy": [
+          419,
+          208,
+          441,
+          249
+        ],
+        "area_pixels": 571
+      },
+      {
+        "id": "4",
+        "prompt": "ladder",
+        "score": 0.88671875,
+        "box_xyxy": [
+          316,
+          210,
+          340,
+          246
+        ],
+        "area_pixels": 545
+      },
+      {
+        "id": "5",
+        "prompt": "ladder",
+        "score": 0.84375,
+        "box_xyxy": [
+          233,
+          174,
+          262,
+          235
+        ],
+        "area_pixels": 793
+      }
+    ]
+  }
+}

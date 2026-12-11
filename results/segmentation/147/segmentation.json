@@ -1,0 +1,125 @@
+{
+  "input": {
+    "id": "147",
+    "prompts": [
+      "truck",
+      "ladder",
+      "soldier",
+      "antenna",
+      "tire",
+      "package",
+      "cover",
+      "container"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/147.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 8,
+    "count": 8,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "tire",
+        "score": 0.953125,
+        "box_xyxy": [
+          137,
+          364,
+          255,
+          427
+        ],
+        "area_pixels": 5849
+      },
+      {
+        "id": "2",
+        "prompt": "truck",
+        "score": 0.94140625,
+        "box_xyxy": [
+          37,
+          129,
+          640,
+          427
+        ],
+        "area_pixels": 132557
+      },
+      {
+        "id": "3",
+        "prompt": "soldier",
+        "score": 0.93359375,
+        "box_xyxy": [
+          361,
+          131,
+          440,
+          256
+        ],
+        "area_pixels": 4342
+      },
+      {
+        "id": "4",
+        "prompt": "tire",
+        "score": 0.93359375,
+        "box_xyxy": [
+          262,
+          369,
+          378,
+          427
+        ],
+        "area_pixels": 4634
+      },
+      {
+        "id": "5",
+        "prompt": "ladder",
+        "score": 0.92578125,
+        "box_xyxy": [
+          255,
+          300,
+          319,
+          427
+        ],
+        "area_pixels": 2249
+      },
+      {
+        "id": "6",
+        "prompt": "tire",
+        "score": 0.83203125,
+        "box_xyxy": [
+          283,
+          205,
+          363,
+          243
+        ],
+        "area_pixels": 2593
+      },
+      {
+        "id": "7",
+        "prompt": "antenna",
+        "score": 0.75,
+        "box_xyxy": [
+          278,
+          3,
+          328,
+          250
+        ],
+        "area_pixels": 800
+      },
+      {
+        "id": "8",
+        "prompt": "cover",
+        "score": 0.73828125,
+        "box_xyxy": [
+          391,
+          129,
+          640,
+          223
+        ],
+        "area_pixels": 18288
+      }
+    ]
+  }
+}

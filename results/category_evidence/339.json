@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "ski",
+    "ski pole",
+    "wheelchair"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "People",
+        "ski": "skiing",
+        "ski pole": null,
+        "wheelchair": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"People\",\n  \"ski\": \"skiing\",\n  \"ski pole\": null,\n  \"wheelchair\": null\n}",
+          "generated_tokens": 32,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "ski": null,
+        "ski pole": null,
+        "wheelchair": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"ski\": null,\n  \"ski pole\": null,\n  \"wheelchair\": null\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "339",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "ski",
+        "label": "ski",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "ski pole",
+        "label": "ski pole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wheelchair",
+        "label": "wheelchair",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "input": {
+    "id": "859",
+    "prompts": [
+      "donut",
+      "cup",
+      "tray",
+      "napkin"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/859.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 6,
+    "count": 6,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "donut",
+        "score": 0.9609375,
+        "box_xyxy": [
+          318,
+          215,
+          540,
+          398
+        ],
+        "area_pixels": 31916
+      },
+      {
+        "id": "2",
+        "prompt": "donut",
+        "score": 0.9453125,
+        "box_xyxy": [
+          63,
+          134,
+          234,
+          267
+        ],
+        "area_pixels": 17538
+      },
+      {
+        "id": "3",
+        "prompt": "cup",
+        "score": 0.9453125,
+        "box_xyxy": [
+          280,
+          17,
+          441,
+          217
+        ],
+        "area_pixels": 23183
+      },
+      {
+        "id": "4",
+        "prompt": "tray",
+        "score": 0.72265625,
+        "box_xyxy": [
+          7,
+          92,
+          640,
+          479
+        ],
+        "area_pixels": 22944
+      },
+      {
+        "id": "5",
+        "prompt": "napkin",
+        "score": 0.60546875,
+        "box_xyxy": [
+          0,
+          118,
+          336,
+          367
+        ],
+        "area_pixels": 34215
+      },
+      {
+        "id": "6",
+        "prompt": "napkin",
+        "score": 0.546875,
+        "box_xyxy": [
+          165,
+          270,
+          640,
+          480
+        ],
+        "area_pixels": 51725
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "tennis racket",
+    "net",
+    "tennis ball",
+    "tennis court"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "female tennis player",
+        "tennis racket": null,
+        "net": null,
+        "tennis ball": "ball boy",
+        "tennis court": "purple court"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"female tennis player\",\n  \"tennis racket\": null,\n  \"net\": null,\n  \"tennis ball\": \"ball boy\",\n  \"tennis court\": \"purple court\"\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A tennis player",
+        "tennis racket": "racket",
+        "net": "a net",
+        "tennis ball": null,
+        "tennis court": "a court"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A tennis player\",\n  \"tennis racket\": \"racket\",\n  \"net\": \"a net\",\n  \"tennis ball\": null,\n  \"tennis court\": \"a court\"\n}",
+          "generated_tokens": 48,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "786",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tennis racket",
+        "label": "tennis racket",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "net",
+        "label": "net",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "tennis ball",
+        "label": "tennis ball",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tennis court",
+        "label": "tennis court",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "input": {
+    "id": "782",
+    "prompts": [
+      "motorcycle",
+      "car",
+      "bicycle",
+      "person",
+      "sidewalk",
+      "building",
+      "street",
+      "road"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/782.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 426,
+    "candidates": 19,
+    "count": 18,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.9765625,
+        "box_xyxy": [
+          286,
+          62,
+          408,
+          313
+        ],
+        "area_pixels": 11427
+      },
+      {
+        "id": "2",
+        "prompt": "car",
+        "score": 0.953125,
+        "box_xyxy": [
+          9,
+          103,
+          142,
+          207
+        ],
+        "area_pixels": 10746
+      },
+      {
+        "id": "3",
+        "prompt": "car",
+        "score": 0.9375,
+        "box_xyxy": [
+          195,
+          97,
+          302,
+          164
+        ],
+        "area_pixels": 5507
+      },
+      {
+        "id": "4",
+        "prompt": "person",
+        "score": 0.92578125,
+        "box_xyxy": [
+          610,
+          77,
+          639,
+          150
+        ],
+        "area_pixels": 1137
+      },
+      {
+        "id": "5",
+        "prompt": "car",
+        "score": 0.91796875,
+        "box_xyxy": [
+          497,
+          90,
+          577,
+          152
+        ],
+        "area_pixels": 4006
+      },
+      {
+        "id": "6",
+        "prompt": "street",
+        "score": 0.89453125,
+        "box_xyxy": [
+          0,
+          126,
+          638,
+          425
+        ],
+        "area_pixels": 147761
+      },
+      {
+        "id": "7",
+        "prompt": "motorcycle",
+        "score": 0.8828125,
+        "box_xyxy": [
+          316,
+          184,
+          396,
+          351
+        ],
+        "area_pixels": 6661
+      },
+      {
+        "id": "8",
+        "prompt": "car",
+        "score": 0.86328125,
+        "box_xyxy": [
+          468,
+          87,
+          511,
+          127
+        ],
+        "area_pixels": 1204
+      },
+      {
+        "id": "9",
+        "prompt": "car",
+        "score": 0.8359375,
+        "box_xyxy": [
+          0,
+          93,
+          17,
+          219
+        ],
+        "area_pixels": 1563
+      },
+      {
+        "id": "10",
+        "prompt": "car",
+        "score": 0.81640625,
+        "box_xyxy": [
+          287,
+          96,
+          325,
+          152
+        ],
+        "area_pixels": 1047
+      },
+      {
+        "id": "11",
+        "prompt": "car",
+        "score": 0.671875,
+        "box_xyxy": [
+          413,
+          86,
+          447,
+          127
+        ],
+        "area_pixels": 875
+      },
+      {
+        "id": "12",
+        "prompt": "sidewalk",
+        "score": 0.66796875,
+        "box_xyxy": [
+          142,
+          146,
+          640,
+          426
+        ],
+        "area_pixels": 3299
+      },
+      {
+        "id": "13",
+        "prompt": "car",
+        "score": 0.6640625,
+        "box_xyxy": [
+          440,
+          88,
+          466,
+          124
+        ],
+        "area_pixels": 708
+      },
+      {
+        "id": "14",
+        "prompt": "bicycle",
+        "score": 0.65234375,
+        "box_xyxy": [
+          617,
+          126,
+          630,
+          157
+        ],
+        "area_pixels": 277
+      },
+      {
+        "id": "15",
+        "prompt": "sidewalk",
+        "score": 0.640625,
+        "box_xyxy": [
+          142,
+          145,
+          198,
+          176
+        ],
+        "area_pixels": 1215
+      },
+      {
+        "id": "16",
+        "prompt": "car",
+        "score": 0.59765625,
+        "box_xyxy": [
+          379,
+          97,
+          413,
+          134
+        ],
+        "area_pixels": 579
+      },
+      {
+        "id": "17",
+        "prompt": "sidewalk",
+        "score": 0.5625,
+        "box_xyxy": [
+          619,
+          244,
+          640,
+          426
+        ],
+        "area_pixels": 2111
+      },
+      {
+        "id": "18",
+        "prompt": "car",
+        "score": 0.5546875,
+        "box_xyxy": [
+          538,
+          61,
+          611,
+          141
+        ],
+        "area_pixels": 3507
+      }
+    ]
+  }
+}

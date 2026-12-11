@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "chair",
+    "net",
+    "tennis court",
+    "tennis ball"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "players",
+        "chair": null,
+        "net": null,
+        "tennis court": "clay tennis court",
+        "tennis ball": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"players\",\n  \"chair\": null,\n  \"net\": null,\n  \"tennis court\": \"clay tennis court\",\n  \"tennis ball\": null\n}",
+          "generated_tokens": 42,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": null,
+        "chair": null,
+        "net": null,
+        "tennis court": "grass court",
+        "tennis ball": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": null,\n  \"chair\": null,\n  \"net\": null,\n  \"tennis court\": \"grass court\",\n  \"tennis ball\": null\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "722",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "net",
+        "label": "net",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tennis court",
+        "label": "tennis court",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tennis ball",
+        "label": "tennis ball",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

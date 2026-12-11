@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "bowl",
+    "plate",
+    "cup",
+    "fork",
+    "jar",
+    "bread",
+    "tablecloth",
+    "knife"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bowl": null,
+        "plate": null,
+        "cup": null,
+        "fork": null,
+        "jar": null,
+        "bread": null,
+        "tablecloth": "checkered",
+        "knife": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bowl\": null,\n  \"plate\": null,\n  \"cup\": null,\n  \"fork\": null,\n  \"jar\": null,\n  \"bread\": null,\n  \"tablecloth\": \"checkered\",\n  \"knife\": null\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bowl": null,
+        "plate": null,
+        "cup": null,
+        "fork": null,
+        "jar": null,
+        "bread": null,
+        "tablecloth": null,
+        "knife": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bowl\": null,\n  \"plate\": null,\n  \"cup\": null,\n  \"fork\": null,\n  \"jar\": null,\n  \"bread\": null,\n  \"tablecloth\": null,\n  \"knife\": null\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "613",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bowl",
+        "label": "bowl",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cup",
+        "label": "cup",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "fork",
+        "label": "fork",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "jar",
+        "label": "jar",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bread",
+        "label": "bread",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tablecloth",
+        "label": "tablecloth",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "knife",
+        "label": "knife",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

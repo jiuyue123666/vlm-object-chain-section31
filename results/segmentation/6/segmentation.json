@@ -1,0 +1,137 @@
+{
+  "input": {
+    "id": "6",
+    "prompts": [
+      "elephant",
+      "people",
+      "bench",
+      "hat",
+      "water",
+      "tree",
+      "branch",
+      "leaves"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/6.jpg"
+  },
+  "target": {
+    "width": 334,
+    "height": 500,
+    "candidates": 12,
+    "count": 9,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "hat",
+        "score": 0.9453125,
+        "box_xyxy": [
+          76,
+          60,
+          130,
+          90
+        ],
+        "area_pixels": 798
+      },
+      {
+        "id": "2",
+        "prompt": "elephant",
+        "score": 0.91796875,
+        "box_xyxy": [
+          55,
+          210,
+          199,
+          477
+        ],
+        "area_pixels": 21523
+      },
+      {
+        "id": "3",
+        "prompt": "people",
+        "score": 0.9140625,
+        "box_xyxy": [
+          169,
+          46,
+          258,
+          198
+        ],
+        "area_pixels": 6047
+      },
+      {
+        "id": "4",
+        "prompt": "people",
+        "score": 0.89453125,
+        "box_xyxy": [
+          74,
+          60,
+          166,
+          194
+        ],
+        "area_pixels": 7966
+      },
+      {
+        "id": "5",
+        "prompt": "people",
+        "score": 0.78515625,
+        "box_xyxy": [
+          108,
+          46,
+          155,
+          107
+        ],
+        "area_pixels": 1493
+      },
+      {
+        "id": "6",
+        "prompt": "people",
+        "score": 0.78515625,
+        "box_xyxy": [
+          147,
+          54,
+          187,
+          156
+        ],
+        "area_pixels": 1964
+      },
+      {
+        "id": "7",
+        "prompt": "bench",
+        "score": 0.75,
+        "box_xyxy": [
+          61,
+          106,
+          285,
+          186
+        ],
+        "area_pixels": 3359
+      },
+      {
+        "id": "8",
+        "prompt": "water",
+        "score": 0.7109375,
+        "box_xyxy": [
+          0,
+          433,
+          254,
+          500
+        ],
+        "area_pixels": 6152
+      },
+      {
+        "id": "9",
+        "prompt": "tree",
+        "score": 0.5703125,
+        "box_xyxy": [
+          97,
+          0,
+          133,
+          58
+        ],
+        "area_pixels": 1494
+      }
+    ]
+  }
+}

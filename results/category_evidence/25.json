@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "soccer ball"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "children and adults",
+        "soccer ball": "soccer balls"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\": \"children and adults\", \"soccer ball\": \"soccer balls\"}",
+          "generated_tokens": 19,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "Children",
+        "soccer ball": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"Children\", \"soccer ball\":null}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "25",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "soccer ball",
+        "label": "soccer ball",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

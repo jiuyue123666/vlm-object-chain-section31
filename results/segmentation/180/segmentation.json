@@ -1,0 +1,172 @@
+{
+  "input": {
+    "id": "180",
+    "prompts": [
+      "stop sign",
+      "seatbelt sign",
+      "road",
+      "curb",
+      "grass",
+      "tree",
+      "building"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/180.jpg"
+  },
+  "target": {
+    "width": 300,
+    "height": 429,
+    "candidates": 12,
+    "count": 12,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "stop sign",
+        "score": 0.9765625,
+        "box_xyxy": [
+          52,
+          17,
+          234,
+          201
+        ],
+        "area_pixels": 26885
+      },
+      {
+        "id": "2",
+        "prompt": "grass",
+        "score": 0.8359375,
+        "box_xyxy": [
+          0,
+          137,
+          300,
+          232
+        ],
+        "area_pixels": 11467
+      },
+      {
+        "id": "3",
+        "prompt": "curb",
+        "score": 0.7734375,
+        "box_xyxy": [
+          0,
+          179,
+          95,
+          259
+        ],
+        "area_pixels": 974
+      },
+      {
+        "id": "4",
+        "prompt": "road",
+        "score": 0.70703125,
+        "box_xyxy": [
+          0,
+          114,
+          300,
+          149
+        ],
+        "area_pixels": 2683
+      },
+      {
+        "id": "5",
+        "prompt": "tree",
+        "score": 0.67578125,
+        "box_xyxy": [
+          220,
+          36,
+          255,
+          74
+        ],
+        "area_pixels": 841
+      },
+      {
+        "id": "6",
+        "prompt": "tree",
+        "score": 0.66015625,
+        "box_xyxy": [
+          246,
+          35,
+          300,
+          105
+        ],
+        "area_pixels": 3146
+      },
+      {
+        "id": "7",
+        "prompt": "building",
+        "score": 0.578125,
+        "box_xyxy": [
+          12,
+          72,
+          53,
+          122
+        ],
+        "area_pixels": 1802
+      },
+      {
+        "id": "8",
+        "prompt": "tree",
+        "score": 0.55078125,
+        "box_xyxy": [
+          220,
+          33,
+          300,
+          105
+        ],
+        "area_pixels": 4060
+      },
+      {
+        "id": "9",
+        "prompt": "building",
+        "score": 0.546875,
+        "box_xyxy": [
+          0,
+          71,
+          53,
+          123
+        ],
+        "area_pixels": 2449
+      },
+      {
+        "id": "10",
+        "prompt": "tree",
+        "score": 0.53125,
+        "box_xyxy": [
+          71,
+          22,
+          93,
+          43
+        ],
+        "area_pixels": 265
+      },
+      {
+        "id": "11",
+        "prompt": "road",
+        "score": 0.5234375,
+        "box_xyxy": [
+          0,
+          122,
+          55,
+          149
+        ],
+        "area_pixels": 1276
+      },
+      {
+        "id": "12",
+        "prompt": "seatbelt sign",
+        "score": 0.51171875,
+        "box_xyxy": [
+          94,
+          213,
+          212,
+          379
+        ],
+        "area_pixels": 17998
+      }
+    ]
+  }
+}

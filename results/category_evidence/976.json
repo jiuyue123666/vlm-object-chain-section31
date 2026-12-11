@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "bus",
+    "door",
+    "sidewalk",
+    "street",
+    "window",
+    "sign"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bus": "A nighttime view of a bus",
+        "door": null,
+        "sidewalk": null,
+        "street": null,
+        "window": null,
+        "sign": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": \"A nighttime view of a bus\",\n  \"door\": null,\n  \"sidewalk\": null,\n  \"street\": null,\n  \"window\": null,\n  \"sign\": null\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bus": "public transportation",
+        "door": null,
+        "sidewalk": null,
+        "street": null,
+        "window": "window",
+        "sign": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": \"public transportation\",\n  \"door\": null,\n  \"sidewalk\": null,\n  \"street\": null,\n  \"window\": \"window\",\n  \"sign\": null\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "976",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bus",
+        "label": "bus",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "street",
+        "label": "street",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

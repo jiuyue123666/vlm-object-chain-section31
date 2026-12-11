@@ -1,0 +1,1577 @@
+{
+  "input": {
+    "id": "801",
+    "prompts": [
+      "apple",
+      "orange",
+      "sign",
+      "market",
+      "fruit",
+      "stand",
+      "price",
+      "label"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/801.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 209,
+    "count": 129,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "sign",
+        "score": 0.9453125,
+        "box_xyxy": [
+          0,
+          167,
+          118,
+          301
+        ],
+        "area_pixels": 11994
+      },
+      {
+        "id": "2",
+        "prompt": "sign",
+        "score": 0.94140625,
+        "box_xyxy": [
+          0,
+          3,
+          104,
+          153
+        ],
+        "area_pixels": 14755
+      },
+      {
+        "id": "3",
+        "prompt": "sign",
+        "score": 0.93359375,
+        "box_xyxy": [
+          362,
+          0,
+          442,
+          128
+        ],
+        "area_pixels": 9019
+      },
+      {
+        "id": "4",
+        "prompt": "sign",
+        "score": 0.92578125,
+        "box_xyxy": [
+          209,
+          0,
+          285,
+          116
+        ],
+        "area_pixels": 8387
+      },
+      {
+        "id": "5",
+        "prompt": "sign",
+        "score": 0.91796875,
+        "box_xyxy": [
+          300,
+          264,
+          437,
+          377
+        ],
+        "area_pixels": 8462
+      },
+      {
+        "id": "6",
+        "prompt": "orange",
+        "score": 0.9140625,
+        "box_xyxy": [
+          487,
+          210,
+          540,
+          258
+        ],
+        "area_pixels": 1704
+      },
+      {
+        "id": "7",
+        "prompt": "orange",
+        "score": 0.91015625,
+        "box_xyxy": [
+          572,
+          274,
+          632,
+          326
+        ],
+        "area_pixels": 1719
+      },
+      {
+        "id": "8",
+        "prompt": "orange",
+        "score": 0.90625,
+        "box_xyxy": [
+          446,
+          180,
+          499,
+          226
+        ],
+        "area_pixels": 1561
+      },
+      {
+        "id": "9",
+        "prompt": "orange",
+        "score": 0.90625,
+        "box_xyxy": [
+          529,
+          244,
+          583,
+          298
+        ],
+        "area_pixels": 1801
+      },
+      {
+        "id": "10",
+        "prompt": "sign",
+        "score": 0.90625,
+        "box_xyxy": [
+          515,
+          12,
+          577,
+          120
+        ],
+        "area_pixels": 5847
+      },
+      {
+        "id": "11",
+        "prompt": "orange",
+        "score": 0.89453125,
+        "box_xyxy": [
+          485,
+          179,
+          531,
+          213
+        ],
+        "area_pixels": 1011
+      },
+      {
+        "id": "12",
+        "prompt": "orange",
+        "score": 0.89453125,
+        "box_xyxy": [
+          408,
+          159,
+          457,
+          201
+        ],
+        "area_pixels": 1310
+      },
+      {
+        "id": "13",
+        "prompt": "orange",
+        "score": 0.89453125,
+        "box_xyxy": [
+          371,
+          129,
+          422,
+          177
+        ],
+        "area_pixels": 1687
+      },
+      {
+        "id": "14",
+        "prompt": "orange",
+        "score": 0.890625,
+        "box_xyxy": [
+          567,
+          236,
+          613,
+          276
+        ],
+        "area_pixels": 1160
+      },
+      {
+        "id": "15",
+        "prompt": "orange",
+        "score": 0.890625,
+        "box_xyxy": [
+          526,
+          207,
+          574,
+          246
+        ],
+        "area_pixels": 1219
+      },
+      {
+        "id": "16",
+        "prompt": "sign",
+        "score": 0.890625,
+        "box_xyxy": [
+          605,
+          32,
+          640,
+          118
+        ],
+        "area_pixels": 2705
+      },
+      {
+        "id": "17",
+        "prompt": "orange",
+        "score": 0.88671875,
+        "box_xyxy": [
+          596,
+          231,
+          640,
+          275
+        ],
+        "area_pixels": 1114
+      },
+      {
+        "id": "18",
+        "prompt": "orange",
+        "score": 0.88671875,
+        "box_xyxy": [
+          520,
+          178,
+          561,
+          210
+        ],
+        "area_pixels": 871
+      },
+      {
+        "id": "19",
+        "prompt": "orange",
+        "score": 0.88671875,
+        "box_xyxy": [
+          432,
+          125,
+          477,
+          161
+        ],
+        "area_pixels": 1051
+      },
+      {
+        "id": "20",
+        "prompt": "orange",
+        "score": 0.87890625,
+        "box_xyxy": [
+          558,
+          203,
+          600,
+          240
+        ],
+        "area_pixels": 943
+      },
+      {
+        "id": "21",
+        "prompt": "orange",
+        "score": 0.875,
+        "box_xyxy": [
+          480,
+          153,
+          527,
+          184
+        ],
+        "area_pixels": 1055
+      },
+      {
+        "id": "22",
+        "prompt": "orange",
+        "score": 0.86328125,
+        "box_xyxy": [
+          448,
+          157,
+          487,
+          186
+        ],
+        "area_pixels": 744
+      },
+      {
+        "id": "23",
+        "prompt": "orange",
+        "score": 0.85546875,
+        "box_xyxy": [
+          415,
+          134,
+          449,
+          163
+        ],
+        "area_pixels": 575
+      },
+      {
+        "id": "24",
+        "prompt": "orange",
+        "score": 0.8515625,
+        "box_xyxy": [
+          588,
+          206,
+          623,
+          234
+        ],
+        "area_pixels": 611
+      },
+      {
+        "id": "25",
+        "prompt": "orange",
+        "score": 0.84765625,
+        "box_xyxy": [
+          521,
+          158,
+          551,
+          183
+        ],
+        "area_pixels": 478
+      },
+      {
+        "id": "26",
+        "prompt": "orange",
+        "score": 0.84765625,
+        "box_xyxy": [
+          552,
+          182,
+          584,
+          206
+        ],
+        "area_pixels": 506
+      },
+      {
+        "id": "27",
+        "prompt": "apple",
+        "score": 0.84375,
+        "box_xyxy": [
+          138,
+          155,
+          201,
+          205
+        ],
+        "area_pixels": 2030
+      },
+      {
+        "id": "28",
+        "prompt": "apple",
+        "score": 0.84375,
+        "box_xyxy": [
+          99,
+          122,
+          161,
+          174
+        ],
+        "area_pixels": 2028
+      },
+      {
+        "id": "29",
+        "prompt": "apple",
+        "score": 0.84375,
+        "box_xyxy": [
+          162,
+          304,
+          236,
+          366
+        ],
+        "area_pixels": 3182
+      },
+      {
+        "id": "30",
+        "prompt": "apple",
+        "score": 0.8359375,
+        "box_xyxy": [
+          209,
+          293,
+          285,
+          365
+        ],
+        "area_pixels": 2529
+      },
+      {
+        "id": "31",
+        "prompt": "orange",
+        "score": 0.8359375,
+        "box_xyxy": [
+          614,
+          270,
+          640,
+          307
+        ],
+        "area_pixels": 539
+      },
+      {
+        "id": "32",
+        "prompt": "apple",
+        "score": 0.83203125,
+        "box_xyxy": [
+          184,
+          179,
+          250,
+          232
+        ],
+        "area_pixels": 2333
+      },
+      {
+        "id": "33",
+        "prompt": "apple",
+        "score": 0.83203125,
+        "box_xyxy": [
+          161,
+          364,
+          237,
+          412
+        ],
+        "area_pixels": 2162
+      },
+      {
+        "id": "34",
+        "prompt": "apple",
+        "score": 0.828125,
+        "box_xyxy": [
+          212,
+          345,
+          293,
+          409
+        ],
+        "area_pixels": 3540
+      },
+      {
+        "id": "35",
+        "prompt": "apple",
+        "score": 0.828125,
+        "box_xyxy": [
+          167,
+          259,
+          233,
+          310
+        ],
+        "area_pixels": 2174
+      },
+      {
+        "id": "36",
+        "prompt": "apple",
+        "score": 0.828125,
+        "box_xyxy": [
+          175,
+          221,
+          240,
+          267
+        ],
+        "area_pixels": 1764
+      },
+      {
+        "id": "37",
+        "prompt": "apple",
+        "score": 0.82421875,
+        "box_xyxy": [
+          185,
+          146,
+          254,
+          199
+        ],
+        "area_pixels": 1618
+      },
+      {
+        "id": "38",
+        "prompt": "apple",
+        "score": 0.8203125,
+        "box_xyxy": [
+          219,
+          252,
+          284,
+          296
+        ],
+        "area_pixels": 1960
+      },
+      {
+        "id": "39",
+        "prompt": "apple",
+        "score": 0.8203125,
+        "box_xyxy": [
+          103,
+          309,
+          177,
+          376
+        ],
+        "area_pixels": 2523
+      },
+      {
+        "id": "40",
+        "prompt": "apple",
+        "score": 0.8203125,
+        "box_xyxy": [
+          113,
+          264,
+          182,
+          321
+        ],
+        "area_pixels": 2603
+      },
+      {
+        "id": "41",
+        "prompt": "orange",
+        "score": 0.8203125,
+        "box_xyxy": [
+          476,
+          138,
+          512,
+          161
+        ],
+        "area_pixels": 500
+      },
+      {
+        "id": "42",
+        "prompt": "apple",
+        "score": 0.81640625,
+        "box_xyxy": [
+          237,
+          172,
+          290,
+          221
+        ],
+        "area_pixels": 1711
+      },
+      {
+        "id": "43",
+        "prompt": "apple",
+        "score": 0.81640625,
+        "box_xyxy": [
+          271,
+          206,
+          333,
+          253
+        ],
+        "area_pixels": 1957
+      },
+      {
+        "id": "44",
+        "prompt": "apple",
+        "score": 0.81640625,
+        "box_xyxy": [
+          265,
+          325,
+          343,
+          394
+        ],
+        "area_pixels": 3413
+      },
+      {
+        "id": "45",
+        "prompt": "apple",
+        "score": 0.8125,
+        "box_xyxy": [
+          412,
+          269,
+          459,
+          313
+        ],
+        "area_pixels": 1323
+      },
+      {
+        "id": "46",
+        "prompt": "apple",
+        "score": 0.8125,
+        "box_xyxy": [
+          366,
+          240,
+          416,
+          274
+        ],
+        "area_pixels": 1172
+      },
+      {
+        "id": "47",
+        "prompt": "apple",
+        "score": 0.8125,
+        "box_xyxy": [
+          227,
+          218,
+          290,
+          263
+        ],
+        "area_pixels": 1820
+      },
+      {
+        "id": "48",
+        "prompt": "apple",
+        "score": 0.8125,
+        "box_xyxy": [
+          532,
+          331,
+          588,
+          399
+        ],
+        "area_pixels": 2233
+      },
+      {
+        "id": "49",
+        "prompt": "apple",
+        "score": 0.8125,
+        "box_xyxy": [
+          331,
+          176,
+          375,
+          213
+        ],
+        "area_pixels": 1080
+      },
+      {
+        "id": "50",
+        "prompt": "apple",
+        "score": 0.8125,
+        "box_xyxy": [
+          126,
+          227,
+          189,
+          271
+        ],
+        "area_pixels": 1858
+      },
+      {
+        "id": "51",
+        "prompt": "apple",
+        "score": 0.8125,
+        "box_xyxy": [
+          462,
+          344,
+          523,
+          416
+        ],
+        "area_pixels": 2700
+      },
+      {
+        "id": "52",
+        "prompt": "apple",
+        "score": 0.8125,
+        "box_xyxy": [
+          507,
+          341,
+          556,
+          408
+        ],
+        "area_pixels": 2137
+      },
+      {
+        "id": "53",
+        "prompt": "apple",
+        "score": 0.80859375,
+        "box_xyxy": [
+          361,
+          206,
+          412,
+          245
+        ],
+        "area_pixels": 1281
+      },
+      {
+        "id": "54",
+        "prompt": "apple",
+        "score": 0.80859375,
+        "box_xyxy": [
+          404,
+          237,
+          452,
+          275
+        ],
+        "area_pixels": 1157
+      },
+      {
+        "id": "55",
+        "prompt": "apple",
+        "score": 0.80859375,
+        "box_xyxy": [
+          452,
+          301,
+          506,
+          347
+        ],
+        "area_pixels": 1593
+      },
+      {
+        "id": "56",
+        "prompt": "apple",
+        "score": 0.8046875,
+        "box_xyxy": [
+          486,
+          294,
+          538,
+          346
+        ],
+        "area_pixels": 1598
+      },
+      {
+        "id": "57",
+        "prompt": "apple",
+        "score": 0.8046875,
+        "box_xyxy": [
+          141,
+          193,
+          193,
+          235
+        ],
+        "area_pixels": 1291
+      },
+      {
+        "id": "58",
+        "prompt": "apple",
+        "score": 0.8046875,
+        "box_xyxy": [
+          88,
+          339,
+          163,
+          401
+        ],
+        "area_pixels": 2358
+      },
+      {
+        "id": "59",
+        "prompt": "apple",
+        "score": 0.80078125,
+        "box_xyxy": [
+          324,
+          377,
+          401,
+          426
+        ],
+        "area_pixels": 2828
+      },
+      {
+        "id": "60",
+        "prompt": "apple",
+        "score": 0.80078125,
+        "box_xyxy": [
+          285,
+          174,
+          338,
+          214
+        ],
+        "area_pixels": 1486
+      },
+      {
+        "id": "61",
+        "prompt": "apple",
+        "score": 0.80078125,
+        "box_xyxy": [
+          399,
+          207,
+          443,
+          241
+        ],
+        "area_pixels": 971
+      },
+      {
+        "id": "62",
+        "prompt": "apple",
+        "score": 0.796875,
+        "box_xyxy": [
+          155,
+          392,
+          226,
+          427
+        ],
+        "area_pixels": 1778
+      },
+      {
+        "id": "63",
+        "prompt": "apple",
+        "score": 0.796875,
+        "box_xyxy": [
+          271,
+          248,
+          333,
+          289
+        ],
+        "area_pixels": 1706
+      },
+      {
+        "id": "64",
+        "prompt": "apple",
+        "score": 0.796875,
+        "box_xyxy": [
+          108,
+          189,
+          153,
+          242
+        ],
+        "area_pixels": 1534
+      },
+      {
+        "id": "65",
+        "prompt": "apple",
+        "score": 0.796875,
+        "box_xyxy": [
+          320,
+          234,
+          372,
+          274
+        ],
+        "area_pixels": 1376
+      },
+      {
+        "id": "66",
+        "prompt": "apple",
+        "score": 0.796875,
+        "box_xyxy": [
+          25,
+          298,
+          109,
+          350
+        ],
+        "area_pixels": 2937
+      },
+      {
+        "id": "67",
+        "prompt": "apple",
+        "score": 0.796875,
+        "box_xyxy": [
+          324,
+          206,
+          373,
+          246
+        ],
+        "area_pixels": 1174
+      },
+      {
+        "id": "68",
+        "prompt": "apple",
+        "score": 0.796875,
+        "box_xyxy": [
+          567,
+          326,
+          615,
+          389
+        ],
+        "area_pixels": 1672
+      },
+      {
+        "id": "69",
+        "prompt": "apple",
+        "score": 0.796875,
+        "box_xyxy": [
+          238,
+          148,
+          300,
+          188
+        ],
+        "area_pixels": 1223
+      },
+      {
+        "id": "70",
+        "prompt": "apple",
+        "score": 0.796875,
+        "box_xyxy": [
+          417,
+          310,
+          474,
+          363
+        ],
+        "area_pixels": 1819
+      },
+      {
+        "id": "71",
+        "prompt": "apple",
+        "score": 0.796875,
+        "box_xyxy": [
+          516,
+          287,
+          566,
+          335
+        ],
+        "area_pixels": 1394
+      },
+      {
+        "id": "72",
+        "prompt": "orange",
+        "score": 0.796875,
+        "box_xyxy": [
+          278,
+          115,
+          323,
+          139
+        ],
+        "area_pixels": 694
+      },
+      {
+        "id": "73",
+        "prompt": "apple",
+        "score": 0.79296875,
+        "box_xyxy": [
+          559,
+          292,
+          606,
+          331
+        ],
+        "area_pixels": 1237
+      },
+      {
+        "id": "74",
+        "prompt": "apple",
+        "score": 0.79296875,
+        "box_xyxy": [
+          477,
+          259,
+          523,
+          294
+        ],
+        "area_pixels": 943
+      },
+      {
+        "id": "75",
+        "prompt": "apple",
+        "score": 0.79296875,
+        "box_xyxy": [
+          425,
+          357,
+          487,
+          426
+        ],
+        "area_pixels": 2853
+      },
+      {
+        "id": "76",
+        "prompt": "apple",
+        "score": 0.79296875,
+        "box_xyxy": [
+          446,
+          265,
+          498,
+          305
+        ],
+        "area_pixels": 1357
+      },
+      {
+        "id": "77",
+        "prompt": "apple",
+        "score": 0.7890625,
+        "box_xyxy": [
+          383,
+          269,
+          425,
+          316
+        ],
+        "area_pixels": 1027
+      },
+      {
+        "id": "78",
+        "prompt": "apple",
+        "score": 0.7890625,
+        "box_xyxy": [
+          271,
+          392,
+          344,
+          427
+        ],
+        "area_pixels": 1868
+      },
+      {
+        "id": "79",
+        "prompt": "apple",
+        "score": 0.7890625,
+        "box_xyxy": [
+          363,
+          175,
+          408,
+          213
+        ],
+        "area_pixels": 1055
+      },
+      {
+        "id": "80",
+        "prompt": "apple",
+        "score": 0.7890625,
+        "box_xyxy": [
+          376,
+          366,
+          445,
+          426
+        ],
+        "area_pixels": 2698
+      },
+      {
+        "id": "81",
+        "prompt": "apple",
+        "score": 0.78125,
+        "box_xyxy": [
+          424,
+          199,
+          467,
+          237
+        ],
+        "area_pixels": 942
+      },
+      {
+        "id": "82",
+        "prompt": "apple",
+        "score": 0.77734375,
+        "box_xyxy": [
+          458,
+          224,
+          507,
+          261
+        ],
+        "area_pixels": 1105
+      },
+      {
+        "id": "83",
+        "prompt": "apple",
+        "score": 0.7734375,
+        "box_xyxy": [
+          437,
+          235,
+          482,
+          271
+        ],
+        "area_pixels": 945
+      },
+      {
+        "id": "84",
+        "prompt": "apple",
+        "score": 0.7734375,
+        "box_xyxy": [
+          260,
+          131,
+          311,
+          159
+        ],
+        "area_pixels": 861
+      },
+      {
+        "id": "85",
+        "prompt": "apple",
+        "score": 0.76953125,
+        "box_xyxy": [
+          98,
+          233,
+          135,
+          279
+        ],
+        "area_pixels": 1054
+      },
+      {
+        "id": "86",
+        "prompt": "apple",
+        "score": 0.76953125,
+        "box_xyxy": [
+          604,
+          318,
+          640,
+          377
+        ],
+        "area_pixels": 1533
+      },
+      {
+        "id": "87",
+        "prompt": "apple",
+        "score": 0.76953125,
+        "box_xyxy": [
+          294,
+          154,
+          338,
+          179
+        ],
+        "area_pixels": 730
+      },
+      {
+        "id": "88",
+        "prompt": "apple",
+        "score": 0.765625,
+        "box_xyxy": [
+          108,
+          163,
+          199,
+          196
+        ],
+        "area_pixels": 647
+      },
+      {
+        "id": "89",
+        "prompt": "apple",
+        "score": 0.765625,
+        "box_xyxy": [
+          392,
+          175,
+          428,
+          208
+        ],
+        "area_pixels": 677
+      },
+      {
+        "id": "90",
+        "prompt": "apple",
+        "score": 0.75390625,
+        "box_xyxy": [
+          80,
+          271,
+          126,
+          321
+        ],
+        "area_pixels": 1156
+      },
+      {
+        "id": "91",
+        "prompt": "apple",
+        "score": 0.75,
+        "box_xyxy": [
+          505,
+          257,
+          548,
+          289
+        ],
+        "area_pixels": 851
+      },
+      {
+        "id": "92",
+        "prompt": "apple",
+        "score": 0.74609375,
+        "box_xyxy": [
+          326,
+          152,
+          368,
+          181
+        ],
+        "area_pixels": 727
+      },
+      {
+        "id": "93",
+        "prompt": "orange",
+        "score": 0.74609375,
+        "box_xyxy": [
+          626,
+          305,
+          640,
+          324
+        ],
+        "area_pixels": 154
+      },
+      {
+        "id": "94",
+        "prompt": "price",
+        "score": 0.74609375,
+        "box_xyxy": [
+          3,
+          72,
+          91,
+          145
+        ],
+        "area_pixels": 3473
+      },
+      {
+        "id": "95",
+        "prompt": "apple",
+        "score": 0.73046875,
+        "box_xyxy": [
+          221,
+          405,
+          282,
+          427
+        ],
+        "area_pixels": 1022
+      },
+      {
+        "id": "96",
+        "prompt": "apple",
+        "score": 0.71875,
+        "box_xyxy": [
+          271,
+          290,
+          342,
+          352
+        ],
+        "area_pixels": 1234
+      },
+      {
+        "id": "97",
+        "prompt": "apple",
+        "score": 0.71875,
+        "box_xyxy": [
+          594,
+          380,
+          638,
+          425
+        ],
+        "area_pixels": 1296
+      },
+      {
+        "id": "98",
+        "prompt": "apple",
+        "score": 0.71875,
+        "box_xyxy": [
+          66,
+          152,
+          116,
+          184
+        ],
+        "area_pixels": 1046
+      },
+      {
+        "id": "99",
+        "prompt": "orange",
+        "score": 0.71484375,
+        "box_xyxy": [
+          625,
+          230,
+          640,
+          253
+        ],
+        "area_pixels": 186
+      },
+      {
+        "id": "100",
+        "prompt": "apple",
+        "score": 0.7109375,
+        "box_xyxy": [
+          344,
+          148,
+          383,
+          176
+        ],
+        "area_pixels": 548
+      },
+      {
+        "id": "101",
+        "prompt": "apple",
+        "score": 0.70703125,
+        "box_xyxy": [
+          562,
+          388,
+          610,
+          427
+        ],
+        "area_pixels": 1236
+      },
+      {
+        "id": "102",
+        "prompt": "apple",
+        "score": 0.69921875,
+        "box_xyxy": [
+          535,
+          400,
+          580,
+          427
+        ],
+        "area_pixels": 795
+      },
+      {
+        "id": "103",
+        "prompt": "apple",
+        "score": 0.69140625,
+        "box_xyxy": [
+          309,
+          126,
+          358,
+          154
+        ],
+        "area_pixels": 854
+      },
+      {
+        "id": "104",
+        "prompt": "price",
+        "score": 0.69140625,
+        "box_xyxy": [
+          374,
+          38,
+          434,
+          110
+        ],
+        "area_pixels": 2417
+      },
+      {
+        "id": "105",
+        "prompt": "price",
+        "score": 0.69140625,
+        "box_xyxy": [
+          214,
+          40,
+          271,
+          101
+        ],
+        "area_pixels": 1695
+      },
+      {
+        "id": "106",
+        "prompt": "apple",
+        "score": 0.6796875,
+        "box_xyxy": [
+          169,
+          151,
+          200,
+          168
+        ],
+        "area_pixels": 278
+      },
+      {
+        "id": "107",
+        "prompt": "fruit",
+        "score": 0.671875,
+        "box_xyxy": [
+          0,
+          268,
+          37,
+          345
+        ],
+        "area_pixels": 2270
+      },
+      {
+        "id": "108",
+        "prompt": "orange",
+        "score": 0.66796875,
+        "box_xyxy": [
+          359,
+          135,
+          380,
+          152
+        ],
+        "area_pixels": 190
+      },
+      {
+        "id": "109",
+        "prompt": "price",
+        "score": 0.65234375,
+        "box_xyxy": [
+          16,
+          256,
+          82,
+          295
+        ],
+        "area_pixels": 1560
+      },
+      {
+        "id": "110",
+        "prompt": "apple",
+        "score": 0.62890625,
+        "box_xyxy": [
+          613,
+          187,
+          640,
+          216
+        ],
+        "area_pixels": 568
+      },
+      {
+        "id": "111",
+        "prompt": "apple",
+        "score": 0.6171875,
+        "box_xyxy": [
+          499,
+          406,
+          545,
+          427
+        ],
+        "area_pixels": 660
+      },
+      {
+        "id": "112",
+        "prompt": "price",
+        "score": 0.60546875,
+        "box_xyxy": [
+          520,
+          67,
+          567,
+          114
+        ],
+        "area_pixels": 1722
+      },
+      {
+        "id": "113",
+        "prompt": "apple",
+        "score": 0.6015625,
+        "box_xyxy": [
+          583,
+          190,
+          621,
+          215
+        ],
+        "area_pixels": 577
+      },
+      {
+        "id": "114",
+        "prompt": "apple",
+        "score": 0.6015625,
+        "box_xyxy": [
+          559,
+          145,
+          600,
+          170
+        ],
+        "area_pixels": 610
+      },
+      {
+        "id": "115",
+        "prompt": "fruit",
+        "score": 0.59765625,
+        "box_xyxy": [
+          72,
+          384,
+          169,
+          427
+        ],
+        "area_pixels": 2802
+      },
+      {
+        "id": "116",
+        "prompt": "price",
+        "score": 0.59375,
+        "box_xyxy": [
+          616,
+          68,
+          640,
+          114
+        ],
+        "area_pixels": 856
+      },
+      {
+        "id": "117",
+        "prompt": "apple",
+        "score": 0.57421875,
+        "box_xyxy": [
+          472,
+          126,
+          510,
+          146
+        ],
+        "area_pixels": 436
+      },
+      {
+        "id": "118",
+        "prompt": "apple",
+        "score": 0.5703125,
+        "box_xyxy": [
+          554,
+          126,
+          593,
+          149
+        ],
+        "area_pixels": 495
+      },
+      {
+        "id": "119",
+        "prompt": "fruit",
+        "score": 0.56640625,
+        "box_xyxy": [
+          0,
+          392,
+          78,
+          427
+        ],
+        "area_pixels": 2032
+      },
+      {
+        "id": "120",
+        "prompt": "apple",
+        "score": 0.5625,
+        "box_xyxy": [
+          549,
+          166,
+          587,
+          196
+        ],
+        "area_pixels": 595
+      },
+      {
+        "id": "121",
+        "prompt": "apple",
+        "score": 0.55078125,
+        "box_xyxy": [
+          621,
+          210,
+          640,
+          234
+        ],
+        "area_pixels": 352
+      },
+      {
+        "id": "122",
+        "prompt": "label",
+        "score": 0.54296875,
+        "box_xyxy": [
+          328,
+          244,
+          348,
+          263
+        ],
+        "area_pixels": 291
+      },
+      {
+        "id": "123",
+        "prompt": "apple",
+        "score": 0.5390625,
+        "box_xyxy": [
+          545,
+          151,
+          581,
+          171
+        ],
+        "area_pixels": 405
+      },
+      {
+        "id": "124",
+        "prompt": "apple",
+        "score": 0.5390625,
+        "box_xyxy": [
+          3,
+          153,
+          35,
+          169
+        ],
+        "area_pixels": 437
+      },
+      {
+        "id": "125",
+        "prompt": "apple",
+        "score": 0.5390625,
+        "box_xyxy": [
+          505,
+          128,
+          540,
+          149
+        ],
+        "area_pixels": 512
+      },
+      {
+        "id": "126",
+        "prompt": "fruit",
+        "score": 0.51171875,
+        "box_xyxy": [
+          0,
+          342,
+          113,
+          426
+        ],
+        "area_pixels": 5423
+      },
+      {
+        "id": "127",
+        "prompt": "apple",
+        "score": 0.5078125,
+        "box_xyxy": [
+          323,
+          329,
+          361,
+          378
+        ],
+        "area_pixels": 512
+      },
+      {
+        "id": "128",
+        "prompt": "label",
+        "score": 0.5078125,
+        "box_xyxy": [
+          293,
+          237,
+          314,
+          251
+        ],
+        "area_pixels": 200
+      },
+      {
+        "id": "129",
+        "prompt": "apple",
+        "score": 0.50390625,
+        "box_xyxy": [
+          577,
+          170,
+          616,
+          196
+        ],
+        "area_pixels": 578
+      }
+    ]
+  }
+}

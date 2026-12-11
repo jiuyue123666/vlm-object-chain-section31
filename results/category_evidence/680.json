@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "donut",
+    "chair",
+    "person",
+    "tray",
+    "bag",
+    "mug",
+    "table"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "donut": "donuts",
+        "chair": null,
+        "person": "A person",
+        "tray": "a tray",
+        "bag": null,
+        "mug": "drinks",
+        "table": "at a table"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"donut\": \"donuts\",\n  \"chair\": null,\n  \"person\": \"A person\",\n  \"tray\": \"a tray\",\n  \"bag\": null,\n  \"mug\": \"drinks\",\n  \"table\": \"at a table\"\n}",
+          "generated_tokens": 59,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "donut": "donuts",
+        "chair": null,
+        "person": "A person",
+        "tray": null,
+        "bag": null,
+        "mug": "coffee cups",
+        "table": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"donut\": \"donuts\",\n  \"chair\": null,\n  \"person\": \"A person\",\n  \"tray\": null,\n  \"bag\": null,\n  \"mug\": \"coffee cups\",\n  \"table\": null\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "680",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "donut",
+        "label": "donut",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tray",
+        "label": "tray",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bag",
+        "label": "bag",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "mug",
+        "label": "mug",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

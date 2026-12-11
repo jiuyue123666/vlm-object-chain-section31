@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "plate",
+    "bottle",
+    "jar",
+    "potato",
+    "broccoli",
+    "table",
+    "onion"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "plate": "plates",
+        "bottle": null,
+        "jar": null,
+        "potato": "potatoes",
+        "broccoli": "broccoli",
+        "table": null,
+        "onion": "red onions"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": \"plates\",\n  \"bottle\": null,\n  \"jar\": null,\n  \"potato\": \"potatoes\",\n  \"broccoli\": \"broccoli\",\n  \"table\": null,\n  \"onion\": \"red onions\"\n}",
+          "generated_tokens": 56,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "plate": "plates",
+        "bottle": null,
+        "jar": null,
+        "potato": null,
+        "broccoli": null,
+        "table": null,
+        "onion": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": \"plates\",\n  \"bottle\": null,\n  \"jar\": null,\n  \"potato\": null,\n  \"broccoli\": null,\n  \"table\": null,\n  \"onion\": null\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "904",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bottle",
+        "label": "bottle",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "jar",
+        "label": "jar",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "potato",
+        "label": "potato",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "broccoli",
+        "label": "broccoli",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "onion",
+        "label": "onion",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

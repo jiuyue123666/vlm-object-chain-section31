@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "cow"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cow": "A white cow"
+      },
+      "attempts": [
+        {
+          "text": "{\"cow\":\"A white cow\"}",
+          "generated_tokens": 8,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cow": null
+      },
+      "attempts": [
+        {
+          "text": "{\"cow\":null}",
+          "generated_tokens": 6,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "206",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "cow",
+        "label": "cow",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

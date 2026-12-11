@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "fire hydrant",
+    "concrete block"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "fire hydrant": "A red fire hydrant",
+        "concrete block": "concrete block"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"fire hydrant\": \"A red fire hydrant\",\n  \"concrete block\": \"concrete block\"\n}",
+          "generated_tokens": 27,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "fire hydrant": "A red fire hydrant",
+        "concrete block": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"fire hydrant\": \"A red fire hydrant\",\n  \"concrete block\": null\n}",
+          "generated_tokens": 24,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "234",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "fire hydrant",
+        "label": "fire hydrant",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "concrete block",
+        "label": "concrete block",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

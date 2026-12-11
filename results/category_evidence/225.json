@@ -1,0 +1,95 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "hat",
+    "grass",
+    "shorts",
+    "kite",
+    "shoes"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A child and an adult",
+        "hat": null,
+        "grass": "grassy field",
+        "shorts": null,
+        "kite": "a colorful kite",
+        "shoes": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"child\",\n  \"hat\": null,\n  \"grass\": \"grass\",\n  \"shorts\": null,\n  \"kite\": \"colorful kite\",\n  \"shoes\": null\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false,
+          "parse_error": "grass: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"person\": \"A child and an adult\",\n  \"hat\": null,\n  \"grass\": \"grassy field\",\n  \"shorts\": null,\n  \"kite\": \"a colorful kite\",\n  \"shoes\": null\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "child",
+        "hat": null,
+        "grass": null,
+        "shorts": null,
+        "kite": "kite",
+        "shoes": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"child\",\n  \"hat\": null,\n  \"grass\": null,\n  \"shorts\": null,\n  \"kite\": \"kite\",\n  \"shoes\": null\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "225",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "hat",
+        "label": "hat",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "shorts",
+        "label": "shorts",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "kite",
+        "label": "kite",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "shoes",
+        "label": "shoes",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "input": {
+    "id": "361",
+    "prompts": [
+      "fighter jet"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/361.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 425,
+    "candidates": 4,
+    "count": 4,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "fighter jet",
+        "score": 0.9765625,
+        "box_xyxy": [
+          253,
+          296,
+          535,
+          425
+        ],
+        "area_pixels": 14942
+      },
+      {
+        "id": "2",
+        "prompt": "fighter jet",
+        "score": 0.97265625,
+        "box_xyxy": [
+          8,
+          117,
+          294,
+          322
+        ],
+        "area_pixels": 19851
+      },
+      {
+        "id": "3",
+        "prompt": "fighter jet",
+        "score": 0.96875,
+        "box_xyxy": [
+          178,
+          0,
+          469,
+          104
+        ],
+        "area_pixels": 10949
+      },
+      {
+        "id": "4",
+        "prompt": "fighter jet",
+        "score": 0.96484375,
+        "box_xyxy": [
+          387,
+          82,
+          640,
+          291
+        ],
+        "area_pixels": 18600
+      }
+    ]
+  }
+}

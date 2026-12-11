@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "banana",
+    "crate"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "banana": "ripe bananas",
+        "crate": "wooden crate"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"banana\": \"ripe bananas\",\n  \"crate\": \"wooden crate\"\n}",
+          "generated_tokens": 20,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "banana": "bananas",
+        "crate": null
+      },
+      "attempts": [
+        {
+          "text": "{\"banana\":\"bananas\", \"crate\":null}",
+          "generated_tokens": 12,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "26",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "banana",
+        "label": "banana",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "crate",
+        "label": "crate",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

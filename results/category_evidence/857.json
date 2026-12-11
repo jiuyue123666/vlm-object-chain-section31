@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "sink",
+    "towel",
+    "toilet",
+    "mirror",
+    "faucet",
+    "cabinet",
+    "tile"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sink": "two white sinks",
+        "towel": null,
+        "toilet": null,
+        "mirror": "a mirror",
+        "faucet": null,
+        "cabinet": null,
+        "tile": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sink\": \"two white sinks\",\n  \"towel\": null,\n  \"toilet\": null,\n  \"mirror\": \"a mirror\",\n  \"faucet\": null,\n  \"cabinet\": null,\n  \"tile\": null\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sink": "sink",
+        "towel": null,
+        "toilet": null,
+        "mirror": null,
+        "faucet": null,
+        "cabinet": "vanity",
+        "tile": "tiled"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sink\": \"sink\",\n  \"towel\": null,\n  \"toilet\": null,\n  \"mirror\": null,\n  \"faucet\": null,\n  \"cabinet\": \"vanity\",\n  \"tile\": \"tiled\"\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "857",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "towel",
+        "label": "towel",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "toilet",
+        "label": "toilet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "mirror",
+        "label": "mirror",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "faucet",
+        "label": "faucet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cabinet",
+        "label": "cabinet",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "tile",
+        "label": "tile",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

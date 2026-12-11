@@ -1,0 +1,221 @@
+{
+  "input": {
+    "id": "913",
+    "prompts": [
+      "plate",
+      "bowl",
+      "spoon",
+      "pancake",
+      "butter",
+      "tomato",
+      "pickle",
+      "napkin"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/913.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 361,
+    "candidates": 17,
+    "count": 16,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "plate",
+        "score": 0.95703125,
+        "box_xyxy": [
+          233,
+          2,
+          362,
+          79
+        ],
+        "area_pixels": 3612
+      },
+      {
+        "id": "2",
+        "prompt": "bowl",
+        "score": 0.95703125,
+        "box_xyxy": [
+          237,
+          70,
+          412,
+          180
+        ],
+        "area_pixels": 7537
+      },
+      {
+        "id": "3",
+        "prompt": "spoon",
+        "score": 0.9453125,
+        "box_xyxy": [
+          172,
+          120,
+          320,
+          149
+        ],
+        "area_pixels": 1429
+      },
+      {
+        "id": "4",
+        "prompt": "bowl",
+        "score": 0.9375,
+        "box_xyxy": [
+          196,
+          201,
+          375,
+          360
+        ],
+        "area_pixels": 7275
+      },
+      {
+        "id": "5",
+        "prompt": "tomato",
+        "score": 0.9296875,
+        "box_xyxy": [
+          266,
+          33,
+          312,
+          71
+        ],
+        "area_pixels": 1278
+      },
+      {
+        "id": "6",
+        "prompt": "tomato",
+        "score": 0.92578125,
+        "box_xyxy": [
+          247,
+          20,
+          285,
+          55
+        ],
+        "area_pixels": 841
+      },
+      {
+        "id": "7",
+        "prompt": "pancake",
+        "score": 0.75390625,
+        "box_xyxy": [
+          358,
+          51,
+          563,
+          150
+        ],
+        "area_pixels": 11996
+      },
+      {
+        "id": "8",
+        "prompt": "napkin",
+        "score": 0.75,
+        "box_xyxy": [
+          0,
+          207,
+          235,
+          361
+        ],
+        "area_pixels": 6595
+      },
+      {
+        "id": "9",
+        "prompt": "napkin",
+        "score": 0.7421875,
+        "box_xyxy": [
+          436,
+          149,
+          640,
+          361
+        ],
+        "area_pixels": 9326
+      },
+      {
+        "id": "10",
+        "prompt": "napkin",
+        "score": 0.7421875,
+        "box_xyxy": [
+          233,
+          136,
+          417,
+          216
+        ],
+        "area_pixels": 3656
+      },
+      {
+        "id": "11",
+        "prompt": "napkin",
+        "score": 0.69921875,
+        "box_xyxy": [
+          353,
+          22,
+          618,
+          188
+        ],
+        "area_pixels": 12878
+      },
+      {
+        "id": "12",
+        "prompt": "pancake",
+        "score": 0.6953125,
+        "box_xyxy": [
+          0,
+          222,
+          185,
+          360
+        ],
+        "area_pixels": 16887
+      },
+      {
+        "id": "13",
+        "prompt": "pancake",
+        "score": 0.671875,
+        "box_xyxy": [
+          471,
+          167,
+          640,
+          361
+        ],
+        "area_pixels": 24898
+      },
+      {
+        "id": "14",
+        "prompt": "napkin",
+        "score": 0.671875,
+        "box_xyxy": [
+          361,
+          0,
+          519,
+          36
+        ],
+        "area_pixels": 2270
+      },
+      {
+        "id": "15",
+        "prompt": "pancake",
+        "score": 0.6484375,
+        "box_xyxy": [
+          381,
+          0,
+          480,
+          30
+        ],
+        "area_pixels": 2321
+      },
+      {
+        "id": "16",
+        "prompt": "butter",
+        "score": 0.51953125,
+        "box_xyxy": [
+          216,
+          200,
+          357,
+          358
+        ],
+        "area_pixels": 14134
+      }
+    ]
+  }
+}

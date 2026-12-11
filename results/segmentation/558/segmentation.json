@@ -1,0 +1,34 @@
+{
+  "input": {
+    "id": "558",
+    "prompts": [
+      "concrete"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/558.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 428,
+    "candidates": 1,
+    "count": 1,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "concrete",
+        "score": 0.8125,
+        "box_xyxy": [
+          135,
+          213,
+          640,
+          428
+        ],
+        "area_pixels": 54626
+      }
+    ]
+  }
+}

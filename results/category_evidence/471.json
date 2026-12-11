@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "toilet",
+    "trash can",
+    "house",
+    "driveway",
+    "plant",
+    "curb",
+    "sidewalk"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "toilet": "A toilet",
+        "trash can": null,
+        "house": "house",
+        "driveway": null,
+        "plant": null,
+        "curb": null,
+        "sidewalk": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"toilet\": \"A toilet\",\n  \"trash can\": null,\n  \"house\": \"house\",\n  \"driveway\": null,\n  \"plant\": null,\n  \"curb\": null,\n  \"sidewalk\": null\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "toilet": "A toilet",
+        "trash can": null,
+        "house": null,
+        "driveway": null,
+        "plant": null,
+        "curb": null,
+        "sidewalk": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"toilet\": \"A toilet\",\n  \"trash can\": null,\n  \"house\": null,\n  \"driveway\": null,\n  \"plant\": null,\n  \"curb\": null,\n  \"sidewalk\": null\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "471",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "toilet",
+        "label": "toilet",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "trash can",
+        "label": "trash can",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "house",
+        "label": "house",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "driveway",
+        "label": "driveway",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "plant",
+        "label": "plant",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "curb",
+        "label": "curb",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

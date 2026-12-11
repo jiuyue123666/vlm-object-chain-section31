@@ -1,0 +1,413 @@
+{
+  "input": {
+    "id": "709",
+    "prompts": [
+      "pizza",
+      "pepperoni",
+      "mushroom",
+      "cheese",
+      "wooden board",
+      "salt shaker",
+      "glass",
+      "napkin"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/709.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 32,
+    "count": 32,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "salt shaker",
+        "score": 0.9296875,
+        "box_xyxy": [
+          497,
+          54,
+          562,
+          162
+        ],
+        "area_pixels": 3854
+      },
+      {
+        "id": "2",
+        "prompt": "pizza",
+        "score": 0.91796875,
+        "box_xyxy": [
+          0,
+          85,
+          640,
+          432
+        ],
+        "area_pixels": 124857
+      },
+      {
+        "id": "3",
+        "prompt": "pepperoni",
+        "score": 0.90234375,
+        "box_xyxy": [
+          354,
+          200,
+          418,
+          245
+        ],
+        "area_pixels": 2086
+      },
+      {
+        "id": "4",
+        "prompt": "pepperoni",
+        "score": 0.89453125,
+        "box_xyxy": [
+          496,
+          248,
+          569,
+          301
+        ],
+        "area_pixels": 2874
+      },
+      {
+        "id": "5",
+        "prompt": "wooden board",
+        "score": 0.8828125,
+        "box_xyxy": [
+          0,
+          216,
+          640,
+          479
+        ],
+        "area_pixels": 45384
+      },
+      {
+        "id": "6",
+        "prompt": "pepperoni",
+        "score": 0.875,
+        "box_xyxy": [
+          578,
+          200,
+          640,
+          233
+        ],
+        "area_pixels": 1413
+      },
+      {
+        "id": "7",
+        "prompt": "pepperoni",
+        "score": 0.8671875,
+        "box_xyxy": [
+          97,
+          132,
+          149,
+          158
+        ],
+        "area_pixels": 1018
+      },
+      {
+        "id": "8",
+        "prompt": "pepperoni",
+        "score": 0.8515625,
+        "box_xyxy": [
+          215,
+          154,
+          266,
+          194
+        ],
+        "area_pixels": 1338
+      },
+      {
+        "id": "9",
+        "prompt": "pepperoni",
+        "score": 0.84375,
+        "box_xyxy": [
+          103,
+          95,
+          147,
+          119
+        ],
+        "area_pixels": 794
+      },
+      {
+        "id": "10",
+        "prompt": "napkin",
+        "score": 0.82421875,
+        "box_xyxy": [
+          374,
+          82,
+          586,
+          140
+        ],
+        "area_pixels": 5550
+      },
+      {
+        "id": "11",
+        "prompt": "pepperoni",
+        "score": 0.80859375,
+        "box_xyxy": [
+          409,
+          154,
+          459,
+          185
+        ],
+        "area_pixels": 984
+      },
+      {
+        "id": "12",
+        "prompt": "pepperoni",
+        "score": 0.80078125,
+        "box_xyxy": [
+          162,
+          109,
+          204,
+          129
+        ],
+        "area_pixels": 568
+      },
+      {
+        "id": "13",
+        "prompt": "mushroom",
+        "score": 0.80078125,
+        "box_xyxy": [
+          359,
+          236,
+          433,
+          290
+        ],
+        "area_pixels": 2565
+      },
+      {
+        "id": "14",
+        "prompt": "pepperoni",
+        "score": 0.74609375,
+        "box_xyxy": [
+          0,
+          122,
+          32,
+          150
+        ],
+        "area_pixels": 587
+      },
+      {
+        "id": "15",
+        "prompt": "glass",
+        "score": 0.7109375,
+        "box_xyxy": [
+          238,
+          0,
+          310,
+          110
+        ],
+        "area_pixels": 6634
+      },
+      {
+        "id": "16",
+        "prompt": "pepperoni",
+        "score": 0.70703125,
+        "box_xyxy": [
+          271,
+          132,
+          322,
+          150
+        ],
+        "area_pixels": 694
+      },
+      {
+        "id": "17",
+        "prompt": "mushroom",
+        "score": 0.703125,
+        "box_xyxy": [
+          396,
+          176,
+          459,
+          211
+        ],
+        "area_pixels": 1427
+      },
+      {
+        "id": "18",
+        "prompt": "mushroom",
+        "score": 0.67578125,
+        "box_xyxy": [
+          360,
+          166,
+          397,
+          193
+        ],
+        "area_pixels": 642
+      },
+      {
+        "id": "19",
+        "prompt": "pepperoni",
+        "score": 0.65234375,
+        "box_xyxy": [
+          47,
+          186,
+          94,
+          218
+        ],
+        "area_pixels": 985
+      },
+      {
+        "id": "20",
+        "prompt": "mushroom",
+        "score": 0.6328125,
+        "box_xyxy": [
+          505,
+          164,
+          564,
+          192
+        ],
+        "area_pixels": 1079
+      },
+      {
+        "id": "21",
+        "prompt": "pizza",
+        "score": 0.61328125,
+        "box_xyxy": [
+          7,
+          0,
+          126,
+          85
+        ],
+        "area_pixels": 6963
+      },
+      {
+        "id": "22",
+        "prompt": "mushroom",
+        "score": 0.609375,
+        "box_xyxy": [
+          436,
+          214,
+          491,
+          259
+        ],
+        "area_pixels": 1505
+      },
+      {
+        "id": "23",
+        "prompt": "mushroom",
+        "score": 0.58984375,
+        "box_xyxy": [
+          171,
+          157,
+          221,
+          190
+        ],
+        "area_pixels": 1177
+      },
+      {
+        "id": "24",
+        "prompt": "mushroom",
+        "score": 0.578125,
+        "box_xyxy": [
+          558,
+          220,
+          640,
+          273
+        ],
+        "area_pixels": 1497
+      },
+      {
+        "id": "25",
+        "prompt": "mushroom",
+        "score": 0.56640625,
+        "box_xyxy": [
+          316,
+          146,
+          342,
+          177
+        ],
+        "area_pixels": 430
+      },
+      {
+        "id": "26",
+        "prompt": "mushroom",
+        "score": 0.54296875,
+        "box_xyxy": [
+          264,
+          174,
+          300,
+          216
+        ],
+        "area_pixels": 764
+      },
+      {
+        "id": "27",
+        "prompt": "glass",
+        "score": 0.5390625,
+        "box_xyxy": [
+          598,
+          35,
+          640,
+          176
+        ],
+        "area_pixels": 3706
+      },
+      {
+        "id": "28",
+        "prompt": "mushroom",
+        "score": 0.53515625,
+        "box_xyxy": [
+          488,
+          203,
+          519,
+          240
+        ],
+        "area_pixels": 789
+      },
+      {
+        "id": "29",
+        "prompt": "cheese",
+        "score": 0.53515625,
+        "box_xyxy": [
+          87,
+          125,
+          640,
+          378
+        ],
+        "area_pixels": 52630
+      },
+      {
+        "id": "30",
+        "prompt": "mushroom",
+        "score": 0.5234375,
+        "box_xyxy": [
+          552,
+          251,
+          611,
+          282
+        ],
+        "area_pixels": 859
+      },
+      {
+        "id": "31",
+        "prompt": "mushroom",
+        "score": 0.51953125,
+        "box_xyxy": [
+          13,
+          145,
+          53,
+          171
+        ],
+        "area_pixels": 691
+      },
+      {
+        "id": "32",
+        "prompt": "mushroom",
+        "score": 0.515625,
+        "box_xyxy": [
+          240,
+          120,
+          275,
+          150
+        ],
+        "area_pixels": 600
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "monitor",
+    "keyboard",
+    "desk",
+    "lamp",
+    "chair",
+    "curtain",
+    "mouse"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "monitor": "computer",
+        "keyboard": null,
+        "desk": "cluttered desk",
+        "lamp": null,
+        "chair": "chair",
+        "curtain": "yellow curtains",
+        "mouse": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"monitor\": \"computer\",\n  \"keyboard\": null,\n  \"desk\": \"cluttered desk\",\n  \"lamp\": null,\n  \"chair\": \"chair\",\n  \"curtain\": \"yellow curtains\",\n  \"mouse\": null\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "monitor": null,
+        "keyboard": "keyboard",
+        "desk": "cluttered desk",
+        "lamp": null,
+        "chair": null,
+        "curtain": null,
+        "mouse": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"monitor\": null,\n  \"keyboard\": \"keyboard\",\n  \"desk\": \"cluttered desk\",\n  \"lamp\": null,\n  \"chair\": null,\n  \"curtain\": null,\n  \"mouse\": null\n}",
+          "generated_tokens": 51,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "854",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "monitor",
+        "label": "monitor",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "keyboard",
+        "label": "keyboard",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "desk",
+        "label": "desk",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "curtain",
+        "label": "curtain",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "mouse",
+        "label": "mouse",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

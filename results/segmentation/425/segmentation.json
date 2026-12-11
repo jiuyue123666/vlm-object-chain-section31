@@ -1,0 +1,146 @@
+{
+  "input": {
+    "id": "425",
+    "prompts": [
+      "person",
+      "snowboard",
+      "tree",
+      "glove",
+      "ski pole"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/425.jpg"
+  },
+  "target": {
+    "width": 426,
+    "height": 640,
+    "candidates": 10,
+    "count": 10,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.97265625,
+        "box_xyxy": [
+          90,
+          109,
+          198,
+          379
+        ],
+        "area_pixels": 15423
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.96875,
+        "box_xyxy": [
+          284,
+          162,
+          394,
+          342
+        ],
+        "area_pixels": 13303
+      },
+      {
+        "id": "3",
+        "prompt": "glove",
+        "score": 0.9140625,
+        "box_xyxy": [
+          178,
+          238,
+          198,
+          270
+        ],
+        "area_pixels": 541
+      },
+      {
+        "id": "4",
+        "prompt": "snowboard",
+        "score": 0.90234375,
+        "box_xyxy": [
+          187,
+          337,
+          394,
+          389
+        ],
+        "area_pixels": 8116
+      },
+      {
+        "id": "5",
+        "prompt": "glove",
+        "score": 0.890625,
+        "box_xyxy": [
+          373,
+          291,
+          395,
+          332
+        ],
+        "area_pixels": 654
+      },
+      {
+        "id": "6",
+        "prompt": "glove",
+        "score": 0.8359375,
+        "box_xyxy": [
+          283,
+          295,
+          301,
+          337
+        ],
+        "area_pixels": 604
+      },
+      {
+        "id": "7",
+        "prompt": "snowboard",
+        "score": 0.74609375,
+        "box_xyxy": [
+          48,
+          374,
+          170,
+          388
+        ],
+        "area_pixels": 1008
+      },
+      {
+        "id": "8",
+        "prompt": "tree",
+        "score": 0.609375,
+        "box_xyxy": [
+          210,
+          0,
+          266,
+          285
+        ],
+        "area_pixels": 11699
+      },
+      {
+        "id": "9",
+        "prompt": "glove",
+        "score": 0.54296875,
+        "box_xyxy": [
+          121,
+          241,
+          126,
+          257
+        ],
+        "area_pixels": 61
+      },
+      {
+        "id": "10",
+        "prompt": "tree",
+        "score": 0.51171875,
+        "box_xyxy": [
+          267,
+          0,
+          306,
+          275
+        ],
+        "area_pixels": 6708
+      }
+    ]
+  }
+}

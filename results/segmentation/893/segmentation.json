@@ -1,0 +1,124 @@
+{
+  "input": {
+    "id": "893",
+    "prompts": [
+      "cat",
+      "car",
+      "dashboard",
+      "windshield",
+      "trees",
+      "road",
+      "building"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/893.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 9,
+    "count": 8,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "cat",
+        "score": 0.96484375,
+        "box_xyxy": [
+          91,
+          34,
+          637,
+          478
+        ],
+        "area_pixels": 78291
+      },
+      {
+        "id": "2",
+        "prompt": "windshield",
+        "score": 0.828125,
+        "box_xyxy": [
+          0,
+          1,
+          640,
+          214
+        ],
+        "area_pixels": 78902
+      },
+      {
+        "id": "3",
+        "prompt": "road",
+        "score": 0.80859375,
+        "box_xyxy": [
+          507,
+          159,
+          631,
+          216
+        ],
+        "area_pixels": 3925
+      },
+      {
+        "id": "4",
+        "prompt": "car",
+        "score": 0.75,
+        "box_xyxy": [
+          234,
+          122,
+          276,
+          141
+        ],
+        "area_pixels": 638
+      },
+      {
+        "id": "5",
+        "prompt": "dashboard",
+        "score": 0.6796875,
+        "box_xyxy": [
+          0,
+          199,
+          640,
+          479
+        ],
+        "area_pixels": 120781
+      },
+      {
+        "id": "6",
+        "prompt": "trees",
+        "score": 0.5078125,
+        "box_xyxy": [
+          411,
+          31,
+          562,
+          146
+        ],
+        "area_pixels": 10124
+      },
+      {
+        "id": "7",
+        "prompt": "trees",
+        "score": 0.50390625,
+        "box_xyxy": [
+          579,
+          89,
+          620,
+          130
+        ],
+        "area_pixels": 1080
+      },
+      {
+        "id": "8",
+        "prompt": "trees",
+        "score": 0.50390625,
+        "box_xyxy": [
+          412,
+          57,
+          528,
+          143
+        ],
+        "area_pixels": 6835
+      }
+    ]
+  }
+}

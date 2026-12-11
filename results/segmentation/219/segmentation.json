@@ -1,0 +1,47 @@
+{
+  "input": {
+    "id": "219",
+    "prompts": [
+      "bird",
+      "apple"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/219.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 428,
+    "candidates": 2,
+    "count": 2,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "bird",
+        "score": 0.97265625,
+        "box_xyxy": [
+          291,
+          172,
+          387,
+          236
+        ],
+        "area_pixels": 2846
+      },
+      {
+        "id": "2",
+        "prompt": "bird",
+        "score": 0.8203125,
+        "box_xyxy": [
+          634,
+          107,
+          640,
+          137
+        ],
+        "area_pixels": 128
+      }
+    ]
+  }
+}

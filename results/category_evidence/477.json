@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "elephant",
+    "fence"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "elephant": "An elephant",
+        "fence": null
+      },
+      "attempts": [
+        {
+          "text": "{\"elephant\":\"An elephant\",\"fence\":null}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "elephant": "A large elephant",
+        "fence": null
+      },
+      "attempts": [
+        {
+          "text": "{\"elephant\":\"A large elephant\",\"fence\":null}",
+          "generated_tokens": 14,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "477",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "elephant",
+        "label": "elephant",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

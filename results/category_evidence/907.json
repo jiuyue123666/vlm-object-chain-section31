@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "book",
+    "chair",
+    "bookshelf"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A young child",
+        "book": null,
+        "chair": null,
+        "bookshelf": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A young child\",\n  \"book\": null,\n  \"chair\": null,\n  \"bookshelf\": null\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A young child",
+        "book": null,
+        "chair": null,
+        "bookshelf": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A young child\",\n  \"book\": null,\n  \"chair\": null,\n  \"bookshelf\": null\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "907",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "book",
+        "label": "book",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bookshelf",
+        "label": "bookshelf",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

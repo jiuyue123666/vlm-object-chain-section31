@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "giraffe",
+    "pole",
+    "rock"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "giraffe": "Two giraffes",
+        "pole": null,
+        "rock": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"giraffe\": \"Two giraffes\",\n  \"pole\": null,\n  \"rock\": null\n}",
+          "generated_tokens": 27,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "giraffe": "A giraffe",
+        "pole": null,
+        "rock": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"giraffe\": \"A giraffe\",\n  \"pole\": null,\n  \"rock\": null\n}",
+          "generated_tokens": 26,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "321",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "giraffe",
+        "label": "giraffe",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "rock",
+        "label": "rock",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

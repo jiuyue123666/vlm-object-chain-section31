@@ -1,0 +1,269 @@
+{
+  "input": {
+    "id": "537",
+    "prompts": [
+      "person",
+      "chair",
+      "desk",
+      "computer monitor",
+      "keyboard",
+      "wii remote",
+      "shelf",
+      "file"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/537.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 20,
+    "count": 20,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.98046875,
+        "box_xyxy": [
+          104,
+          145,
+          280,
+          480
+        ],
+        "area_pixels": 40131
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.98046875,
+        "box_xyxy": [
+          285,
+          147,
+          443,
+          480
+        ],
+        "area_pixels": 35041
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.9765625,
+        "box_xyxy": [
+          404,
+          223,
+          564,
+          480
+        ],
+        "area_pixels": 23923
+      },
+      {
+        "id": "4",
+        "prompt": "person",
+        "score": 0.95703125,
+        "box_xyxy": [
+          584,
+          117,
+          640,
+          480
+        ],
+        "area_pixels": 13323
+      },
+      {
+        "id": "5",
+        "prompt": "keyboard",
+        "score": 0.9375,
+        "box_xyxy": [
+          0,
+          390,
+          115,
+          434
+        ],
+        "area_pixels": 3147
+      },
+      {
+        "id": "6",
+        "prompt": "computer monitor",
+        "score": 0.91796875,
+        "box_xyxy": [
+          0,
+          288,
+          97,
+          395
+        ],
+        "area_pixels": 9442
+      },
+      {
+        "id": "7",
+        "prompt": "computer monitor",
+        "score": 0.859375,
+        "box_xyxy": [
+          497,
+          217,
+          555,
+          256
+        ],
+        "area_pixels": 1903
+      },
+      {
+        "id": "8",
+        "prompt": "chair",
+        "score": 0.82421875,
+        "box_xyxy": [
+          403,
+          384,
+          554,
+          479
+        ],
+        "area_pixels": 2283
+      },
+      {
+        "id": "9",
+        "prompt": "wii remote",
+        "score": 0.80859375,
+        "box_xyxy": [
+          380,
+          209,
+          402,
+          281
+        ],
+        "area_pixels": 520
+      },
+      {
+        "id": "10",
+        "prompt": "wii remote",
+        "score": 0.78125,
+        "box_xyxy": [
+          233,
+          420,
+          269,
+          446
+        ],
+        "area_pixels": 641
+      },
+      {
+        "id": "11",
+        "prompt": "chair",
+        "score": 0.7734375,
+        "box_xyxy": [
+          494,
+          247,
+          550,
+          314
+        ],
+        "area_pixels": 2730
+      },
+      {
+        "id": "12",
+        "prompt": "wii remote",
+        "score": 0.7734375,
+        "box_xyxy": [
+          224,
+          256,
+          255,
+          309
+        ],
+        "area_pixels": 437
+      },
+      {
+        "id": "13",
+        "prompt": "desk",
+        "score": 0.7421875,
+        "box_xyxy": [
+          0,
+          399,
+          287,
+          471
+        ],
+        "area_pixels": 4633
+      },
+      {
+        "id": "14",
+        "prompt": "computer monitor",
+        "score": 0.734375,
+        "box_xyxy": [
+          438,
+          248,
+          455,
+          294
+        ],
+        "area_pixels": 623
+      },
+      {
+        "id": "15",
+        "prompt": "desk",
+        "score": 0.64453125,
+        "box_xyxy": [
+          549,
+          268,
+          584,
+          341
+        ],
+        "area_pixels": 1039
+      },
+      {
+        "id": "16",
+        "prompt": "wii remote",
+        "score": 0.62890625,
+        "box_xyxy": [
+          414,
+          212,
+          430,
+          233
+        ],
+        "area_pixels": 211
+      },
+      {
+        "id": "17",
+        "prompt": "shelf",
+        "score": 0.56640625,
+        "box_xyxy": [
+          0,
+          161,
+          126,
+          168
+        ],
+        "area_pixels": 552
+      },
+      {
+        "id": "18",
+        "prompt": "computer monitor",
+        "score": 0.55859375,
+        "box_xyxy": [
+          85,
+          222,
+          141,
+          258
+        ],
+        "area_pixels": 1523
+      },
+      {
+        "id": "19",
+        "prompt": "shelf",
+        "score": 0.546875,
+        "box_xyxy": [
+          241,
+          163,
+          334,
+          170
+        ],
+        "area_pixels": 360
+      },
+      {
+        "id": "20",
+        "prompt": "shelf",
+        "score": 0.53515625,
+        "box_xyxy": [
+          0,
+          117,
+          125,
+          127
+        ],
+        "area_pixels": 767
+      }
+    ]
+  }
+}

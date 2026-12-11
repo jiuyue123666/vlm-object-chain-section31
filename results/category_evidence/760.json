@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "dog",
+    "couch"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "dog": "black dog",
+        "couch": "colorful floral-patterned couch"
+      },
+      "attempts": [
+        {
+          "text": "{\"dog\":\"black dog\",\"couch\":\"colorful floral-patterned couch\"}",
+          "generated_tokens": 17,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "dog": "black dog with a green collar",
+        "couch": "patterned couch"
+      },
+      "attempts": [
+        {
+          "text": "{\"dog\":\"black dog with a green collar\",\"couch\":\"patterned couch\"}",
+          "generated_tokens": 18,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "760",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "dog",
+        "label": "dog",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "couch",
+        "label": "couch",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

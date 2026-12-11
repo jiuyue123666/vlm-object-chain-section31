@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "plate",
+    "fork",
+    "bottle",
+    "knife",
+    "sandwich",
+    "water",
+    "salt",
+    "salad"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "plate": "A plate",
+        "fork": null,
+        "bottle": null,
+        "knife": null,
+        "sandwich": "sandwich with lettuce and onions",
+        "water": null,
+        "salt": null,
+        "salad": "potato salad"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": \"A plate\",\n  \"fork\": null,\n  \"bottle\": null,\n  \"knife\": null,\n  \"sandwich\": \"sandwich with lettuce and onions\",\n  \"water\": null,\n  \"salt\": null,\n  \"salad\": \"potato salad\"\n}",
+          "generated_tokens": 65,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "plate": "A plate",
+        "fork": null,
+        "bottle": null,
+        "knife": null,
+        "sandwich": "sandwich",
+        "water": null,
+        "salt": null,
+        "salad": "salad"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": \"A plate\",\n  \"fork\": null,\n  \"bottle\": null,\n  \"knife\": null,\n  \"sandwich\": \"sandwich\",\n  \"water\": null,\n  \"salt\": null,\n  \"salad\": \"salad\"\n}",
+          "generated_tokens": 60,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "653",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "fork",
+        "label": "fork",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bottle",
+        "label": "bottle",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "knife",
+        "label": "knife",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sandwich",
+        "label": "sandwich",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "water",
+        "label": "water",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "salt",
+        "label": "salt",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "salad",
+        "label": "salad",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

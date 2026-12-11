@@ -1,0 +1,99 @@
+{
+  "input": {
+    "id": "454",
+    "prompts": [
+      "person",
+      "wii remote",
+      "wii nunchuk",
+      "wii controller",
+      "box",
+      "fan"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/454.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 8,
+    "count": 6,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.98046875,
+        "box_xyxy": [
+          64,
+          57,
+          424,
+          599
+        ],
+        "area_pixels": 121697
+      },
+      {
+        "id": "2",
+        "prompt": "fan",
+        "score": 0.9296875,
+        "box_xyxy": [
+          395,
+          282,
+          480,
+          400
+        ],
+        "area_pixels": 8984
+      },
+      {
+        "id": "3",
+        "prompt": "box",
+        "score": 0.9140625,
+        "box_xyxy": [
+          306,
+          92,
+          480,
+          282
+        ],
+        "area_pixels": 13012
+      },
+      {
+        "id": "4",
+        "prompt": "wii remote",
+        "score": 0.90234375,
+        "box_xyxy": [
+          217,
+          376,
+          291,
+          468
+        ],
+        "area_pixels": 2467
+      },
+      {
+        "id": "5",
+        "prompt": "box",
+        "score": 0.52734375,
+        "box_xyxy": [
+          302,
+          155,
+          433,
+          296
+        ],
+        "area_pixels": 4836
+      },
+      {
+        "id": "6",
+        "prompt": "wii controller",
+        "score": 0.5234375,
+        "box_xyxy": [
+          82,
+          564,
+          135,
+          601
+        ],
+        "area_pixels": 1150
+      }
+    ]
+  }
+}

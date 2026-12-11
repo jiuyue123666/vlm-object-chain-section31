@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "sheep",
+    "chimney",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sheep": "Two sheep",
+        "chimney": null,
+        "tree": "trees"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sheep\": \"Two sheep\",\n  \"chimney\": null,\n  \"tree\": \"trees\"\n}",
+          "generated_tokens": 27,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sheep": null,
+        "chimney": null,
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sheep\": null,\n  \"chimney\": null,\n  \"tree\": null\n}",
+          "generated_tokens": 24,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "932",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "sheep",
+        "label": "sheep",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "chimney",
+        "label": "chimney",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

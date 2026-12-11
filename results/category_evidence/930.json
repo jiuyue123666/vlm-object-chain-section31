@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "tennis player",
+    "net",
+    "chair",
+    "tennis racket",
+    "stadium",
+    "tennis ball",
+    "audience"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "tennis player": null,
+        "net": null,
+        "chair": null,
+        "tennis racket": null,
+        "stadium": null,
+        "tennis ball": null,
+        "audience": "spectators"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"tennis player\": null,\n  \"net\": null,\n  \"chair\": null,\n  \"tennis racket\": null,\n  \"stadium\": null,\n  \"tennis ball\": null,\n  \"audience\": \"spectators\"\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "tennis player": "A tennis player",
+        "net": "net",
+        "chair": null,
+        "tennis racket": null,
+        "stadium": null,
+        "tennis ball": null,
+        "audience": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"tennis player\": \"A tennis player\",\n  \"net\": \"net\",\n  \"chair\": null,\n  \"tennis racket\": null,\n  \"stadium\": null,\n  \"tennis ball\": null,\n  \"audience\": null\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "930",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "tennis player",
+        "label": "tennis player",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "net",
+        "label": "net",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tennis racket",
+        "label": "tennis racket",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "stadium",
+        "label": "stadium",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tennis ball",
+        "label": "tennis ball",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "audience",
+        "label": "audience",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

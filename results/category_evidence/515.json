@@ -1,0 +1,56 @@
+{
+  "status": "complete",
+  "categories": [
+    "bird"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bird": "A small bird with a reddish-orange breast"
+      },
+      "attempts": [
+        {
+          "text": "{\"categories\": [\"bird\"], \"description\": \"A small bird with a reddish-orange breast perches among green foliage.\"}",
+          "generated_tokens": 27,
+          "hit_token_limit": false,
+          "parse_error": "Expected a JSON object with exactly the supplied category keys"
+        },
+        {
+          "text": "{\"bird\":\"A small bird with a reddish-orange breast\"}",
+          "generated_tokens": 14,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bird": "A bird"
+      },
+      "attempts": [
+        {
+          "text": "{\"categories\": [\"bird\"], \"description\": \"A bird perches on a weathered wooden fence against a blurred blue background.\"}",
+          "generated_tokens": 28,
+          "hit_token_limit": false,
+          "parse_error": "Expected a JSON object with exactly the supplied category keys"
+        },
+        {
+          "text": "{\"bird\":\"A bird\"}",
+          "generated_tokens": 7,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "515",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bird",
+        "label": "bird",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

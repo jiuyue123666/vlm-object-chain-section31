@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "zebra",
+    "sky",
+    "sign"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "zebra": "A zebra statue",
+        "sky": "cloudy sky",
+        "sign": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"zebra\": \"A zebra statue\",\n  \"sky\": \"cloudy sky\",\n  \"sign\": null\n}",
+          "generated_tokens": 29,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "zebra": null,
+        "sky": "blue sky",
+        "sign": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"zebra\": null,\n  \"sky\": \"blue sky\",\n  \"sign\": null\n}",
+          "generated_tokens": 24,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "690",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "zebra",
+        "label": "zebra",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

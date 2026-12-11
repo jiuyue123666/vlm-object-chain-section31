@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "scissors",
+    "phone",
+    "thread",
+    "cord",
+    "fabric"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "scissors": "scissors",
+        "phone": "phone",
+        "thread": "thread",
+        "cord": null,
+        "fabric": "fabric"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"scissors\": \"scissors\",\n  \"phone\": \"phone\",\n  \"thread\": \"thread\",\n  \"cord\": null,\n  \"fabric\": \"fabric\"\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "scissors": "scissors",
+        "phone": null,
+        "thread": null,
+        "cord": null,
+        "fabric": "dark fabric"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"scissors\": \"scissors\",\n  \"phone\": null,\n  \"thread\": null,\n  \"cord\": null,\n  \"fabric\": \"dark fabric\"\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "823",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "scissors",
+        "label": "scissors",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "phone",
+        "label": "phone",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "thread",
+        "label": "thread",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "cord",
+        "label": "cord",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "fabric",
+        "label": "fabric",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

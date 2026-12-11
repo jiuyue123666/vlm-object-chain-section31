@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "kite"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "girl",
+        "kite": "flies a kite"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\": \"girl\", \"kite\": \"flies a kite\"}",
+          "generated_tokens": 16,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "child",
+        "kite": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"child\",\"kite\":null}",
+          "generated_tokens": 11,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "258",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "kite",
+        "label": "kite",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

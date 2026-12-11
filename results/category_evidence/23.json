@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "plate",
+    "knife",
+    "fork",
+    "sandwich",
+    "book",
+    "glass"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "plate": "A plate",
+        "knife": "a knife",
+        "fork": null,
+        "sandwich": null,
+        "book": "a book",
+        "glass": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": \"A plate\",\n  \"knife\": \"a knife\",\n  \"fork\": null,\n  \"sandwich\": null,\n  \"book\": \"a book\",\n  \"glass\": null\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "plate": null,
+        "knife": null,
+        "fork": null,
+        "sandwich": "slice of bread",
+        "book": null,
+        "glass": "bottle of wine"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": null,\n  \"knife\": null,\n  \"fork\": null,\n  \"sandwich\": \"slice of bread\",\n  \"book\": null,\n  \"glass\": \"bottle of wine\"\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "23",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "knife",
+        "label": "knife",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "fork",
+        "label": "fork",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sandwich",
+        "label": "sandwich",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "book",
+        "label": "book",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "glass",
+        "label": "glass",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

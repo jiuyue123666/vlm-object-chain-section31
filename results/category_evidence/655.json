@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "sky",
+    "car",
+    "traffic light",
+    "sign",
+    "street",
+    "pole",
+    "building"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sky": "clear blue sky",
+        "car": null,
+        "traffic light": "traffic light",
+        "sign": "Amoco gas station sign",
+        "street": null,
+        "pole": null,
+        "building": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": \"clear blue sky\",\n  \"car\": null,\n  \"traffic light\": \"traffic light\",\n  \"sign\": \"Amoco gas station sign\",\n  \"street\": null,\n  \"pole\": null,\n  \"building\": null\n}",
+          "generated_tokens": 56,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sky": null,
+        "car": "vintage car",
+        "traffic light": null,
+        "sign": "gas station sign",
+        "street": null,
+        "pole": null,
+        "building": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": null,\n  \"car\": \"vintage car\",\n  \"traffic light\": null,\n  \"sign\": \"gas station sign\",\n  \"street\": null,\n  \"pole\": null,\n  \"building\": null\n}",
+          "generated_tokens": 52,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "655",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "traffic light",
+        "label": "traffic light",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "street",
+        "label": "street",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

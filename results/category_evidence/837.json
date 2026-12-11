@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "fire hydrant",
+    "street sign",
+    "grass",
+    "sidewalk",
+    "building",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "fire hydrant": "A red fire hydrant",
+        "street sign": "a pedestrian crossing sign",
+        "grass": null,
+        "sidewalk": "the sidewalk",
+        "building": null,
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"fire hydrant\": \"A red fire hydrant\",\n  \"street sign\": \"a pedestrian crossing sign\",\n  \"grass\": null,\n  \"sidewalk\": \"the sidewalk\",\n  \"building\": null,\n  \"tree\": null\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "fire hydrant": "A red fire hydrant",
+        "street sign": "street sign",
+        "grass": null,
+        "sidewalk": "sidewalk",
+        "building": null,
+        "tree": "trees"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"fire hydrant\": \"A red fire hydrant\",\n  \"street sign\": \"street sign\",\n  \"grass\": null,\n  \"sidewalk\": \"sidewalk\",\n  \"building\": null,\n  \"tree\": \"trees\"\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "837",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "fire hydrant",
+        "label": "fire hydrant",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "street sign",
+        "label": "street sign",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

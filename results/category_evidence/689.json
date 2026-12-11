@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "bathroom",
+    "toilet",
+    "sink"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bathroom": "A bathroom",
+        "toilet": "cow-print toilet seat",
+        "sink": "glass-topped sink"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bathroom\": \"A bathroom\",\n  \"toilet\": \"cow-print toilet seat\",\n  \"sink\": \"glass-topped sink\"\n}",
+          "generated_tokens": 33,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bathroom": "sink",
+        "toilet": null,
+        "sink": "sink"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bathroom\": \"sink\",\n  \"toilet\": null,\n  \"sink\": \"sink\"\n}",
+          "generated_tokens": 25,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "689",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bathroom",
+        "label": "bathroom",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "toilet",
+        "label": "toilet",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

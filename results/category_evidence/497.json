@@ -1,0 +1,56 @@
+{
+  "status": "complete",
+  "categories": [
+    "cell phone"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cell phone": "Two older mobile phones"
+      },
+      "attempts": [
+        {
+          "text": "{\"categories\": [\"cell phone\", \"flip phone\", \"keypad phone\"], \"description\": \"Two older mobile phones, one with a flip design and the other with a keypad, placed side by side.\"}",
+          "generated_tokens": 44,
+          "hit_token_limit": false,
+          "parse_error": "Expected a JSON object with exactly the supplied category keys"
+        },
+        {
+          "text": "{\"cell phone\":\"Two older mobile phones\"}",
+          "generated_tokens": 10,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cell phone": "A pile of old cell phones"
+      },
+      "attempts": [
+        {
+          "text": "{\"categories\": [\"cell phone\", \"old cell phone\"], \"description\": \"A pile of old cell phones lies discarded on the ground amidst grass and debris.\"}",
+          "generated_tokens": 34,
+          "hit_token_limit": false,
+          "parse_error": "Expected a JSON object with exactly the supplied category keys"
+        },
+        {
+          "text": "{\"cell phone\": \"A pile of old cell phones\"}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "497",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "cell phone",
+        "label": "cell phone",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

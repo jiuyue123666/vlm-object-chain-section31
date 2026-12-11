@@ -1,0 +1,61 @@
+{
+  "input": {
+    "id": "286",
+    "prompts": [
+      "bed",
+      "bookshelf",
+      "curtain",
+      "couch"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/286.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 640,
+    "candidates": 3,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "curtain",
+        "score": 0.859375,
+        "box_xyxy": [
+          422,
+          15,
+          627,
+          144
+        ],
+        "area_pixels": 23052
+      },
+      {
+        "id": "2",
+        "prompt": "bookshelf",
+        "score": 0.82421875,
+        "box_xyxy": [
+          250,
+          16,
+          392,
+          219
+        ],
+        "area_pixels": 25630
+      },
+      {
+        "id": "3",
+        "prompt": "bed",
+        "score": 0.8203125,
+        "box_xyxy": [
+          209,
+          133,
+          626,
+          572
+        ],
+        "area_pixels": 93894
+      }
+    ]
+  }
+}

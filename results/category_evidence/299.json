@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "horse"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "horse": "brown horse"
+      },
+      "attempts": [
+        {
+          "text": "{\"horse\":\"brown horse\"}",
+          "generated_tokens": 7,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "horse": "A horse"
+      },
+      "attempts": [
+        {
+          "text": "{\"horse\":\"A horse\"}",
+          "generated_tokens": 7,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "299",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "horse",
+        "label": "horse",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

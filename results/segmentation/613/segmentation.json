@@ -1,0 +1,269 @@
+{
+  "input": {
+    "id": "613",
+    "prompts": [
+      "bowl",
+      "jar",
+      "plate",
+      "fork",
+      "knife",
+      "tablecloth",
+      "bread",
+      "cup"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/613.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 21,
+    "count": 20,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "bowl",
+        "score": 0.953125,
+        "box_xyxy": [
+          0,
+          288,
+          190,
+          504
+        ],
+        "area_pixels": 18591
+      },
+      {
+        "id": "2",
+        "prompt": "plate",
+        "score": 0.953125,
+        "box_xyxy": [
+          269,
+          139,
+          445,
+          197
+        ],
+        "area_pixels": 3926
+      },
+      {
+        "id": "3",
+        "prompt": "bowl",
+        "score": 0.94921875,
+        "box_xyxy": [
+          112,
+          221,
+          218,
+          304
+        ],
+        "area_pixels": 6603
+      },
+      {
+        "id": "4",
+        "prompt": "plate",
+        "score": 0.94140625,
+        "box_xyxy": [
+          149,
+          367,
+          480,
+          640
+        ],
+        "area_pixels": 41015
+      },
+      {
+        "id": "5",
+        "prompt": "cup",
+        "score": 0.94140625,
+        "box_xyxy": [
+          248,
+          213,
+          389,
+          358
+        ],
+        "area_pixels": 16805
+      },
+      {
+        "id": "6",
+        "prompt": "fork",
+        "score": 0.9375,
+        "box_xyxy": [
+          408,
+          291,
+          480,
+          363
+        ],
+        "area_pixels": 1614
+      },
+      {
+        "id": "7",
+        "prompt": "jar",
+        "score": 0.9296875,
+        "box_xyxy": [
+          173,
+          147,
+          234,
+          226
+        ],
+        "area_pixels": 3201
+      },
+      {
+        "id": "8",
+        "prompt": "bowl",
+        "score": 0.921875,
+        "box_xyxy": [
+          184,
+          90,
+          295,
+          168
+        ],
+        "area_pixels": 4368
+      },
+      {
+        "id": "9",
+        "prompt": "jar",
+        "score": 0.9140625,
+        "box_xyxy": [
+          206,
+          171,
+          288,
+          272
+        ],
+        "area_pixels": 4815
+      },
+      {
+        "id": "10",
+        "prompt": "bread",
+        "score": 0.88671875,
+        "box_xyxy": [
+          160,
+          369,
+          339,
+          536
+        ],
+        "area_pixels": 21421
+      },
+      {
+        "id": "11",
+        "prompt": "bread",
+        "score": 0.87890625,
+        "box_xyxy": [
+          313,
+          342,
+          480,
+          523
+        ],
+        "area_pixels": 21016
+      },
+      {
+        "id": "12",
+        "prompt": "jar",
+        "score": 0.83203125,
+        "box_xyxy": [
+          0,
+          217,
+          117,
+          300
+        ],
+        "area_pixels": 7614
+      },
+      {
+        "id": "13",
+        "prompt": "tablecloth",
+        "score": 0.7890625,
+        "box_xyxy": [
+          0,
+          125,
+          480,
+          640
+        ],
+        "area_pixels": 41088
+      },
+      {
+        "id": "14",
+        "prompt": "knife",
+        "score": 0.78515625,
+        "box_xyxy": [
+          352,
+          196,
+          479,
+          224
+        ],
+        "area_pixels": 1071
+      },
+      {
+        "id": "15",
+        "prompt": "fork",
+        "score": 0.7734375,
+        "box_xyxy": [
+          400,
+          205,
+          480,
+          233
+        ],
+        "area_pixels": 783
+      },
+      {
+        "id": "16",
+        "prompt": "bread",
+        "score": 0.7578125,
+        "box_xyxy": [
+          312,
+          90,
+          403,
+          162
+        ],
+        "area_pixels": 2486
+      },
+      {
+        "id": "17",
+        "prompt": "bread",
+        "score": 0.75,
+        "box_xyxy": [
+          325,
+          105,
+          436,
+          185
+        ],
+        "area_pixels": 6103
+      },
+      {
+        "id": "18",
+        "prompt": "tablecloth",
+        "score": 0.58203125,
+        "box_xyxy": [
+          0,
+          122,
+          480,
+          269
+        ],
+        "area_pixels": 11058
+      },
+      {
+        "id": "19",
+        "prompt": "jar",
+        "score": 0.578125,
+        "box_xyxy": [
+          0,
+          165,
+          88,
+          233
+        ],
+        "area_pixels": 4585
+      },
+      {
+        "id": "20",
+        "prompt": "knife",
+        "score": 0.55078125,
+        "box_xyxy": [
+          432,
+          282,
+          472,
+          298
+        ],
+        "area_pixels": 314
+      }
+    ]
+  }
+}

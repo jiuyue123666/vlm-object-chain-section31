@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "tv",
+    "lamp",
+    "coffee table",
+    "couch",
+    "remote",
+    "curtain",
+    "toy"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "Two men",
+        "tv": null,
+        "lamp": null,
+        "coffee table": null,
+        "couch": null,
+        "remote": null,
+        "curtain": "curtains",
+        "toy": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"Two men\",\n  \"tv\": null,\n  \"lamp\": null,\n  \"coffee table\": null,\n  \"couch\": null,\n  \"remote\": null,\n  \"curtain\": \"curtains\",\n  \"toy\": null\n}",
+          "generated_tokens": 59,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A man",
+        "tv": null,
+        "lamp": null,
+        "coffee table": null,
+        "couch": null,
+        "remote": null,
+        "curtain": null,
+        "toy": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A man\",\n  \"tv\": null,\n  \"lamp\": null,\n  \"coffee table\": null,\n  \"couch\": null,\n  \"remote\": null,\n  \"curtain\": null,\n  \"toy\": null\n}",
+          "generated_tokens": 56,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "588",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tv",
+        "label": "tv",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "coffee table",
+        "label": "coffee table",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "couch",
+        "label": "couch",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "remote",
+        "label": "remote",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "curtain",
+        "label": "curtain",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "toy",
+        "label": "toy",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

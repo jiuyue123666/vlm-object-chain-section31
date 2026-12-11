@@ -1,0 +1,60 @@
+{
+  "input": {
+    "id": "410",
+    "prompts": [
+      "person",
+      "dog",
+      "milestone"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/410.jpg"
+  },
+  "target": {
+    "width": 388,
+    "height": 640,
+    "candidates": 3,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "dog",
+        "score": 0.97265625,
+        "box_xyxy": [
+          185,
+          340,
+          360,
+          628
+        ],
+        "area_pixels": 25622
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.85546875,
+        "box_xyxy": [
+          122,
+          81,
+          198,
+          207
+        ],
+        "area_pixels": 6903
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.83984375,
+        "box_xyxy": [
+          61,
+          104,
+          124,
+          203
+        ],
+        "area_pixels": 4933
+      }
+    ]
+  }
+}

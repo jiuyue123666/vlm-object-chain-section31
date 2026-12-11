@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "microwave",
+    "refrigerator",
+    "coffee maker",
+    "box"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "microwave": "microwave",
+        "refrigerator": "refrigerator",
+        "coffee maker": "coffee maker",
+        "box": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"microwave\": \"microwave\",\n  \"refrigerator\": \"refrigerator\",\n  \"coffee maker\": \"coffee maker\",\n  \"box\": null\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "microwave": null,
+        "refrigerator": null,
+        "coffee maker": "coffee machine",
+        "box": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"microwave\": null,\n  \"refrigerator\": null,\n  \"coffee maker\": \"coffee machine\",\n  \"box\": null\n}",
+          "generated_tokens": 33,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "397",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "microwave",
+        "label": "microwave",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "refrigerator",
+        "label": "refrigerator",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "coffee maker",
+        "label": "coffee maker",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "box",
+        "label": "box",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

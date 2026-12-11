@@ -1,0 +1,221 @@
+{
+  "input": {
+    "id": "747",
+    "prompts": [
+      "bus",
+      "car",
+      "suitcase",
+      "person",
+      "building",
+      "road",
+      "awning",
+      "luggage"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/747.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 20,
+    "count": 16,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "bus",
+        "score": 0.97265625,
+        "box_xyxy": [
+          213,
+          62,
+          640,
+          265
+        ],
+        "area_pixels": 61713
+      },
+      {
+        "id": "2",
+        "prompt": "car",
+        "score": 0.94921875,
+        "box_xyxy": [
+          44,
+          178,
+          148,
+          271
+        ],
+        "area_pixels": 5705
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.9453125,
+        "box_xyxy": [
+          60,
+          178,
+          89,
+          283
+        ],
+        "area_pixels": 2256
+      },
+      {
+        "id": "4",
+        "prompt": "person",
+        "score": 0.9453125,
+        "box_xyxy": [
+          304,
+          167,
+          340,
+          230
+        ],
+        "area_pixels": 1366
+      },
+      {
+        "id": "5",
+        "prompt": "car",
+        "score": 0.91015625,
+        "box_xyxy": [
+          147,
+          183,
+          215,
+          217
+        ],
+        "area_pixels": 1295
+      },
+      {
+        "id": "6",
+        "prompt": "person",
+        "score": 0.91015625,
+        "box_xyxy": [
+          157,
+          183,
+          179,
+          260
+        ],
+        "area_pixels": 1170
+      },
+      {
+        "id": "7",
+        "prompt": "awning",
+        "score": 0.8984375,
+        "box_xyxy": [
+          77,
+          133,
+          154,
+          162
+        ],
+        "area_pixels": 1718
+      },
+      {
+        "id": "8",
+        "prompt": "car",
+        "score": 0.87890625,
+        "box_xyxy": [
+          0,
+          184,
+          14,
+          217
+        ],
+        "area_pixels": 375
+      },
+      {
+        "id": "9",
+        "prompt": "road",
+        "score": 0.87890625,
+        "box_xyxy": [
+          0,
+          214,
+          640,
+          426
+        ],
+        "area_pixels": 111337
+      },
+      {
+        "id": "10",
+        "prompt": "suitcase",
+        "score": 0.87109375,
+        "box_xyxy": [
+          340,
+          223,
+          366,
+          259
+        ],
+        "area_pixels": 737
+      },
+      {
+        "id": "11",
+        "prompt": "suitcase",
+        "score": 0.828125,
+        "box_xyxy": [
+          310,
+          229,
+          338,
+          268
+        ],
+        "area_pixels": 735
+      },
+      {
+        "id": "12",
+        "prompt": "building",
+        "score": 0.796875,
+        "box_xyxy": [
+          0,
+          53,
+          208,
+          211
+        ],
+        "area_pixels": 15444
+      },
+      {
+        "id": "13",
+        "prompt": "luggage",
+        "score": 0.7890625,
+        "box_xyxy": [
+          328,
+          246,
+          351,
+          271
+        ],
+        "area_pixels": 517
+      },
+      {
+        "id": "14",
+        "prompt": "person",
+        "score": 0.6640625,
+        "box_xyxy": [
+          134,
+          182,
+          147,
+          216
+        ],
+        "area_pixels": 323
+      },
+      {
+        "id": "15",
+        "prompt": "suitcase",
+        "score": 0.58984375,
+        "box_xyxy": [
+          320,
+          223,
+          342,
+          242
+        ],
+        "area_pixels": 162
+      },
+      {
+        "id": "16",
+        "prompt": "person",
+        "score": 0.578125,
+        "box_xyxy": [
+          131,
+          181,
+          138,
+          196
+        ],
+        "area_pixels": 71
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "input": {
+    "id": "695",
+    "prompts": [
+      "train",
+      "building",
+      "track",
+      "grass"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/695.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 360,
+    "candidates": 4,
+    "count": 4,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "train",
+        "score": 0.9375,
+        "box_xyxy": [
+          42,
+          77,
+          608,
+          272
+        ],
+        "area_pixels": 75532
+      },
+      {
+        "id": "2",
+        "prompt": "grass",
+        "score": 0.8515625,
+        "box_xyxy": [
+          0,
+          252,
+          640,
+          359
+        ],
+        "area_pixels": 44733
+      },
+      {
+        "id": "3",
+        "prompt": "building",
+        "score": 0.65234375,
+        "box_xyxy": [
+          0,
+          10,
+          356,
+          226
+        ],
+        "area_pixels": 27488
+      },
+      {
+        "id": "4",
+        "prompt": "train",
+        "score": 0.61328125,
+        "box_xyxy": [
+          596,
+          144,
+          640,
+          215
+        ],
+        "area_pixels": 2503
+      }
+    ]
+  }
+}

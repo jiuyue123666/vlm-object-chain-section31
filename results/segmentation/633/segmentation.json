@@ -1,0 +1,220 @@
+{
+  "input": {
+    "id": "633",
+    "prompts": [
+      "teddy bear",
+      "tablecloth",
+      "wine bottle",
+      "wine glass",
+      "chair",
+      "building",
+      "window"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/633.jpg"
+  },
+  "target": {
+    "width": 500,
+    "height": 398,
+    "candidates": 16,
+    "count": 16,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "teddy bear",
+        "score": 0.921875,
+        "box_xyxy": [
+          47,
+          186,
+          182,
+          351
+        ],
+        "area_pixels": 15215
+      },
+      {
+        "id": "2",
+        "prompt": "wine glass",
+        "score": 0.859375,
+        "box_xyxy": [
+          231,
+          262,
+          243,
+          305
+        ],
+        "area_pixels": 347
+      },
+      {
+        "id": "3",
+        "prompt": "teddy bear",
+        "score": 0.8515625,
+        "box_xyxy": [
+          251,
+          132,
+          453,
+          351
+        ],
+        "area_pixels": 26356
+      },
+      {
+        "id": "4",
+        "prompt": "window",
+        "score": 0.83203125,
+        "box_xyxy": [
+          406,
+          60,
+          439,
+          93
+        ],
+        "area_pixels": 806
+      },
+      {
+        "id": "5",
+        "prompt": "window",
+        "score": 0.82421875,
+        "box_xyxy": [
+          347,
+          120,
+          393,
+          152
+        ],
+        "area_pixels": 1137
+      },
+      {
+        "id": "6",
+        "prompt": "window",
+        "score": 0.81640625,
+        "box_xyxy": [
+          417,
+          108,
+          447,
+          142
+        ],
+        "area_pixels": 805
+      },
+      {
+        "id": "7",
+        "prompt": "window",
+        "score": 0.80078125,
+        "box_xyxy": [
+          334,
+          82,
+          349,
+          110
+        ],
+        "area_pixels": 321
+      },
+      {
+        "id": "8",
+        "prompt": "building",
+        "score": 0.796875,
+        "box_xyxy": [
+          315,
+          47,
+          453,
+          230
+        ],
+        "area_pixels": 18659
+      },
+      {
+        "id": "9",
+        "prompt": "window",
+        "score": 0.796875,
+        "box_xyxy": [
+          373,
+          72,
+          390,
+          100
+        ],
+        "area_pixels": 352
+      },
+      {
+        "id": "10",
+        "prompt": "window",
+        "score": 0.78125,
+        "box_xyxy": [
+          353,
+          77,
+          369,
+          105
+        ],
+        "area_pixels": 334
+      },
+      {
+        "id": "11",
+        "prompt": "window",
+        "score": 0.76171875,
+        "box_xyxy": [
+          330,
+          47,
+          343,
+          70
+        ],
+        "area_pixels": 235
+      },
+      {
+        "id": "12",
+        "prompt": "window",
+        "score": 0.75390625,
+        "box_xyxy": [
+          349,
+          47,
+          362,
+          65
+        ],
+        "area_pixels": 197
+      },
+      {
+        "id": "13",
+        "prompt": "window",
+        "score": 0.72265625,
+        "box_xyxy": [
+          369,
+          47,
+          382,
+          59
+        ],
+        "area_pixels": 141
+      },
+      {
+        "id": "14",
+        "prompt": "tablecloth",
+        "score": 0.70703125,
+        "box_xyxy": [
+          148,
+          308,
+          293,
+          351
+        ],
+        "area_pixels": 4433
+      },
+      {
+        "id": "15",
+        "prompt": "window",
+        "score": 0.671875,
+        "box_xyxy": [
+          350,
+          164,
+          400,
+          187
+        ],
+        "area_pixels": 770
+      },
+      {
+        "id": "16",
+        "prompt": "window",
+        "score": 0.62109375,
+        "box_xyxy": [
+          124,
+          136,
+          192,
+          212
+        ],
+        "area_pixels": 3834
+      }
+    ]
+  }
+}

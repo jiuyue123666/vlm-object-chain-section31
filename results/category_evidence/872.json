@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "bus",
+    "clock",
+    "bench",
+    "trash can",
+    "sign",
+    "pole",
+    "sidewalk",
+    "curb"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bus": null,
+        "clock": "clocks",
+        "bench": "benches",
+        "trash can": null,
+        "sign": "signs",
+        "pole": null,
+        "sidewalk": null,
+        "curb": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": null,\n  \"clock\": \"clocks\",\n  \"bench\": \"benches\",\n  \"trash can\": null,\n  \"sign\": \"signs\",\n  \"pole\": null,\n  \"sidewalk\": null,\n  \"curb\": null\n}",
+          "generated_tokens": 61,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bus": null,
+        "clock": null,
+        "bench": null,
+        "trash can": null,
+        "sign": "signs",
+        "pole": null,
+        "sidewalk": null,
+        "curb": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": null,\n  \"clock\": null,\n  \"bench\": null,\n  \"trash can\": null,\n  \"sign\": \"signs\",\n  \"pole\": null,\n  \"sidewalk\": null,\n  \"curb\": null\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "872",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bus",
+        "label": "bus",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "clock",
+        "label": "clock",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bench",
+        "label": "bench",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "trash can",
+        "label": "trash can",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "curb",
+        "label": "curb",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "input": {
+    "id": "490",
+    "prompts": [
+      "baby",
+      "teddy bear",
+      "chair",
+      "pillow"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/490.jpg"
+  },
+  "target": {
+    "width": 438,
+    "height": 640,
+    "candidates": 4,
+    "count": 4,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "teddy bear",
+        "score": 0.97265625,
+        "box_xyxy": [
+          216,
+          93,
+          414,
+          393
+        ],
+        "area_pixels": 33593
+      },
+      {
+        "id": "2",
+        "prompt": "chair",
+        "score": 0.953125,
+        "box_xyxy": [
+          1,
+          13,
+          438,
+          618
+        ],
+        "area_pixels": 52223
+      },
+      {
+        "id": "3",
+        "prompt": "baby",
+        "score": 0.94921875,
+        "box_xyxy": [
+          104,
+          80,
+          320,
+          520
+        ],
+        "area_pixels": 43529
+      },
+      {
+        "id": "4",
+        "prompt": "pillow",
+        "score": 0.91796875,
+        "box_xyxy": [
+          39,
+          26,
+          368,
+          451
+        ],
+        "area_pixels": 39436
+      }
+    ]
+  }
+}

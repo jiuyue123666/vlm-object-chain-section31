@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "skateboard",
+    "concrete steps",
+    "concrete ledge",
+    "concrete wall"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "skateboard": "A skateboarder",
+        "concrete steps": null,
+        "concrete ledge": null,
+        "concrete wall": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"skateboard\": \"A skateboarder\",\n  \"concrete steps\": null,\n  \"concrete ledge\": null,\n  \"concrete wall\": null\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "skateboard": "red box",
+        "concrete steps": null,
+        "concrete ledge": null,
+        "concrete wall": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"skateboard\": \"red box\",\n  \"concrete steps\": null,\n  \"concrete ledge\": null,\n  \"concrete wall\": null\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "159",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "skateboard",
+        "label": "skateboard",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "concrete steps",
+        "label": "concrete steps",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "concrete ledge",
+        "label": "concrete ledge",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "concrete wall",
+        "label": "concrete wall",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

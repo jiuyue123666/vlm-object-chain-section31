@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "child",
+    "cart"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "child": "A child",
+        "cart": "luggage cart"
+      },
+      "attempts": [
+        {
+          "text": "{\"child\":\"A child\",\"cart\":\"luggage cart\"}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "child": "A child",
+        "cart": null
+      },
+      "attempts": [
+        {
+          "text": "{\"child\":\"A child\",\"cart\":null}",
+          "generated_tokens": 11,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "512",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "child",
+        "label": "child",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cart",
+        "label": "cart",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

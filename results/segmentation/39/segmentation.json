@@ -1,0 +1,158 @@
+{
+  "input": {
+    "id": "39",
+    "prompts": [
+      "boat",
+      "rope",
+      "house",
+      "water",
+      "dock"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/39.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 526,
+    "candidates": 13,
+    "count": 11,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "house",
+        "score": 0.8828125,
+        "box_xyxy": [
+          436,
+          73,
+          619,
+          195
+        ],
+        "area_pixels": 20724
+      },
+      {
+        "id": "2",
+        "prompt": "water",
+        "score": 0.87890625,
+        "box_xyxy": [
+          127,
+          227,
+          619,
+          505
+        ],
+        "area_pixels": 48970
+      },
+      {
+        "id": "3",
+        "prompt": "boat",
+        "score": 0.8671875,
+        "box_xyxy": [
+          324,
+          200,
+          483,
+          237
+        ],
+        "area_pixels": 2787
+      },
+      {
+        "id": "4",
+        "prompt": "boat",
+        "score": 0.859375,
+        "box_xyxy": [
+          21,
+          214,
+          461,
+          503
+        ],
+        "area_pixels": 105583
+      },
+      {
+        "id": "5",
+        "prompt": "house",
+        "score": 0.8125,
+        "box_xyxy": [
+          285,
+          139,
+          384,
+          208
+        ],
+        "area_pixels": 4017
+      },
+      {
+        "id": "6",
+        "prompt": "rope",
+        "score": 0.8046875,
+        "box_xyxy": [
+          100,
+          295,
+          531,
+          504
+        ],
+        "area_pixels": 7533
+      },
+      {
+        "id": "7",
+        "prompt": "house",
+        "score": 0.75390625,
+        "box_xyxy": [
+          94,
+          115,
+          309,
+          185
+        ],
+        "area_pixels": 10749
+      },
+      {
+        "id": "8",
+        "prompt": "house",
+        "score": 0.62890625,
+        "box_xyxy": [
+          397,
+          114,
+          442,
+          191
+        ],
+        "area_pixels": 2722
+      },
+      {
+        "id": "9",
+        "prompt": "house",
+        "score": 0.59765625,
+        "box_xyxy": [
+          36,
+          132,
+          89,
+          173
+        ],
+        "area_pixels": 1779
+      },
+      {
+        "id": "10",
+        "prompt": "dock",
+        "score": 0.578125,
+        "box_xyxy": [
+          111,
+          209,
+          618,
+          238
+        ],
+        "area_pixels": 4675
+      },
+      {
+        "id": "11",
+        "prompt": "rope",
+        "score": 0.55859375,
+        "box_xyxy": [
+          21,
+          302,
+          65,
+          327
+        ],
+        "area_pixels": 788
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "backpack",
+    "scissors",
+    "notebook",
+    "pen",
+    "pens"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "backpack": "A backpack",
+        "scissors": null,
+        "notebook": null,
+        "pen": null,
+        "pens": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"backpack\": \"A backpack\",\n  \"scissors\": null,\n  \"notebook\": null,\n  \"pen\": null,\n  \"pens\": null\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "backpack": "A backpack",
+        "scissors": null,
+        "notebook": null,
+        "pen": null,
+        "pens": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"backpack\": \"A backpack\",\n  \"scissors\": null,\n  \"notebook\": null,\n  \"pen\": null,\n  \"pens\": null\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "953",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "backpack",
+        "label": "backpack",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "scissors",
+        "label": "scissors",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "notebook",
+        "label": "notebook",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pen",
+        "label": "pen",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pens",
+        "label": "pens",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

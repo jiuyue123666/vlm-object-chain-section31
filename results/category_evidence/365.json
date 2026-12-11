@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "bollard",
+    "car",
+    "fire truck",
+    "traffic light",
+    "sidewalk",
+    "streetlight",
+    "building"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bollard": null,
+        "car": "A car",
+        "fire truck": null,
+        "traffic light": null,
+        "sidewalk": null,
+        "streetlight": null,
+        "building": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bollard\": null,\n  \"car\": \"A car\",\n  \"fire truck\": null,\n  \"traffic light\": null,\n  \"sidewalk\": null,\n  \"streetlight\": null,\n  \"building\": null\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bollard": null,
+        "car": "police car",
+        "fire truck": null,
+        "traffic light": "traffic light",
+        "sidewalk": null,
+        "streetlight": null,
+        "building": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bollard\": null,\n  \"car\": \"police car\",\n  \"fire truck\": null,\n  \"traffic light\": \"traffic light\",\n  \"sidewalk\": null,\n  \"streetlight\": null,\n  \"building\": null\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "365",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bollard",
+        "label": "bollard",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "fire truck",
+        "label": "fire truck",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "traffic light",
+        "label": "traffic light",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "streetlight",
+        "label": "streetlight",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "input": {
+    "id": "642",
+    "prompts": [
+      "fire hydrant",
+      "car",
+      "building",
+      "street sign",
+      "grass",
+      "road",
+      "pole"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/642.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 384,
+    "candidates": 15,
+    "count": 15,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "fire hydrant",
+        "score": 0.9609375,
+        "box_xyxy": [
+          180,
+          134,
+          288,
+          364
+        ],
+        "area_pixels": 15935
+      },
+      {
+        "id": "2",
+        "prompt": "car",
+        "score": 0.95703125,
+        "box_xyxy": [
+          143,
+          122,
+          400,
+          206
+        ],
+        "area_pixels": 5120
+      },
+      {
+        "id": "3",
+        "prompt": "grass",
+        "score": 0.83984375,
+        "box_xyxy": [
+          0,
+          214,
+          565,
+          383
+        ],
+        "area_pixels": 48922
+      },
+      {
+        "id": "4",
+        "prompt": "street sign",
+        "score": 0.78125,
+        "box_xyxy": [
+          471,
+          0,
+          567,
+          54
+        ],
+        "area_pixels": 2939
+      },
+      {
+        "id": "5",
+        "prompt": "pole",
+        "score": 0.76953125,
+        "box_xyxy": [
+          513,
+          0,
+          538,
+          244
+        ],
+        "area_pixels": 1916
+      },
+      {
+        "id": "6",
+        "prompt": "grass",
+        "score": 0.71484375,
+        "box_xyxy": [
+          451,
+          150,
+          624,
+          171
+        ],
+        "area_pixels": 1580
+      },
+      {
+        "id": "7",
+        "prompt": "pole",
+        "score": 0.71484375,
+        "box_xyxy": [
+          419,
+          0,
+          453,
+          224
+        ],
+        "area_pixels": 5704
+      },
+      {
+        "id": "8",
+        "prompt": "building",
+        "score": 0.7109375,
+        "box_xyxy": [
+          0,
+          0,
+          422,
+          157
+        ],
+        "area_pixels": 51019
+      },
+      {
+        "id": "9",
+        "prompt": "road",
+        "score": 0.640625,
+        "box_xyxy": [
+          378,
+          163,
+          612,
+          218
+        ],
+        "area_pixels": 7263
+      },
+      {
+        "id": "10",
+        "prompt": "pole",
+        "score": 0.63671875,
+        "box_xyxy": [
+          597,
+          11,
+          608,
+          158
+        ],
+        "area_pixels": 738
+      },
+      {
+        "id": "11",
+        "prompt": "pole",
+        "score": 0.62890625,
+        "box_xyxy": [
+          170,
+          0,
+          209,
+          236
+        ],
+        "area_pixels": 4388
+      },
+      {
+        "id": "12",
+        "prompt": "pole",
+        "score": 0.625,
+        "box_xyxy": [
+          19,
+          0,
+          45,
+          151
+        ],
+        "area_pixels": 2812
+      },
+      {
+        "id": "13",
+        "prompt": "pole",
+        "score": 0.60546875,
+        "box_xyxy": [
+          612,
+          40,
+          620,
+          153
+        ],
+        "area_pixels": 443
+      },
+      {
+        "id": "14",
+        "prompt": "building",
+        "score": 0.5703125,
+        "box_xyxy": [
+          447,
+          51,
+          511,
+          156
+        ],
+        "area_pixels": 4264
+      },
+      {
+        "id": "15",
+        "prompt": "street sign",
+        "score": 0.51171875,
+        "box_xyxy": [
+          238,
+          188,
+          277,
+          271
+        ],
+        "area_pixels": 1383
+      }
+    ]
+  }
+}

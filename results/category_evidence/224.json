@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "soccer ball",
+    "jersey",
+    "shorts",
+    "shoes",
+    "socks"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "soccer player",
+        "soccer ball": "ball",
+        "jersey": "red",
+        "shorts": null,
+        "shoes": null,
+        "socks": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"soccer player\",\n  \"soccer ball\": \"ball\",\n  \"jersey\": \"red\",\n  \"shorts\": null,\n  \"shoes\": null,\n  \"socks\": null\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "soccer ball": null,
+        "jersey": null,
+        "shorts": null,
+        "shoes": null,
+        "socks": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"soccer ball\": null,\n  \"jersey\": null,\n  \"shorts\": null,\n  \"shoes\": null,\n  \"socks\": null\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "224",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "soccer ball",
+        "label": "soccer ball",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "jersey",
+        "label": "jersey",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "shorts",
+        "label": "shorts",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "shoes",
+        "label": "shoes",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "socks",
+        "label": "socks",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

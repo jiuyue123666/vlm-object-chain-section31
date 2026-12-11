@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "laptop",
+    "cat",
+    "desk",
+    "keyboard",
+    "stool",
+    "power cord",
+    "phone"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "laptop": "laptop",
+        "cat": "kitten",
+        "desk": null,
+        "keyboard": "keyboard",
+        "stool": null,
+        "power cord": null,
+        "phone": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"laptop\": \"laptop\",\n  \"cat\": \"kitten\",\n  \"desk\": null,\n  \"keyboard\": \"keyboard\",\n  \"stool\": null,\n  \"power cord\": null,\n  \"phone\": null\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "laptop": "laptop",
+        "cat": "white cat with black spots",
+        "desk": null,
+        "keyboard": "keyboard",
+        "stool": null,
+        "power cord": null,
+        "phone": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"laptop\": \"laptop\",\n  \"cat\": \"white cat with black spots\",\n  \"desk\": null,\n  \"keyboard\": \"keyboard\",\n  \"stool\": null,\n  \"power cord\": null,\n  \"phone\": null\n}",
+          "generated_tokens": 56,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "812",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "laptop",
+        "label": "laptop",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "desk",
+        "label": "desk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "keyboard",
+        "label": "keyboard",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "stool",
+        "label": "stool",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "power cord",
+        "label": "power cord",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "phone",
+        "label": "phone",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

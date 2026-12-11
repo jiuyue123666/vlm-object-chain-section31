@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "cow",
+    "hat",
+    "rope",
+    "sign"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "woman",
+        "cow": "cow",
+        "hat": null,
+        "rope": null,
+        "sign": "banners"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"woman\",\n  \"cow\": \"cow\",\n  \"hat\": null,\n  \"rope\": null,\n  \"sign\": \"banners\"\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "cow": "a large cow",
+        "hat": null,
+        "rope": null,
+        "sign": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A person\",\"cow\":\"a large cow\",\"hat\":null,\"rope\":null,\"sign\":null}",
+          "generated_tokens": 26,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "362",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cow",
+        "label": "cow",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "hat",
+        "label": "hat",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "rope",
+        "label": "rope",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

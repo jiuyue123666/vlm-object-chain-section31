@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "horse",
+    "church",
+    "fence"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "horse": "A horse",
+        "church": "historic church",
+        "fence": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"horse\": \"A horse\",\n  \"church\": \"historic church\",\n  \"fence\": null\n}",
+          "generated_tokens": 26,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "horse": "A horse",
+        "church": "a church",
+        "fence": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"horse\": \"A horse\",\n  \"church\": \"a church\",\n  \"fence\": null\n}",
+          "generated_tokens": 26,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "806",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "horse",
+        "label": "horse",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "church",
+        "label": "church",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

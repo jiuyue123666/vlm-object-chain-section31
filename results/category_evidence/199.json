@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "horse",
+    "wheel",
+    "cart",
+    "rider",
+    "pole",
+    "barrier",
+    "sign"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "horse": "horse-drawn",
+        "wheel": null,
+        "cart": "cart",
+        "rider": "jockey",
+        "pole": null,
+        "barrier": null,
+        "sign": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"horse\": \"horse-drawn\",\n  \"wheel\": null,\n  \"cart\": \"cart\",\n  \"rider\": \"jockey\",\n  \"pole\": null,\n  \"barrier\": null,\n  \"sign\": null\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "horse": "horse",
+        "wheel": "wheelchair",
+        "cart": null,
+        "rider": "person",
+        "pole": null,
+        "barrier": null,
+        "sign": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"horse\": \"horse\",\n  \"wheel\": \"wheelchair\",\n  \"cart\": null,\n  \"rider\": \"person\",\n  \"pole\": null,\n  \"barrier\": null,\n  \"sign\": null\n}",
+          "generated_tokens": 51,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "199",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "horse",
+        "label": "horse",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "wheel",
+        "label": "wheel",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "cart",
+        "label": "cart",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "rider",
+        "label": "rider",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "barrier",
+        "label": "barrier",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

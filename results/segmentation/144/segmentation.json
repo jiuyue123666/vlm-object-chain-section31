@@ -1,0 +1,185 @@
+{
+  "input": {
+    "id": "144",
+    "prompts": [
+      "sink",
+      "coffee maker",
+      "toaster",
+      "pot",
+      "pan",
+      "spatula",
+      "utensil holder",
+      "window"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/144.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 357,
+    "candidates": 18,
+    "count": 13,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "coffee maker",
+        "score": 0.9375,
+        "box_xyxy": [
+          225,
+          183,
+          264,
+          253
+        ],
+        "area_pixels": 2328
+      },
+      {
+        "id": "2",
+        "prompt": "pan",
+        "score": 0.9140625,
+        "box_xyxy": [
+          557,
+          53,
+          634,
+          187
+        ],
+        "area_pixels": 5175
+      },
+      {
+        "id": "3",
+        "prompt": "pan",
+        "score": 0.8984375,
+        "box_xyxy": [
+          341,
+          73,
+          383,
+          164
+        ],
+        "area_pixels": 1862
+      },
+      {
+        "id": "4",
+        "prompt": "toaster",
+        "score": 0.8203125,
+        "box_xyxy": [
+          303,
+          213,
+          345,
+          267
+        ],
+        "area_pixels": 1736
+      },
+      {
+        "id": "5",
+        "prompt": "sink",
+        "score": 0.81640625,
+        "box_xyxy": [
+          0,
+          247,
+          186,
+          307
+        ],
+        "area_pixels": 8992
+      },
+      {
+        "id": "6",
+        "prompt": "pan",
+        "score": 0.81640625,
+        "box_xyxy": [
+          447,
+          58,
+          488,
+          143
+        ],
+        "area_pixels": 1641
+      },
+      {
+        "id": "7",
+        "prompt": "pan",
+        "score": 0.8125,
+        "box_xyxy": [
+          386,
+          61,
+          433,
+          156
+        ],
+        "area_pixels": 2150
+      },
+      {
+        "id": "8",
+        "prompt": "pan",
+        "score": 0.8046875,
+        "box_xyxy": [
+          502,
+          55,
+          551,
+          153
+        ],
+        "area_pixels": 2375
+      },
+      {
+        "id": "9",
+        "prompt": "window",
+        "score": 0.734375,
+        "box_xyxy": [
+          39,
+          2,
+          190,
+          189
+        ],
+        "area_pixels": 23680
+      },
+      {
+        "id": "10",
+        "prompt": "sink",
+        "score": 0.6875,
+        "box_xyxy": [
+          0,
+          252,
+          24,
+          303
+        ],
+        "area_pixels": 965
+      },
+      {
+        "id": "11",
+        "prompt": "sink",
+        "score": 0.5859375,
+        "box_xyxy": [
+          31,
+          261,
+          76,
+          297
+        ],
+        "area_pixels": 1429
+      },
+      {
+        "id": "12",
+        "prompt": "pan",
+        "score": 0.58203125,
+        "box_xyxy": [
+          433,
+          64,
+          450,
+          143
+        ],
+        "area_pixels": 759
+      },
+      {
+        "id": "13",
+        "prompt": "pan",
+        "score": 0.50390625,
+        "box_xyxy": [
+          485,
+          60,
+          508,
+          151
+        ],
+        "area_pixels": 1276
+      }
+    ]
+  }
+}

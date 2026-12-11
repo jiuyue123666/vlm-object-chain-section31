@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "train",
+    "railway track",
+    "signal light"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "worker",
+        "train": "train cars",
+        "railway track": "train tracks",
+        "signal light": "signal box"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"worker\",\n  \"train\": \"train cars\",\n  \"railway track\": \"train tracks\",\n  \"signal light\": \"signal box\"\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "Workers",
+        "train": null,
+        "railway track": "train tracks",
+        "signal light": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"Workers\",\n  \"train\": null,\n  \"railway track\": \"train tracks\",\n  \"signal light\": null\n}",
+          "generated_tokens": 33,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "714",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "train",
+        "label": "train",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "railway track",
+        "label": "railway track",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "signal light",
+        "label": "signal light",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

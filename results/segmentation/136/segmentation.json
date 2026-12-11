@@ -1,0 +1,317 @@
+{
+  "input": {
+    "id": "136",
+    "prompts": [
+      "building",
+      "clock",
+      "balcony",
+      "door",
+      "window",
+      "street",
+      "pavement",
+      "tower"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/136.jpg"
+  },
+  "target": {
+    "width": 427,
+    "height": 640,
+    "candidates": 26,
+    "count": 24,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "balcony",
+        "score": 0.92578125,
+        "box_xyxy": [
+          298,
+          291,
+          398,
+          382
+        ],
+        "area_pixels": 7350
+      },
+      {
+        "id": "2",
+        "prompt": "balcony",
+        "score": 0.890625,
+        "box_xyxy": [
+          236,
+          339,
+          297,
+          410
+        ],
+        "area_pixels": 3418
+      },
+      {
+        "id": "3",
+        "prompt": "balcony",
+        "score": 0.875,
+        "box_xyxy": [
+          3,
+          324,
+          80,
+          395
+        ],
+        "area_pixels": 4157
+      },
+      {
+        "id": "4",
+        "prompt": "street",
+        "score": 0.875,
+        "box_xyxy": [
+          47,
+          510,
+          343,
+          640
+        ],
+        "area_pixels": 24886
+      },
+      {
+        "id": "5",
+        "prompt": "clock",
+        "score": 0.8515625,
+        "box_xyxy": [
+          179,
+          199,
+          205,
+          229
+        ],
+        "area_pixels": 583
+      },
+      {
+        "id": "6",
+        "prompt": "window",
+        "score": 0.828125,
+        "box_xyxy": [
+          327,
+          413,
+          355,
+          514
+        ],
+        "area_pixels": 2294
+      },
+      {
+        "id": "7",
+        "prompt": "door",
+        "score": 0.8203125,
+        "box_xyxy": [
+          205,
+          427,
+          226,
+          525
+        ],
+        "area_pixels": 1737
+      },
+      {
+        "id": "8",
+        "prompt": "door",
+        "score": 0.80078125,
+        "box_xyxy": [
+          381,
+          403,
+          412,
+          567
+        ],
+        "area_pixels": 3002
+      },
+      {
+        "id": "9",
+        "prompt": "door",
+        "score": 0.79296875,
+        "box_xyxy": [
+          282,
+          448,
+          302,
+          556
+        ],
+        "area_pixels": 1547
+      },
+      {
+        "id": "10",
+        "prompt": "window",
+        "score": 0.7890625,
+        "box_xyxy": [
+          173,
+          328,
+          185,
+          353
+        ],
+        "area_pixels": 250
+      },
+      {
+        "id": "11",
+        "prompt": "window",
+        "score": 0.7890625,
+        "box_xyxy": [
+          241,
+          302,
+          254,
+          331
+        ],
+        "area_pixels": 319
+      },
+      {
+        "id": "12",
+        "prompt": "pavement",
+        "score": 0.76953125,
+        "box_xyxy": [
+          40,
+          531,
+          427,
+          640
+        ],
+        "area_pixels": 4019
+      },
+      {
+        "id": "13",
+        "prompt": "building",
+        "score": 0.765625,
+        "box_xyxy": [
+          0,
+          210,
+          106,
+          559
+        ],
+        "area_pixels": 28770
+      },
+      {
+        "id": "14",
+        "prompt": "building",
+        "score": 0.74609375,
+        "box_xyxy": [
+          89,
+          87,
+          269,
+          518
+        ],
+        "area_pixels": 35276
+      },
+      {
+        "id": "15",
+        "prompt": "building",
+        "score": 0.73828125,
+        "box_xyxy": [
+          238,
+          107,
+          427,
+          630
+        ],
+        "area_pixels": 69632
+      },
+      {
+        "id": "16",
+        "prompt": "door",
+        "score": 0.7265625,
+        "box_xyxy": [
+          120,
+          453,
+          133,
+          512
+        ],
+        "area_pixels": 741
+      },
+      {
+        "id": "17",
+        "prompt": "door",
+        "score": 0.72265625,
+        "box_xyxy": [
+          8,
+          438,
+          42,
+          558
+        ],
+        "area_pixels": 3256
+      },
+      {
+        "id": "18",
+        "prompt": "building",
+        "score": 0.67578125,
+        "box_xyxy": [
+          151,
+          278,
+          261,
+          532
+        ],
+        "area_pixels": 21687
+      },
+      {
+        "id": "19",
+        "prompt": "balcony",
+        "score": 0.66796875,
+        "box_xyxy": [
+          112,
+          396,
+          134,
+          429
+        ],
+        "area_pixels": 655
+      },
+      {
+        "id": "20",
+        "prompt": "window",
+        "score": 0.59375,
+        "box_xyxy": [
+          110,
+          362,
+          137,
+          425
+        ],
+        "area_pixels": 1409
+      },
+      {
+        "id": "21",
+        "prompt": "door",
+        "score": 0.5859375,
+        "box_xyxy": [
+          350,
+          239,
+          376,
+          351
+        ],
+        "area_pixels": 2242
+      },
+      {
+        "id": "22",
+        "prompt": "window",
+        "score": 0.546875,
+        "box_xyxy": [
+          20,
+          284,
+          47,
+          374
+        ],
+        "area_pixels": 2010
+      },
+      {
+        "id": "23",
+        "prompt": "window",
+        "score": 0.52734375,
+        "box_xyxy": [
+          4,
+          559,
+          33,
+          599
+        ],
+        "area_pixels": 676
+      },
+      {
+        "id": "24",
+        "prompt": "window",
+        "score": 0.5078125,
+        "box_xyxy": [
+          271,
+          296,
+          289,
+          385
+        ],
+        "area_pixels": 1163
+      }
+    ]
+  }
+}

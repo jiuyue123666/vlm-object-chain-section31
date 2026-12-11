@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "broccoli"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "broccoli": "broccoli"
+      },
+      "attempts": [
+        {
+          "text": "{\"broccoli\":\"broccoli\"}",
+          "generated_tokens": 8,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "broccoli": null
+      },
+      "attempts": [
+        {
+          "text": "{\"broccoli\":null}",
+          "generated_tokens": 7,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "855",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "broccoli",
+        "label": "broccoli",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

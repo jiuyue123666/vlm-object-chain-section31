@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "chair",
+    "table",
+    "person",
+    "building",
+    "airplane",
+    "clouds",
+    "window",
+    "runway"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "chair": null,
+        "table": null,
+        "person": null,
+        "building": null,
+        "airplane": "a plane",
+        "clouds": "a cloudy sky",
+        "window": "from an airport lounge window",
+        "runway": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"chair\": null,\n  \"table\": null,\n  \"person\": null,\n  \"building\": null,\n  \"airplane\": \"a plane\",\n  \"clouds\": \"a cloudy sky\",\n  \"window\": \"from an airport lounge window\",\n  \"runway\": null\n}",
+          "generated_tokens": 64,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "chair": null,
+        "table": null,
+        "person": "A person",
+        "building": null,
+        "airplane": "parked airplane",
+        "clouds": null,
+        "window": null,
+        "runway": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"chair\": null,\n  \"table\": null,\n  \"person\": \"A person\",\n  \"building\": null,\n  \"airplane\": \"parked airplane\",\n  \"clouds\": null,\n  \"window\": null,\n  \"runway\": null\n}",
+          "generated_tokens": 59,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "853",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "airplane",
+        "label": "airplane",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "clouds",
+        "label": "clouds",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "runway",
+        "label": "runway",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "input": {
+    "id": "383",
+    "prompts": [
+      "bus",
+      "bike rack",
+      "sidewalk"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/383.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 2,
+    "count": 2,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "bus",
+        "score": 0.98046875,
+        "box_xyxy": [
+          14,
+          16,
+          611,
+          461
+        ],
+        "area_pixels": 194761
+      },
+      {
+        "id": "2",
+        "prompt": "sidewalk",
+        "score": 0.82421875,
+        "box_xyxy": [
+          0,
+          362,
+          71,
+          432
+        ],
+        "area_pixels": 2307
+      }
+    ]
+  }
+}

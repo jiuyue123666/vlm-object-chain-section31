@@ -1,0 +1,76 @@
+{
+  "status": "complete",
+  "categories": [
+    "pond",
+    "giraffe",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "pond": "a pond",
+        "giraffe": "A giraffe",
+        "tree": "trees"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"pond\": \"a pond\",\n  \"giraffe\": \"a giraffe\",\n  \"tree\": \"trees\"\n}",
+          "generated_tokens": 29,
+          "hit_token_limit": false,
+          "parse_error": "giraffe: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"pond\": \"a pond\",\n  \"giraffe\": \"a giraffe\",\n  \"tree\": \"trees\"\n}",
+          "generated_tokens": 29,
+          "hit_token_limit": false,
+          "parse_error": "giraffe: evidence must be copied from the description"
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "pond": "a pond",
+        "giraffe": "A giraffe",
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"pond\": \"a pond\",\n  \"giraffe\": \"a giraffe\",\n  \"tree\": null\n}",
+          "generated_tokens": 28,
+          "hit_token_limit": false,
+          "parse_error": "giraffe: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"pond\": \"a pond\",\n  \"giraffe\": \"a giraffe\",\n  \"tree\": null\n}",
+          "generated_tokens": 28,
+          "hit_token_limit": false,
+          "parse_error": "giraffe: evidence must be copied from the description"
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "315",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "pond",
+        "label": "pond",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "giraffe",
+        "label": "giraffe",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

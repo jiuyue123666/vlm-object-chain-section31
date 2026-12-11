@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "plate",
+    "pizza",
+    "tomato",
+    "bowl",
+    "onion",
+    "green onion",
+    "egg",
+    "cheese"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "plate": null,
+        "pizza": "A pizza",
+        "tomato": null,
+        "bowl": null,
+        "onion": null,
+        "green onion": "green onions",
+        "egg": "eggs",
+        "cheese": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": null,\n  \"pizza\": \"A pizza\",\n  \"tomato\": null,\n  \"bowl\": null,\n  \"onion\": null,\n  \"green onion\": \"green onions\",\n  \"egg\": \"eggs\",\n  \"cheese\": null\n}",
+          "generated_tokens": 62,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "plate": null,
+        "pizza": "A close-up of a pizza",
+        "tomato": null,
+        "bowl": null,
+        "onion": null,
+        "green onion": null,
+        "egg": "eggs",
+        "cheese": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": null,\n  \"pizza\": \"A close-up of a pizza\",\n  \"tomato\": null,\n  \"bowl\": null,\n  \"onion\": null,\n  \"green onion\": null,\n  \"egg\": \"eggs\",\n  \"cheese\": null\n}",
+          "generated_tokens": 64,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "944",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pizza",
+        "label": "pizza",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tomato",
+        "label": "tomato",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bowl",
+        "label": "bowl",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "onion",
+        "label": "onion",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "green onion",
+        "label": "green onion",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "egg",
+        "label": "egg",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cheese",
+        "label": "cheese",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "input": {
+    "id": "698",
+    "prompts": [
+      "elephant",
+      "water",
+      "tree",
+      "grass",
+      "sky"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/698.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 19,
+    "count": 19,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "sky",
+        "score": 0.97265625,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          200
+        ],
+        "area_pixels": 80206
+      },
+      {
+        "id": "2",
+        "prompt": "tree",
+        "score": 0.91796875,
+        "box_xyxy": [
+          263,
+          28,
+          511,
+          239
+        ],
+        "area_pixels": 29075
+      },
+      {
+        "id": "3",
+        "prompt": "elephant",
+        "score": 0.87890625,
+        "box_xyxy": [
+          208,
+          230,
+          258,
+          276
+        ],
+        "area_pixels": 1614
+      },
+      {
+        "id": "4",
+        "prompt": "elephant",
+        "score": 0.85546875,
+        "box_xyxy": [
+          214,
+          253,
+          331,
+          331
+        ],
+        "area_pixels": 4990
+      },
+      {
+        "id": "5",
+        "prompt": "elephant",
+        "score": 0.84765625,
+        "box_xyxy": [
+          112,
+          240,
+          177,
+          281
+        ],
+        "area_pixels": 1872
+      },
+      {
+        "id": "6",
+        "prompt": "elephant",
+        "score": 0.84765625,
+        "box_xyxy": [
+          128,
+          231,
+          179,
+          280
+        ],
+        "area_pixels": 830
+      },
+      {
+        "id": "7",
+        "prompt": "elephant",
+        "score": 0.8125,
+        "box_xyxy": [
+          35,
+          242,
+          89,
+          277
+        ],
+        "area_pixels": 1384
+      },
+      {
+        "id": "8",
+        "prompt": "elephant",
+        "score": 0.80859375,
+        "box_xyxy": [
+          319,
+          265,
+          453,
+          335
+        ],
+        "area_pixels": 3588
+      },
+      {
+        "id": "9",
+        "prompt": "elephant",
+        "score": 0.78515625,
+        "box_xyxy": [
+          28,
+          234,
+          77,
+          277
+        ],
+        "area_pixels": 606
+      },
+      {
+        "id": "10",
+        "prompt": "tree",
+        "score": 0.78125,
+        "box_xyxy": [
+          103,
+          153,
+          222,
+          231
+        ],
+        "area_pixels": 6740
+      },
+      {
+        "id": "11",
+        "prompt": "water",
+        "score": 0.76171875,
+        "box_xyxy": [
+          0,
+          298,
+          640,
+          460
+        ],
+        "area_pixels": 28087
+      },
+      {
+        "id": "12",
+        "prompt": "elephant",
+        "score": 0.6484375,
+        "box_xyxy": [
+          125,
+          311,
+          228,
+          329
+        ],
+        "area_pixels": 1009
+      },
+      {
+        "id": "13",
+        "prompt": "tree",
+        "score": 0.6484375,
+        "box_xyxy": [
+          207,
+          130,
+          303,
+          238
+        ],
+        "area_pixels": 6751
+      },
+      {
+        "id": "14",
+        "prompt": "tree",
+        "score": 0.6015625,
+        "box_xyxy": [
+          15,
+          170,
+          95,
+          235
+        ],
+        "area_pixels": 3617
+      },
+      {
+        "id": "15",
+        "prompt": "grass",
+        "score": 0.58984375,
+        "box_xyxy": [
+          0,
+          263,
+          640,
+          306
+        ],
+        "area_pixels": 15852
+      },
+      {
+        "id": "16",
+        "prompt": "grass",
+        "score": 0.57421875,
+        "box_xyxy": [
+          0,
+          322,
+          263,
+          478
+        ],
+        "area_pixels": 33155
+      },
+      {
+        "id": "17",
+        "prompt": "elephant",
+        "score": 0.5625,
+        "box_xyxy": [
+          172,
+          311,
+          226,
+          329
+        ],
+        "area_pixels": 694
+      },
+      {
+        "id": "18",
+        "prompt": "elephant",
+        "score": 0.515625,
+        "box_xyxy": [
+          125,
+          316,
+          150,
+          329
+        ],
+        "area_pixels": 250
+      },
+      {
+        "id": "19",
+        "prompt": "grass",
+        "score": 0.50390625,
+        "box_xyxy": [
+          0,
+          265,
+          631,
+          478
+        ],
+        "area_pixels": 63124
+      }
+    ]
+  }
+}

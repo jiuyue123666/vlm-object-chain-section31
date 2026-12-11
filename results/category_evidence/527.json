@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "sky",
+    "sand",
+    "umbrella",
+    "water",
+    "backpack",
+    "boat",
+    "shoreline"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sky": null,
+        "sand": "sandy shore",
+        "umbrella": "green beach umbrella",
+        "water": null,
+        "backpack": null,
+        "boat": "boats",
+        "shoreline": "sandy shore"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": null,\n  \"sand\": \"sandy shore\",\n  \"umbrella\": \"green beach umbrella\",\n  \"water\": null,\n  \"backpack\": null,\n  \"boat\": \"boats\",\n  \"shoreline\": \"sandy shore\"\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sky": null,
+        "sand": null,
+        "umbrella": "umbrellas",
+        "water": "body of water",
+        "backpack": null,
+        "boat": null,
+        "shoreline": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": null,\n  \"sand\": null,\n  \"umbrella\": \"umbrellas\",\n  \"water\": \"body of water\",\n  \"backpack\": null,\n  \"boat\": null,\n  \"shoreline\": null\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "527",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sand",
+        "label": "sand",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "umbrella",
+        "label": "umbrella",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "water",
+        "label": "water",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "backpack",
+        "label": "backpack",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "boat",
+        "label": "boat",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "shoreline",
+        "label": "shoreline",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

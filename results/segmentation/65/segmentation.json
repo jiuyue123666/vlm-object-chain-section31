@@ -1,0 +1,86 @@
+{
+  "input": {
+    "id": "65",
+    "prompts": [
+      "horse",
+      "person",
+      "bridle",
+      "flower crown",
+      "beach"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/65.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 5,
+    "count": 5,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.98046875,
+        "box_xyxy": [
+          219,
+          97,
+          439,
+          426
+        ],
+        "area_pixels": 42817
+      },
+      {
+        "id": "2",
+        "prompt": "flower crown",
+        "score": 0.953125,
+        "box_xyxy": [
+          301,
+          104,
+          373,
+          142
+        ],
+        "area_pixels": 1581
+      },
+      {
+        "id": "3",
+        "prompt": "horse",
+        "score": 0.91015625,
+        "box_xyxy": [
+          59,
+          57,
+          302,
+          426
+        ],
+        "area_pixels": 55059
+      },
+      {
+        "id": "4",
+        "prompt": "bridle",
+        "score": 0.90234375,
+        "box_xyxy": [
+          57,
+          104,
+          282,
+          426
+        ],
+        "area_pixels": 12314
+      },
+      {
+        "id": "5",
+        "prompt": "beach",
+        "score": 0.87890625,
+        "box_xyxy": [
+          0,
+          191,
+          640,
+          426
+        ],
+        "area_pixels": 63804
+      }
+    ]
+  }
+}

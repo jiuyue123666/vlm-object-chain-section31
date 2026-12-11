@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "tag",
+    "plastic container",
+    "donut",
+    "string"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "tag": null,
+        "plastic container": "clear plastic container",
+        "donut": "packaged donut",
+        "string": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"tag\": null,\n  \"plastic container\": \"clear plastic container\",\n  \"donut\": \"packaged donut\",\n  \"string\": null\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "tag": null,
+        "plastic container": null,
+        "donut": null,
+        "string": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"tag\": null,\n  \"plastic container\": null,\n  \"donut\": null,\n  \"string\": null\n}",
+          "generated_tokens": 30,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "625",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "tag",
+        "label": "tag",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "plastic container",
+        "label": "plastic container",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "donut",
+        "label": "donut",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "string",
+        "label": "string",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

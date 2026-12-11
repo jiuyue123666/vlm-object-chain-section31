@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "airplane",
+    "tarmac",
+    "jet bridge",
+    "truck"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": null,
+        "airplane": "A white airplane",
+        "tarmac": null,
+        "jet bridge": "a jet bridge",
+        "truck": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": null,\n  \"airplane\": \"A white airplane\",\n  \"tarmac\": null,\n  \"jet bridge\": \"a jet bridge\",\n  \"truck\": null\n}",
+          "generated_tokens": 42,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "ground crew",
+        "airplane": "large commercial airplane",
+        "tarmac": "tarmac",
+        "jet bridge": null,
+        "truck": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"ground crew\",\n  \"airplane\": \"large commercial airplane\",\n  \"tarmac\": \"tarmac\",\n  \"jet bridge\": null,\n  \"truck\": null\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "743",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "airplane",
+        "label": "airplane",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tarmac",
+        "label": "tarmac",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "jet bridge",
+        "label": "jet bridge",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "truck",
+        "label": "truck",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

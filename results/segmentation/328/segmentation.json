@@ -1,0 +1,85 @@
+{
+  "input": {
+    "id": "328",
+    "prompts": [
+      "person",
+      "cake",
+      "tablecloth",
+      "chair"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/328.jpg"
+  },
+  "target": {
+    "width": 612,
+    "height": 612,
+    "candidates": 5,
+    "count": 5,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.95703125,
+        "box_xyxy": [
+          76,
+          94,
+          210,
+          560
+        ],
+        "area_pixels": 33517
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.91796875,
+        "box_xyxy": [
+          175,
+          114,
+          271,
+          371
+        ],
+        "area_pixels": 12157
+      },
+      {
+        "id": "3",
+        "prompt": "chair",
+        "score": 0.90625,
+        "box_xyxy": [
+          516,
+          248,
+          582,
+          323
+        ],
+        "area_pixels": 3447
+      },
+      {
+        "id": "4",
+        "prompt": "chair",
+        "score": 0.84765625,
+        "box_xyxy": [
+          403,
+          256,
+          476,
+          313
+        ],
+        "area_pixels": 2707
+      },
+      {
+        "id": "5",
+        "prompt": "cake",
+        "score": 0.78515625,
+        "box_xyxy": [
+          254,
+          160,
+          345,
+          316
+        ],
+        "area_pixels": 9565
+      }
+    ]
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "input": {
+    "id": "279",
+    "prompts": [
+      "person",
+      "tennis racket",
+      "tennis ball",
+      "fence"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/279.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 426,
+    "candidates": 9,
+    "count": 9,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.953125,
+        "box_xyxy": [
+          319,
+          137,
+          507,
+          416
+        ],
+        "area_pixels": 29474
+      },
+      {
+        "id": "2",
+        "prompt": "tennis ball",
+        "score": 0.92578125,
+        "box_xyxy": [
+          402,
+          247,
+          425,
+          270
+        ],
+        "area_pixels": 402
+      },
+      {
+        "id": "3",
+        "prompt": "fence",
+        "score": 0.8515625,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          421
+        ],
+        "area_pixels": 180108
+      },
+      {
+        "id": "4",
+        "prompt": "tennis racket",
+        "score": 0.77734375,
+        "box_xyxy": [
+          316,
+          311,
+          360,
+          364
+        ],
+        "area_pixels": 898
+      },
+      {
+        "id": "5",
+        "prompt": "person",
+        "score": 0.73046875,
+        "box_xyxy": [
+          254,
+          240,
+          364,
+          411
+        ],
+        "area_pixels": 12321
+      },
+      {
+        "id": "6",
+        "prompt": "person",
+        "score": 0.61328125,
+        "box_xyxy": [
+          0,
+          240,
+          89,
+          325
+        ],
+        "area_pixels": 4263
+      },
+      {
+        "id": "7",
+        "prompt": "person",
+        "score": 0.60546875,
+        "box_xyxy": [
+          0,
+          240,
+          102,
+          400
+        ],
+        "area_pixels": 11111
+      },
+      {
+        "id": "8",
+        "prompt": "person",
+        "score": 0.58984375,
+        "box_xyxy": [
+          103,
+          249,
+          261,
+          407
+        ],
+        "area_pixels": 13867
+      },
+      {
+        "id": "9",
+        "prompt": "person",
+        "score": 0.5625,
+        "box_xyxy": [
+          259,
+          121,
+          349,
+          259
+        ],
+        "area_pixels": 5420
+      }
+    ]
+  }
+}

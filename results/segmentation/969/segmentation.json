@@ -1,0 +1,85 @@
+{
+  "input": {
+    "id": "969",
+    "prompts": [
+      "sink",
+      "faucet",
+      "cat",
+      "bottle"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/969.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 605,
+    "candidates": 5,
+    "count": 5,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "cat",
+        "score": 0.9765625,
+        "box_xyxy": [
+          89,
+          198,
+          480,
+          511
+        ],
+        "area_pixels": 90449
+      },
+      {
+        "id": "2",
+        "prompt": "faucet",
+        "score": 0.9609375,
+        "box_xyxy": [
+          227,
+          3,
+          520,
+          181
+        ],
+        "area_pixels": 18554
+      },
+      {
+        "id": "3",
+        "prompt": "sink",
+        "score": 0.87890625,
+        "box_xyxy": [
+          23,
+          0,
+          572,
+          587
+        ],
+        "area_pixels": 153628
+      },
+      {
+        "id": "4",
+        "prompt": "bottle",
+        "score": 0.8515625,
+        "box_xyxy": [
+          532,
+          227,
+          640,
+          332
+        ],
+        "area_pixels": 7140
+      },
+      {
+        "id": "5",
+        "prompt": "bottle",
+        "score": 0.83984375,
+        "box_xyxy": [
+          539,
+          297,
+          610,
+          372
+        ],
+        "area_pixels": 2978
+      }
+    ]
+  }
+}

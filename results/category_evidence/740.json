@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "elephant"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "elephant": "Two elephants"
+      },
+      "attempts": [
+        {
+          "text": "{\"elephant\":\"Two elephants\"}",
+          "generated_tokens": 8,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "elephant": "two elephants"
+      },
+      "attempts": [
+        {
+          "text": "{\"elephant\":\"two elephants\"}",
+          "generated_tokens": 8,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "740",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "elephant",
+        "label": "elephant",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "truck",
+    "building",
+    "graffiti"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "truck": "food truck",
+        "building": null,
+        "graffiti": "graffiti"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"truck\": \"food truck\",\n  \"building\": null,\n  \"graffiti\": \"graffiti\"\n}",
+          "generated_tokens": 28,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "truck": "trucks",
+        "building": null,
+        "graffiti": "vibrant graffiti art"
+      },
+      "attempts": [
+        {
+          "text": "{\"truck\":\"trucks\",\"building\":null,\"graffiti\":\"vibrant graffiti art\"}",
+          "generated_tokens": 21,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "498",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "truck",
+        "label": "truck",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "graffiti",
+        "label": "graffiti",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

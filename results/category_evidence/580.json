@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "donut",
+    "machine",
+    "wall"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "donut": "A doughnut",
+        "machine": "machinery",
+        "wall": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"donut\": \"A doughnut\",\n  \"machine\": \"machinery\",\n  \"wall\": null\n}",
+          "generated_tokens": 27,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "donut": "donuts",
+        "machine": null,
+        "wall": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"donut\": \"donuts\",\n  \"machine\": null,\n  \"wall\": null\n}",
+          "generated_tokens": 24,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "580",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "donut",
+        "label": "donut",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "machine",
+        "label": "machine",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

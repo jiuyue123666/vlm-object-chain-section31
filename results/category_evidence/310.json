@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "bus",
+    "street",
+    "building",
+    "sign",
+    "window"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bus": "red double-decker bus",
+        "street": null,
+        "building": "building",
+        "sign": null,
+        "window": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": \"red double-decker bus\",\n  \"street\": null,\n  \"building\": \"building\",\n  \"sign\": null,\n  \"window\": null\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bus": "green double-decker bus",
+        "street": "street",
+        "building": null,
+        "sign": null,
+        "window": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": \"green double-decker bus\",\n  \"street\": \"street\",\n  \"building\": null,\n  \"sign\": null,\n  \"window\": null\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "310",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bus",
+        "label": "bus",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "street",
+        "label": "street",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

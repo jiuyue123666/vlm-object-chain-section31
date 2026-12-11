@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "rug",
+    "table",
+    "book",
+    "chair",
+    "fan",
+    "cat"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "rug": null,
+        "table": null,
+        "book": null,
+        "chair": "chair",
+        "fan": null,
+        "cat": "tabby cat"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"rug\": null,\n  \"table\": null,\n  \"book\": null,\n  \"chair\": \"chair\",\n  \"fan\": null,\n  \"cat\": \"tabby cat\"\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "rug": null,
+        "table": null,
+        "book": null,
+        "chair": "green cushioned chair",
+        "fan": null,
+        "cat": "tabby cat"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"rug\": null,\n  \"table\": null,\n  \"book\": null,\n  \"chair\": \"green cushioned chair\",\n  \"fan\": null,\n  \"cat\": \"tabby cat\"\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "4",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "rug",
+        "label": "rug",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "book",
+        "label": "book",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "fan",
+        "label": "fan",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

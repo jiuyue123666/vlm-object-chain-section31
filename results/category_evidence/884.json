@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "sky",
+    "table",
+    "cloud",
+    "hot dog"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A person",
+        "sky": "clear blue sky",
+        "table": "picnic table",
+        "cloud": null,
+        "hot dog": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"sky\": \"clear blue sky\",\n  \"table\": \"picnic table\",\n  \"cloud\": null,\n  \"hot dog\": null\n}",
+          "generated_tokens": 42,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person in a wheelchair",
+        "sky": null,
+        "table": null,
+        "cloud": null,
+        "hot dog": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person in a wheelchair\",\n  \"sky\": null,\n  \"table\": null,\n  \"cloud\": null,\n  \"hot dog\": null\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "884",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "cloud",
+        "label": "cloud",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "hot dog",
+        "label": "hot dog",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

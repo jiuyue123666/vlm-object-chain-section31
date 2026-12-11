@@ -1,0 +1,185 @@
+{
+  "input": {
+    "id": "142",
+    "prompts": [
+      "pancake",
+      "egg",
+      "butter",
+      "knife",
+      "fork",
+      "mug",
+      "jar",
+      "napkin"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/142.jpg"
+  },
+  "target": {
+    "width": 612,
+    "height": 612,
+    "candidates": 13,
+    "count": 13,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "mug",
+        "score": 0.94140625,
+        "box_xyxy": [
+          321,
+          36,
+          460,
+          206
+        ],
+        "area_pixels": 17719
+      },
+      {
+        "id": "2",
+        "prompt": "jar",
+        "score": 0.9296875,
+        "box_xyxy": [
+          116,
+          39,
+          229,
+          196
+        ],
+        "area_pixels": 14657
+      },
+      {
+        "id": "3",
+        "prompt": "jar",
+        "score": 0.8984375,
+        "box_xyxy": [
+          280,
+          0,
+          370,
+          146
+        ],
+        "area_pixels": 7536
+      },
+      {
+        "id": "4",
+        "prompt": "fork",
+        "score": 0.875,
+        "box_xyxy": [
+          245,
+          0,
+          270,
+          38
+        ],
+        "area_pixels": 463
+      },
+      {
+        "id": "5",
+        "prompt": "egg",
+        "score": 0.8515625,
+        "box_xyxy": [
+          0,
+          216,
+          247,
+          419
+        ],
+        "area_pixels": 32308
+      },
+      {
+        "id": "6",
+        "prompt": "knife",
+        "score": 0.77734375,
+        "box_xyxy": [
+          223,
+          0,
+          244,
+          54
+        ],
+        "area_pixels": 768
+      },
+      {
+        "id": "7",
+        "prompt": "napkin",
+        "score": 0.7734375,
+        "box_xyxy": [
+          205,
+          0,
+          279,
+          60
+        ],
+        "area_pixels": 2705
+      },
+      {
+        "id": "8",
+        "prompt": "pancake",
+        "score": 0.71484375,
+        "box_xyxy": [
+          0,
+          213,
+          303,
+          428
+        ],
+        "area_pixels": 12268
+      },
+      {
+        "id": "9",
+        "prompt": "mug",
+        "score": 0.70703125,
+        "box_xyxy": [
+          0,
+          55,
+          26,
+          142
+        ],
+        "area_pixels": 1186
+      },
+      {
+        "id": "10",
+        "prompt": "knife",
+        "score": 0.60546875,
+        "box_xyxy": [
+          431,
+          377,
+          470,
+          469
+        ],
+        "area_pixels": 1892
+      },
+      {
+        "id": "11",
+        "prompt": "pancake",
+        "score": 0.55859375,
+        "box_xyxy": [
+          140,
+          213,
+          280,
+          353
+        ],
+        "area_pixels": 7364
+      },
+      {
+        "id": "12",
+        "prompt": "knife",
+        "score": 0.54296875,
+        "box_xyxy": [
+          405,
+          343,
+          441,
+          454
+        ],
+        "area_pixels": 1996
+      },
+      {
+        "id": "13",
+        "prompt": "pancake",
+        "score": 0.5390625,
+        "box_xyxy": [
+          278,
+          284,
+          305,
+          339
+        ],
+        "area_pixels": 1061
+      }
+    ]
+  }
+}

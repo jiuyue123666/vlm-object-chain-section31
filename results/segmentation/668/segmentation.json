@@ -1,0 +1,73 @@
+{
+  "input": {
+    "id": "668",
+    "prompts": [
+      "dog",
+      "car window",
+      "car seat",
+      "dog collar"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/668.jpg"
+  },
+  "target": {
+    "width": 478,
+    "height": 640,
+    "candidates": 4,
+    "count": 4,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "dog",
+        "score": 0.95703125,
+        "box_xyxy": [
+          28,
+          14,
+          478,
+          640
+        ],
+        "area_pixels": 148791
+      },
+      {
+        "id": "2",
+        "prompt": "dog collar",
+        "score": 0.9453125,
+        "box_xyxy": [
+          178,
+          296,
+          425,
+          521
+        ],
+        "area_pixels": 15800
+      },
+      {
+        "id": "3",
+        "prompt": "car window",
+        "score": 0.734375,
+        "box_xyxy": [
+          261,
+          0,
+          432,
+          250
+        ],
+        "area_pixels": 24705
+      },
+      {
+        "id": "4",
+        "prompt": "car window",
+        "score": 0.6875,
+        "box_xyxy": [
+          0,
+          0,
+          273,
+          305
+        ],
+        "area_pixels": 35514
+      }
+    ]
+  }
+}

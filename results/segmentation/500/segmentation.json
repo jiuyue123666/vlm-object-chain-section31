@@ -1,0 +1,269 @@
+{
+  "input": {
+    "id": "500",
+    "prompts": [
+      "signpost",
+      "pedestrian entrance sign",
+      "trash can",
+      "street",
+      "car",
+      "building",
+      "traffic light",
+      "sidewalk"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/500.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 22,
+    "count": 20,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "car",
+        "score": 0.921875,
+        "box_xyxy": [
+          246,
+          412,
+          380,
+          493
+        ],
+        "area_pixels": 8248
+      },
+      {
+        "id": "2",
+        "prompt": "car",
+        "score": 0.8984375,
+        "box_xyxy": [
+          33,
+          402,
+          158,
+          457
+        ],
+        "area_pixels": 4634
+      },
+      {
+        "id": "3",
+        "prompt": "car",
+        "score": 0.88671875,
+        "box_xyxy": [
+          0,
+          402,
+          65,
+          454
+        ],
+        "area_pixels": 1991
+      },
+      {
+        "id": "4",
+        "prompt": "street",
+        "score": 0.875,
+        "box_xyxy": [
+          0,
+          425,
+          480,
+          640
+        ],
+        "area_pixels": 27734
+      },
+      {
+        "id": "5",
+        "prompt": "signpost",
+        "score": 0.8671875,
+        "box_xyxy": [
+          66,
+          99,
+          358,
+          640
+        ],
+        "area_pixels": 39458
+      },
+      {
+        "id": "6",
+        "prompt": "car",
+        "score": 0.8125,
+        "box_xyxy": [
+          438,
+          401,
+          480,
+          437
+        ],
+        "area_pixels": 1322
+      },
+      {
+        "id": "7",
+        "prompt": "car",
+        "score": 0.80078125,
+        "box_xyxy": [
+          349,
+          401,
+          405,
+          438
+        ],
+        "area_pixels": 1424
+      },
+      {
+        "id": "8",
+        "prompt": "building",
+        "score": 0.79296875,
+        "box_xyxy": [
+          30,
+          0,
+          412,
+          404
+        ],
+        "area_pixels": 103862
+      },
+      {
+        "id": "9",
+        "prompt": "building",
+        "score": 0.7421875,
+        "box_xyxy": [
+          0,
+          0,
+          38,
+          404
+        ],
+        "area_pixels": 14003
+      },
+      {
+        "id": "10",
+        "prompt": "car",
+        "score": 0.71484375,
+        "box_xyxy": [
+          154,
+          399,
+          241,
+          445
+        ],
+        "area_pixels": 1800
+      },
+      {
+        "id": "11",
+        "prompt": "car",
+        "score": 0.7109375,
+        "box_xyxy": [
+          244,
+          401,
+          307,
+          438
+        ],
+        "area_pixels": 1077
+      },
+      {
+        "id": "12",
+        "prompt": "pedestrian entrance sign",
+        "score": 0.6875,
+        "box_xyxy": [
+          66,
+          99,
+          357,
+          210
+        ],
+        "area_pixels": 26272
+      },
+      {
+        "id": "13",
+        "prompt": "car",
+        "score": 0.6640625,
+        "box_xyxy": [
+          237,
+          395,
+          288,
+          427
+        ],
+        "area_pixels": 620
+      },
+      {
+        "id": "14",
+        "prompt": "car",
+        "score": 0.6640625,
+        "box_xyxy": [
+          420,
+          397,
+          445,
+          423
+        ],
+        "area_pixels": 525
+      },
+      {
+        "id": "15",
+        "prompt": "building",
+        "score": 0.65234375,
+        "box_xyxy": [
+          409,
+          6,
+          480,
+          398
+        ],
+        "area_pixels": 23834
+      },
+      {
+        "id": "16",
+        "prompt": "car",
+        "score": 0.6015625,
+        "box_xyxy": [
+          394,
+          399,
+          421,
+          426
+        ],
+        "area_pixels": 566
+      },
+      {
+        "id": "17",
+        "prompt": "car",
+        "score": 0.58203125,
+        "box_xyxy": [
+          126,
+          393,
+          168,
+          419
+        ],
+        "area_pixels": 722
+      },
+      {
+        "id": "18",
+        "prompt": "car",
+        "score": 0.52734375,
+        "box_xyxy": [
+          101,
+          393,
+          168,
+          418
+        ],
+        "area_pixels": 890
+      },
+      {
+        "id": "19",
+        "prompt": "car",
+        "score": 0.5234375,
+        "box_xyxy": [
+          153,
+          399,
+          189,
+          445
+        ],
+        "area_pixels": 1163
+      },
+      {
+        "id": "20",
+        "prompt": "car",
+        "score": 0.515625,
+        "box_xyxy": [
+          219,
+          399,
+          242,
+          443
+        ],
+        "area_pixels": 764
+      }
+    ]
+  }
+}

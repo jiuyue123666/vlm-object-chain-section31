@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "cat",
+    "bottle",
+    "pumpkin",
+    "vase",
+    "table",
+    "glass",
+    "flower"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cat": "A cat",
+        "bottle": "a bottle of wine",
+        "pumpkin": "gourds",
+        "vase": "a vase of flowers",
+        "table": "a table",
+        "glass": "a glass",
+        "flower": "flowers"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": \"A cat\",\n  \"bottle\": \"a bottle of wine\",\n  \"pumpkin\": \"gourds\",\n  \"vase\": \"a vase of flowers\",\n  \"table\": \"a table\",\n  \"glass\": \"a glass\",\n  \"flower\": \"flowers\"\n}",
+          "generated_tokens": 67,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cat": "calico cat",
+        "bottle": null,
+        "pumpkin": null,
+        "vase": null,
+        "table": null,
+        "glass": null,
+        "flower": "orange flowers"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": \"calico cat\",\n  \"bottle\": null,\n  \"pumpkin\": null,\n  \"vase\": null,\n  \"table\": null,\n  \"glass\": null,\n  \"flower\": \"orange flowers\"\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "817",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bottle",
+        "label": "bottle",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "pumpkin",
+        "label": "pumpkin",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "vase",
+        "label": "vase",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "glass",
+        "label": "glass",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "flower",
+        "label": "flower",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

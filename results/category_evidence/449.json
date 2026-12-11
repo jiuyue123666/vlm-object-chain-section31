@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "train",
+    "fence",
+    "building",
+    "tree",
+    "tracks"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "train": "model train set",
+        "fence": null,
+        "building": "buildings",
+        "tree": null,
+        "tracks": "tracks"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"model train set\",\n  \"fence\": null,\n  \"building\": \"buildings\",\n  \"tree\": null,\n  \"tracks\": \"tracks\"\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "train": "model train set",
+        "fence": null,
+        "building": "buildings",
+        "tree": "trees",
+        "tracks": "tracks"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"model train set\",\n  \"fence\": null,\n  \"building\": \"buildings\",\n  \"tree\": \"trees\",\n  \"tracks\": \"tracks\"\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "449",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "train",
+        "label": "train",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "tracks",
+        "label": "tracks",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

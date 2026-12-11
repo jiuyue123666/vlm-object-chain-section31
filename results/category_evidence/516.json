@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "sky",
+    "sign",
+    "cloud",
+    "pole",
+    "building"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sky": null,
+        "sign": "A blue street sign",
+        "cloud": null,
+        "pole": null,
+        "building": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": null,\n  \"sign\": \"A blue street sign\",\n  \"cloud\": null,\n  \"pole\": null,\n  \"building\": null\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sky": null,
+        "sign": "Highley Road",
+        "cloud": null,
+        "pole": null,
+        "building": "tiled wall"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": null,\n  \"sign\": \"Highley Road\",\n  \"cloud\": null,\n  \"pole\": null,\n  \"building\": \"tiled wall\"\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "516",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cloud",
+        "label": "cloud",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

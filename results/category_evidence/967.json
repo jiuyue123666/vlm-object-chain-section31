@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "bus",
+    "sidewalk",
+    "car",
+    "bus stop",
+    "building",
+    "street",
+    "sign",
+    "pole"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bus": "First bus",
+        "sidewalk": null,
+        "car": "car",
+        "bus stop": "bus stop",
+        "building": "buildings",
+        "street": "street",
+        "sign": null,
+        "pole": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": \"First bus\",\n  \"sidewalk\": null,\n  \"car\": \"car\",\n  \"bus stop\": \"bus stop\",\n  \"building\": \"buildings\",\n  \"street\": \"street\",\n  \"sign\": null,\n  \"pole\": null\n}",
+          "generated_tokens": 62,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bus": "bus",
+        "sidewalk": null,
+        "car": null,
+        "bus stop": null,
+        "building": null,
+        "street": null,
+        "sign": null,
+        "pole": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bus\": \"bus\",\n  \"sidewalk\": null,\n  \"car\": null,\n  \"bus stop\": null,\n  \"building\": null,\n  \"street\": null,\n  \"sign\": null,\n  \"pole\": null\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "967",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bus",
+        "label": "bus",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bus stop",
+        "label": "bus stop",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "street",
+        "label": "street",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

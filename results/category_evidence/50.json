@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "fork",
+    "broccoli",
+    "salmon",
+    "cheese"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "fork": null,
+        "broccoli": "broccoli",
+        "salmon": "salmon",
+        "cheese": "cheese"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"fork\": null,\n  \"broccoli\": \"broccoli\",\n  \"salmon\": \"salmon\",\n  \"cheese\": \"cheese\"\n}",
+          "generated_tokens": 36,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "fork": null,
+        "broccoli": "steamed broccoli",
+        "salmon": null,
+        "cheese": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"fork\": null,\n  \"broccoli\": \"steamed broccoli\",\n  \"salmon\": null,\n  \"cheese\": null\n}",
+          "generated_tokens": 33,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "50",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "fork",
+        "label": "fork",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "broccoli",
+        "label": "broccoli",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "salmon",
+        "label": "salmon",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "cheese",
+        "label": "cheese",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

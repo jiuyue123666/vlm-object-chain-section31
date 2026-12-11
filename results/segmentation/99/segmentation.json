@@ -1,0 +1,87 @@
+{
+  "input": {
+    "id": "99",
+    "prompts": [
+      "cow",
+      "motorcycle",
+      "water barrel",
+      "brick wall",
+      "tarp",
+      "stand"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/99.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 5,
+    "count": 5,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "cow",
+        "score": 0.9765625,
+        "box_xyxy": [
+          125,
+          159,
+          462,
+          465
+        ],
+        "area_pixels": 42368
+      },
+      {
+        "id": "2",
+        "prompt": "water barrel",
+        "score": 0.9609375,
+        "box_xyxy": [
+          399,
+          262,
+          484,
+          386
+        ],
+        "area_pixels": 9500
+      },
+      {
+        "id": "3",
+        "prompt": "motorcycle",
+        "score": 0.93359375,
+        "box_xyxy": [
+          27,
+          184,
+          133,
+          352
+        ],
+        "area_pixels": 9976
+      },
+      {
+        "id": "4",
+        "prompt": "tarp",
+        "score": 0.80078125,
+        "box_xyxy": [
+          134,
+          0,
+          638,
+          95
+        ],
+        "area_pixels": 29396
+      },
+      {
+        "id": "5",
+        "prompt": "tarp",
+        "score": 0.7109375,
+        "box_xyxy": [
+          0,
+          131,
+          143,
+          152
+        ],
+        "area_pixels": 1728
+      }
+    ]
+  }
+}

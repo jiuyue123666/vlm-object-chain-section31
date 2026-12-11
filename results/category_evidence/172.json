@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "bowl",
+    "banana",
+    "apple",
+    "knife"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bowl": "A bowl",
+        "banana": null,
+        "apple": "sliced apples",
+        "knife": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bowl\": \"A bowl\",\n  \"banana\": null,\n  \"apple\": \"sliced apples\",\n  \"knife\": null\n}",
+          "generated_tokens": 33,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bowl": "A glass bowl",
+        "banana": null,
+        "apple": null,
+        "knife": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bowl\": \"A glass bowl\",\n  \"banana\": null,\n  \"apple\": null,\n  \"knife\": null\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "172",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "bowl",
+        "label": "bowl",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "banana",
+        "label": "banana",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "apple",
+        "label": "apple",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "knife",
+        "label": "knife",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

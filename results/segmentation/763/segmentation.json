@@ -1,0 +1,218 @@
+{
+  "input": {
+    "id": "763",
+    "prompts": [
+      "snowmobile",
+      "person",
+      "train car",
+      "snow",
+      "snowboard"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/763.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 16,
+    "count": 16,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "snowmobile",
+        "score": 0.9765625,
+        "box_xyxy": [
+          149,
+          232,
+          403,
+          393
+        ],
+        "area_pixels": 20211
+      },
+      {
+        "id": "2",
+        "prompt": "snow",
+        "score": 0.93359375,
+        "box_xyxy": [
+          0,
+          230,
+          640,
+          426
+        ],
+        "area_pixels": 89141
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.91015625,
+        "box_xyxy": [
+          35,
+          178,
+          71,
+          267
+        ],
+        "area_pixels": 1767
+      },
+      {
+        "id": "4",
+        "prompt": "person",
+        "score": 0.89453125,
+        "box_xyxy": [
+          439,
+          192,
+          462,
+          242
+        ],
+        "area_pixels": 535
+      },
+      {
+        "id": "5",
+        "prompt": "person",
+        "score": 0.890625,
+        "box_xyxy": [
+          196,
+          171,
+          244,
+          267
+        ],
+        "area_pixels": 1985
+      },
+      {
+        "id": "6",
+        "prompt": "person",
+        "score": 0.87109375,
+        "box_xyxy": [
+          579,
+          204,
+          599,
+          247
+        ],
+        "area_pixels": 590
+      },
+      {
+        "id": "7",
+        "prompt": "person",
+        "score": 0.859375,
+        "box_xyxy": [
+          269,
+          184,
+          293,
+          234
+        ],
+        "area_pixels": 841
+      },
+      {
+        "id": "8",
+        "prompt": "person",
+        "score": 0.85546875,
+        "box_xyxy": [
+          511,
+          202,
+          524,
+          232
+        ],
+        "area_pixels": 287
+      },
+      {
+        "id": "9",
+        "prompt": "train car",
+        "score": 0.8359375,
+        "box_xyxy": [
+          0,
+          40,
+          256,
+          252
+        ],
+        "area_pixels": 37434
+      },
+      {
+        "id": "10",
+        "prompt": "person",
+        "score": 0.82421875,
+        "box_xyxy": [
+          479,
+          196,
+          493,
+          231
+        ],
+        "area_pixels": 345
+      },
+      {
+        "id": "11",
+        "prompt": "person",
+        "score": 0.80859375,
+        "box_xyxy": [
+          0,
+          179,
+          28,
+          206
+        ],
+        "area_pixels": 503
+      },
+      {
+        "id": "12",
+        "prompt": "person",
+        "score": 0.78125,
+        "box_xyxy": [
+          547,
+          199,
+          560,
+          234
+        ],
+        "area_pixels": 313
+      },
+      {
+        "id": "13",
+        "prompt": "train car",
+        "score": 0.76953125,
+        "box_xyxy": [
+          253,
+          98,
+          461,
+          242
+        ],
+        "area_pixels": 19822
+      },
+      {
+        "id": "14",
+        "prompt": "train car",
+        "score": 0.75,
+        "box_xyxy": [
+          461,
+          152,
+          532,
+          231
+        ],
+        "area_pixels": 3965
+      },
+      {
+        "id": "15",
+        "prompt": "person",
+        "score": 0.68359375,
+        "box_xyxy": [
+          225,
+          182,
+          239,
+          231
+        ],
+        "area_pixels": 476
+      },
+      {
+        "id": "16",
+        "prompt": "train car",
+        "score": 0.66015625,
+        "box_xyxy": [
+          525,
+          170,
+          615,
+          221
+        ],
+        "area_pixels": 2517
+      }
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "laptop",
+    "cup",
+    "desk",
+    "drawer",
+    "lamp",
+    "certificate",
+    "headphones",
+    "camera"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "laptop": "laptop",
+        "cup": null,
+        "desk": "cluttered desk",
+        "drawer": null,
+        "lamp": null,
+        "certificate": null,
+        "headphones": "headphones",
+        "camera": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"laptop\": \"laptop\",\n  \"cup\": null,\n  \"desk\": \"cluttered desk\",\n  \"drawer\": null,\n  \"lamp\": null,\n  \"certificate\": null,\n  \"headphones\": \"headphones\",\n  \"camera\": null\n}",
+          "generated_tokens": 61,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "laptop": "laptop",
+        "cup": null,
+        "desk": "cluttered desk",
+        "drawer": null,
+        "lamp": "lamp",
+        "certificate": null,
+        "headphones": null,
+        "camera": "camera"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"laptop\": \"laptop\",\n  \"cup\": null,\n  \"desk\": \"cluttered desk\",\n  \"drawer\": null,\n  \"lamp\": \"lamp\",\n  \"certificate\": null,\n  \"headphones\": null,\n  \"camera\": \"camera\"\n}",
+          "generated_tokens": 61,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "325",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "laptop",
+        "label": "laptop",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cup",
+        "label": "cup",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "desk",
+        "label": "desk",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "drawer",
+        "label": "drawer",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "certificate",
+        "label": "certificate",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "headphones",
+        "label": "headphones",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "camera",
+        "label": "camera",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

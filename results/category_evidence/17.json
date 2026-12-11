@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "baseball bat"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A young boy in a baseball uniform",
+        "baseball bat": "a bat"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\": \"A young boy in a baseball uniform\", \"baseball bat\": \"a bat\"}",
+          "generated_tokens": 22,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A young baseball player",
+        "baseball bat": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"A young baseball player\", \"baseball bat\":null}",
+          "generated_tokens": 16,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "17",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "baseball bat",
+        "label": "baseball bat",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

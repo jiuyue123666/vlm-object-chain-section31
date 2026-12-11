@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "sign",
+    "pole",
+    "building",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sign": "street signs",
+        "pole": null,
+        "building": null,
+        "tree": "tree"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sign\": \"street signs\",\n  \"pole\": null,\n  \"building\": null,\n  \"tree\": \"tree\"\n}",
+          "generated_tokens": 30,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sign": "\"Cotteridge\" and \"Cotteridge Road\" written on it.",
+        "pole": null,
+        "building": null,
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\"sign\":\"\\\"Cotteridge\\\" and \\\"Cotteridge Road\\\" written on it.\",\"pole\":null,\"building\":null,\"tree\":null}",
+          "generated_tokens": 34,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "914",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

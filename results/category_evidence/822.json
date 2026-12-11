@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "skateboard",
+    "concrete",
+    "railing",
+    "scooter"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "skateboard": "skateboards",
+        "concrete": null,
+        "railing": null,
+        "scooter": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"skateboard\": \"skateboards\",\n  \"concrete\": null,\n  \"railing\": null,\n  \"scooter\": null\n}",
+          "generated_tokens": 36,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "skateboard": "skateboards",
+        "concrete": null,
+        "railing": null,
+        "scooter": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"skateboard\": \"skateboards\",\n  \"concrete\": null,\n  \"railing\": null,\n  \"scooter\": null\n}",
+          "generated_tokens": 36,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "822",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "skateboard",
+        "label": "skateboard",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "concrete",
+        "label": "concrete",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "railing",
+        "label": "railing",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "scooter",
+        "label": "scooter",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

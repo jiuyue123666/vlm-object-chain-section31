@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "sheep",
+    "hay"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "girl",
+        "sheep": "sheep",
+        "hay": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"girl\",\"sheep\":\"sheep\",\"hay\":null}",
+          "generated_tokens": 16,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "sheep": "a sheep",
+        "hay": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"sheep\": \"a sheep\",\n  \"hay\": null\n}",
+          "generated_tokens": 26,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "77",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sheep",
+        "label": "sheep",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "hay",
+        "label": "hay",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

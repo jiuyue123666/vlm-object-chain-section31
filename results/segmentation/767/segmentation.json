@@ -1,0 +1,197 @@
+{
+  "input": {
+    "id": "767",
+    "prompts": [
+      "parking meter",
+      "pole",
+      "ring",
+      "sidewalk",
+      "street",
+      "building",
+      "window",
+      "sign"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/767.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 15,
+    "count": 14,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "parking meter",
+        "score": 0.89453125,
+        "box_xyxy": [
+          171,
+          40,
+          241,
+          234
+        ],
+        "area_pixels": 9882
+      },
+      {
+        "id": "2",
+        "prompt": "street",
+        "score": 0.85546875,
+        "box_xyxy": [
+          0,
+          329,
+          480,
+          526
+        ],
+        "area_pixels": 76278
+      },
+      {
+        "id": "3",
+        "prompt": "parking meter",
+        "score": 0.83203125,
+        "box_xyxy": [
+          92,
+          35,
+          166,
+          263
+        ],
+        "area_pixels": 10243
+      },
+      {
+        "id": "4",
+        "prompt": "building",
+        "score": 0.83203125,
+        "box_xyxy": [
+          0,
+          0,
+          480,
+          289
+        ],
+        "area_pixels": 96099
+      },
+      {
+        "id": "5",
+        "prompt": "pole",
+        "score": 0.796875,
+        "box_xyxy": [
+          150,
+          267,
+          182,
+          607
+        ],
+        "area_pixels": 9338
+      },
+      {
+        "id": "6",
+        "prompt": "sign",
+        "score": 0.765625,
+        "box_xyxy": [
+          229,
+          23,
+          394,
+          267
+        ],
+        "area_pixels": 34517
+      },
+      {
+        "id": "7",
+        "prompt": "window",
+        "score": 0.76171875,
+        "box_xyxy": [
+          0,
+          3,
+          178,
+          259
+        ],
+        "area_pixels": 30151
+      },
+      {
+        "id": "8",
+        "prompt": "parking meter",
+        "score": 0.72265625,
+        "box_xyxy": [
+          71,
+          236,
+          82,
+          270
+        ],
+        "area_pixels": 283
+      },
+      {
+        "id": "9",
+        "prompt": "parking meter",
+        "score": 0.71484375,
+        "box_xyxy": [
+          83,
+          236,
+          94,
+          271
+        ],
+        "area_pixels": 276
+      },
+      {
+        "id": "10",
+        "prompt": "window",
+        "score": 0.71484375,
+        "box_xyxy": [
+          444,
+          37,
+          480,
+          255
+        ],
+        "area_pixels": 7142
+      },
+      {
+        "id": "11",
+        "prompt": "sidewalk",
+        "score": 0.69921875,
+        "box_xyxy": [
+          0,
+          309,
+          480,
+          340
+        ],
+        "area_pixels": 6415
+      },
+      {
+        "id": "12",
+        "prompt": "sidewalk",
+        "score": 0.68359375,
+        "box_xyxy": [
+          0,
+          310,
+          480,
+          640
+        ],
+        "area_pixels": 54546
+      },
+      {
+        "id": "13",
+        "prompt": "sidewalk",
+        "score": 0.6796875,
+        "box_xyxy": [
+          0,
+          522,
+          480,
+          640
+        ],
+        "area_pixels": 43928
+      },
+      {
+        "id": "14",
+        "prompt": "pole",
+        "score": 0.5625,
+        "box_xyxy": [
+          75,
+          264,
+          84,
+          323
+        ],
+        "area_pixels": 289
+      }
+    ]
+  }
+}

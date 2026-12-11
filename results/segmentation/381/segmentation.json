@@ -1,0 +1,134 @@
+{
+  "input": {
+    "id": "381",
+    "prompts": [
+      "horse",
+      "person",
+      "tree",
+      "sky",
+      "field"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/381.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 369,
+    "candidates": 9,
+    "count": 9,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "horse",
+        "score": 0.9609375,
+        "box_xyxy": [
+          338,
+          230,
+          458,
+          313
+        ],
+        "area_pixels": 3274
+      },
+      {
+        "id": "2",
+        "prompt": "sky",
+        "score": 0.9609375,
+        "box_xyxy": [
+          0,
+          0,
+          630,
+          210
+        ],
+        "area_pixels": 92450
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.890625,
+        "box_xyxy": [
+          382,
+          211,
+          408,
+          286
+        ],
+        "area_pixels": 835
+      },
+      {
+        "id": "4",
+        "prompt": "tree",
+        "score": 0.71875,
+        "box_xyxy": [
+          585,
+          0,
+          640,
+          171
+        ],
+        "area_pixels": 6625
+      },
+      {
+        "id": "5",
+        "prompt": "tree",
+        "score": 0.60546875,
+        "box_xyxy": [
+          463,
+          158,
+          625,
+          369
+        ],
+        "area_pixels": 24863
+      },
+      {
+        "id": "6",
+        "prompt": "tree",
+        "score": 0.5546875,
+        "box_xyxy": [
+          48,
+          124,
+          309,
+          368
+        ],
+        "area_pixels": 45460
+      },
+      {
+        "id": "7",
+        "prompt": "field",
+        "score": 0.53515625,
+        "box_xyxy": [
+          45,
+          193,
+          638,
+          369
+        ],
+        "area_pixels": 19672
+      },
+      {
+        "id": "8",
+        "prompt": "field",
+        "score": 0.515625,
+        "box_xyxy": [
+          302,
+          191,
+          637,
+          254
+        ],
+        "area_pixels": 5276
+      },
+      {
+        "id": "9",
+        "prompt": "tree",
+        "score": 0.51171875,
+        "box_xyxy": [
+          0,
+          72,
+          89,
+          367
+        ],
+        "area_pixels": 15607
+      }
+    ]
+  }
+}

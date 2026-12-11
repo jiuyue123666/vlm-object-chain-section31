@@ -1,0 +1,106 @@
+{
+  "status": "complete",
+  "categories": [
+    "toilet",
+    "window",
+    "drain",
+    "bucket",
+    "wall",
+    "floor"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "toilet": "squat toilet",
+        "window": "small window",
+        "drain": null,
+        "bucket": null,
+        "wall": "tiled walls",
+        "floor": "floor"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"toilet\": \"squat toilet\",\n  \"window\": \"small window\",\n  \"drain\": null,\n  \"bucket\": null,\n  \"wall\": \"tiled walls\",\n  \"floor\": \"tiled floor\"\n}",
+          "generated_tokens": 52,
+          "hit_token_limit": false,
+          "parse_error": "floor: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"toilet\": \"squat toilet\",\n  \"window\": \"small window\",\n  \"drain\": null,\n  \"bucket\": null,\n  \"wall\": \"tiled walls\",\n  \"floor\": \"tiled floor\"\n}",
+          "generated_tokens": 52,
+          "hit_token_limit": false,
+          "parse_error": "floor: evidence must be copied from the description"
+        }
+      ],
+      "category_attempts": {
+        "floor": [
+          {
+            "text": "```json\n\"floor\"\n```",
+            "generated_tokens": 8,
+            "hit_token_limit": false,
+            "instruction": "Does the description explicitly refer to the requested object category? Accept clear synonyms and subtypes. Ignore quantities. Do not infer the object from a setting, activity, or negated mention. If present, copy one short contiguous phrase from the description that names the object. Return it as a JSON string. If absent, return JSON null. Examples: dog in 'Two puppies play' -> \"puppies\"; dog in 'A park at noon' -> null. Return only the string or null."
+          }
+        ]
+      }
+    },
+    "generated": {
+      "mentions": {
+        "toilet": "a toilet",
+        "window": null,
+        "drain": null,
+        "bucket": "blue bucket",
+        "wall": null,
+        "floor": "plants"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"toilet\": \"a toilet\",\n  \"window\": null,\n  \"drain\": null,\n  \"bucket\": \"blue bucket\",\n  \"wall\": null,\n  \"floor\": \"plants\"\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "651",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "toilet",
+        "label": "toilet",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "drain",
+        "label": "drain",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bucket",
+        "label": "bucket",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "floor",
+        "label": "floor",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

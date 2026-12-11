@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "parrot",
+    "whiteboard",
+    "window",
+    "person",
+    "shelf"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "parrot": "A white cockatoo",
+        "whiteboard": null,
+        "window": "near a window",
+        "person": "a person's hand",
+        "shelf": "bookshelf"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"parrot\": \"A white cockatoo\",\n  \"whiteboard\": null,\n  \"window\": \"near a window\",\n  \"person\": \"a person's hand\",\n  \"shelf\": \"bookshelf\"\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "parrot": "A colorful parrot with a red beak and blue eyes",
+        "whiteboard": null,
+        "window": null,
+        "person": null,
+        "shelf": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"parrot\": \"A colorful parrot with a red beak and blue eyes\",\n  \"whiteboard\": null,\n  \"window\": null,\n  \"person\": null,\n  \"shelf\": null\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "120",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "parrot",
+        "label": "parrot",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "whiteboard",
+        "label": "whiteboard",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "shelf",
+        "label": "shelf",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

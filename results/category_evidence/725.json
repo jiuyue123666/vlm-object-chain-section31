@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "ocean",
+    "wetsuit",
+    "surfboard"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "surfer",
+        "ocean": "ocean",
+        "wetsuit": null,
+        "surfboard": "red surfboard"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"surfer\",\n  \"ocean\": \"ocean\",\n  \"wetsuit\": null,\n  \"surfboard\": \"red surfboard\"\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "ocean": null,
+        "wetsuit": null,
+        "surfboard": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"ocean\": null,\n  \"wetsuit\": null,\n  \"surfboard\": null\n}",
+          "generated_tokens": 33,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "725",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "ocean",
+        "label": "ocean",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "wetsuit",
+        "label": "wetsuit",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "surfboard",
+        "label": "surfboard",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

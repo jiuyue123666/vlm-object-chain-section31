@@ -1,0 +1,233 @@
+{
+  "input": {
+    "id": "337",
+    "prompts": [
+      "clock tower",
+      "christmas tree",
+      "streetlight",
+      "building",
+      "sidewalk",
+      "car",
+      "person",
+      "bench"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/337.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 17,
+    "count": 17,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.87109375,
+        "box_xyxy": [
+          302,
+          339,
+          315,
+          377
+        ],
+        "area_pixels": 323
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.8671875,
+        "box_xyxy": [
+          295,
+          338,
+          304,
+          376
+        ],
+        "area_pixels": 290
+      },
+      {
+        "id": "3",
+        "prompt": "car",
+        "score": 0.8359375,
+        "box_xyxy": [
+          74,
+          343,
+          100,
+          363
+        ],
+        "area_pixels": 403
+      },
+      {
+        "id": "4",
+        "prompt": "person",
+        "score": 0.8203125,
+        "box_xyxy": [
+          490,
+          341,
+          502,
+          389
+        ],
+        "area_pixels": 370
+      },
+      {
+        "id": "5",
+        "prompt": "person",
+        "score": 0.8046875,
+        "box_xyxy": [
+          562,
+          341,
+          574,
+          384
+        ],
+        "area_pixels": 392
+      },
+      {
+        "id": "6",
+        "prompt": "person",
+        "score": 0.796875,
+        "box_xyxy": [
+          598,
+          346,
+          608,
+          384
+        ],
+        "area_pixels": 244
+      },
+      {
+        "id": "7",
+        "prompt": "christmas tree",
+        "score": 0.79296875,
+        "box_xyxy": [
+          389,
+          91,
+          534,
+          354
+        ],
+        "area_pixels": 21552
+      },
+      {
+        "id": "8",
+        "prompt": "person",
+        "score": 0.7890625,
+        "box_xyxy": [
+          631,
+          348,
+          640,
+          388
+        ],
+        "area_pixels": 286
+      },
+      {
+        "id": "9",
+        "prompt": "person",
+        "score": 0.78125,
+        "box_xyxy": [
+          500,
+          344,
+          516,
+          388
+        ],
+        "area_pixels": 536
+      },
+      {
+        "id": "10",
+        "prompt": "clock tower",
+        "score": 0.7734375,
+        "box_xyxy": [
+          282,
+          0,
+          362,
+          377
+        ],
+        "area_pixels": 17712
+      },
+      {
+        "id": "11",
+        "prompt": "person",
+        "score": 0.75,
+        "box_xyxy": [
+          580,
+          345,
+          593,
+          383
+        ],
+        "area_pixels": 352
+      },
+      {
+        "id": "12",
+        "prompt": "car",
+        "score": 0.73828125,
+        "box_xyxy": [
+          93,
+          341,
+          107,
+          357
+        ],
+        "area_pixels": 142
+      },
+      {
+        "id": "13",
+        "prompt": "person",
+        "score": 0.62890625,
+        "box_xyxy": [
+          557,
+          342,
+          565,
+          382
+        ],
+        "area_pixels": 191
+      },
+      {
+        "id": "14",
+        "prompt": "building",
+        "score": 0.6015625,
+        "box_xyxy": [
+          220,
+          34,
+          640,
+          358
+        ],
+        "area_pixels": 57692
+      },
+      {
+        "id": "15",
+        "prompt": "person",
+        "score": 0.59375,
+        "box_xyxy": [
+          587,
+          344,
+          598,
+          384
+        ],
+        "area_pixels": 222
+      },
+      {
+        "id": "16",
+        "prompt": "person",
+        "score": 0.55078125,
+        "box_xyxy": [
+          159,
+          337,
+          164,
+          349
+        ],
+        "area_pixels": 46
+      },
+      {
+        "id": "17",
+        "prompt": "clock tower",
+        "score": 0.5078125,
+        "box_xyxy": [
+          296,
+          0,
+          356,
+          271
+        ],
+        "area_pixels": 9885
+      }
+    ]
+  }
+}

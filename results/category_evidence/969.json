@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "cat",
+    "faucet",
+    "sink",
+    "bottle"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cat": "A cat with blue eyes",
+        "faucet": null,
+        "sink": "white sink",
+        "bottle": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": \"A cat with blue eyes\",\n  \"faucet\": null,\n  \"sink\": \"white sink\",\n  \"bottle\": null\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cat": "An orange and white cat",
+        "faucet": "faucet",
+        "sink": "sink",
+        "bottle": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": \"An orange and white cat\",\n  \"faucet\": \"faucet\",\n  \"sink\": \"sink\",\n  \"bottle\": null\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "969",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "faucet",
+        "label": "faucet",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "bottle",
+        "label": "bottle",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

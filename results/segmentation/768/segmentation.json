@@ -1,0 +1,125 @@
+{
+  "input": {
+    "id": "768",
+    "prompts": [
+      "bat",
+      "home plate",
+      "baseball glove",
+      "helmet",
+      "baseball uniform",
+      "umpire",
+      "catcher",
+      "baseball field"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/768.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 431,
+    "candidates": 9,
+    "count": 8,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "bat",
+        "score": 0.94921875,
+        "box_xyxy": [
+          29,
+          93,
+          112,
+          168
+        ],
+        "area_pixels": 1210
+      },
+      {
+        "id": "2",
+        "prompt": "helmet",
+        "score": 0.9453125,
+        "box_xyxy": [
+          278,
+          45,
+          344,
+          107
+        ],
+        "area_pixels": 2892
+      },
+      {
+        "id": "3",
+        "prompt": "home plate",
+        "score": 0.84375,
+        "box_xyxy": [
+          362,
+          405,
+          461,
+          416
+        ],
+        "area_pixels": 732
+      },
+      {
+        "id": "4",
+        "prompt": "helmet",
+        "score": 0.77734375,
+        "box_xyxy": [
+          0,
+          184,
+          24,
+          246
+        ],
+        "area_pixels": 932
+      },
+      {
+        "id": "5",
+        "prompt": "catcher",
+        "score": 0.75,
+        "box_xyxy": [
+          0,
+          184,
+          71,
+          431
+        ],
+        "area_pixels": 8213
+      },
+      {
+        "id": "6",
+        "prompt": "baseball field",
+        "score": 0.73046875,
+        "box_xyxy": [
+          0,
+          100,
+          640,
+          430
+        ],
+        "area_pixels": 130704
+      },
+      {
+        "id": "7",
+        "prompt": "helmet",
+        "score": 0.6953125,
+        "box_xyxy": [
+          452,
+          0,
+          477,
+          9
+        ],
+        "area_pixels": 203
+      },
+      {
+        "id": "8",
+        "prompt": "umpire",
+        "score": 0.67578125,
+        "box_xyxy": [
+          427,
+          0,
+          511,
+          184
+        ],
+        "area_pixels": 8672
+      }
+    ]
+  }
+}

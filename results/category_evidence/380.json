@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "toilet",
+    "sink",
+    "mirror",
+    "floor",
+    "cabinet",
+    "light",
+    "shower",
+    "wall"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "toilet": null,
+        "sink": null,
+        "mirror": null,
+        "floor": null,
+        "cabinet": "wooden vanity",
+        "light": "skylight",
+        "shower": "glass shower",
+        "wall": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"toilet\": null,\n  \"sink\": null,\n  \"mirror\": null,\n  \"floor\": null,\n  \"cabinet\": \"wooden vanity\",\n  \"light\": \"skylight\",\n  \"shower\": \"glass shower\",\n  \"wall\": null\n}",
+          "generated_tokens": 62,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "toilet": null,
+        "sink": null,
+        "mirror": null,
+        "floor": "marble",
+        "cabinet": null,
+        "light": null,
+        "shower": "glass shower enclosure",
+        "wall": "blue-tiled"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"toilet\": null,\n  \"sink\": null,\n  \"mirror\": null,\n  \"floor\": \"marble\",\n  \"cabinet\": null,\n  \"light\": null,\n  \"shower\": \"glass shower enclosure\",\n  \"wall\": \"blue-tiled\"\n}",
+          "generated_tokens": 62,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "380",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "toilet",
+        "label": "toilet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "mirror",
+        "label": "mirror",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "floor",
+        "label": "floor",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "cabinet",
+        "label": "cabinet",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "light",
+        "label": "light",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "shower",
+        "label": "shower",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

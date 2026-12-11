@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "wine glass",
+    "table",
+    "chair",
+    "window"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "Two people",
+        "wine glass": "wine glasses",
+        "table": null,
+        "chair": null,
+        "window": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"Two people\",\n  \"wine glass\": \"wine glasses\",\n  \"table\": null,\n  \"chair\": null,\n  \"window\": null\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "Two people",
+        "wine glass": "wine glasses",
+        "table": null,
+        "chair": null,
+        "window": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"Two people\",\n  \"wine glass\": \"wine glasses\",\n  \"table\": null,\n  \"chair\": null,\n  \"window\": null\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "426",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "wine glass",
+        "label": "wine glass",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "input": {
+    "id": "538",
+    "prompts": [
+      "laptop",
+      "can",
+      "cup",
+      "plate",
+      "spoon",
+      "knife",
+      "table",
+      "chair"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/538.jpg"
+  },
+  "target": {
+    "width": 500,
+    "height": 375,
+    "candidates": 18,
+    "count": 17,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "laptop",
+        "score": 0.9609375,
+        "box_xyxy": [
+          195,
+          269,
+          380,
+          375
+        ],
+        "area_pixels": 10191
+      },
+      {
+        "id": "2",
+        "prompt": "laptop",
+        "score": 0.9609375,
+        "box_xyxy": [
+          156,
+          155,
+          253,
+          223
+        ],
+        "area_pixels": 3581
+      },
+      {
+        "id": "3",
+        "prompt": "laptop",
+        "score": 0.95703125,
+        "box_xyxy": [
+          0,
+          182,
+          139,
+          314
+        ],
+        "area_pixels": 9039
+      },
+      {
+        "id": "4",
+        "prompt": "laptop",
+        "score": 0.953125,
+        "box_xyxy": [
+          404,
+          241,
+          497,
+          357
+        ],
+        "area_pixels": 6626
+      },
+      {
+        "id": "5",
+        "prompt": "knife",
+        "score": 0.94140625,
+        "box_xyxy": [
+          353,
+          280,
+          406,
+          324
+        ],
+        "area_pixels": 448
+      },
+      {
+        "id": "6",
+        "prompt": "plate",
+        "score": 0.9375,
+        "box_xyxy": [
+          347,
+          283,
+          411,
+          328
+        ],
+        "area_pixels": 1554
+      },
+      {
+        "id": "7",
+        "prompt": "can",
+        "score": 0.9296875,
+        "box_xyxy": [
+          130,
+          260,
+          153,
+          308
+        ],
+        "area_pixels": 977
+      },
+      {
+        "id": "8",
+        "prompt": "can",
+        "score": 0.9296875,
+        "box_xyxy": [
+          106,
+          270,
+          132,
+          320
+        ],
+        "area_pixels": 1128
+      },
+      {
+        "id": "9",
+        "prompt": "cup",
+        "score": 0.9140625,
+        "box_xyxy": [
+          312,
+          263,
+          345,
+          307
+        ],
+        "area_pixels": 1039
+      },
+      {
+        "id": "10",
+        "prompt": "can",
+        "score": 0.8828125,
+        "box_xyxy": [
+          0,
+          171,
+          18,
+          206
+        ],
+        "area_pixels": 519
+      },
+      {
+        "id": "11",
+        "prompt": "laptop",
+        "score": 0.875,
+        "box_xyxy": [
+          253,
+          183,
+          357,
+          281
+        ],
+        "area_pixels": 3768
+      },
+      {
+        "id": "12",
+        "prompt": "chair",
+        "score": 0.8203125,
+        "box_xyxy": [
+          287,
+          137,
+          355,
+          235
+        ],
+        "area_pixels": 1362
+      },
+      {
+        "id": "13",
+        "prompt": "plate",
+        "score": 0.80078125,
+        "box_xyxy": [
+          400,
+          355,
+          479,
+          375
+        ],
+        "area_pixels": 1143
+      },
+      {
+        "id": "14",
+        "prompt": "can",
+        "score": 0.6953125,
+        "box_xyxy": [
+          475,
+          320,
+          500,
+          375
+        ],
+        "area_pixels": 878
+      },
+      {
+        "id": "15",
+        "prompt": "laptop",
+        "score": 0.62109375,
+        "box_xyxy": [
+          125,
+          117,
+          147,
+          135
+        ],
+        "area_pixels": 207
+      },
+      {
+        "id": "16",
+        "prompt": "table",
+        "score": 0.609375,
+        "box_xyxy": [
+          0,
+          254,
+          420,
+          362
+        ],
+        "area_pixels": 4063
+      },
+      {
+        "id": "17",
+        "prompt": "cup",
+        "score": 0.6015625,
+        "box_xyxy": [
+          189,
+          249,
+          228,
+          287
+        ],
+        "area_pixels": 1144
+      }
+    ]
+  }
+}

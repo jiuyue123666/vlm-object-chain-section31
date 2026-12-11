@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "cat",
+    "drawer",
+    "box",
+    "book",
+    "closet"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cat": "calico cat",
+        "drawer": "drawer",
+        "box": null,
+        "book": null,
+        "closet": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": \"calico cat\",\n  \"drawer\": \"drawer\",\n  \"box\": null,\n  \"book\": null,\n  \"closet\": null\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cat": "tortoiseshell cat",
+        "drawer": "drawer",
+        "box": null,
+        "book": null,
+        "closet": null
+      },
+      "attempts": [
+        {
+          "text": "{\"cat\":\"tortoiseshell cat\", \"drawer\":\"drawer\", \"box\":null, \"book\":null, \"closet\":null}",
+          "generated_tokens": 32,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "726",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "drawer",
+        "label": "drawer",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "box",
+        "label": "box",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "book",
+        "label": "book",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "closet",
+        "label": "closet",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

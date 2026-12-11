@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "table",
+    "chair",
+    "ski boot",
+    "ski"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "child",
+        "table": null,
+        "chair": null,
+        "ski boot": "snow boots",
+        "ski": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"child\",\n  \"table\": null,\n  \"chair\": null,\n  \"ski boot\": \"snow boots\",\n  \"ski\": null\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "child",
+        "table": null,
+        "chair": null,
+        "ski boot": null,
+        "ski": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"child\",\n  \"table\": null,\n  \"chair\": null,\n  \"ski boot\": null,\n  \"ski\": null\n}",
+          "generated_tokens": 35,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "486",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "ski boot",
+        "label": "ski boot",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "ski",
+        "label": "ski",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

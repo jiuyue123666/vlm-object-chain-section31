@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "traffic light",
+    "street sign",
+    "cone",
+    "building",
+    "person",
+    "road",
+    "bicycle"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "traffic light": "traffic lights",
+        "street sign": "signs",
+        "cone": null,
+        "building": null,
+        "person": "crowd",
+        "road": null,
+        "bicycle": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"traffic light\": \"traffic lights\",\n  \"street sign\": \"signs\",\n  \"cone\": null,\n  \"building\": null,\n  \"person\": \"crowd\",\n  \"road\": null,\n  \"bicycle\": null\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "traffic light": null,
+        "street sign": "street sign",
+        "cone": null,
+        "building": "building",
+        "person": null,
+        "road": null,
+        "bicycle": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"traffic light\": null,\n  \"street sign\": \"street sign\",\n  \"cone\": null,\n  \"building\": \"building\",\n  \"person\": null,\n  \"road\": null,\n  \"bicycle\": null\n}",
+          "generated_tokens": 51,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "326",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "traffic light",
+        "label": "traffic light",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "street sign",
+        "label": "street sign",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cone",
+        "label": "cone",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "road",
+        "label": "road",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bicycle",
+        "label": "bicycle",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

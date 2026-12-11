@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "keyboard",
+    "monitor",
+    "mouse",
+    "printer",
+    "chair",
+    "ipod",
+    "desk"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "keyboard": null,
+        "monitor": "iMac",
+        "mouse": null,
+        "printer": "printer",
+        "chair": null,
+        "ipod": null,
+        "desk": "desk"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"keyboard\": null,\n  \"monitor\": \"iMac\",\n  \"mouse\": null,\n  \"printer\": \"printer\",\n  \"chair\": null,\n  \"ipod\": null,\n  \"desk\": \"desk\"\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "keyboard": "keyboards",
+        "monitor": "monitors",
+        "mouse": null,
+        "printer": null,
+        "chair": null,
+        "ipod": null,
+        "desk": "desk"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"keyboard\": \"keyboards\",\n  \"monitor\": \"monitors\",\n  \"mouse\": null,\n  \"printer\": null,\n  \"chair\": null,\n  \"ipod\": null,\n  \"desk\": \"desk\"\n}",
+          "generated_tokens": 51,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "836",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "keyboard",
+        "label": "keyboard",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "monitor",
+        "label": "monitor",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "mouse",
+        "label": "mouse",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "printer",
+        "label": "printer",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "ipod",
+        "label": "ipod",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "desk",
+        "label": "desk",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "chair",
+    "car",
+    "table",
+    "umbrella",
+    "potted plant",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "chair": null,
+        "car": null,
+        "table": "tables",
+        "umbrella": "orange umbrellas",
+        "potted plant": "potted plants",
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"chair\": null,\n  \"car\": null,\n  \"table\": \"tables\",\n  \"umbrella\": \"orange umbrellas\",\n  \"potted plant\": \"potted plants\",\n  \"tree\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "chair": null,
+        "car": null,
+        "table": "outdoor café table",
+        "umbrella": null,
+        "potted plant": null,
+        "tree": "lush greenery"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"chair\": null,\n  \"car\": null,\n  \"table\": \"outdoor café table\",\n  \"umbrella\": null,\n  \"potted plant\": null,\n  \"tree\": \"lush greenery\"\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "675",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "umbrella",
+        "label": "umbrella",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "potted plant",
+        "label": "potted plant",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

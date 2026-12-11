@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "chair",
+    "lamp",
+    "couch",
+    "calendar"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A man and woman",
+        "chair": null,
+        "lamp": null,
+        "couch": null,
+        "calendar": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A man and woman\",\n  \"chair\": null,\n  \"lamp\": null,\n  \"couch\": null,\n  \"calendar\": null\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "woman",
+        "chair": null,
+        "lamp": null,
+        "couch": null,
+        "calendar": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"woman\",\n  \"chair\": null,\n  \"lamp\": null,\n  \"couch\": null,\n  \"calendar\": null\n}",
+          "generated_tokens": 35,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "627",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "couch",
+        "label": "couch",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "calendar",
+        "label": "calendar",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

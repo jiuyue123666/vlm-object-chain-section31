@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "stool",
+    "table",
+    "rug",
+    "fridge",
+    "cabinets",
+    "sink",
+    "window"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "stool": "stools",
+        "table": "checkered table",
+        "rug": null,
+        "fridge": null,
+        "cabinets": "cabinets",
+        "sink": null,
+        "window": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"stool\": \"stools\",\n  \"table\": \"checkered table\",\n  \"rug\": null,\n  \"fridge\": null,\n  \"cabinets\": \"cabinets\",\n  \"sink\": null,\n  \"window\": null\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "stool": null,
+        "table": null,
+        "rug": "red carpet",
+        "fridge": null,
+        "cabinets": "cabinets",
+        "sink": null,
+        "window": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"stool\": null,\n  \"table\": null,\n  \"rug\": \"red carpet\",\n  \"fridge\": null,\n  \"cabinets\": \"cabinets\",\n  \"sink\": null,\n  \"window\": null\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "128",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "stool",
+        "label": "stool",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "rug",
+        "label": "rug",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "fridge",
+        "label": "fridge",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cabinets",
+        "label": "cabinets",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "snow",
+    "person",
+    "ski lift",
+    "mountain",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "snow": "snowy slope",
+        "person": "child",
+        "ski lift": "ski lifts",
+        "mountain": "mountains",
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"snow\": \"snowy slope\",\n  \"person\": \"child\",\n  \"ski lift\": \"ski lifts\",\n  \"mountain\": \"mountains\",\n  \"tree\": null\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "snow": "snowy",
+        "person": "A person in a red jacket",
+        "ski lift": null,
+        "mountain": null,
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"snow\": \"snowy\",\n  \"person\": \"A person in a red jacket\",\n  \"ski lift\": null,\n  \"mountain\": null,\n  \"tree\": null\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "583",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "snow",
+        "label": "snow",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "ski lift",
+        "label": "ski lift",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "mountain",
+        "label": "mountain",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

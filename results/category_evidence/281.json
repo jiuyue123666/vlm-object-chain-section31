@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "train",
+    "people",
+    "platform",
+    "ceiling",
+    "window",
+    "tracks",
+    "sign"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "train": "vintage steam train",
+        "people": "passengers",
+        "platform": null,
+        "ceiling": "glass roof",
+        "window": null,
+        "tracks": null,
+        "sign": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"vintage steam train\",\n  \"people\": \"passengers\",\n  \"platform\": null,\n  \"ceiling\": \"glass roof\",\n  \"window\": null,\n  \"tracks\": null,\n  \"sign\": null\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "train": "vintage steam locomotive",
+        "people": null,
+        "platform": null,
+        "ceiling": null,
+        "window": null,
+        "tracks": null,
+        "sign": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"vintage steam locomotive\",\n  \"people\": null,\n  \"platform\": null,\n  \"ceiling\": null,\n  \"window\": null,\n  \"tracks\": null,\n  \"sign\": null\n}",
+          "generated_tokens": 51,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "281",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "train",
+        "label": "train",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "people",
+        "label": "people",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "platform",
+        "label": "platform",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "ceiling",
+        "label": "ceiling",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tracks",
+        "label": "tracks",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

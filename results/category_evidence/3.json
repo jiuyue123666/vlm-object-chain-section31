@@ -1,0 +1,88 @@
+{
+  "status": "complete",
+  "categories": [
+    "scissors",
+    "bolt",
+    "leaf",
+    "rusty metal block"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "scissors": "Rusty scissors",
+        "bolt": "bolt",
+        "leaf": null,
+        "rusty metal block": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"scissors\": \"Rusty scissors\",\n  \"bolt\": \"bolt\",\n  \"leaf\": null,\n  \"rusty metal block\": \"rusty metal block\"\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false,
+          "parse_error": "rusty metal block: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"scissors\": \"Rusty scissors\",\n  \"bolt\": \"bolt\",\n  \"leaf\": null,\n  \"rusty metal block\": \"rusty metal block\"\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false,
+          "parse_error": "rusty metal block: evidence must be copied from the description"
+        }
+      ],
+      "category_attempts": {
+        "rusty metal block": [
+          {
+            "text": "null",
+            "generated_tokens": 2,
+            "hit_token_limit": false,
+            "instruction": "Does the description explicitly refer to the requested object category? Accept clear synonyms and subtypes. Ignore quantities. Do not infer the object from a setting, activity, or negated mention. If present, copy one short contiguous phrase from the description that names the object. Return it as a JSON string. If absent, return JSON null. Examples: dog in 'Two puppies play' -> \"puppies\"; dog in 'A park at noon' -> null. Return only the string or null."
+          }
+        ]
+      }
+    },
+    "generated": {
+      "mentions": {
+        "scissors": null,
+        "bolt": null,
+        "leaf": null,
+        "rusty metal block": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"scissors\": null,\n  \"bolt\": null,\n  \"leaf\": null,\n  \"rusty metal block\": null\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "3",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "scissors",
+        "label": "scissors",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bolt",
+        "label": "bolt",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "leaf",
+        "label": "leaf",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "rusty metal block",
+        "label": "rusty metal block",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

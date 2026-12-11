@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "bench",
+    "skateboard",
+    "car",
+    "pole"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A person",
+        "bench": "a bench",
+        "skateboard": "skateboards",
+        "car": "parked cars",
+        "pole": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"bench\": \"a bench\",\n  \"skateboard\": \"skateboards\",\n  \"car\": \"parked cars\",\n  \"pole\": null\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": null,
+        "bench": null,
+        "skateboard": null,
+        "car": "cars",
+        "pole": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": null,\n  \"bench\": null,\n  \"skateboard\": null,\n  \"car\": \"cars\",\n  \"pole\": null\n}",
+          "generated_tokens": 36,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "264",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bench",
+        "label": "bench",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "skateboard",
+        "label": "skateboard",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

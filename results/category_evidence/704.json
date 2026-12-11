@@ -1,0 +1,78 @@
+{
+  "status": "complete",
+  "categories": [
+    "street sign",
+    "graffiti",
+    "lamp post",
+    "wall"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "street sign": "\"One Way\"",
+        "graffiti": null,
+        "lamp post": null,
+        "wall": "A concrete wall"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"street sign\": \"\\\"One Way\\\"\",\n  \"graffiti\": \"null\",\n  \"lamp post\": \"null\",\n  \"wall\": \"A concrete wall\"\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false,
+          "parse_error": "graffiti: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"street sign\": \"\\\"One Way\\\"\",\n  \"graffiti\": \"null\",\n  \"lamp post\": \"null\",\n  \"wall\": \"A concrete wall\"\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false,
+          "parse_error": "graffiti: evidence must be copied from the description"
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "street sign": null,
+        "graffiti": "graffiti-covered",
+        "lamp post": null,
+        "wall": "wall"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"street sign\": null,\n  \"graffiti\": \"graffiti-covered\",\n  \"lamp post\": null,\n  \"wall\": \"wall\"\n}",
+          "generated_tokens": 36,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "704",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "street sign",
+        "label": "street sign",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "graffiti",
+        "label": "graffiti",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "lamp post",
+        "label": "lamp post",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

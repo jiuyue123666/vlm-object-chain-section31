@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "street sign",
+    "pole",
+    "building",
+    "window"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "street sign": "Mount Pleasant Road",
+        "pole": "a pole",
+        "building": null,
+        "window": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"street sign\": \"Mount Pleasant Road\",\n  \"pole\": \"a pole\",\n  \"building\": null,\n  \"window\": null\n}",
+          "generated_tokens": 33,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "street sign": "Pleasant Avenue",
+        "pole": null,
+        "building": null,
+        "window": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"street sign\": \"Pleasant Avenue\",\n  \"pole\": null,\n  \"building\": null,\n  \"window\": null\n}",
+          "generated_tokens": 32,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "496",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "street sign",
+        "label": "street sign",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

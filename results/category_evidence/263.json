@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "cat",
+    "pumpkin",
+    "hay",
+    "bench",
+    "corn",
+    "squash"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cat": "fluffy cat",
+        "pumpkin": "pumpkins",
+        "hay": "hay",
+        "bench": null,
+        "corn": null,
+        "squash": "gourds"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": \"fluffy cat\",\n  \"pumpkin\": \"pumpkins\",\n  \"hay\": \"hay\",\n  \"bench\": null,\n  \"corn\": null,\n  \"squash\": \"gourds\"\n}",
+          "generated_tokens": 52,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cat": "A cat lounges",
+        "pumpkin": "pumpkins",
+        "hay": null,
+        "bench": null,
+        "corn": null,
+        "squash": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cat\": \"A cat lounges\",\n  \"pumpkin\": \"pumpkins\",\n  \"hay\": null,\n  \"bench\": null,\n  \"corn\": null,\n  \"squash\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "263",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pumpkin",
+        "label": "pumpkin",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "hay",
+        "label": "hay",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bench",
+        "label": "bench",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "corn",
+        "label": "corn",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "squash",
+        "label": "squash",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

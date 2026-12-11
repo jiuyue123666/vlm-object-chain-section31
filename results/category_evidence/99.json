@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "cow",
+    "water barrel",
+    "motorcycle",
+    "tarp"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cow": "A cow",
+        "water barrel": "blue barrel",
+        "motorcycle": "motorcycle",
+        "tarp": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cow\": \"A cow\",\n  \"water barrel\": \"blue barrel\",\n  \"motorcycle\": \"motorcycle\",\n  \"tarp\": null\n}",
+          "generated_tokens": 36,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cow": null,
+        "water barrel": null,
+        "motorcycle": null,
+        "tarp": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"cow\": null,\n  \"water barrel\": null,\n  \"motorcycle\": null,\n  \"tarp\": null\n}",
+          "generated_tokens": 30,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "99",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "cow",
+        "label": "cow",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "water barrel",
+        "label": "water barrel",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "motorcycle",
+        "label": "motorcycle",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tarp",
+        "label": "tarp",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

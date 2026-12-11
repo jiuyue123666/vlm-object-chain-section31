@@ -1,0 +1,160 @@
+{
+  "input": {
+    "id": "112",
+    "prompts": [
+      "toilet",
+      "sink",
+      "mirror",
+      "towel",
+      "toilet brush",
+      "toilet paper",
+      "soap dispenser"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/112.jpg"
+  },
+  "target": {
+    "width": 500,
+    "height": 334,
+    "candidates": 11,
+    "count": 11,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "toilet",
+        "score": 0.96875,
+        "box_xyxy": [
+          45,
+          96,
+          155,
+          323
+        ],
+        "area_pixels": 17272
+      },
+      {
+        "id": "2",
+        "prompt": "sink",
+        "score": 0.95703125,
+        "box_xyxy": [
+          374,
+          108,
+          466,
+          147
+        ],
+        "area_pixels": 2633
+      },
+      {
+        "id": "3",
+        "prompt": "mirror",
+        "score": 0.9296875,
+        "box_xyxy": [
+          316,
+          0,
+          473,
+          34
+        ],
+        "area_pixels": 5000
+      },
+      {
+        "id": "4",
+        "prompt": "soap dispenser",
+        "score": 0.79296875,
+        "box_xyxy": [
+          369,
+          58,
+          390,
+          98
+        ],
+        "area_pixels": 617
+      },
+      {
+        "id": "5",
+        "prompt": "toilet paper",
+        "score": 0.70703125,
+        "box_xyxy": [
+          451,
+          269,
+          482,
+          298
+        ],
+        "area_pixels": 655
+      },
+      {
+        "id": "6",
+        "prompt": "toilet paper",
+        "score": 0.6796875,
+        "box_xyxy": [
+          456,
+          210,
+          486,
+          243
+        ],
+        "area_pixels": 763
+      },
+      {
+        "id": "7",
+        "prompt": "toilet brush",
+        "score": 0.671875,
+        "box_xyxy": [
+          28,
+          181,
+          56,
+          249
+        ],
+        "area_pixels": 993
+      },
+      {
+        "id": "8",
+        "prompt": "toilet paper",
+        "score": 0.671875,
+        "box_xyxy": [
+          457,
+          241,
+          486,
+          273
+        ],
+        "area_pixels": 719
+      },
+      {
+        "id": "9",
+        "prompt": "toilet paper",
+        "score": 0.66796875,
+        "box_xyxy": [
+          434,
+          232,
+          449,
+          263
+        ],
+        "area_pixels": 286
+      },
+      {
+        "id": "10",
+        "prompt": "toilet paper",
+        "score": 0.6484375,
+        "box_xyxy": [
+          444,
+          249,
+          458,
+          278
+        ],
+        "area_pixels": 303
+      },
+      {
+        "id": "11",
+        "prompt": "toilet paper",
+        "score": 0.6015625,
+        "box_xyxy": [
+          445,
+          225,
+          461,
+          252
+        ],
+        "area_pixels": 293
+      }
+    ]
+  }
+}

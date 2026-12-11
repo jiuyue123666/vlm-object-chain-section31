@@ -1,0 +1,87 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "skateboard",
+    "hat",
+    "knee pad",
+    "helmet"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "skateboarders",
+        "skateboard": null,
+        "hat": null,
+        "knee pad": "knee pads",
+        "helmet": "helmet"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"skateboarders\",\n  \"skateboard\": null,\n  \"hat\": null,\n  \"knee pad\": \"knee pads\",\n  \"helmet\": \"helmet\"\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "skateboarder",
+        "skateboard": null,
+        "hat": null,
+        "knee pad": null,
+        "helmet": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"skateboarder\",\n  \"skateboard\": \"null\",\n  \"hat\": \"null\",\n  \"knee pad\": \"null\",\n  \"helmet\": \"null\"\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false,
+          "parse_error": "skateboard: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"person\": \"skateboarder\",\n  \"skateboard\": \"null\",\n  \"hat\": \"null\",\n  \"knee pad\": \"null\",\n  \"helmet\": \"null\"\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false,
+          "parse_error": "skateboard: evidence must be copied from the description"
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "602",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "skateboard",
+        "label": "skateboard",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "hat",
+        "label": "hat",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "knee pad",
+        "label": "knee pad",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "helmet",
+        "label": "helmet",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "toilet",
+    "bathtub",
+    "basket",
+    "shower",
+    "floor",
+    "window"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "toilet": null,
+        "bathtub": "large bathtub",
+        "basket": null,
+        "shower": "outdoor shower",
+        "floor": null,
+        "window": "natural light"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"toilet\": null,\n  \"bathtub\": \"large bathtub\",\n  \"basket\": null,\n  \"shower\": \"outdoor shower\",\n  \"floor\": null,\n  \"window\": \"natural light\"\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "toilet": null,
+        "bathtub": null,
+        "basket": null,
+        "shower": null,
+        "floor": null,
+        "window": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"toilet\": null,\n  \"bathtub\": null,\n  \"basket\": null,\n  \"shower\": null,\n  \"floor\": null,\n  \"window\": null\n}",
+          "generated_tokens": 42,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "271",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "toilet",
+        "label": "toilet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bathtub",
+        "label": "bathtub",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "basket",
+        "label": "basket",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "shower",
+        "label": "shower",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "floor",
+        "label": "floor",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

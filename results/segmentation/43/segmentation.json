@@ -1,0 +1,60 @@
+{
+  "input": {
+    "id": "43",
+    "prompts": [
+      "person",
+      "pizza",
+      "chair"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/43.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 426,
+    "candidates": 3,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.97265625,
+        "box_xyxy": [
+          51,
+          0,
+          621,
+          426
+        ],
+        "area_pixels": 120353
+      },
+      {
+        "id": "2",
+        "prompt": "pizza",
+        "score": 0.93359375,
+        "box_xyxy": [
+          131,
+          267,
+          351,
+          384
+        ],
+        "area_pixels": 13421
+      },
+      {
+        "id": "3",
+        "prompt": "chair",
+        "score": 0.6875,
+        "box_xyxy": [
+          421,
+          182,
+          577,
+          347
+        ],
+        "area_pixels": 12118
+      }
+    ]
+  }
+}

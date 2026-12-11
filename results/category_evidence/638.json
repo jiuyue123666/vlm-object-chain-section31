@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "baseball cap",
+    "baseball bat",
+    "helmet",
+    "baseball"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A young baseball player",
+        "baseball cap": null,
+        "baseball bat": null,
+        "helmet": null,
+        "baseball": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A young baseball player\",\n  \"baseball cap\": null,\n  \"baseball bat\": null,\n  \"helmet\": null,\n  \"baseball\": null\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "baseball cap": null,
+        "baseball bat": null,
+        "helmet": null,
+        "baseball": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"baseball cap\": null,\n  \"baseball bat\": null,\n  \"helmet\": null,\n  \"baseball\": null\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "638",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "baseball cap",
+        "label": "baseball cap",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "baseball bat",
+        "label": "baseball bat",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "helmet",
+        "label": "helmet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "baseball",
+        "label": "baseball",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

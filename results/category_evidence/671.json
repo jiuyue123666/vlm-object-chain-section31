@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "kitchen",
+    "counter",
+    "bottles",
+    "wall",
+    "sink",
+    "utensils",
+    "stove"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "chef",
+        "kitchen": "commercial kitchen",
+        "counter": null,
+        "bottles": null,
+        "wall": null,
+        "sink": null,
+        "utensils": "various cooking equipment and utensils",
+        "stove": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"chef\",\n  \"kitchen\": \"commercial kitchen\",\n  \"counter\": null,\n  \"bottles\": null,\n  \"wall\": null,\n  \"sink\": null,\n  \"utensils\": \"various cooking equipment and utensils\",\n  \"stove\": null\n}",
+          "generated_tokens": 67,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "customers",
+        "kitchen": "A bustling restaurant kitchen",
+        "counter": null,
+        "bottles": null,
+        "wall": null,
+        "sink": null,
+        "utensils": null,
+        "stove": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"customers\",\n  \"kitchen\": \"A bustling restaurant kitchen\",\n  \"counter\": null,\n  \"bottles\": null,\n  \"wall\": null,\n  \"sink\": null,\n  \"utensils\": null,\n  \"stove\": null\n}",
+          "generated_tokens": 62,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "671",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "kitchen",
+        "label": "kitchen",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "counter",
+        "label": "counter",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bottles",
+        "label": "bottles",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sink",
+        "label": "sink",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "utensils",
+        "label": "utensils",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "stove",
+        "label": "stove",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

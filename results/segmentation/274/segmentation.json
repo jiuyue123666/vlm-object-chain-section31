@@ -1,0 +1,161 @@
+{
+  "input": {
+    "id": "274",
+    "prompts": [
+      "person",
+      "laptop",
+      "couch",
+      "coffee table",
+      "remote control",
+      "chair",
+      "stool",
+      "book"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/274.jpg"
+  },
+  "target": {
+    "width": 500,
+    "height": 375,
+    "candidates": 13,
+    "count": 11,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.96875,
+        "box_xyxy": [
+          15,
+          126,
+          269,
+          332
+        ],
+        "area_pixels": 31675
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.9453125,
+        "box_xyxy": [
+          171,
+          24,
+          351,
+          143
+        ],
+        "area_pixels": 7871
+      },
+      {
+        "id": "3",
+        "prompt": "laptop",
+        "score": 0.9375,
+        "box_xyxy": [
+          236,
+          229,
+          345,
+          316
+        ],
+        "area_pixels": 5655
+      },
+      {
+        "id": "4",
+        "prompt": "person",
+        "score": 0.921875,
+        "box_xyxy": [
+          210,
+          122,
+          412,
+          212
+        ],
+        "area_pixels": 6926
+      },
+      {
+        "id": "5",
+        "prompt": "stool",
+        "score": 0.91796875,
+        "box_xyxy": [
+          124,
+          0,
+          227,
+          58
+        ],
+        "area_pixels": 2140
+      },
+      {
+        "id": "6",
+        "prompt": "stool",
+        "score": 0.91015625,
+        "box_xyxy": [
+          184,
+          15,
+          264,
+          100
+        ],
+        "area_pixels": 1815
+      },
+      {
+        "id": "7",
+        "prompt": "person",
+        "score": 0.90625,
+        "box_xyxy": [
+          228,
+          0,
+          331,
+          86
+        ],
+        "area_pixels": 2610
+      },
+      {
+        "id": "8",
+        "prompt": "couch",
+        "score": 0.890625,
+        "box_xyxy": [
+          314,
+          278,
+          500,
+          375
+        ],
+        "area_pixels": 10306
+      },
+      {
+        "id": "9",
+        "prompt": "couch",
+        "score": 0.85546875,
+        "box_xyxy": [
+          242,
+          100,
+          418,
+          248
+        ],
+        "area_pixels": 6840
+      },
+      {
+        "id": "10",
+        "prompt": "laptop",
+        "score": 0.7890625,
+        "box_xyxy": [
+          292,
+          100,
+          328,
+          170
+        ],
+        "area_pixels": 1331
+      },
+      {
+        "id": "11",
+        "prompt": "coffee table",
+        "score": 0.76171875,
+        "box_xyxy": [
+          219,
+          185,
+          318,
+          375
+        ],
+        "area_pixels": 6082
+      }
+    ]
+  }
+}

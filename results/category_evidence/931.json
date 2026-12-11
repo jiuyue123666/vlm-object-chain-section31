@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "donut",
+    "table",
+    "paper wrapper"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "donut": "glazed donuts",
+        "table": "table",
+        "paper wrapper": "paper"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"donut\": \"glazed donuts\",\n  \"table\": \"table\",\n  \"paper wrapper\": \"paper\"\n}",
+          "generated_tokens": 29,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "donut": "A donut",
+        "table": null,
+        "paper wrapper": "crumpled piece of paper"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"donut\": \"A donut\",\n  \"table\": null,\n  \"paper wrapper\": \"crumpled piece of paper\"\n}",
+          "generated_tokens": 32,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "931",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "donut",
+        "label": "donut",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "paper wrapper",
+        "label": "paper wrapper",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

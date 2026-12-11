@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "bento box",
+    "rice",
+    "figurine",
+    "broccoli",
+    "meat",
+    "carrot"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bento box": "A bento box",
+        "rice": "rice",
+        "figurine": null,
+        "broccoli": "broccoli",
+        "meat": "meat",
+        "carrot": "carrot"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bento box\": \"A bento box\",\n  \"rice\": \"rice\",\n  \"figurine\": null,\n  \"broccoli\": \"broccoli\",\n  \"meat\": \"meat\",\n  \"carrot\": \"carrot\"\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bento box": "A colorful bento box",
+        "rice": null,
+        "figurine": "a small plush toy",
+        "broccoli": null,
+        "meat": null,
+        "carrot": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bento box\": \"A colorful bento box\",\n  \"rice\": null,\n  \"figurine\": \"a small plush toy\",\n  \"broccoli\": null,\n  \"meat\": null,\n  \"carrot\": null\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "222",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bento box",
+        "label": "bento box",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "rice",
+        "label": "rice",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "figurine",
+        "label": "figurine",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "broccoli",
+        "label": "broccoli",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "meat",
+        "label": "meat",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "carrot",
+        "label": "carrot",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

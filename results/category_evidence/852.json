@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "laptop"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "laptop": "A silver Apple laptop"
+      },
+      "attempts": [
+        {
+          "text": "{\"laptop\":\"A silver Apple laptop\"}",
+          "generated_tokens": 10,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "laptop": null
+      },
+      "attempts": [
+        {
+          "text": "{\"laptop\":null}",
+          "generated_tokens": 7,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "852",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "laptop",
+        "label": "laptop",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

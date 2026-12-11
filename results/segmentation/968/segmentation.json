@@ -1,0 +1,60 @@
+{
+  "input": {
+    "id": "968",
+    "prompts": [
+      "polar bear",
+      "water",
+      "concrete"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/968.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 400,
+    "candidates": 3,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "polar bear",
+        "score": 0.984375,
+        "box_xyxy": [
+          115,
+          21,
+          586,
+          368
+        ],
+        "area_pixels": 110139
+      },
+      {
+        "id": "2",
+        "prompt": "water",
+        "score": 0.93359375,
+        "box_xyxy": [
+          0,
+          305,
+          640,
+          399
+        ],
+        "area_pixels": 39679
+      },
+      {
+        "id": "3",
+        "prompt": "concrete",
+        "score": 0.80078125,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          315
+        ],
+        "area_pixels": 92194
+      }
+    ]
+  }
+}

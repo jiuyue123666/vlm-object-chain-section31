@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "dog",
+    "chair",
+    "rug"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "dog": "black, shaggy dog",
+        "chair": "wooden chair",
+        "rug": "fluffy white rug"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"dog\": \"black, shaggy dog\",\n  \"chair\": \"wooden chair\",\n  \"rug\": \"fluffy white rug\"\n}",
+          "generated_tokens": 34,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "dog": "Two dogs",
+        "chair": null,
+        "rug": null
+      },
+      "attempts": [
+        {
+          "text": "{\"dog\":\"Two dogs\",\"chair\":null,\"rug\":null}",
+          "generated_tokens": 15,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "174",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "dog",
+        "label": "dog",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "rug",
+        "label": "rug",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

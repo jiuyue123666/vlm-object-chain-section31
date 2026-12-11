@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "bottle",
+    "apple",
+    "napkin",
+    "snack bowl",
+    "egg",
+    "cup",
+    "cracker"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bottle": null,
+        "apple": null,
+        "napkin": null,
+        "snack bowl": null,
+        "egg": null,
+        "cup": null,
+        "cracker": "crackers"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bottle\": null,\n  \"apple\": null,\n  \"napkin\": null,\n  \"snack bowl\": null,\n  \"egg\": null,\n  \"cup\": null,\n  \"cracker\": \"crackers\"\n}",
+          "generated_tokens": 52,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bottle": null,
+        "apple": null,
+        "napkin": null,
+        "snack bowl": null,
+        "egg": null,
+        "cup": null,
+        "cracker": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bottle\": null,\n  \"apple\": null,\n  \"napkin\": null,\n  \"snack bowl\": null,\n  \"egg\": null,\n  \"cup\": null,\n  \"cracker\": null\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "393",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bottle",
+        "label": "bottle",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "apple",
+        "label": "apple",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "napkin",
+        "label": "napkin",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "snack bowl",
+        "label": "snack bowl",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "egg",
+        "label": "egg",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cup",
+        "label": "cup",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cracker",
+        "label": "cracker",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

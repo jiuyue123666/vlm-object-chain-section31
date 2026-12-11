@@ -1,0 +1,48 @@
+{
+  "input": {
+    "id": "916",
+    "prompts": [
+      "person",
+      "dog",
+      "seaweed"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/916.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 2,
+    "count": 2,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.92578125,
+        "box_xyxy": [
+          213,
+          219,
+          234,
+          282
+        ],
+        "area_pixels": 764
+      },
+      {
+        "id": "2",
+        "prompt": "dog",
+        "score": 0.84375,
+        "box_xyxy": [
+          194,
+          255,
+          235,
+          280
+        ],
+        "area_pixels": 477
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "train",
+    "trash can",
+    "sign",
+    "building",
+    "sidewalk",
+    "window",
+    "street"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "train": "CSX train",
+        "trash can": null,
+        "sign": null,
+        "building": "historic buildings",
+        "sidewalk": null,
+        "window": null,
+        "street": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"CSX train\",\n  \"trash can\": null,\n  \"sign\": null,\n  \"building\": \"historic buildings\",\n  \"sidewalk\": null,\n  \"window\": null,\n  \"street\": null\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "train": "A train",
+        "trash can": null,
+        "sign": "\"CSX Transportation\"",
+        "building": "a small building",
+        "sidewalk": null,
+        "window": null,
+        "street": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"train\": \"A train\",\n  \"trash can\": null,\n  \"sign\": \"\\\"CSX Transportation\\\"\",\n  \"building\": \"a small building\",\n  \"sidewalk\": null,\n  \"window\": null,\n  \"street\": null\n}",
+          "generated_tokens": 56,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "230",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "train",
+        "label": "train",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "trash can",
+        "label": "trash can",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "street",
+        "label": "street",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "input": {
+    "id": "417",
+    "prompts": [
+      "horse",
+      "rope",
+      "car",
+      "building",
+      "street",
+      "sidewalk",
+      "pole",
+      "sign"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/417.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 19,
+    "count": 19,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "car",
+        "score": 0.94921875,
+        "box_xyxy": [
+          0,
+          105,
+          83,
+          170
+        ],
+        "area_pixels": 4528
+      },
+      {
+        "id": "2",
+        "prompt": "car",
+        "score": 0.9375,
+        "box_xyxy": [
+          290,
+          126,
+          379,
+          166
+        ],
+        "area_pixels": 2668
+      },
+      {
+        "id": "3",
+        "prompt": "car",
+        "score": 0.890625,
+        "box_xyxy": [
+          376,
+          129,
+          423,
+          163
+        ],
+        "area_pixels": 1358
+      },
+      {
+        "id": "4",
+        "prompt": "horse",
+        "score": 0.83203125,
+        "box_xyxy": [
+          189,
+          262,
+          388,
+          640
+        ],
+        "area_pixels": 31350
+      },
+      {
+        "id": "5",
+        "prompt": "car",
+        "score": 0.78125,
+        "box_xyxy": [
+          425,
+          134,
+          462,
+          162
+        ],
+        "area_pixels": 683
+      },
+      {
+        "id": "6",
+        "prompt": "building",
+        "score": 0.78125,
+        "box_xyxy": [
+          70,
+          61,
+          463,
+          165
+        ],
+        "area_pixels": 25139
+      },
+      {
+        "id": "7",
+        "prompt": "sidewalk",
+        "score": 0.74609375,
+        "box_xyxy": [
+          0,
+          252,
+          480,
+          640
+        ],
+        "area_pixels": 105400
+      },
+      {
+        "id": "8",
+        "prompt": "sign",
+        "score": 0.74609375,
+        "box_xyxy": [
+          194,
+          81,
+          219,
+          107
+        ],
+        "area_pixels": 565
+      },
+      {
+        "id": "9",
+        "prompt": "sign",
+        "score": 0.734375,
+        "box_xyxy": [
+          383,
+          52,
+          397,
+          72
+        ],
+        "area_pixels": 234
+      },
+      {
+        "id": "10",
+        "prompt": "pole",
+        "score": 0.6484375,
+        "box_xyxy": [
+          385,
+          70,
+          391,
+          166
+        ],
+        "area_pixels": 374
+      },
+      {
+        "id": "11",
+        "prompt": "building",
+        "score": 0.64453125,
+        "box_xyxy": [
+          410,
+          43,
+          466,
+          81
+        ],
+        "area_pixels": 1332
+      },
+      {
+        "id": "12",
+        "prompt": "street",
+        "score": 0.64453125,
+        "box_xyxy": [
+          0,
+          163,
+          480,
+          416
+        ],
+        "area_pixels": 64583
+      },
+      {
+        "id": "13",
+        "prompt": "pole",
+        "score": 0.640625,
+        "box_xyxy": [
+          3,
+          47,
+          22,
+          108
+        ],
+        "area_pixels": 227
+      },
+      {
+        "id": "14",
+        "prompt": "car",
+        "score": 0.6328125,
+        "box_xyxy": [
+          424,
+          134,
+          443,
+          162
+        ],
+        "area_pixels": 365
+      },
+      {
+        "id": "15",
+        "prompt": "street",
+        "score": 0.6328125,
+        "box_xyxy": [
+          0,
+          166,
+          478,
+          640
+        ],
+        "area_pixels": 166270
+      },
+      {
+        "id": "16",
+        "prompt": "sign",
+        "score": 0.5859375,
+        "box_xyxy": [
+          227,
+          97,
+          243,
+          107
+        ],
+        "area_pixels": 136
+      },
+      {
+        "id": "17",
+        "prompt": "pole",
+        "score": 0.578125,
+        "box_xyxy": [
+          185,
+          0,
+          192,
+          109
+        ],
+        "area_pixels": 559
+      },
+      {
+        "id": "18",
+        "prompt": "pole",
+        "score": 0.515625,
+        "box_xyxy": [
+          5,
+          48,
+          11,
+          108
+        ],
+        "area_pixels": 182
+      },
+      {
+        "id": "19",
+        "prompt": "sign",
+        "score": 0.50390625,
+        "box_xyxy": [
+          182,
+          108,
+          196,
+          121
+        ],
+        "area_pixels": 148
+      }
+    ]
+  }
+}

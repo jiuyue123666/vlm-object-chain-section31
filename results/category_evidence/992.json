@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "lamp post",
+    "road",
+    "traffic light",
+    "building",
+    "stone wall",
+    "tree",
+    "hedge"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "lamp post": null,
+        "road": null,
+        "traffic light": "traffic light",
+        "building": null,
+        "stone wall": null,
+        "tree": "trees",
+        "hedge": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"lamp post\": null,\n  \"road\": null,\n  \"traffic light\": \"traffic light\",\n  \"building\": null,\n  \"stone wall\": null,\n  \"tree\": \"trees\",\n  \"hedge\": null\n}",
+          "generated_tokens": 52,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "lamp post": null,
+        "road": null,
+        "traffic light": "A traffic light",
+        "building": "buildings",
+        "stone wall": null,
+        "tree": null,
+        "hedge": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"lamp post\": null,\n  \"road\": null,\n  \"traffic light\": \"A traffic light\",\n  \"building\": \"buildings\",\n  \"stone wall\": null,\n  \"tree\": null,\n  \"hedge\": null\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "992",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "lamp post",
+        "label": "lamp post",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "road",
+        "label": "road",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "traffic light",
+        "label": "traffic light",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "stone wall",
+        "label": "stone wall",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "hedge",
+        "label": "hedge",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

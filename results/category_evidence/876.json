@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "flag"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "Three men in suits",
+        "flag": "flags"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"Three men in suits\",\"flag\":\"flags\"}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "people",
+        "flag": "flags"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"people\",\n  \"flag\": \"flags\"\n}",
+          "generated_tokens": 17,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "876",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "flag",
+        "label": "flag",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

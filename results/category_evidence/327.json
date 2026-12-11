@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "clock",
+    "sign"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "clock": "A row of clocks",
+        "sign": null
+      },
+      "attempts": [
+        {
+          "text": "{\"clock\": \"A row of clocks\", \"sign\": null}",
+          "generated_tokens": 15,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "clock": "clocks",
+        "sign": "blue sign"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"clock\": \"clocks\",\n  \"sign\": \"blue sign\"\n}",
+          "generated_tokens": 19,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "327",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "clock",
+        "label": "clock",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

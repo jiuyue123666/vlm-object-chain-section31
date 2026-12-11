@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "pillow",
+    "bed",
+    "quilt",
+    "wall",
+    "door",
+    "picture",
+    "nightstand"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "pillow": "orange pillows",
+        "bed": "bed",
+        "quilt": "colorful patchwork quilt",
+        "wall": null,
+        "door": null,
+        "picture": null,
+        "nightstand": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"pillow\": \"orange pillows\",\n  \"bed\": \"bed\",\n  \"quilt\": \"colorful patchwork quilt\",\n  \"wall\": null,\n  \"door\": null,\n  \"picture\": null,\n  \"nightstand\": null\n}",
+          "generated_tokens": 56,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "pillow": null,
+        "bed": "A bed",
+        "quilt": "a quilt featuring a whimsical design of two figures wearing striped skirts and red leggings.",
+        "wall": null,
+        "door": null,
+        "picture": null,
+        "nightstand": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"pillow\": null,\n  \"bed\": \"A bed\",\n  \"quilt\": \"a quilt featuring a whimsical design of two figures wearing striped skirts and red leggings.\",\n  \"wall\": null,\n  \"door\": null,\n  \"picture\": null,\n  \"nightstand\": null\n}",
+          "generated_tokens": 66,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "401",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "pillow",
+        "label": "pillow",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bed",
+        "label": "bed",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "quilt",
+        "label": "quilt",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "picture",
+        "label": "picture",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "nightstand",
+        "label": "nightstand",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

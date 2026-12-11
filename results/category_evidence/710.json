@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "grass",
+    "cow"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "grass": "lush green pasture",
+        "cow": "baby cow"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"grass\": \"lush green pasture\",\n  \"cow\": \"baby cow\"\n}",
+          "generated_tokens": 20,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "grass": null,
+        "cow": null
+      },
+      "attempts": [
+        {
+          "text": "{\"grass\":null,\"cow\":null}",
+          "generated_tokens": 10,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "710",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "cow",
+        "label": "cow",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

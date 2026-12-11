@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "bucket",
+    "mop",
+    "floor",
+    "toilet",
+    "door",
+    "wall"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bucket": "bucket",
+        "mop": null,
+        "floor": null,
+        "toilet": "toilet",
+        "door": null,
+        "wall": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bucket\": \"bucket\",\n  \"mop\": null,\n  \"floor\": null,\n  \"toilet\": \"toilet\",\n  \"door\": null,\n  \"wall\": null\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bucket": "bucket",
+        "mop": null,
+        "floor": "floor",
+        "toilet": "toilet",
+        "door": null,
+        "wall": "tiled walls"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bucket\": \"bucket\",\n  \"mop\": null,\n  \"floor\": \"floor\",\n  \"toilet\": \"toilet\",\n  \"door\": null,\n  \"wall\": \"tiled walls\"\n}",
+          "generated_tokens": 48,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "878",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "bucket",
+        "label": "bucket",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "mop",
+        "label": "mop",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "floor",
+        "label": "floor",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "toilet",
+        "label": "toilet",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "input": {
+    "id": "775",
+    "prompts": [
+      "person",
+      "ski",
+      "water",
+      "grass",
+      "lamps"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/775.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 3,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.93359375,
+        "box_xyxy": [
+          90,
+          284,
+          149,
+          363
+        ],
+        "area_pixels": 2019
+      },
+      {
+        "id": "2",
+        "prompt": "water",
+        "score": 0.92578125,
+        "box_xyxy": [
+          0,
+          92,
+          640,
+          479
+        ],
+        "area_pixels": 215932
+      },
+      {
+        "id": "3",
+        "prompt": "grass",
+        "score": 0.8359375,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          96
+        ],
+        "area_pixels": 58232
+      }
+    ]
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "input": {
+    "id": "35",
+    "prompts": [
+      "pitcher",
+      "candle",
+      "candle holder",
+      "oranges",
+      "ashtray",
+      "table"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/35.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 500,
+    "candidates": 10,
+    "count": 10,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "ashtray",
+        "score": 0.93359375,
+        "box_xyxy": [
+          134,
+          316,
+          283,
+          397
+        ],
+        "area_pixels": 8260
+      },
+      {
+        "id": "2",
+        "prompt": "candle holder",
+        "score": 0.90234375,
+        "box_xyxy": [
+          347,
+          150,
+          460,
+          295
+        ],
+        "area_pixels": 6591
+      },
+      {
+        "id": "3",
+        "prompt": "oranges",
+        "score": 0.8046875,
+        "box_xyxy": [
+          316,
+          275,
+          395,
+          343
+        ],
+        "area_pixels": 4246
+      },
+      {
+        "id": "4",
+        "prompt": "pitcher",
+        "score": 0.76953125,
+        "box_xyxy": [
+          162,
+          105,
+          361,
+          321
+        ],
+        "area_pixels": 23968
+      },
+      {
+        "id": "5",
+        "prompt": "candle",
+        "score": 0.75390625,
+        "box_xyxy": [
+          384,
+          90,
+          404,
+          154
+        ],
+        "area_pixels": 1101
+      },
+      {
+        "id": "6",
+        "prompt": "oranges",
+        "score": 0.7109375,
+        "box_xyxy": [
+          443,
+          254,
+          515,
+          315
+        ],
+        "area_pixels": 3591
+      },
+      {
+        "id": "7",
+        "prompt": "oranges",
+        "score": 0.6953125,
+        "box_xyxy": [
+          94,
+          224,
+          153,
+          283
+        ],
+        "area_pixels": 2818
+      },
+      {
+        "id": "8",
+        "prompt": "table",
+        "score": 0.6875,
+        "box_xyxy": [
+          74,
+          253,
+          574,
+          435
+        ],
+        "area_pixels": 57031
+      },
+      {
+        "id": "9",
+        "prompt": "oranges",
+        "score": 0.6328125,
+        "box_xyxy": [
+          94,
+          200,
+          183,
+          283
+        ],
+        "area_pixels": 4341
+      },
+      {
+        "id": "10",
+        "prompt": "oranges",
+        "score": 0.60546875,
+        "box_xyxy": [
+          133,
+          199,
+          183,
+          248
+        ],
+        "area_pixels": 1454
+      }
+    ]
+  }
+}

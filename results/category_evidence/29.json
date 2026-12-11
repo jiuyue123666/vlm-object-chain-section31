@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "elephant",
+    "grass"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "elephant": "A group of elephants",
+        "grass": null
+      },
+      "attempts": [
+        {
+          "text": "{\"elephant\":\"A group of elephants\",\"grass\":null}",
+          "generated_tokens": 14,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "elephant": "Two elephants",
+        "grass": "lush greenery"
+      },
+      "attempts": [
+        {
+          "text": "{\"elephant\":\"Two elephants\",\"grass\":\"lush greenery\"}",
+          "generated_tokens": 14,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "29",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "elephant",
+        "label": "elephant",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

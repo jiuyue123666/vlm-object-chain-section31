@@ -1,0 +1,243 @@
+{
+  "input": {
+    "id": "394",
+    "prompts": [
+      "person",
+      "motorcycle",
+      "helmet",
+      "shirt",
+      "pants",
+      "shoe"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/394.jpg"
+  },
+  "target": {
+    "width": 334,
+    "height": 640,
+    "candidates": 18,
+    "count": 18,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.953125,
+        "box_xyxy": [
+          0,
+          9,
+          316,
+          612
+        ],
+        "area_pixels": 103711
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.93359375,
+        "box_xyxy": [
+          0,
+          0,
+          65,
+          181
+        ],
+        "area_pixels": 7755
+      },
+      {
+        "id": "3",
+        "prompt": "pants",
+        "score": 0.90625,
+        "box_xyxy": [
+          0,
+          325,
+          246,
+          562
+        ],
+        "area_pixels": 29279
+      },
+      {
+        "id": "4",
+        "prompt": "shoe",
+        "score": 0.90234375,
+        "box_xyxy": [
+          125,
+          554,
+          262,
+          612
+        ],
+        "area_pixels": 4870
+      },
+      {
+        "id": "5",
+        "prompt": "person",
+        "score": 0.8828125,
+        "box_xyxy": [
+          220,
+          0,
+          334,
+          289
+        ],
+        "area_pixels": 12973
+      },
+      {
+        "id": "6",
+        "prompt": "helmet",
+        "score": 0.8828125,
+        "box_xyxy": [
+          220,
+          0,
+          319,
+          49
+        ],
+        "area_pixels": 2928
+      },
+      {
+        "id": "7",
+        "prompt": "motorcycle",
+        "score": 0.875,
+        "box_xyxy": [
+          0,
+          147,
+          334,
+          640
+        ],
+        "area_pixels": 65799
+      },
+      {
+        "id": "8",
+        "prompt": "helmet",
+        "score": 0.80859375,
+        "box_xyxy": [
+          110,
+          9,
+          278,
+          161
+        ],
+        "area_pixels": 15082
+      },
+      {
+        "id": "9",
+        "prompt": "pants",
+        "score": 0.78515625,
+        "box_xyxy": [
+          0,
+          127,
+          40,
+          182
+        ],
+        "area_pixels": 1583
+      },
+      {
+        "id": "10",
+        "prompt": "shoe",
+        "score": 0.7265625,
+        "box_xyxy": [
+          233,
+          497,
+          324,
+          574
+        ],
+        "area_pixels": 4531
+      },
+      {
+        "id": "11",
+        "prompt": "motorcycle",
+        "score": 0.68359375,
+        "box_xyxy": [
+          36,
+          28,
+          113,
+          146
+        ],
+        "area_pixels": 3415
+      },
+      {
+        "id": "12",
+        "prompt": "shirt",
+        "score": 0.65234375,
+        "box_xyxy": [
+          0,
+          0,
+          54,
+          129
+        ],
+        "area_pixels": 4459
+      },
+      {
+        "id": "13",
+        "prompt": "shirt",
+        "score": 0.6171875,
+        "box_xyxy": [
+          288,
+          48,
+          334,
+          227
+        ],
+        "area_pixels": 3486
+      },
+      {
+        "id": "14",
+        "prompt": "helmet",
+        "score": 0.60546875,
+        "box_xyxy": [
+          320,
+          0,
+          334,
+          31
+        ],
+        "area_pixels": 380
+      },
+      {
+        "id": "15",
+        "prompt": "shoe",
+        "score": 0.6015625,
+        "box_xyxy": [
+          241,
+          498,
+          314,
+          546
+        ],
+        "area_pixels": 2357
+      },
+      {
+        "id": "16",
+        "prompt": "pants",
+        "score": 0.59765625,
+        "box_xyxy": [
+          289,
+          221,
+          334,
+          289
+        ],
+        "area_pixels": 2098
+      },
+      {
+        "id": "17",
+        "prompt": "shirt",
+        "score": 0.546875,
+        "box_xyxy": [
+          0,
+          110,
+          277,
+          381
+        ],
+        "area_pixels": 43924
+      },
+      {
+        "id": "18",
+        "prompt": "shirt",
+        "score": 0.53515625,
+        "box_xyxy": [
+          241,
+          54,
+          334,
+          222
+        ],
+        "area_pixels": 6315
+      }
+    ]
+  }
+}

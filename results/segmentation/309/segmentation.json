@@ -1,0 +1,88 @@
+{
+  "input": {
+    "id": "309",
+    "prompts": [
+      "coaster",
+      "remote",
+      "desk",
+      "paper",
+      "pen",
+      "computer",
+      "keyboard"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/309.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 426,
+    "candidates": 6,
+    "count": 5,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "remote",
+        "score": 0.9453125,
+        "box_xyxy": [
+          356,
+          108,
+          640,
+          222
+        ],
+        "area_pixels": 20050
+      },
+      {
+        "id": "2",
+        "prompt": "coaster",
+        "score": 0.8828125,
+        "box_xyxy": [
+          56,
+          226,
+          358,
+          340
+        ],
+        "area_pixels": 27304
+      },
+      {
+        "id": "3",
+        "prompt": "desk",
+        "score": 0.79296875,
+        "box_xyxy": [
+          0,
+          310,
+          640,
+          425
+        ],
+        "area_pixels": 53454
+      },
+      {
+        "id": "4",
+        "prompt": "paper",
+        "score": 0.78515625,
+        "box_xyxy": [
+          43,
+          117,
+          640,
+          330
+        ],
+        "area_pixels": 43049
+      },
+      {
+        "id": "5",
+        "prompt": "pen",
+        "score": 0.76953125,
+        "box_xyxy": [
+          0,
+          77,
+          28,
+          221
+        ],
+        "area_pixels": 3467
+      }
+    ]
+  }
+}

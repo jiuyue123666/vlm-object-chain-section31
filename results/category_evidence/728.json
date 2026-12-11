@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "bench",
+    "coat",
+    "sidewalk"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bench": "bench",
+        "coat": null,
+        "sidewalk": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bench\": \"bench\",\n  \"coat\": null,\n  \"sidewalk\": null\n}",
+          "generated_tokens": 24,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bench": "metal bench",
+        "coat": null,
+        "sidewalk": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bench\": \"metal bench\",\n  \"coat\": null,\n  \"sidewalk\": null\n}",
+          "generated_tokens": 25,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "728",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bench",
+        "label": "bench",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "coat",
+        "label": "coat",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

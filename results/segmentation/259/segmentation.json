@@ -1,0 +1,60 @@
+{
+  "input": {
+    "id": "259",
+    "prompts": [
+      "person",
+      "tennis racket",
+      "tennis ball"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/259.jpg"
+  },
+  "target": {
+    "width": 427,
+    "height": 640,
+    "candidates": 3,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.98046875,
+        "box_xyxy": [
+          54,
+          70,
+          267,
+          640
+        ],
+        "area_pixels": 63752
+      },
+      {
+        "id": "2",
+        "prompt": "tennis racket",
+        "score": 0.95703125,
+        "box_xyxy": [
+          79,
+          388,
+          174,
+          557
+        ],
+        "area_pixels": 5751
+      },
+      {
+        "id": "3",
+        "prompt": "tennis ball",
+        "score": 0.921875,
+        "box_xyxy": [
+          206,
+          413,
+          233,
+          440
+        ],
+        "area_pixels": 539
+      }
+    ]
+  }
+}

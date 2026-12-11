@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "bush",
+    "plant",
+    "teddy bear",
+    "statue",
+    "brick",
+    "grave marker",
+    "pathway"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bush": null,
+        "plant": null,
+        "teddy bear": "teddy bears",
+        "statue": null,
+        "brick": null,
+        "grave marker": "grave marker",
+        "pathway": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bush\": null,\n  \"plant\": null,\n  \"teddy bear\": \"teddy bears\",\n  \"statue\": null,\n  \"brick\": null,\n  \"grave marker\": \"grave marker\",\n  \"pathway\": null\n}",
+          "generated_tokens": 56,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bush": null,
+        "plant": null,
+        "teddy bear": "teddy bears",
+        "statue": null,
+        "brick": null,
+        "grave marker": null,
+        "pathway": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bush\": null,\n  \"plant\": null,\n  \"teddy bear\": \"teddy bears\",\n  \"statue\": null,\n  \"brick\": null,\n  \"grave marker\": null,\n  \"pathway\": null\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "706",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bush",
+        "label": "bush",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "plant",
+        "label": "plant",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "teddy bear",
+        "label": "teddy bear",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "statue",
+        "label": "statue",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "brick",
+        "label": "brick",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "grave marker",
+        "label": "grave marker",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "pathway",
+        "label": "pathway",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

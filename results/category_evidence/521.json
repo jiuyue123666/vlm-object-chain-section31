@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "frisbee"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A young girl",
+        "frisbee": "red frisbee"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\": \"A young girl\", \"frisbee\": \"red frisbee\"}",
+          "generated_tokens": 20,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A young girl",
+        "frisbee": null
+      },
+      "attempts": [
+        {
+          "text": "{\"person\": \"A young girl\", \"frisbee\": null}",
+          "generated_tokens": 16,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "521",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "frisbee",
+        "label": "frisbee",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "pizza"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "pizza": "A close-up of a pizza topped with corn, green onions, black olives, and melted cheese."
+      },
+      "attempts": [
+        {
+          "text": "{\"pizza\":\"A close-up of a pizza topped with corn, green onions, black olives, and melted cheese.\"}",
+          "generated_tokens": 26,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "pizza": "A close-up of a pizza topped with black beans and green herbs under a glowing light."
+      },
+      "attempts": [
+        {
+          "text": "{\"pizza\":\"A close-up of a pizza topped with black beans and green herbs under a glowing light.\"}",
+          "generated_tokens": 23,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "253",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "pizza",
+        "label": "pizza",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

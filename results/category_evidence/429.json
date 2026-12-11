@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "pillow",
+    "teddy bear"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "pillow": null,
+        "teddy bear": "teddy bears"
+      },
+      "attempts": [
+        {
+          "text": "{\"pillow\":null,\"teddy bear\":\"teddy bears\"}",
+          "generated_tokens": 15,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "pillow": "pillows",
+        "teddy bear": "stuffed animals"
+      },
+      "attempts": [
+        {
+          "text": "{\"pillow\":\"pillows\",\"teddy bear\":\"stuffed animals\"}",
+          "generated_tokens": 16,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "429",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "pillow",
+        "label": "pillow",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "teddy bear",
+        "label": "teddy bear",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

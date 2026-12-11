@@ -1,0 +1,209 @@
+{
+  "input": {
+    "id": "325",
+    "prompts": [
+      "laptop",
+      "desk",
+      "headphones",
+      "camera",
+      "cup",
+      "lamp",
+      "drawer",
+      "certificate"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/325.jpg"
+  },
+  "target": {
+    "width": 500,
+    "height": 375,
+    "candidates": 15,
+    "count": 15,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "laptop",
+        "score": 0.96484375,
+        "box_xyxy": [
+          251,
+          128,
+          380,
+          250
+        ],
+        "area_pixels": 13461
+      },
+      {
+        "id": "2",
+        "prompt": "cup",
+        "score": 0.9375,
+        "box_xyxy": [
+          199,
+          141,
+          238,
+          198
+        ],
+        "area_pixels": 1679
+      },
+      {
+        "id": "3",
+        "prompt": "desk",
+        "score": 0.91796875,
+        "box_xyxy": [
+          0,
+          200,
+          500,
+          375
+        ],
+        "area_pixels": 39846
+      },
+      {
+        "id": "4",
+        "prompt": "drawer",
+        "score": 0.8828125,
+        "box_xyxy": [
+          23,
+          304,
+          172,
+          349
+        ],
+        "area_pixels": 5925
+      },
+      {
+        "id": "5",
+        "prompt": "lamp",
+        "score": 0.828125,
+        "box_xyxy": [
+          351,
+          78,
+          389,
+          163
+        ],
+        "area_pixels": 930
+      },
+      {
+        "id": "6",
+        "prompt": "certificate",
+        "score": 0.828125,
+        "box_xyxy": [
+          333,
+          4,
+          410,
+          63
+        ],
+        "area_pixels": 3951
+      },
+      {
+        "id": "7",
+        "prompt": "drawer",
+        "score": 0.80078125,
+        "box_xyxy": [
+          35,
+          349,
+          175,
+          375
+        ],
+        "area_pixels": 3251
+      },
+      {
+        "id": "8",
+        "prompt": "drawer",
+        "score": 0.796875,
+        "box_xyxy": [
+          174,
+          308,
+          482,
+          332
+        ],
+        "area_pixels": 5557
+      },
+      {
+        "id": "9",
+        "prompt": "headphones",
+        "score": 0.79296875,
+        "box_xyxy": [
+          232,
+          210,
+          288,
+          252
+        ],
+        "area_pixels": 885
+      },
+      {
+        "id": "10",
+        "prompt": "camera",
+        "score": 0.7421875,
+        "box_xyxy": [
+          42,
+          192,
+          161,
+          260
+        ],
+        "area_pixels": 5495
+      },
+      {
+        "id": "11",
+        "prompt": "camera",
+        "score": 0.66796875,
+        "box_xyxy": [
+          390,
+          172,
+          458,
+          219
+        ],
+        "area_pixels": 2226
+      },
+      {
+        "id": "12",
+        "prompt": "cup",
+        "score": 0.640625,
+        "box_xyxy": [
+          58,
+          148,
+          75,
+          192
+        ],
+        "area_pixels": 443
+      },
+      {
+        "id": "13",
+        "prompt": "camera",
+        "score": 0.63671875,
+        "box_xyxy": [
+          181,
+          200,
+          230,
+          267
+        ],
+        "area_pixels": 2314
+      },
+      {
+        "id": "14",
+        "prompt": "certificate",
+        "score": 0.5234375,
+        "box_xyxy": [
+          306,
+          0,
+          440,
+          88
+        ],
+        "area_pixels": 10257
+      },
+      {
+        "id": "15",
+        "prompt": "drawer",
+        "score": 0.5078125,
+        "box_xyxy": [
+          474,
+          313,
+          500,
+          365
+        ],
+        "area_pixels": 960
+      }
+    ]
+  }
+}

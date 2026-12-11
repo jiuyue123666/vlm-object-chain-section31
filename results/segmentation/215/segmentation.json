@@ -1,0 +1,61 @@
+{
+  "input": {
+    "id": "215",
+    "prompts": [
+      "person",
+      "frisbee",
+      "sign",
+      "car park"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/215.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 4,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.98046875,
+        "box_xyxy": [
+          105,
+          87,
+          390,
+          480
+        ],
+        "area_pixels": 41515
+      },
+      {
+        "id": "2",
+        "prompt": "frisbee",
+        "score": 0.953125,
+        "box_xyxy": [
+          47,
+          142,
+          147,
+          186
+        ],
+        "area_pixels": 3354
+      },
+      {
+        "id": "3",
+        "prompt": "sign",
+        "score": 0.7890625,
+        "box_xyxy": [
+          132,
+          296,
+          201,
+          337
+        ],
+        "area_pixels": 2763
+      }
+    ]
+  }
+}

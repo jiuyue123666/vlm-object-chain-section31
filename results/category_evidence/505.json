@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "suitcase",
+    "bench",
+    "wall",
+    "sign",
+    "light",
+    "floor"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "suitcase": "luggage",
+        "bench": "a bench",
+        "wall": null,
+        "sign": "advertisement",
+        "light": null,
+        "floor": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"suitcase\": \"luggage\",\n  \"bench\": \"a bench\",\n  \"wall\": null,\n  \"sign\": \"advertisement\",\n  \"light\": null,\n  \"floor\": null\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "suitcase": null,
+        "bench": null,
+        "wall": null,
+        "sign": null,
+        "light": null,
+        "floor": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"suitcase\": null,\n  \"bench\": null,\n  \"wall\": null,\n  \"sign\": null,\n  \"light\": null,\n  \"floor\": null\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "505",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "suitcase",
+        "label": "suitcase",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bench",
+        "label": "bench",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "light",
+        "label": "light",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "floor",
+        "label": "floor",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

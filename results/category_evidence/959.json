@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "fence",
+    "skateboard",
+    "ramp"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "fence": null,
+        "skateboard": "skateboarder",
+        "ramp": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"fence\": null,\n  \"skateboard\": \"skateboarder\",\n  \"ramp\": null\n}",
+          "generated_tokens": 29,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "fence": null,
+        "skateboard": "A skateboarder",
+        "ramp": "a ramp"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"fence\": null,\n  \"skateboard\": \"A skateboarder\",\n  \"ramp\": \"a ramp\"\n}",
+          "generated_tokens": 30,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "959",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "skateboard",
+        "label": "skateboard",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "ramp",
+        "label": "ramp",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

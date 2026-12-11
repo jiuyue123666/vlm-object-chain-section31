@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "cup",
+    "tomato",
+    "plate",
+    "glass",
+    "knife",
+    "sandwich",
+    "fork"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A woman",
+        "cup": null,
+        "tomato": null,
+        "plate": null,
+        "glass": null,
+        "knife": null,
+        "sandwich": "sandwich",
+        "fork": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A woman\",\n  \"cup\": null,\n  \"tomato\": null,\n  \"plate\": null,\n  \"glass\": null,\n  \"knife\": null,\n  \"sandwich\": \"sandwich\",\n  \"fork\": null\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "cup": null,
+        "tomato": null,
+        "plate": null,
+        "glass": null,
+        "knife": null,
+        "sandwich": null,
+        "fork": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"cup\": null,\n  \"tomato\": null,\n  \"plate\": null,\n  \"glass\": null,\n  \"knife\": null,\n  \"sandwich\": null,\n  \"fork\": null\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "802",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cup",
+        "label": "cup",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tomato",
+        "label": "tomato",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "glass",
+        "label": "glass",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "knife",
+        "label": "knife",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sandwich",
+        "label": "sandwich",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "fork",
+        "label": "fork",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

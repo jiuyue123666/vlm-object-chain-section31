@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "giraffe",
+    "fence",
+    "skyline",
+    "water",
+    "rock",
+    "building",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "giraffe": "giraffes",
+        "fence": null,
+        "skyline": "city skyline",
+        "water": "water",
+        "rock": "rocks",
+        "building": null,
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"giraffe\": \"giraffes\",\n  \"fence\": null,\n  \"skyline\": \"city skyline\",\n  \"water\": \"water\",\n  \"rock\": \"rocks\",\n  \"building\": null,\n  \"tree\": null\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "giraffe": "A giraffe",
+        "fence": null,
+        "skyline": "city skyline",
+        "water": null,
+        "rock": "stone structure",
+        "building": null,
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"giraffe\": \"A giraffe\",\n  \"fence\": null,\n  \"skyline\": \"city skyline\",\n  \"water\": null,\n  \"rock\": \"stone structure\",\n  \"building\": null,\n  \"tree\": null\n}",
+          "generated_tokens": 56,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "452",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "giraffe",
+        "label": "giraffe",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "skyline",
+        "label": "skyline",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "water",
+        "label": "water",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "rock",
+        "label": "rock",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

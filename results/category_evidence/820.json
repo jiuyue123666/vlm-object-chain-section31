@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "sky",
+    "person",
+    "glove",
+    "helmet",
+    "motorcycle",
+    "cloud",
+    "hill"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sky": "scattered clouds",
+        "person": "Motorcyclists",
+        "glove": null,
+        "helmet": null,
+        "motorcycle": null,
+        "cloud": "scattered clouds",
+        "hill": "scenic hills"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": \"scattered clouds\",\n  \"person\": \"Motorcyclists\",\n  \"glove\": null,\n  \"helmet\": null,\n  \"motorcycle\": null,\n  \"cloud\": \"scattered clouds\",\n  \"hill\": \"scenic hills\"\n}",
+          "generated_tokens": 60,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sky": null,
+        "person": "motorcyclist",
+        "glove": null,
+        "helmet": null,
+        "motorcycle": "motorcyclist",
+        "cloud": null,
+        "hill": "mountainous"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": null,\n  \"person\": \"motorcyclist\",\n  \"glove\": null,\n  \"helmet\": null,\n  \"motorcycle\": \"motorcyclist\",\n  \"cloud\": null,\n  \"hill\": \"mountainous\"\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "820",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "glove",
+        "label": "glove",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "helmet",
+        "label": "helmet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "motorcycle",
+        "label": "motorcycle",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "cloud",
+        "label": "cloud",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "hill",
+        "label": "hill",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

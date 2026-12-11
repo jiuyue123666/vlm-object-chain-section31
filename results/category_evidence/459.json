@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "bicycle",
+    "truck",
+    "road",
+    "shadow",
+    "pole",
+    "light"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "cyclist",
+        "bicycle": "bike",
+        "truck": "large truck",
+        "road": "highway",
+        "shadow": null,
+        "pole": null,
+        "light": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"cyclist\",\n  \"bicycle\": \"bike\",\n  \"truck\": \"large truck\",\n  \"road\": \"highway\",\n  \"shadow\": null,\n  \"pole\": null,\n  \"light\": null\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": null,
+        "bicycle": null,
+        "truck": "trucks",
+        "road": "a road",
+        "shadow": null,
+        "pole": null,
+        "light": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": null,\n  \"bicycle\": null,\n  \"truck\": \"trucks\",\n  \"road\": \"a road\",\n  \"shadow\": null,\n  \"pole\": null,\n  \"light\": null\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "459",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bicycle",
+        "label": "bicycle",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "truck",
+        "label": "truck",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "road",
+        "label": "road",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "shadow",
+        "label": "shadow",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "light",
+        "label": "light",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "horse",
+    "boot",
+    "glove",
+    "bridle"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A person",
+        "horse": "white horse",
+        "boot": null,
+        "glove": null,
+        "bridle": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"horse\": \"white horse\",\n  \"boot\": null,\n  \"glove\": null,\n  \"bridle\": null\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "knight",
+        "horse": "horse",
+        "boot": null,
+        "glove": null,
+        "bridle": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"knight\",\n  \"horse\": \"horse\",\n  \"boot\": null,\n  \"glove\": null,\n  \"bridle\": null\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "49",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "horse",
+        "label": "horse",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "boot",
+        "label": "boot",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "glove",
+        "label": "glove",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bridle",
+        "label": "bridle",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

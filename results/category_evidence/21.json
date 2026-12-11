@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "sheep"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sheep": "A flock of sheep"
+      },
+      "attempts": [
+        {
+          "text": "{\"sheep\":\"A flock of sheep\"}",
+          "generated_tokens": 10,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sheep": "Sheep"
+      },
+      "attempts": [
+        {
+          "text": "{\"sheep\":\"Sheep\"}",
+          "generated_tokens": 8,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "21",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "sheep",
+        "label": "sheep",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

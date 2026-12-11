@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "aircraft",
+    "runway",
+    "grass",
+    "mountain"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "aircraft": "military jet",
+        "runway": "runway",
+        "grass": null,
+        "mountain": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"aircraft\": \"military jet\",\n  \"runway\": \"runway\",\n  \"grass\": null,\n  \"mountain\": null\n}",
+          "generated_tokens": 35,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "aircraft": "fighter jet",
+        "runway": "runway",
+        "grass": null,
+        "mountain": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"aircraft\": \"fighter jet\",\n  \"runway\": \"runway\",\n  \"grass\": null,\n  \"mountain\": null\n}",
+          "generated_tokens": 34,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "260",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "aircraft",
+        "label": "aircraft",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "runway",
+        "label": "runway",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "mountain",
+        "label": "mountain",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

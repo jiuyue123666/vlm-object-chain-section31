@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "towel",
+    "teddy bear",
+    "shelf"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "towel": "a towel",
+        "teddy bear": null,
+        "shelf": "a bathroom shelf"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"towel\": \"a towel\",\n  \"teddy bear\": null,\n  \"shelf\": \"a bathroom shelf\"\n}",
+          "generated_tokens": 29,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "towel": null,
+        "teddy bear": "A white teddy bear",
+        "shelf": "a shelf"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"towel\": null,\n  \"teddy bear\": \"A white teddy bear\",\n  \"shelf\": \"a shelf\"\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "891",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "towel",
+        "label": "towel",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "teddy bear",
+        "label": "teddy bear",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "shelf",
+        "label": "shelf",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

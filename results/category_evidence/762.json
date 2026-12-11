@@ -1,0 +1,96 @@
+{
+  "status": "complete",
+  "categories": [
+    "horse",
+    "sky",
+    "beach",
+    "person",
+    "ocean",
+    "cart"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "horse": "a horse",
+        "sky": "an overcast sky",
+        "beach": "a sandy beach",
+        "person": "A man",
+        "ocean": null,
+        "cart": "a cart"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"horse\": \"a horse\",\n  \"sky\": \"an overcast sky\",\n  \"beach\": \"a sandy beach\",\n  \"person\": \"a man\",\n  \"ocean\": null,\n  \"cart\": \"a cart\"\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false,
+          "parse_error": "person: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"horse\": \"a horse\",\n  \"sky\": \"an overcast sky\",\n  \"beach\": \"a sandy beach\",\n  \"person\": \"a man\",\n  \"ocean\": null,\n  \"cart\": \"a cart\"\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false,
+          "parse_error": "person: evidence must be copied from the description"
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "horse": "horse-drawn",
+        "sky": null,
+        "beach": null,
+        "person": null,
+        "ocean": null,
+        "cart": "cart"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"horse\": \"horse-drawn\",\n  \"sky\": null,\n  \"beach\": null,\n  \"person\": null,\n  \"ocean\": null,\n  \"cart\": \"cart\"\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "762",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "horse",
+        "label": "horse",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "beach",
+        "label": "beach",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "ocean",
+        "label": "ocean",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cart",
+        "label": "cart",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

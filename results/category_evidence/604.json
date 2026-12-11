@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "radiator",
+    "wall",
+    "bookshelf",
+    "poster",
+    "couch",
+    "remote",
+    "floor"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "people",
+        "radiator": null,
+        "wall": null,
+        "bookshelf": null,
+        "poster": null,
+        "couch": "couch",
+        "remote": null,
+        "floor": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"people\",\n  \"radiator\": null,\n  \"wall\": null,\n  \"bookshelf\": null,\n  \"poster\": null,\n  \"couch\": \"couch\",\n  \"remote\": null,\n  \"floor\": null\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "Two people",
+        "radiator": null,
+        "wall": null,
+        "bookshelf": null,
+        "poster": null,
+        "couch": null,
+        "remote": null,
+        "floor": "ground"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"Two people\",\n  \"radiator\": null,\n  \"wall\": null,\n  \"bookshelf\": null,\n  \"poster\": null,\n  \"couch\": null,\n  \"remote\": null,\n  \"floor\": \"ground\"\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "604",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "radiator",
+        "label": "radiator",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bookshelf",
+        "label": "bookshelf",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "poster",
+        "label": "poster",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "couch",
+        "label": "couch",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "remote",
+        "label": "remote",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "floor",
+        "label": "floor",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

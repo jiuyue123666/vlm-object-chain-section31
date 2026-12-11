@@ -1,0 +1,77 @@
+{
+  "status": "complete",
+  "categories": [
+    "sky",
+    "person",
+    "ocean",
+    "wave"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sky": "overcast",
+        "person": "Surfers",
+        "ocean": "ocean",
+        "wave": "waves"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": \"overcast\",\n  \"person\": \"surfers\",\n  \"ocean\": \"ocean\",\n  \"wave\": \"waves\"\n}",
+          "generated_tokens": 35,
+          "hit_token_limit": false,
+          "parse_error": "person: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"sky\": \"overcast\",\n  \"person\": \"Surfers\",\n  \"ocean\": \"ocean\",\n  \"wave\": \"waves\"\n}",
+          "generated_tokens": 35,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sky": null,
+        "person": "A person",
+        "ocean": "the ocean",
+        "wave": "waves"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": null,\n  \"person\": \"A person\",\n  \"ocean\": \"the ocean\",\n  \"wave\": \"waves\"\n}",
+          "generated_tokens": 33,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "683",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "ocean",
+        "label": "ocean",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "wave",
+        "label": "wave",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "airplane",
+    "truck",
+    "cone",
+    "tarmac",
+    "cart"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "airplane": "A red Avianca airplane",
+        "truck": null,
+        "cone": null,
+        "tarmac": null,
+        "cart": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"airplane\": \"A red Avianca airplane\",\n  \"truck\": null,\n  \"cone\": null,\n  \"tarmac\": null,\n  \"cart\": null\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "airplane": "green airplane model",
+        "truck": null,
+        "cone": null,
+        "tarmac": null,
+        "cart": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"airplane\": \"green airplane model\",\n  \"truck\": null,\n  \"cone\": null,\n  \"tarmac\": null,\n  \"cart\": null\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "909",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "airplane",
+        "label": "airplane",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "truck",
+        "label": "truck",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cone",
+        "label": "cone",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tarmac",
+        "label": "tarmac",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cart",
+        "label": "cart",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

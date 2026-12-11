@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "carrot",
+    "potato",
+    "broccoli",
+    "radish",
+    "strawberry",
+    "cucumber",
+    "parsley",
+    "pea"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "carrot": "carrots",
+        "potato": "potatoes",
+        "broccoli": "broccoli",
+        "radish": "radishes",
+        "strawberry": "strawberries",
+        "cucumber": null,
+        "parsley": null,
+        "pea": "peas"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"carrot\": \"carrots\",\n  \"potato\": \"potatoes\",\n  \"broccoli\": \"broccoli\",\n  \"radish\": \"radishes\",\n  \"strawberry\": \"strawberries\",\n  \"cucumber\": null,\n  \"parsley\": null,\n  \"pea\": \"peas\"\n}",
+          "generated_tokens": 73,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "carrot": null,
+        "potato": null,
+        "broccoli": null,
+        "radish": null,
+        "strawberry": null,
+        "cucumber": null,
+        "parsley": null,
+        "pea": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"carrot\": null,\n  \"potato\": null,\n  \"broccoli\": null,\n  \"radish\": null,\n  \"strawberry\": null,\n  \"cucumber\": null,\n  \"parsley\": null,\n  \"pea\": null\n}",
+          "generated_tokens": 60,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "841",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "carrot",
+        "label": "carrot",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "potato",
+        "label": "potato",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "broccoli",
+        "label": "broccoli",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "radish",
+        "label": "radish",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "strawberry",
+        "label": "strawberry",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "cucumber",
+        "label": "cucumber",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "parsley",
+        "label": "parsley",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pea",
+        "label": "pea",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

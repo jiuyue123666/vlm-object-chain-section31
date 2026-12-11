@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "skateboard",
+    "ramp"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "skateboard": "A skateboarder performs a trick mid-air at a skatepark under a cloudy sky.",
+        "ramp": null
+      },
+      "attempts": [
+        {
+          "text": "{\"skateboard\":\"A skateboarder performs a trick mid-air at a skatepark under a cloudy sky.\",\"ramp\":null}",
+          "generated_tokens": 28,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "skateboard": "A skateboarder performs an aerial trick on a ramp at a skate park.",
+        "ramp": "A skateboarder performs an aerial trick on a ramp at a skate park."
+      },
+      "attempts": [
+        {
+          "text": "{\"skateboard\":\"A skateboarder performs an aerial trick on a ramp at a skate park.\",\"ramp\":\"A skateboarder performs an aerial trick on a ramp at a skate park.\"}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "877",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "skateboard",
+        "label": "skateboard",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "ramp",
+        "label": "ramp",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

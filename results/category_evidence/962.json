@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "remote",
+    "cat",
+    "couch"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "remote": "remote controls",
+        "cat": "cats",
+        "couch": "pink couch"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"remote\": \"remote controls\",\n  \"cat\": \"cats\",\n  \"couch\": \"pink couch\"\n}",
+          "generated_tokens": 27,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "remote": null,
+        "cat": "tabby cat",
+        "couch": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"remote\": null,\n  \"cat\": \"tabby cat\",\n  \"couch\": null\n}",
+          "generated_tokens": 25,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "962",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "remote",
+        "label": "remote",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "couch",
+        "label": "couch",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

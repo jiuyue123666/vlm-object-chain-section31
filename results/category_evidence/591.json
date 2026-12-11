@@ -1,0 +1,87 @@
+{
+  "status": "complete",
+  "categories": [
+    "vase",
+    "bouquet",
+    "table",
+    "frame",
+    "flowers"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "vase": "silver vase",
+        "bouquet": "A vibrant bouquet of artificial flowers",
+        "table": "ornate table",
+        "frame": null,
+        "flowers": "artificial flowers"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"vase\": \"silver vase\",\n  \"bouquet\": \"a vibrant bouquet of artificial flowers\",\n  \"table\": \"ornate table\",\n  \"frame\": null,\n  \"flowers\": \"artificial flowers\"\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false,
+          "parse_error": "bouquet: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"vase\": \"silver vase\",\n  \"bouquet\": \"a vibrant bouquet of artificial flowers\",\n  \"table\": \"ornate table\",\n  \"frame\": null,\n  \"flowers\": \"artificial flowers\"\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false,
+          "parse_error": "bouquet: evidence must be copied from the description"
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "vase": null,
+        "bouquet": null,
+        "table": "a table",
+        "frame": null,
+        "flowers": "a floral arrangement"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"vase\": null,\n  \"bouquet\": null,\n  \"table\": \"a table\",\n  \"frame\": null,\n  \"flowers\": \"a floral arrangement\"\n}",
+          "generated_tokens": 41,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "591",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "vase",
+        "label": "vase",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bouquet",
+        "label": "bouquet",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "frame",
+        "label": "frame",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "flowers",
+        "label": "flowers",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

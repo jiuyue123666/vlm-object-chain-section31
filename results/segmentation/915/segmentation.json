@@ -1,0 +1,62 @@
+{
+  "input": {
+    "id": "915",
+    "prompts": [
+      "person",
+      "hot dog",
+      "bun",
+      "mustard",
+      "ring"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/915.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 479,
+    "candidates": 4,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.9765625,
+        "box_xyxy": [
+          0,
+          0,
+          445,
+          479
+        ],
+        "area_pixels": 142769
+      },
+      {
+        "id": "2",
+        "prompt": "ring",
+        "score": 0.828125,
+        "box_xyxy": [
+          356,
+          414,
+          381,
+          443
+        ],
+        "area_pixels": 300
+      },
+      {
+        "id": "3",
+        "prompt": "hot dog",
+        "score": 0.8203125,
+        "box_xyxy": [
+          239,
+          263,
+          475,
+          362
+        ],
+        "area_pixels": 16281
+      }
+    ]
+  }
+}

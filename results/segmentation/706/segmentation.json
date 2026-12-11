@@ -1,0 +1,365 @@
+{
+  "input": {
+    "id": "706",
+    "prompts": [
+      "statue",
+      "teddy bear",
+      "grave marker",
+      "brick",
+      "plant",
+      "bush",
+      "house",
+      "pathway"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/706.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 29,
+    "count": 28,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "bush",
+        "score": 0.890625,
+        "box_xyxy": [
+          303,
+          0,
+          480,
+          237
+        ],
+        "area_pixels": 33280
+      },
+      {
+        "id": "2",
+        "prompt": "plant",
+        "score": 0.796875,
+        "box_xyxy": [
+          8,
+          0,
+          174,
+          185
+        ],
+        "area_pixels": 18770
+      },
+      {
+        "id": "3",
+        "prompt": "teddy bear",
+        "score": 0.77734375,
+        "box_xyxy": [
+          278,
+          184,
+          393,
+          313
+        ],
+        "area_pixels": 9659
+      },
+      {
+        "id": "4",
+        "prompt": "teddy bear",
+        "score": 0.76171875,
+        "box_xyxy": [
+          169,
+          144,
+          336,
+          332
+        ],
+        "area_pixels": 13864
+      },
+      {
+        "id": "5",
+        "prompt": "statue",
+        "score": 0.7421875,
+        "box_xyxy": [
+          170,
+          145,
+          393,
+          582
+        ],
+        "area_pixels": 53432
+      },
+      {
+        "id": "6",
+        "prompt": "brick",
+        "score": 0.7421875,
+        "box_xyxy": [
+          30,
+          555,
+          69,
+          604
+        ],
+        "area_pixels": 1724
+      },
+      {
+        "id": "7",
+        "prompt": "brick",
+        "score": 0.73828125,
+        "box_xyxy": [
+          171,
+          394,
+          210,
+          424
+        ],
+        "area_pixels": 849
+      },
+      {
+        "id": "8",
+        "prompt": "brick",
+        "score": 0.73828125,
+        "box_xyxy": [
+          28,
+          601,
+          72,
+          640
+        ],
+        "area_pixels": 1555
+      },
+      {
+        "id": "9",
+        "prompt": "brick",
+        "score": 0.7265625,
+        "box_xyxy": [
+          30,
+          464,
+          61,
+          491
+        ],
+        "area_pixels": 739
+      },
+      {
+        "id": "10",
+        "prompt": "brick",
+        "score": 0.7265625,
+        "box_xyxy": [
+          31,
+          518,
+          68,
+          559
+        ],
+        "area_pixels": 1336
+      },
+      {
+        "id": "11",
+        "prompt": "brick",
+        "score": 0.7265625,
+        "box_xyxy": [
+          366,
+          361,
+          407,
+          391
+        ],
+        "area_pixels": 788
+      },
+      {
+        "id": "12",
+        "prompt": "bush",
+        "score": 0.72265625,
+        "box_xyxy": [
+          171,
+          80,
+          318,
+          102
+        ],
+        "area_pixels": 1690
+      },
+      {
+        "id": "13",
+        "prompt": "brick",
+        "score": 0.71484375,
+        "box_xyxy": [
+          31,
+          489,
+          64,
+          520
+        ],
+        "area_pixels": 884
+      },
+      {
+        "id": "14",
+        "prompt": "brick",
+        "score": 0.70703125,
+        "box_xyxy": [
+          344,
+          411,
+          376,
+          442
+        ],
+        "area_pixels": 708
+      },
+      {
+        "id": "15",
+        "prompt": "brick",
+        "score": 0.703125,
+        "box_xyxy": [
+          61,
+          452,
+          128,
+          486
+        ],
+        "area_pixels": 1677
+      },
+      {
+        "id": "16",
+        "prompt": "brick",
+        "score": 0.69921875,
+        "box_xyxy": [
+          389,
+          409,
+          431,
+          451
+        ],
+        "area_pixels": 1093
+      },
+      {
+        "id": "17",
+        "prompt": "brick",
+        "score": 0.69921875,
+        "box_xyxy": [
+          346,
+          368,
+          373,
+          389
+        ],
+        "area_pixels": 396
+      },
+      {
+        "id": "18",
+        "prompt": "brick",
+        "score": 0.6953125,
+        "box_xyxy": [
+          83,
+          403,
+          122,
+          417
+        ],
+        "area_pixels": 425
+      },
+      {
+        "id": "19",
+        "prompt": "brick",
+        "score": 0.6953125,
+        "box_xyxy": [
+          125,
+          447,
+          171,
+          484
+        ],
+        "area_pixels": 1187
+      },
+      {
+        "id": "20",
+        "prompt": "brick",
+        "score": 0.69140625,
+        "box_xyxy": [
+          125,
+          399,
+          164,
+          416
+        ],
+        "area_pixels": 489
+      },
+      {
+        "id": "21",
+        "prompt": "brick",
+        "score": 0.69140625,
+        "box_xyxy": [
+          172,
+          434,
+          213,
+          472
+        ],
+        "area_pixels": 1111
+      },
+      {
+        "id": "22",
+        "prompt": "brick",
+        "score": 0.625,
+        "box_xyxy": [
+          449,
+          472,
+          480,
+          544
+        ],
+        "area_pixels": 1571
+      },
+      {
+        "id": "23",
+        "prompt": "brick",
+        "score": 0.625,
+        "box_xyxy": [
+          435,
+          447,
+          480,
+          489
+        ],
+        "area_pixels": 1283
+      },
+      {
+        "id": "24",
+        "prompt": "brick",
+        "score": 0.59765625,
+        "box_xyxy": [
+          410,
+          426,
+          456,
+          467
+        ],
+        "area_pixels": 1203
+      },
+      {
+        "id": "25",
+        "prompt": "brick",
+        "score": 0.58984375,
+        "box_xyxy": [
+          32,
+          405,
+          78,
+          438
+        ],
+        "area_pixels": 755
+      },
+      {
+        "id": "26",
+        "prompt": "grave marker",
+        "score": 0.5625,
+        "box_xyxy": [
+          10,
+          235,
+          477,
+          342
+        ],
+        "area_pixels": 16920
+      },
+      {
+        "id": "27",
+        "prompt": "pathway",
+        "score": 0.5625,
+        "box_xyxy": [
+          0,
+          133,
+          237,
+          226
+        ],
+        "area_pixels": 8234
+      },
+      {
+        "id": "28",
+        "prompt": "brick",
+        "score": 0.55078125,
+        "box_xyxy": [
+          378,
+          401,
+          403,
+          433
+        ],
+        "area_pixels": 380
+      }
+    ]
+  }
+}

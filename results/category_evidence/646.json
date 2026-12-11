@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "backpack",
+    "menu board",
+    "food truck"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "people",
+        "backpack": null,
+        "menu board": "menu board",
+        "food truck": "food truck"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"people\",\n  \"backpack\": null,\n  \"menu board\": \"menu board\",\n  \"food truck\": \"food truck\"\n}",
+          "generated_tokens": 35,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "People",
+        "backpack": null,
+        "menu board": null,
+        "food truck": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"People\",\n  \"backpack\": null,\n  \"menu board\": null,\n  \"food truck\": null\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "646",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "backpack",
+        "label": "backpack",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "menu board",
+        "label": "menu board",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "food truck",
+        "label": "food truck",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

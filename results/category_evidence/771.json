@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "chair",
+    "television",
+    "cat",
+    "curtain",
+    "table",
+    "door",
+    "cabinet"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "chair": "chair",
+        "television": "TV set",
+        "cat": "cat",
+        "curtain": "curtains",
+        "table": null,
+        "door": null,
+        "cabinet": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"chair\": \"chair\",\n  \"television\": \"TV set\",\n  \"cat\": \"cat\",\n  \"curtain\": \"curtains\",\n  \"table\": null,\n  \"door\": null,\n  \"cabinet\": null\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "chair": "a chair",
+        "television": null,
+        "cat": "tabby cat with a collar",
+        "curtain": null,
+        "table": null,
+        "door": null,
+        "cabinet": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"chair\": \"a chair\",\n  \"television\": null,\n  \"cat\": \"tabby cat with a collar\",\n  \"curtain\": null,\n  \"table\": null,\n  \"door\": null,\n  \"cabinet\": null\n}",
+          "generated_tokens": 56,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "771",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "television",
+        "label": "television",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "cat",
+        "label": "cat",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "curtain",
+        "label": "curtain",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cabinet",
+        "label": "cabinet",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

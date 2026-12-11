@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "vase",
+    "wall",
+    "plant",
+    "shelf",
+    "sign",
+    "mask"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "vase": "ceramic vase",
+        "wall": null,
+        "plant": "dried plants",
+        "shelf": null,
+        "sign": null,
+        "mask": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"vase\": \"ceramic vase\",\n  \"wall\": null,\n  \"plant\": \"dried plants\",\n  \"shelf\": null,\n  \"sign\": null,\n  \"mask\": null\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "vase": "A decorative vase",
+        "wall": null,
+        "plant": null,
+        "shelf": null,
+        "sign": null,
+        "mask": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"vase\": \"A decorative vase\",\n  \"wall\": null,\n  \"plant\": null,\n  \"shelf\": null,\n  \"sign\": null,\n  \"mask\": null\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "331",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "vase",
+        "label": "vase",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "plant",
+        "label": "plant",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "shelf",
+        "label": "shelf",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "mask",
+        "label": "mask",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

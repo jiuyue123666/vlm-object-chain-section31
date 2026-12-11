@@ -1,0 +1,233 @@
+{
+  "input": {
+    "id": "357",
+    "prompts": [
+      "person",
+      "fork",
+      "bottle",
+      "plate",
+      "sausage",
+      "egg",
+      "ketchup",
+      "table"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/357.jpg"
+  },
+  "target": {
+    "width": 427,
+    "height": 640,
+    "candidates": 18,
+    "count": 17,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "bottle",
+        "score": 0.95703125,
+        "box_xyxy": [
+          28,
+          250,
+          98,
+          451
+        ],
+        "area_pixels": 9603
+      },
+      {
+        "id": "2",
+        "prompt": "plate",
+        "score": 0.94921875,
+        "box_xyxy": [
+          51,
+          438,
+          248,
+          537
+        ],
+        "area_pixels": 5923
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.90625,
+        "box_xyxy": [
+          0,
+          0,
+          88,
+          289
+        ],
+        "area_pixels": 17796
+      },
+      {
+        "id": "4",
+        "prompt": "bottle",
+        "score": 0.90625,
+        "box_xyxy": [
+          146,
+          247,
+          270,
+          433
+        ],
+        "area_pixels": 10007
+      },
+      {
+        "id": "5",
+        "prompt": "person",
+        "score": 0.86328125,
+        "box_xyxy": [
+          227,
+          38,
+          427,
+          387
+        ],
+        "area_pixels": 40736
+      },
+      {
+        "id": "6",
+        "prompt": "egg",
+        "score": 0.859375,
+        "box_xyxy": [
+          144,
+          453,
+          232,
+          493
+        ],
+        "area_pixels": 2228
+      },
+      {
+        "id": "7",
+        "prompt": "table",
+        "score": 0.85546875,
+        "box_xyxy": [
+          0,
+          427,
+          295,
+          640
+        ],
+        "area_pixels": 29068
+      },
+      {
+        "id": "8",
+        "prompt": "fork",
+        "score": 0.83203125,
+        "box_xyxy": [
+          141,
+          423,
+          225,
+          458
+        ],
+        "area_pixels": 879
+      },
+      {
+        "id": "9",
+        "prompt": "person",
+        "score": 0.81640625,
+        "box_xyxy": [
+          46,
+          0,
+          276,
+          357
+        ],
+        "area_pixels": 44128
+      },
+      {
+        "id": "10",
+        "prompt": "plate",
+        "score": 0.7890625,
+        "box_xyxy": [
+          129,
+          376,
+          297,
+          422
+        ],
+        "area_pixels": 2001
+      },
+      {
+        "id": "11",
+        "prompt": "person",
+        "score": 0.75390625,
+        "box_xyxy": [
+          150,
+          0,
+          427,
+          639
+        ],
+        "area_pixels": 45887
+      },
+      {
+        "id": "12",
+        "prompt": "sausage",
+        "score": 0.7109375,
+        "box_xyxy": [
+          87,
+          478,
+          209,
+          524
+        ],
+        "area_pixels": 3474
+      },
+      {
+        "id": "13",
+        "prompt": "ketchup",
+        "score": 0.671875,
+        "box_xyxy": [
+          175,
+          309,
+          256,
+          384
+        ],
+        "area_pixels": 3168
+      },
+      {
+        "id": "14",
+        "prompt": "fork",
+        "score": 0.640625,
+        "box_xyxy": [
+          254,
+          203,
+          278,
+          242
+        ],
+        "area_pixels": 530
+      },
+      {
+        "id": "15",
+        "prompt": "fork",
+        "score": 0.62109375,
+        "box_xyxy": [
+          254,
+          197,
+          287,
+          242
+        ],
+        "area_pixels": 769
+      },
+      {
+        "id": "16",
+        "prompt": "sausage",
+        "score": 0.53515625,
+        "box_xyxy": [
+          127,
+          472,
+          210,
+          503
+        ],
+        "area_pixels": 966
+      },
+      {
+        "id": "17",
+        "prompt": "bottle",
+        "score": 0.51171875,
+        "box_xyxy": [
+          0,
+          379,
+          53,
+          433
+        ],
+        "area_pixels": 2338
+      }
+    ]
+  }
+}

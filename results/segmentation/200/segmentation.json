@@ -1,0 +1,34 @@
+{
+  "input": {
+    "id": "200",
+    "prompts": [
+      "airplane"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/200.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 449,
+    "candidates": 1,
+    "count": 1,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "airplane",
+        "score": 0.953125,
+        "box_xyxy": [
+          355,
+          135,
+          401,
+          195
+        ],
+        "area_pixels": 1030
+      }
+    ]
+  }
+}

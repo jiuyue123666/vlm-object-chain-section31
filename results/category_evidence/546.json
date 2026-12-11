@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "spoon",
+    "lettuce"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "spoon": "A spoon",
+        "lettuce": "wilted lettuce"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"spoon\": \"A spoon\",\n  \"lettuce\": \"wilted lettuce\"\n}",
+          "generated_tokens": 23,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "spoon": null,
+        "lettuce": null
+      },
+      "attempts": [
+        {
+          "text": "{\"spoon\":null,\"lettuce\":null}",
+          "generated_tokens": 12,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "546",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "spoon",
+        "label": "spoon",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "lettuce",
+        "label": "lettuce",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

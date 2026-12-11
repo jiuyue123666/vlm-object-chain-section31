@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "horse",
+    "snow"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "horse": "horses",
+        "snow": "snowy landscape"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"horse\": \"horses\",\n  \"snow\": \"snowy landscape\"\n}",
+          "generated_tokens": 20,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "horse": "horses",
+        "snow": "snowy"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"horse\": \"horses\",\n  \"snow\": \"snowy\"\n}",
+          "generated_tokens": 19,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "348",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "horse",
+        "label": "horse",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "snow",
+        "label": "snow",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "cake"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "cake": "A green train-shaped cake"
+      },
+      "attempts": [
+        {
+          "text": "{\"cake\":\"A green train-shaped cake\"}",
+          "generated_tokens": 10,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "cake": "A close-up of a cake with blue frosting and decorative toppings, including nuts and berries."
+      },
+      "attempts": [
+        {
+          "text": "{\"cake\":\"A close-up of a cake with blue frosting and decorative toppings, including nuts and berries.\"}",
+          "generated_tokens": 23,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "207",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "cake",
+        "label": "cake",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

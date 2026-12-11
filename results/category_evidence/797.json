@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "table",
+    "wall",
+    "fire",
+    "counter"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A person",
+        "table": null,
+        "wall": null,
+        "fire": "open wood-fired oven",
+        "counter": "counter"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"table\": null,\n  \"wall\": null,\n  \"fire\": \"open wood-fired oven\",\n  \"counter\": \"counter\"\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": null,
+        "table": null,
+        "wall": null,
+        "fire": null,
+        "counter": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": null,\n  \"table\": null,\n  \"wall\": null,\n  \"fire\": null,\n  \"counter\": null\n}",
+          "generated_tokens": 33,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "797",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "fire",
+        "label": "fire",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "counter",
+        "label": "counter",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

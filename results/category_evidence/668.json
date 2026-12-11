@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "dog",
+    "dog collar",
+    "car window"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "dog": "black dog",
+        "dog collar": "pink teddy bear collar",
+        "car window": "window"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"dog\": \"black dog\",\n  \"dog collar\": \"pink teddy bear collar\",\n  \"car window\": \"window\"\n}",
+          "generated_tokens": 31,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "dog": null,
+        "dog collar": null,
+        "car window": null
+      },
+      "attempts": [
+        {
+          "text": "{\"dog\":null,\"dog collar\":null,\"car window\":null}",
+          "generated_tokens": 16,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "668",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "dog",
+        "label": "dog",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "dog collar",
+        "label": "dog collar",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "car window",
+        "label": "car window",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

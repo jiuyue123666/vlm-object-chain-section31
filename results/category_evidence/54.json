@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "sheep",
+    "fence"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sheep": "sheep",
+        "fence": null
+      },
+      "attempts": [
+        {
+          "text": "{\"sheep\":\"sheep\",\"fence\":null}",
+          "generated_tokens": 13,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sheep": "A group of sheep",
+        "fence": "fenced area"
+      },
+      "attempts": [
+        {
+          "text": "{\"sheep\":\"A group of sheep\",\"fence\":\"fenced area\"}",
+          "generated_tokens": 17,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "54",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "sheep",
+        "label": "sheep",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

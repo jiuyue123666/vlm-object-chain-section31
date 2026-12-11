@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "leaf",
+    "giraffe",
+    "fence"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "child",
+        "leaf": null,
+        "giraffe": "giraffe",
+        "fence": "wooden fence"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"child\",\n  \"leaf\": null,\n  \"giraffe\": \"giraffe\",\n  \"fence\": \"wooden fence\"\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A man",
+        "leaf": null,
+        "giraffe": "giraffe",
+        "fence": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A man\",\n  \"leaf\": null,\n  \"giraffe\": \"giraffe\",\n  \"fence\": null\n}",
+          "generated_tokens": 35,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "663",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "leaf",
+        "label": "leaf",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "giraffe",
+        "label": "giraffe",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

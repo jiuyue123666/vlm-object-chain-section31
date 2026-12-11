@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "car",
+    "plant",
+    "fence",
+    "pot",
+    "gate",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "car": null,
+        "plant": "plants",
+        "fence": null,
+        "pot": null,
+        "gate": "wooden gate",
+        "tree": "trees"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"car\": null,\n  \"plant\": \"plants\",\n  \"fence\": null,\n  \"pot\": null,\n  \"gate\": \"wooden gate\",\n  \"tree\": \"trees\"\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "car": null,
+        "plant": "plants",
+        "fence": "fenced",
+        "pot": null,
+        "gate": null,
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"car\": null,\n  \"plant\": \"plants\",\n  \"fence\": \"fenced\",\n  \"pot\": null,\n  \"gate\": null,\n  \"tree\": null\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "550",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "car",
+        "label": "car",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "plant",
+        "label": "plant",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "fence",
+        "label": "fence",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "pot",
+        "label": "pot",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "gate",
+        "label": "gate",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

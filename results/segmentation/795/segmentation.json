@@ -1,0 +1,61 @@
+{
+  "input": {
+    "id": "795",
+    "prompts": [
+      "girl",
+      "horse",
+      "saddle",
+      "tree"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/795.jpg"
+  },
+  "target": {
+    "width": 426,
+    "height": 640,
+    "candidates": 4,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "girl",
+        "score": 0.953125,
+        "box_xyxy": [
+          186,
+          148,
+          375,
+          640
+        ],
+        "area_pixels": 51038
+      },
+      {
+        "id": "2",
+        "prompt": "saddle",
+        "score": 0.87109375,
+        "box_xyxy": [
+          174,
+          429,
+          426,
+          640
+        ],
+        "area_pixels": 17893
+      },
+      {
+        "id": "3",
+        "prompt": "horse",
+        "score": 0.75390625,
+        "box_xyxy": [
+          0,
+          393,
+          414,
+          640
+        ],
+        "area_pixels": 40872
+      }
+    ]
+  }
+}

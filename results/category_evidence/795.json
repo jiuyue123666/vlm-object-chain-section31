@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "categories": [
+    "girl",
+    "saddle",
+    "horse"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "girl": "A young girl",
+        "saddle": null,
+        "horse": "riding a horse"
+      },
+      "attempts": [
+        {
+          "text": "{\"girl\":\"A young girl\",\"saddle\":null,\"horse\":\"riding a horse\"}",
+          "generated_tokens": 19,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "girl": "A young girl",
+        "saddle": null,
+        "horse": "a small horse"
+      },
+      "attempts": [
+        {
+          "text": "{\"girl\":\"A young girl\",\"saddle\":null,\"horse\":\"a small horse\"}",
+          "generated_tokens": 19,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "795",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "girl",
+        "label": "girl",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "saddle",
+        "label": "saddle",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "horse",
+        "label": "horse",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

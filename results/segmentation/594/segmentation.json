@@ -1,0 +1,197 @@
+{
+  "input": {
+    "id": "594",
+    "prompts": [
+      "clock",
+      "candle",
+      "figurine",
+      "house",
+      "lamp",
+      "vase",
+      "key",
+      "mantle"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/594.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 359,
+    "candidates": 14,
+    "count": 14,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "figurine",
+        "score": 0.91796875,
+        "box_xyxy": [
+          326,
+          171,
+          408,
+          259
+        ],
+        "area_pixels": 3582
+      },
+      {
+        "id": "2",
+        "prompt": "candle",
+        "score": 0.9140625,
+        "box_xyxy": [
+          543,
+          74,
+          613,
+          186
+        ],
+        "area_pixels": 6558
+      },
+      {
+        "id": "3",
+        "prompt": "clock",
+        "score": 0.91015625,
+        "box_xyxy": [
+          181,
+          87,
+          353,
+          255
+        ],
+        "area_pixels": 20749
+      },
+      {
+        "id": "4",
+        "prompt": "vase",
+        "score": 0.90625,
+        "box_xyxy": [
+          104,
+          144,
+          140,
+          193
+        ],
+        "area_pixels": 1105
+      },
+      {
+        "id": "5",
+        "prompt": "lamp",
+        "score": 0.90234375,
+        "box_xyxy": [
+          0,
+          132,
+          41,
+          280
+        ],
+        "area_pixels": 3644
+      },
+      {
+        "id": "6",
+        "prompt": "figurine",
+        "score": 0.87890625,
+        "box_xyxy": [
+          160,
+          113,
+          196,
+          204
+        ],
+        "area_pixels": 1338
+      },
+      {
+        "id": "7",
+        "prompt": "figurine",
+        "score": 0.8359375,
+        "box_xyxy": [
+          136,
+          149,
+          160,
+          196
+        ],
+        "area_pixels": 565
+      },
+      {
+        "id": "8",
+        "prompt": "figurine",
+        "score": 0.671875,
+        "box_xyxy": [
+          0,
+          288,
+          37,
+          316
+        ],
+        "area_pixels": 700
+      },
+      {
+        "id": "9",
+        "prompt": "vase",
+        "score": 0.640625,
+        "box_xyxy": [
+          529,
+          185,
+          599,
+          333
+        ],
+        "area_pixels": 6800
+      },
+      {
+        "id": "10",
+        "prompt": "mantle",
+        "score": 0.63671875,
+        "box_xyxy": [
+          66,
+          188,
+          640,
+          358
+        ],
+        "area_pixels": 49713
+      },
+      {
+        "id": "11",
+        "prompt": "clock",
+        "score": 0.5859375,
+        "box_xyxy": [
+          202,
+          99,
+          264,
+          201
+        ],
+        "area_pixels": 4996
+      },
+      {
+        "id": "12",
+        "prompt": "house",
+        "score": 0.55859375,
+        "box_xyxy": [
+          443,
+          228,
+          482,
+          271
+        ],
+        "area_pixels": 1334
+      },
+      {
+        "id": "13",
+        "prompt": "house",
+        "score": 0.55078125,
+        "box_xyxy": [
+          412,
+          221,
+          444,
+          262
+        ],
+        "area_pixels": 1004
+      },
+      {
+        "id": "14",
+        "prompt": "house",
+        "score": 0.5390625,
+        "box_xyxy": [
+          478,
+          230,
+          531,
+          282
+        ],
+        "area_pixels": 2146
+      }
+    ]
+  }
+}

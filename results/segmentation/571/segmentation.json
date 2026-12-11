@@ -1,0 +1,482 @@
+{
+  "input": {
+    "id": "571",
+    "prompts": [
+      "chicken",
+      "mushrooms",
+      "broccoli",
+      "parsley",
+      "plate"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/571.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 38,
+    "count": 38,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "chicken",
+        "score": 0.80859375,
+        "box_xyxy": [
+          229,
+          98,
+          640,
+          426
+        ],
+        "area_pixels": 56813
+      },
+      {
+        "id": "2",
+        "prompt": "mushrooms",
+        "score": 0.7421875,
+        "box_xyxy": [
+          0,
+          184,
+          114,
+          399
+        ],
+        "area_pixels": 15432
+      },
+      {
+        "id": "3",
+        "prompt": "parsley",
+        "score": 0.7421875,
+        "box_xyxy": [
+          368,
+          145,
+          424,
+          182
+        ],
+        "area_pixels": 1403
+      },
+      {
+        "id": "4",
+        "prompt": "parsley",
+        "score": 0.73046875,
+        "box_xyxy": [
+          0,
+          294,
+          20,
+          326
+        ],
+        "area_pixels": 382
+      },
+      {
+        "id": "5",
+        "prompt": "parsley",
+        "score": 0.72265625,
+        "box_xyxy": [
+          293,
+          185,
+          318,
+          209
+        ],
+        "area_pixels": 367
+      },
+      {
+        "id": "6",
+        "prompt": "plate",
+        "score": 0.72265625,
+        "box_xyxy": [
+          0,
+          60,
+          57,
+          427
+        ],
+        "area_pixels": 2505
+      },
+      {
+        "id": "7",
+        "prompt": "mushrooms",
+        "score": 0.69921875,
+        "box_xyxy": [
+          117,
+          263,
+          317,
+          412
+        ],
+        "area_pixels": 15351
+      },
+      {
+        "id": "8",
+        "prompt": "parsley",
+        "score": 0.69921875,
+        "box_xyxy": [
+          303,
+          119,
+          345,
+          157
+        ],
+        "area_pixels": 777
+      },
+      {
+        "id": "9",
+        "prompt": "broccoli",
+        "score": 0.69140625,
+        "box_xyxy": [
+          305,
+          0,
+          583,
+          88
+        ],
+        "area_pixels": 15521
+      },
+      {
+        "id": "10",
+        "prompt": "broccoli",
+        "score": 0.6875,
+        "box_xyxy": [
+          577,
+          60,
+          640,
+          201
+        ],
+        "area_pixels": 6332
+      },
+      {
+        "id": "11",
+        "prompt": "parsley",
+        "score": 0.68359375,
+        "box_xyxy": [
+          41,
+          6,
+          80,
+          35
+        ],
+        "area_pixels": 685
+      },
+      {
+        "id": "12",
+        "prompt": "parsley",
+        "score": 0.6796875,
+        "box_xyxy": [
+          259,
+          89,
+          308,
+          131
+        ],
+        "area_pixels": 1032
+      },
+      {
+        "id": "13",
+        "prompt": "parsley",
+        "score": 0.67578125,
+        "box_xyxy": [
+          100,
+          77,
+          142,
+          112
+        ],
+        "area_pixels": 778
+      },
+      {
+        "id": "14",
+        "prompt": "mushrooms",
+        "score": 0.6484375,
+        "box_xyxy": [
+          0,
+          78,
+          154,
+          179
+        ],
+        "area_pixels": 9195
+      },
+      {
+        "id": "15",
+        "prompt": "mushrooms",
+        "score": 0.640625,
+        "box_xyxy": [
+          108,
+          223,
+          248,
+          323
+        ],
+        "area_pixels": 7503
+      },
+      {
+        "id": "16",
+        "prompt": "parsley",
+        "score": 0.640625,
+        "box_xyxy": [
+          432,
+          163,
+          486,
+          229
+        ],
+        "area_pixels": 1458
+      },
+      {
+        "id": "17",
+        "prompt": "parsley",
+        "score": 0.640625,
+        "box_xyxy": [
+          10,
+          97,
+          68,
+          152
+        ],
+        "area_pixels": 1559
+      },
+      {
+        "id": "18",
+        "prompt": "parsley",
+        "score": 0.625,
+        "box_xyxy": [
+          171,
+          153,
+          252,
+          184
+        ],
+        "area_pixels": 833
+      },
+      {
+        "id": "19",
+        "prompt": "parsley",
+        "score": 0.62109375,
+        "box_xyxy": [
+          230,
+          124,
+          253,
+          148
+        ],
+        "area_pixels": 416
+      },
+      {
+        "id": "20",
+        "prompt": "parsley",
+        "score": 0.61328125,
+        "box_xyxy": [
+          233,
+          272,
+          259,
+          312
+        ],
+        "area_pixels": 508
+      },
+      {
+        "id": "21",
+        "prompt": "parsley",
+        "score": 0.60546875,
+        "box_xyxy": [
+          105,
+          10,
+          137,
+          32
+        ],
+        "area_pixels": 462
+      },
+      {
+        "id": "22",
+        "prompt": "chicken",
+        "score": 0.59765625,
+        "box_xyxy": [
+          49,
+          5,
+          337,
+          127
+        ],
+        "area_pixels": 14598
+      },
+      {
+        "id": "23",
+        "prompt": "broccoli",
+        "score": 0.58984375,
+        "box_xyxy": [
+          577,
+          60,
+          640,
+          140
+        ],
+        "area_pixels": 4000
+      },
+      {
+        "id": "24",
+        "prompt": "parsley",
+        "score": 0.5859375,
+        "box_xyxy": [
+          455,
+          236,
+          511,
+          271
+        ],
+        "area_pixels": 1325
+      },
+      {
+        "id": "25",
+        "prompt": "parsley",
+        "score": 0.58203125,
+        "box_xyxy": [
+          241,
+          80,
+          256,
+          101
+        ],
+        "area_pixels": 203
+      },
+      {
+        "id": "26",
+        "prompt": "parsley",
+        "score": 0.58203125,
+        "box_xyxy": [
+          389,
+          72,
+          539,
+          161
+        ],
+        "area_pixels": 7932
+      },
+      {
+        "id": "27",
+        "prompt": "mushrooms",
+        "score": 0.5703125,
+        "box_xyxy": [
+          183,
+          367,
+          322,
+          427
+        ],
+        "area_pixels": 4085
+      },
+      {
+        "id": "28",
+        "prompt": "mushrooms",
+        "score": 0.56640625,
+        "box_xyxy": [
+          91,
+          159,
+          153,
+          241
+        ],
+        "area_pixels": 3420
+      },
+      {
+        "id": "29",
+        "prompt": "mushrooms",
+        "score": 0.55859375,
+        "box_xyxy": [
+          270,
+          238,
+          355,
+          321
+        ],
+        "area_pixels": 3316
+      },
+      {
+        "id": "30",
+        "prompt": "parsley",
+        "score": 0.55859375,
+        "box_xyxy": [
+          502,
+          231,
+          640,
+          370
+        ],
+        "area_pixels": 11396
+      },
+      {
+        "id": "31",
+        "prompt": "broccoli",
+        "score": 0.5546875,
+        "box_xyxy": [
+          521,
+          0,
+          640,
+          159
+        ],
+        "area_pixels": 8056
+      },
+      {
+        "id": "32",
+        "prompt": "mushrooms",
+        "score": 0.546875,
+        "box_xyxy": [
+          146,
+          120,
+          237,
+          223
+        ],
+        "area_pixels": 6199
+      },
+      {
+        "id": "33",
+        "prompt": "parsley",
+        "score": 0.546875,
+        "box_xyxy": [
+          599,
+          200,
+          640,
+          260
+        ],
+        "area_pixels": 1610
+      },
+      {
+        "id": "34",
+        "prompt": "broccoli",
+        "score": 0.53125,
+        "box_xyxy": [
+          600,
+          127,
+          640,
+          201
+        ],
+        "area_pixels": 2133
+      },
+      {
+        "id": "35",
+        "prompt": "parsley",
+        "score": 0.52734375,
+        "box_xyxy": [
+          334,
+          100,
+          350,
+          118
+        ],
+        "area_pixels": 207
+      },
+      {
+        "id": "36",
+        "prompt": "plate",
+        "score": 0.51953125,
+        "box_xyxy": [
+          0,
+          59,
+          57,
+          117
+        ],
+        "area_pixels": 1378
+      },
+      {
+        "id": "37",
+        "prompt": "parsley",
+        "score": 0.51171875,
+        "box_xyxy": [
+          358,
+          347,
+          376,
+          357
+        ],
+        "area_pixels": 128
+      },
+      {
+        "id": "38",
+        "prompt": "broccoli",
+        "score": 0.5078125,
+        "box_xyxy": [
+          305,
+          0,
+          640,
+          159
+        ],
+        "area_pixels": 26545
+      }
+    ]
+  }
+}

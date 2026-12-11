@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "dog",
+    "floor",
+    "collar",
+    "cabinet",
+    "door",
+    "trash can",
+    "wall"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "dog": "black dog",
+        "floor": null,
+        "collar": "red collar",
+        "cabinet": null,
+        "door": null,
+        "trash can": null,
+        "wall": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"dog\": \"black dog\",\n  \"floor\": null,\n  \"collar\": \"red collar\",\n  \"cabinet\": null,\n  \"door\": null,\n  \"trash can\": null,\n  \"wall\": null\n}",
+          "generated_tokens": 52,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "dog": "black dog",
+        "floor": null,
+        "collar": "blue collar",
+        "cabinet": null,
+        "door": null,
+        "trash can": null,
+        "wall": "white wall"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"dog\": \"black dog\",\n  \"floor\": null,\n  \"collar\": \"blue collar\",\n  \"cabinet\": null,\n  \"door\": null,\n  \"trash can\": null,\n  \"wall\": \"white wall\"\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "774",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "dog",
+        "label": "dog",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "floor",
+        "label": "floor",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "collar",
+        "label": "collar",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cabinet",
+        "label": "cabinet",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "trash can",
+        "label": "trash can",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

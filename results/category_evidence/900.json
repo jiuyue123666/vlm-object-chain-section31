@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "horse",
+    "bridle",
+    "boot",
+    "grass",
+    "saddle"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "horse": "brown horse",
+        "bridle": null,
+        "boot": null,
+        "grass": "grassy field",
+        "saddle": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"horse\": \"brown horse\",\n  \"bridle\": null,\n  \"boot\": null,\n  \"grass\": \"grassy field\",\n  \"saddle\": null\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "horse": null,
+        "bridle": null,
+        "boot": null,
+        "grass": null,
+        "saddle": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"horse\": null,\n  \"bridle\": null,\n  \"boot\": null,\n  \"grass\": null,\n  \"saddle\": null\n}",
+          "generated_tokens": 35,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "900",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "horse",
+        "label": "horse",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bridle",
+        "label": "bridle",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "boot",
+        "label": "boot",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "saddle",
+        "label": "saddle",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

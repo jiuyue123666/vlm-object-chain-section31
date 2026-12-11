@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "airplane"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "airplane": "vintage propeller plane"
+      },
+      "attempts": [
+        {
+          "text": "{\"airplane\":\"vintage propeller plane\"}",
+          "generated_tokens": 11,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "airplane": "vintage airplane"
+      },
+      "attempts": [
+        {
+          "text": "{\"airplane\":\"vintage airplane\"}",
+          "generated_tokens": 9,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "748",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "airplane",
+        "label": "airplane",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

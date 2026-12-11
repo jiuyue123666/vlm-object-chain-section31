@@ -1,0 +1,120 @@
+{
+  "input": {
+    "id": "77",
+    "prompts": [
+      "sheep",
+      "person",
+      "hay"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/77.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 8,
+    "count": 8,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.96484375,
+        "box_xyxy": [
+          73,
+          39,
+          571,
+          479
+        ],
+        "area_pixels": 112546
+      },
+      {
+        "id": "2",
+        "prompt": "sheep",
+        "score": 0.953125,
+        "box_xyxy": [
+          0,
+          19,
+          316,
+          330
+        ],
+        "area_pixels": 39940
+      },
+      {
+        "id": "3",
+        "prompt": "sheep",
+        "score": 0.93359375,
+        "box_xyxy": [
+          0,
+          0,
+          444,
+          153
+        ],
+        "area_pixels": 41573
+      },
+      {
+        "id": "4",
+        "prompt": "hay",
+        "score": 0.765625,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "area_pixels": 86649
+      },
+      {
+        "id": "5",
+        "prompt": "person",
+        "score": 0.75390625,
+        "box_xyxy": [
+          565,
+          0,
+          640,
+          76
+        ],
+        "area_pixels": 1945
+      },
+      {
+        "id": "6",
+        "prompt": "person",
+        "score": 0.75,
+        "box_xyxy": [
+          619,
+          355,
+          640,
+          389
+        ],
+        "area_pixels": 531
+      },
+      {
+        "id": "7",
+        "prompt": "person",
+        "score": 0.74609375,
+        "box_xyxy": [
+          252,
+          0,
+          420,
+          217
+        ],
+        "area_pixels": 5288
+      },
+      {
+        "id": "8",
+        "prompt": "person",
+        "score": 0.65625,
+        "box_xyxy": [
+          582,
+          22,
+          640,
+          186
+        ],
+        "area_pixels": 2464
+      }
+    ]
+  }
+}

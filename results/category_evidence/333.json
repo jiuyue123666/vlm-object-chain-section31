@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "manhole cover",
+    "helmet",
+    "bicycle",
+    "motorcycle",
+    "sidewalk",
+    "basket"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "manhole cover": null,
+        "helmet": "helmet",
+        "bicycle": "bicycles",
+        "motorcycle": null,
+        "sidewalk": null,
+        "basket": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"manhole cover\": null,\n  \"helmet\": \"helmet\",\n  \"bicycle\": \"bicycles\",\n  \"motorcycle\": null,\n  \"sidewalk\": null,\n  \"basket\": null\n}",
+          "generated_tokens": 51,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "manhole cover": null,
+        "helmet": null,
+        "bicycle": "bicycles",
+        "motorcycle": "motorcycle",
+        "sidewalk": null,
+        "basket": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"manhole cover\": null,\n  \"helmet\": null,\n  \"bicycle\": \"bicycles\",\n  \"motorcycle\": \"motorcycle\",\n  \"sidewalk\": null,\n  \"basket\": null\n}",
+          "generated_tokens": 51,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "333",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "manhole cover",
+        "label": "manhole cover",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "helmet",
+        "label": "helmet",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "bicycle",
+        "label": "bicycle",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "motorcycle",
+        "label": "motorcycle",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "basket",
+        "label": "basket",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

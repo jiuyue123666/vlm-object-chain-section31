@@ -1,0 +1,87 @@
+{
+  "status": "complete",
+  "categories": [
+    "plate",
+    "spoon",
+    "whipped cream",
+    "cake",
+    "orange slices"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "plate": "polka-dotted plate",
+        "spoon": null,
+        "whipped cream": "whipped cream",
+        "cake": "slice of cake",
+        "orange slices": "orange slices"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": \"polka-dotted plate\",\n  \"spoon\": null,\n  \"whipped cream\": \"whipped cream\",\n  \"cake\": \"slice of cake\",\n  \"orange slices\": \"orange slices\"\n}",
+          "generated_tokens": 50,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "plate": "a decorative plate",
+        "spoon": null,
+        "whipped cream": "whipped cream",
+        "cake": "A slice of cake",
+        "orange slices": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"plate\": \"a decorative plate\",\n  \"spoon\": null,\n  \"whipped cream\": \"whipped cream\",\n  \"cake\": \"a slice of cake\",\n  \"orange slices\": null\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false,
+          "parse_error": "cake: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"plate\": \"a decorative plate\",\n  \"spoon\": null,\n  \"whipped cream\": \"whipped cream\",\n  \"cake\": \"a slice of cake\",\n  \"orange slices\": null\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false,
+          "parse_error": "cake: evidence must be copied from the description"
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "943",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "spoon",
+        "label": "spoon",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "whipped cream",
+        "label": "whipped cream",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cake",
+        "label": "cake",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "orange slices",
+        "label": "orange slices",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

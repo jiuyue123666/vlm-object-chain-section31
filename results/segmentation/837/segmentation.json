@@ -1,0 +1,159 @@
+{
+  "input": {
+    "id": "837",
+    "prompts": [
+      "fire hydrant",
+      "sidewalk",
+      "street sign",
+      "tree",
+      "building",
+      "grass"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/837.jpg"
+  },
+  "target": {
+    "width": 299,
+    "height": 500,
+    "candidates": 11,
+    "count": 11,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "fire hydrant",
+        "score": 0.9375,
+        "box_xyxy": [
+          92,
+          197,
+          170,
+          322
+        ],
+        "area_pixels": 6107
+      },
+      {
+        "id": "2",
+        "prompt": "street sign",
+        "score": 0.91796875,
+        "box_xyxy": [
+          49,
+          0,
+          113,
+          58
+        ],
+        "area_pixels": 2691
+      },
+      {
+        "id": "3",
+        "prompt": "grass",
+        "score": 0.85546875,
+        "box_xyxy": [
+          168,
+          223,
+          299,
+          298
+        ],
+        "area_pixels": 3662
+      },
+      {
+        "id": "4",
+        "prompt": "sidewalk",
+        "score": 0.828125,
+        "box_xyxy": [
+          0,
+          231,
+          299,
+          500
+        ],
+        "area_pixels": 63200
+      },
+      {
+        "id": "5",
+        "prompt": "street sign",
+        "score": 0.8125,
+        "box_xyxy": [
+          63,
+          55,
+          80,
+          91
+        ],
+        "area_pixels": 438
+      },
+      {
+        "id": "6",
+        "prompt": "grass",
+        "score": 0.75,
+        "box_xyxy": [
+          0,
+          227,
+          93,
+          282
+        ],
+        "area_pixels": 3405
+      },
+      {
+        "id": "7",
+        "prompt": "building",
+        "score": 0.69140625,
+        "box_xyxy": [
+          0,
+          129,
+          35,
+          195
+        ],
+        "area_pixels": 1861
+      },
+      {
+        "id": "8",
+        "prompt": "tree",
+        "score": 0.6796875,
+        "box_xyxy": [
+          0,
+          0,
+          298,
+          232
+        ],
+        "area_pixels": 30918
+      },
+      {
+        "id": "9",
+        "prompt": "building",
+        "score": 0.65625,
+        "box_xyxy": [
+          184,
+          60,
+          299,
+          242
+        ],
+        "area_pixels": 10880
+      },
+      {
+        "id": "10",
+        "prompt": "tree",
+        "score": 0.63671875,
+        "box_xyxy": [
+          29,
+          140,
+          41,
+          161
+        ],
+        "area_pixels": 178
+      },
+      {
+        "id": "11",
+        "prompt": "street sign",
+        "score": 0.54296875,
+        "box_xyxy": [
+          112,
+          174,
+          121,
+          181
+        ],
+        "area_pixels": 57
+      }
+    ]
+  }
+}

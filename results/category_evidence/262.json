@@ -1,0 +1,112 @@
+{
+  "status": "complete",
+  "categories": [
+    "laptop",
+    "poster",
+    "mouse",
+    "wall",
+    "keyboard",
+    "skeleton",
+    "desk"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "laptop": "a laptop",
+        "poster": "a skeleton poster",
+        "mouse": null,
+        "wall": "a sandwich sign on the wall",
+        "keyboard": null,
+        "skeleton": "a skeleton poster",
+        "desk": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"laptop\": \"A laptop\",\n  \"poster\": \"a skeleton poster\",\n  \"mouse\": null,\n  \"wall\": \"a sandwich sign on the wall\",\n  \"keyboard\": null,\n  \"skeleton\": \"a skeleton poster\",\n  \"desk\": null\n}",
+          "generated_tokens": 61,
+          "hit_token_limit": false,
+          "parse_error": "laptop: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"laptop\": \"A laptop\",\n  \"poster\": \"a skeleton poster\",\n  \"mouse\": null,\n  \"wall\": \"the wall\",\n  \"keyboard\": null,\n  \"skeleton\": \"a skeleton\",\n  \"desk\": null\n}",
+          "generated_tokens": 56,
+          "hit_token_limit": false,
+          "parse_error": "laptop: evidence must be copied from the description"
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "laptop": "a laptop",
+        "poster": "anatomical charts",
+        "mouse": null,
+        "wall": null,
+        "keyboard": null,
+        "skeleton": null,
+        "desk": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"laptop\": \"A laptop\",\n  \"poster\": \"anatomical charts\",\n  \"mouse\": null,\n  \"wall\": null,\n  \"keyboard\": null,\n  \"skeleton\": null,\n  \"desk\": null\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false,
+          "parse_error": "laptop: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"laptop\": \"A laptop\",\n  \"poster\": \"anatomical charts\",\n  \"mouse\": null,\n  \"wall\": null,\n  \"keyboard\": null,\n  \"skeleton\": null,\n  \"desk\": null\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false,
+          "parse_error": "laptop: evidence must be copied from the description"
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "262",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "laptop",
+        "label": "laptop",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "poster",
+        "label": "poster",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "mouse",
+        "label": "mouse",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wall",
+        "label": "wall",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "keyboard",
+        "label": "keyboard",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "skeleton",
+        "label": "skeleton",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "desk",
+        "label": "desk",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "motorcycle"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "woman",
+        "motorcycle": "Yamaha scooter"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\": \"woman\", \"motorcycle\": \"Yamaha scooter\"}",
+          "generated_tokens": 16,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "woman",
+        "motorcycle": "white and blue motorcycle"
+      },
+      "attempts": [
+        {
+          "text": "{\"person\":\"woman\",\"motorcycle\":\"white and blue motorcycle\"}",
+          "generated_tokens": 14,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "405",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "motorcycle",
+        "label": "motorcycle",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

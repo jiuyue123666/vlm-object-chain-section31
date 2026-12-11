@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "urinal",
+    "tile"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "urinal": "A urinal",
+        "tile": "red-tiled"
+      },
+      "attempts": [
+        {
+          "text": "{\"urinal\":\"A urinal\",\"tile\":\"red-tiled\"}",
+          "generated_tokens": 15,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "urinal": null,
+        "tile": "mosaic-tiled"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"urinal\": null,\n  \"tile\": \"mosaic-tiled\"\n}",
+          "generated_tokens": 20,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "622",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "urinal",
+        "label": "urinal",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tile",
+        "label": "tile",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

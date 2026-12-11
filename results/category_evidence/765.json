@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "catcher's mitt",
+    "home plate",
+    "baseball bat"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A baseball player",
+        "catcher's mitt": null,
+        "home plate": null,
+        "baseball bat": "at bat"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A baseball player\",\n  \"catcher's mitt\": null,\n  \"home plate\": null,\n  \"baseball bat\": \"at bat\"\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A baseball player",
+        "catcher's mitt": null,
+        "home plate": null,
+        "baseball bat": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A baseball player\",\n  \"catcher's mitt\": null,\n  \"home plate\": null,\n  \"baseball bat\": null\n}",
+          "generated_tokens": 36,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "765",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "catcher's mitt",
+        "label": "catcher's mitt",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "home plate",
+        "label": "home plate",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "baseball bat",
+        "label": "baseball bat",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

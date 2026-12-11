@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "snowmobile",
+    "snow",
+    "person",
+    "train car"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "snowmobile": "Snowmobile",
+        "snow": "snowy day",
+        "person": "people",
+        "train car": "train cars"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"snowmobile\": \"Snowmobile\",\n  \"snow\": \"snowy day\",\n  \"person\": \"people\",\n  \"train car\": \"train cars\"\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "snowmobile": null,
+        "snow": "snowy",
+        "person": null,
+        "train car": "Train"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"snowmobile\": null,\n  \"snow\": \"snowy\",\n  \"person\": null,\n  \"train car\": \"Train\"\n}",
+          "generated_tokens": 32,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "763",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "snowmobile",
+        "label": "snowmobile",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "snow",
+        "label": "snow",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "train car",
+        "label": "train car",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

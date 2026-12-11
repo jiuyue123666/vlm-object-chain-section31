@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "bench",
+    "car",
+    "window",
+    "building"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bench": "a wooden bench",
+        "car": "parked cars",
+        "window": null,
+        "building": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bench\": \"a wooden bench\",\n  \"car\": \"parked cars\",\n  \"window\": null,\n  \"building\": null\n}",
+          "generated_tokens": 33,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bench": "a bench",
+        "car": null,
+        "window": null,
+        "building": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bench\": \"a bench\",\n  \"car\": null,\n  \"window\": null,\n  \"building\": null\n}",
+          "generated_tokens": 29,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "656",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "bench",
+        "label": "bench",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "keyboard",
+    "speaker",
+    "mouse",
+    "monitor",
+    "pen",
+    "can",
+    "desk",
+    "poster"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "keyboard": "keyboard",
+        "speaker": null,
+        "mouse": null,
+        "monitor": "dual-monitor setup",
+        "pen": null,
+        "can": null,
+        "desk": "glass desk",
+        "poster": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"keyboard\": \"keyboard\",\n  \"speaker\": null,\n  \"mouse\": null,\n  \"monitor\": \"dual-monitor setup\",\n  \"pen\": null,\n  \"can\": null,\n  \"desk\": \"glass desk\",\n  \"poster\": null\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "keyboard": "computer",
+        "speaker": null,
+        "mouse": null,
+        "monitor": "computer",
+        "pen": null,
+        "can": null,
+        "desk": "setup",
+        "poster": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"keyboard\": \"computer\",\n  \"speaker\": null,\n  \"mouse\": null,\n  \"monitor\": \"computer\",\n  \"pen\": null,\n  \"can\": null,\n  \"desk\": \"setup\",\n  \"poster\": null\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "570",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "keyboard",
+        "label": "keyboard",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "speaker",
+        "label": "speaker",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "mouse",
+        "label": "mouse",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "monitor",
+        "label": "monitor",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pen",
+        "label": "pen",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "can",
+        "label": "can",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "desk",
+        "label": "desk",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "poster",
+        "label": "poster",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

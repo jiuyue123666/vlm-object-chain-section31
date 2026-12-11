@@ -1,0 +1,113 @@
+{
+  "input": {
+    "id": "127",
+    "prompts": [
+      "train",
+      "platform",
+      "railway track",
+      "overhead line",
+      "concrete pillar",
+      "concrete wall",
+      "concrete slab",
+      "concrete support"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/127.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 7,
+    "count": 7,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "train",
+        "score": 0.90625,
+        "box_xyxy": [
+          274,
+          12,
+          381,
+          291
+        ],
+        "area_pixels": 20921
+      },
+      {
+        "id": "2",
+        "prompt": "railway track",
+        "score": 0.66015625,
+        "box_xyxy": [
+          0,
+          58,
+          155,
+          425
+        ],
+        "area_pixels": 24371
+      },
+      {
+        "id": "3",
+        "prompt": "railway track",
+        "score": 0.65234375,
+        "box_xyxy": [
+          396,
+          114,
+          640,
+          425
+        ],
+        "area_pixels": 16062
+      },
+      {
+        "id": "4",
+        "prompt": "platform",
+        "score": 0.5703125,
+        "box_xyxy": [
+          363,
+          47,
+          640,
+          289
+        ],
+        "area_pixels": 14881
+      },
+      {
+        "id": "5",
+        "prompt": "railway track",
+        "score": 0.5390625,
+        "box_xyxy": [
+          279,
+          218,
+          507,
+          426
+        ],
+        "area_pixels": 25203
+      },
+      {
+        "id": "6",
+        "prompt": "railway track",
+        "score": 0.53125,
+        "box_xyxy": [
+          378,
+          210,
+          507,
+          425
+        ],
+        "area_pixels": 11254
+      },
+      {
+        "id": "7",
+        "prompt": "railway track",
+        "score": 0.52734375,
+        "box_xyxy": [
+          280,
+          295,
+          370,
+          425
+        ],
+        "area_pixels": 8713
+      }
+    ]
+  }
+}

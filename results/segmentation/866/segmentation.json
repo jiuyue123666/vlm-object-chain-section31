@@ -1,0 +1,183 @@
+{
+  "input": {
+    "id": "866",
+    "prompts": [
+      "person",
+      "suitcase",
+      "bag",
+      "car",
+      "sidewalk",
+      "grass"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/866.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 478,
+    "candidates": 17,
+    "count": 13,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.98046875,
+        "box_xyxy": [
+          359,
+          16,
+          524,
+          378
+        ],
+        "area_pixels": 30620
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.96875,
+        "box_xyxy": [
+          121,
+          64,
+          272,
+          478
+        ],
+        "area_pixels": 28005
+      },
+      {
+        "id": "3",
+        "prompt": "car",
+        "score": 0.95703125,
+        "box_xyxy": [
+          286,
+          33,
+          640,
+          296
+        ],
+        "area_pixels": 44373
+      },
+      {
+        "id": "4",
+        "prompt": "suitcase",
+        "score": 0.953125,
+        "box_xyxy": [
+          115,
+          353,
+          247,
+          462
+        ],
+        "area_pixels": 11439
+      },
+      {
+        "id": "5",
+        "prompt": "suitcase",
+        "score": 0.94140625,
+        "box_xyxy": [
+          335,
+          348,
+          539,
+          478
+        ],
+        "area_pixels": 17270
+      },
+      {
+        "id": "6",
+        "prompt": "grass",
+        "score": 0.94140625,
+        "box_xyxy": [
+          0,
+          127,
+          640,
+          478
+        ],
+        "area_pixels": 71412
+      },
+      {
+        "id": "7",
+        "prompt": "car",
+        "score": 0.6953125,
+        "box_xyxy": [
+          300,
+          0,
+          365,
+          37
+        ],
+        "area_pixels": 1790
+      },
+      {
+        "id": "8",
+        "prompt": "sidewalk",
+        "score": 0.6796875,
+        "box_xyxy": [
+          0,
+          69,
+          141,
+          478
+        ],
+        "area_pixels": 26305
+      },
+      {
+        "id": "9",
+        "prompt": "bag",
+        "score": 0.6484375,
+        "box_xyxy": [
+          469,
+          203,
+          504,
+          284
+        ],
+        "area_pixels": 2087
+      },
+      {
+        "id": "10",
+        "prompt": "bag",
+        "score": 0.6328125,
+        "box_xyxy": [
+          235,
+          204,
+          294,
+          304
+        ],
+        "area_pixels": 3408
+      },
+      {
+        "id": "11",
+        "prompt": "car",
+        "score": 0.578125,
+        "box_xyxy": [
+          239,
+          4,
+          280,
+          33
+        ],
+        "area_pixels": 1017
+      },
+      {
+        "id": "12",
+        "prompt": "car",
+        "score": 0.54296875,
+        "box_xyxy": [
+          208,
+          4,
+          241,
+          32
+        ],
+        "area_pixels": 758
+      },
+      {
+        "id": "13",
+        "prompt": "bag",
+        "score": 0.51953125,
+        "box_xyxy": [
+          407,
+          98,
+          528,
+          299
+        ],
+        "area_pixels": 3444
+      }
+    ]
+  }
+}

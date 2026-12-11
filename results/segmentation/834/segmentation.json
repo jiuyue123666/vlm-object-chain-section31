@@ -1,0 +1,293 @@
+{
+  "input": {
+    "id": "834",
+    "prompts": [
+      "fire hydrant",
+      "truck",
+      "bandstand",
+      "people",
+      "flag",
+      "road",
+      "sky",
+      "trees"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/834.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 487,
+    "candidates": 23,
+    "count": 22,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "sky",
+        "score": 0.97265625,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          250
+        ],
+        "area_pixels": 97337
+      },
+      {
+        "id": "2",
+        "prompt": "people",
+        "score": 0.90625,
+        "box_xyxy": [
+          48,
+          213,
+          124,
+          376
+        ],
+        "area_pixels": 4247
+      },
+      {
+        "id": "3",
+        "prompt": "road",
+        "score": 0.890625,
+        "box_xyxy": [
+          0,
+          364,
+          640,
+          487
+        ],
+        "area_pixels": 56134
+      },
+      {
+        "id": "4",
+        "prompt": "flag",
+        "score": 0.8671875,
+        "box_xyxy": [
+          221,
+          240,
+          266,
+          311
+        ],
+        "area_pixels": 1400
+      },
+      {
+        "id": "5",
+        "prompt": "flag",
+        "score": 0.85546875,
+        "box_xyxy": [
+          137,
+          243,
+          158,
+          288
+        ],
+        "area_pixels": 623
+      },
+      {
+        "id": "6",
+        "prompt": "people",
+        "score": 0.83203125,
+        "box_xyxy": [
+          510,
+          139,
+          536,
+          159
+        ],
+        "area_pixels": 381
+      },
+      {
+        "id": "7",
+        "prompt": "people",
+        "score": 0.82421875,
+        "box_xyxy": [
+          23,
+          288,
+          57,
+          353
+        ],
+        "area_pixels": 1257
+      },
+      {
+        "id": "8",
+        "prompt": "people",
+        "score": 0.8046875,
+        "box_xyxy": [
+          412,
+          264,
+          431,
+          287
+        ],
+        "area_pixels": 253
+      },
+      {
+        "id": "9",
+        "prompt": "people",
+        "score": 0.7890625,
+        "box_xyxy": [
+          0,
+          294,
+          21,
+          362
+        ],
+        "area_pixels": 718
+      },
+      {
+        "id": "10",
+        "prompt": "people",
+        "score": 0.7734375,
+        "box_xyxy": [
+          153,
+          266,
+          172,
+          302
+        ],
+        "area_pixels": 462
+      },
+      {
+        "id": "11",
+        "prompt": "people",
+        "score": 0.7734375,
+        "box_xyxy": [
+          12,
+          248,
+          36,
+          296
+        ],
+        "area_pixels": 665
+      },
+      {
+        "id": "12",
+        "prompt": "people",
+        "score": 0.75390625,
+        "box_xyxy": [
+          554,
+          137,
+          576,
+          157
+        ],
+        "area_pixels": 354
+      },
+      {
+        "id": "13",
+        "prompt": "truck",
+        "score": 0.7421875,
+        "box_xyxy": [
+          123,
+          45,
+          475,
+          435
+        ],
+        "area_pixels": 81202
+      },
+      {
+        "id": "14",
+        "prompt": "people",
+        "score": 0.73828125,
+        "box_xyxy": [
+          28,
+          237,
+          57,
+          294
+        ],
+        "area_pixels": 998
+      },
+      {
+        "id": "15",
+        "prompt": "people",
+        "score": 0.68359375,
+        "box_xyxy": [
+          54,
+          278,
+          82,
+          326
+        ],
+        "area_pixels": 915
+      },
+      {
+        "id": "16",
+        "prompt": "people",
+        "score": 0.6796875,
+        "box_xyxy": [
+          122,
+          281,
+          153,
+          333
+        ],
+        "area_pixels": 790
+      },
+      {
+        "id": "17",
+        "prompt": "truck",
+        "score": 0.67578125,
+        "box_xyxy": [
+          450,
+          155,
+          640,
+          395
+        ],
+        "area_pixels": 35450
+      },
+      {
+        "id": "18",
+        "prompt": "trees",
+        "score": 0.671875,
+        "box_xyxy": [
+          391,
+          189,
+          468,
+          292
+        ],
+        "area_pixels": 4860
+      },
+      {
+        "id": "19",
+        "prompt": "people",
+        "score": 0.6328125,
+        "box_xyxy": [
+          616,
+          127,
+          640,
+          200
+        ],
+        "area_pixels": 870
+      },
+      {
+        "id": "20",
+        "prompt": "people",
+        "score": 0.55078125,
+        "box_xyxy": [
+          616,
+          127,
+          640,
+          228
+        ],
+        "area_pixels": 1657
+      },
+      {
+        "id": "21",
+        "prompt": "people",
+        "score": 0.53515625,
+        "box_xyxy": [
+          0,
+          308,
+          12,
+          347
+        ],
+        "area_pixels": 377
+      },
+      {
+        "id": "22",
+        "prompt": "trees",
+        "score": 0.53515625,
+        "box_xyxy": [
+          0,
+          189,
+          469,
+          299
+        ],
+        "area_pixels": 8054
+      }
+    ]
+  }
+}

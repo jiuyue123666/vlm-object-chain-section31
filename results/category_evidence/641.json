@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "hat",
+    "bag",
+    "umbrella",
+    "column",
+    "building"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "Three people",
+        "hat": null,
+        "bag": null,
+        "umbrella": "under an umbrella",
+        "column": null,
+        "building": "stone building"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"Three people\",\n  \"hat\": null,\n  \"bag\": null,\n  \"umbrella\": \"under an umbrella\",\n  \"column\": null,\n  \"building\": \"stone building\"\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "hat": null,
+        "bag": null,
+        "umbrella": "under an umbrella",
+        "column": null,
+        "building": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"hat\": null,\n  \"bag\": null,\n  \"umbrella\": \"under an umbrella\",\n  \"column\": null,\n  \"building\": null\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "641",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "hat",
+        "label": "hat",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "bag",
+        "label": "bag",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "umbrella",
+        "label": "umbrella",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "column",
+        "label": "column",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "table",
+    "chair",
+    "knife",
+    "cake",
+    "plant",
+    "plate"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "table": null,
+        "chair": null,
+        "knife": "a knife",
+        "cake": "A two-tiered cake",
+        "plant": null,
+        "plate": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"table\": null,\n  \"chair\": null,\n  \"knife\": \"a knife\",\n  \"cake\": \"A two-tiered cake\",\n  \"plant\": null,\n  \"plate\": null\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "table": null,
+        "chair": null,
+        "knife": null,
+        "cake": "A two-tiered cake with white frosting and red drizzle, topped with a white flower.",
+        "plant": null,
+        "plate": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"table\": null,\n  \"chair\": null,\n  \"knife\": null,\n  \"cake\": \"A two-tiered cake with white frosting and red drizzle, topped with a white flower.\",\n  \"plant\": null,\n  \"plate\": null\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "448",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "table",
+        "label": "table",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "knife",
+        "label": "knife",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "cake",
+        "label": "cake",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "plant",
+        "label": "plant",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

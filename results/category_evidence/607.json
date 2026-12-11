@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "categories": [
+    "toothbrush",
+    "toothbrush holder"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "toothbrush": "A black and white photo of a toothbrush",
+        "toothbrush holder": "decorative ceramic holder"
+      },
+      "attempts": [
+        {
+          "text": "{\"toothbrush\":\"A black and white photo of a toothbrush\",\"toothbrush holder\":\"decorative ceramic holder\"}",
+          "generated_tokens": 26,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "toothbrush": null,
+        "toothbrush holder": null
+      },
+      "attempts": [
+        {
+          "text": "{\"toothbrush\":null,\"toothbrush holder\":null}",
+          "generated_tokens": 15,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "607",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "toothbrush",
+        "label": "toothbrush",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "toothbrush holder",
+        "label": "toothbrush holder",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

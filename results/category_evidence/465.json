@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "bucket",
+    "trash can",
+    "man",
+    "toilet",
+    "toilet paper",
+    "shelves"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "bucket": "bucket",
+        "trash can": "trash can",
+        "man": null,
+        "toilet": null,
+        "toilet paper": null,
+        "shelves": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bucket\": \"bucket\",\n  \"trash can\": \"trash can\",\n  \"man\": null,\n  \"toilet\": null,\n  \"toilet paper\": null,\n  \"shelves\": null\n}",
+          "generated_tokens": 47,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "bucket": "bucket",
+        "trash can": null,
+        "man": "A person",
+        "toilet": "toilet",
+        "toilet paper": null,
+        "shelves": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"bucket\": \"bucket\",\n  \"trash can\": null,\n  \"man\": \"A person\",\n  \"toilet\": \"toilet\",\n  \"toilet paper\": null,\n  \"shelves\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "465",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "bucket",
+        "label": "bucket",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "trash can",
+        "label": "trash can",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "man",
+        "label": "man",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "toilet",
+        "label": "toilet",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "toilet paper",
+        "label": "toilet paper",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "shelves",
+        "label": "shelves",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

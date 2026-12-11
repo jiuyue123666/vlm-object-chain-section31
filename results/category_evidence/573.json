@@ -1,0 +1,85 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "skateboard",
+    "pole",
+    "ramp"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "skateboarder",
+        "skateboard": null,
+        "pole": null,
+        "ramp": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"skateboarder\",\n  \"skateboard\": \"null\",\n  \"pole\": \"null\",\n  \"ramp\": \"null\"\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false,
+          "parse_error": "skateboard: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"person\": \"skateboarder\",\n  \"skateboard\": \"null\",\n  \"pole\": \"null\",\n  \"ramp\": \"null\"\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false,
+          "parse_error": "skateboard: evidence must be copied from the description"
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "skateboarder",
+        "skateboard": null,
+        "pole": null,
+        "ramp": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"skateboarder\",\n  \"skateboard\": \"null\",\n  \"pole\": \"null\",\n  \"ramp\": \"null\"\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false,
+          "parse_error": "skateboard: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"person\": \"skateboarder\",\n  \"skateboard\": \"null\",\n  \"pole\": \"null\",\n  \"ramp\": \"null\"\n}",
+          "generated_tokens": 37,
+          "hit_token_limit": false,
+          "parse_error": "skateboard: evidence must be copied from the description"
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "573",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "skateboard",
+        "label": "skateboard",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "ramp",
+        "label": "ramp",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

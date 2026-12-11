@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "mouse",
+    "remote control",
+    "keyboard",
+    "camera lens cap"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "mouse": "computer mouse",
+        "remote control": "remote control buttons",
+        "keyboard": "keyboard keys",
+        "camera lens cap": "camera lens cap"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"mouse\": \"computer mouse\",\n  \"remote control\": \"remote control buttons\",\n  \"keyboard\": \"keyboard keys\",\n  \"camera lens cap\": \"camera lens cap\"\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "mouse": null,
+        "remote control": null,
+        "keyboard": "computer keyboard",
+        "camera lens cap": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"mouse\": null,\n  \"remote control\": null,\n  \"keyboard\": \"computer keyboard\",\n  \"camera lens cap\": null\n}",
+          "generated_tokens": 32,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "179",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "mouse",
+        "label": "mouse",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "remote control",
+        "label": "remote control",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "keyboard",
+        "label": "keyboard",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "camera lens cap",
+        "label": "camera lens cap",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

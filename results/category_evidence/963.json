@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "spoon",
+    "knife",
+    "pot",
+    "ladle",
+    "stove"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "spoon": null,
+        "knife": null,
+        "pot": null,
+        "ladle": null,
+        "stove": "stove"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"spoon\": null,\n  \"knife\": null,\n  \"pot\": null,\n  \"ladle\": null,\n  \"stove\": \"stove\"\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "spoon": null,
+        "knife": null,
+        "pot": "pots",
+        "ladle": null,
+        "stove": "stove"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"spoon\": null,\n  \"knife\": null,\n  \"pot\": \"pots\",\n  \"ladle\": null,\n  \"stove\": \"stove\"\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "963",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "spoon",
+        "label": "spoon",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "knife",
+        "label": "knife",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pot",
+        "label": "pot",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "ladle",
+        "label": "ladle",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "stove",
+        "label": "stove",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

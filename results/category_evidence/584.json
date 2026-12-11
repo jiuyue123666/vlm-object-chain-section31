@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "chair",
+    "ceiling fan",
+    "refrigerator",
+    "plate",
+    "window",
+    "cabinet",
+    "stove"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "chair": null,
+        "ceiling fan": null,
+        "refrigerator": null,
+        "plate": null,
+        "window": null,
+        "cabinet": "white cabinets",
+        "stove": "stove"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"chair\": null,\n  \"ceiling fan\": null,\n  \"refrigerator\": null,\n  \"plate\": null,\n  \"window\": null,\n  \"cabinet\": \"white cabinets\",\n  \"stove\": \"stove\"\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "chair": null,
+        "ceiling fan": null,
+        "refrigerator": null,
+        "plate": null,
+        "window": "by the window",
+        "cabinet": null,
+        "stove": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"chair\": null,\n  \"ceiling fan\": null,\n  \"refrigerator\": null,\n  \"plate\": null,\n  \"window\": \"by the window\",\n  \"cabinet\": null,\n  \"stove\": null\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "584",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "ceiling fan",
+        "label": "ceiling fan",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "refrigerator",
+        "label": "refrigerator",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "cabinet",
+        "label": "cabinet",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "stove",
+        "label": "stove",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "categories": [
+    "frisbee"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "frisbee": "An orange frisbee"
+      },
+      "attempts": [
+        {
+          "text": "{\"frisbee\":\"An orange frisbee\"}",
+          "generated_tokens": 12,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "frisbee": null
+      },
+      "attempts": [
+        {
+          "text": "{\"frisbee\":null}",
+          "generated_tokens": 8,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "629",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "frisbee",
+        "label": "frisbee",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "stove",
+    "spice rack",
+    "tile",
+    "hanger",
+    "knife block",
+    "oven"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "stove": "induction cooktop",
+        "spice rack": "spice rack",
+        "tile": "patterned backsplash tiles",
+        "hanger": null,
+        "knife block": null,
+        "oven": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"stove\": \"induction cooktop\",\n  \"spice rack\": \"spice rack\",\n  \"tile\": \"patterned backsplash tiles\",\n  \"hanger\": null,\n  \"knife block\": null,\n  \"oven\": null\n}",
+          "generated_tokens": 56,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "stove": null,
+        "spice rack": null,
+        "tile": null,
+        "hanger": null,
+        "knife block": null,
+        "oven": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"stove\": null,\n  \"spice rack\": null,\n  \"tile\": null,\n  \"hanger\": null,\n  \"knife block\": null,\n  \"oven\": null\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "657",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "stove",
+        "label": "stove",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "spice rack",
+        "label": "spice rack",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "tile",
+        "label": "tile",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "hanger",
+        "label": "hanger",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "knife block",
+        "label": "knife block",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "oven",
+        "label": "oven",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

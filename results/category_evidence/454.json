@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "fan",
+    "box",
+    "wii remote",
+    "wii controller"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A man",
+        "fan": null,
+        "box": null,
+        "wii remote": "Wii remote",
+        "wii controller": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A man\",\n  \"fan\": null,\n  \"box\": null,\n  \"wii remote\": \"Wii remote\",\n  \"wii controller\": null\n}",
+          "generated_tokens": 42,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "fan": null,
+        "box": null,
+        "wii remote": "game controller",
+        "wii controller": "game controller"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"fan\": null,\n  \"box\": null,\n  \"wii remote\": \"game controller\",\n  \"wii controller\": \"game controller\"\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "454",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "fan",
+        "label": "fan",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "box",
+        "label": "box",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wii remote",
+        "label": "wii remote",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "wii controller",
+        "label": "wii controller",
+        "key": false,
+        "recognized": true
+      }
+    ]
+  }
+}

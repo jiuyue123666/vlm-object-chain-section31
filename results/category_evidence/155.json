@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "car",
+    "motorcycle",
+    "sign",
+    "street",
+    "traffic light",
+    "pole",
+    "building",
+    "sidewalk"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "car": null,
+        "motorcycle": "A motorcycle",
+        "sign": "illuminated signs",
+        "street": "a city street",
+        "traffic light": "traffic lights",
+        "pole": null,
+        "building": null,
+        "sidewalk": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"car\": null,\n  \"motorcycle\": \"A motorcycle\",\n  \"sign\": \"illuminated signs\",\n  \"street\": \"a city street\",\n  \"traffic light\": \"traffic lights\",\n  \"pole\": null,\n  \"building\": null,\n  \"sidewalk\": null\n}",
+          "generated_tokens": 66,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "car": "passing cars",
+        "motorcycle": null,
+        "sign": null,
+        "street": "nighttime street scene",
+        "traffic light": null,
+        "pole": null,
+        "building": "illuminated buildings",
+        "sidewalk": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"car\": \"passing cars\",\n  \"motorcycle\": null,\n  \"sign\": null,\n  \"street\": \"nighttime street scene\",\n  \"traffic light\": null,\n  \"pole\": null,\n  \"building\": \"illuminated buildings\",\n  \"sidewalk\": null\n}",
+          "generated_tokens": 66,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "155",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "car",
+        "label": "car",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "motorcycle",
+        "label": "motorcycle",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "street",
+        "label": "street",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "traffic light",
+        "label": "traffic light",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "pole",
+        "label": "pole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

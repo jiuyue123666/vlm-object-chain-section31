@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "kite",
+    "grass",
+    "van"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "A man",
+        "kite": "flies a kite",
+        "grass": "on a grassy field",
+        "van": "vehicles"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A man\",\n  \"kite\": \"flies a kite\",\n  \"grass\": \"on a grassy field\",\n  \"van\": \"vehicles\"\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A person",
+        "kite": "flies a kite",
+        "grass": "on a grassy field",
+        "van": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A person\",\n  \"kite\": \"flies a kite\",\n  \"grass\": \"on a grassy field\",\n  \"van\": null\n}",
+          "generated_tokens": 38,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "925",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "kite",
+        "label": "kite",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "van",
+        "label": "van",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

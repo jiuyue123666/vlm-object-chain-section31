@@ -1,0 +1,105 @@
+{
+  "status": "complete",
+  "categories": [
+    "balcony",
+    "street",
+    "clock",
+    "window",
+    "door",
+    "pavement",
+    "building"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "balcony": null,
+        "street": null,
+        "clock": "clock tower",
+        "window": null,
+        "door": null,
+        "pavement": null,
+        "building": "yellow building"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"balcony\": null,\n  \"street\": null,\n  \"clock\": \"clock tower\",\n  \"window\": null,\n  \"door\": null,\n  \"pavement\": null,\n  \"building\": \"yellow building\"\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "balcony": null,
+        "street": null,
+        "clock": null,
+        "window": "a small arched window",
+        "door": null,
+        "pavement": null,
+        "building": "A stone building"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"balcony\": null,\n  \"street\": null,\n  \"clock\": null,\n  \"window\": \"a small arched window\",\n  \"door\": null,\n  \"pavement\": null,\n  \"building\": \"a stone building\"\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false,
+          "parse_error": "building: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"balcony\": null,\n  \"street\": null,\n  \"clock\": null,\n  \"window\": \"a small arched window\",\n  \"door\": null,\n  \"pavement\": null,\n  \"building\": \"a stone building\"\n}",
+          "generated_tokens": 57,
+          "hit_token_limit": false,
+          "parse_error": "building: evidence must be copied from the description"
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "7",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "balcony",
+        "label": "balcony",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "street",
+        "label": "street",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "clock",
+        "label": "clock",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pavement",
+        "label": "pavement",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

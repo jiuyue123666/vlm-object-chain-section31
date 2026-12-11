@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "clock",
+    "tower",
+    "sign",
+    "building",
+    "flagpole"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "clock": null,
+        "tower": "Tribune Tower",
+        "sign": null,
+        "building": "buildings",
+        "flagpole": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"clock\": null,\n  \"tower\": \"Tribune Tower\",\n  \"sign\": null,\n  \"building\": \"buildings\",\n  \"flagpole\": null\n}",
+          "generated_tokens": 40,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "clock": "clock tower",
+        "tower": "clock tower",
+        "sign": "Tribune",
+        "building": "illuminated buildings",
+        "flagpole": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"clock\": \"clock tower\",\n  \"tower\": \"clock tower\",\n  \"sign\": \"Tribune\",\n  \"building\": \"illuminated buildings\",\n  \"flagpole\": null\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "869",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "clock",
+        "label": "clock",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "tower",
+        "label": "tower",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "flagpole",
+        "label": "flagpole",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

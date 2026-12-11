@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "cake",
+    "watch",
+    "wig",
+    "photo",
+    "number"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "women",
+        "cake": null,
+        "watch": null,
+        "wig": "wigs",
+        "photo": "a photo of themselves",
+        "number": "40"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"women\",\n  \"cake\": null,\n  \"watch\": null,\n  \"wig\": \"wigs\",\n  \"photo\": \"a photo of themselves\",\n  \"number\": \"40\"\n}",
+          "generated_tokens": 48,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "A group",
+        "cake": "a cake",
+        "watch": null,
+        "wig": null,
+        "photo": "photos",
+        "number": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"A group\",\n  \"cake\": \"a cake\",\n  \"watch\": null,\n  \"wig\": null,\n  \"photo\": \"photos\",\n  \"number\": null\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "295",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cake",
+        "label": "cake",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "watch",
+        "label": "watch",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "wig",
+        "label": "wig",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "photo",
+        "label": "photo",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "number",
+        "label": "number",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

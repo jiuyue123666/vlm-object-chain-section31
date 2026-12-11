@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "laptop",
+    "office chair",
+    "desk",
+    "lamp",
+    "paper",
+    "person",
+    "computer monitor",
+    "chair"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "laptop": null,
+        "office chair": null,
+        "desk": "cluttered desk",
+        "lamp": null,
+        "paper": null,
+        "person": "A person",
+        "computer monitor": "multiple screens",
+        "chair": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"laptop\": null,\n  \"office chair\": null,\n  \"desk\": \"cluttered desk\",\n  \"lamp\": null,\n  \"paper\": null,\n  \"person\": \"A person\",\n  \"computer monitor\": \"multiple screens\",\n  \"chair\": null\n}",
+          "generated_tokens": 62,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "laptop": null,
+        "office chair": null,
+        "desk": "a desk",
+        "lamp": null,
+        "paper": null,
+        "person": "A person",
+        "computer monitor": null,
+        "chair": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"laptop\": null,\n  \"office chair\": null,\n  \"desk\": \"a desk\",\n  \"lamp\": null,\n  \"paper\": null,\n  \"person\": \"A person\",\n  \"computer monitor\": null,\n  \"chair\": null\n}",
+          "generated_tokens": 58,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "696",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "laptop",
+        "label": "laptop",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "office chair",
+        "label": "office chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "desk",
+        "label": "desk",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "lamp",
+        "label": "lamp",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "paper",
+        "label": "paper",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "computer monitor",
+        "label": "computer monitor",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

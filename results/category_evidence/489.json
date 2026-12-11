@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "sky",
+    "person",
+    "kite",
+    "building",
+    "car",
+    "tree"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "sky": "sunny day",
+        "person": "People",
+        "kite": "fly kites",
+        "building": "city skyline",
+        "car": null,
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": \"sunny day\",\n  \"person\": \"People\",\n  \"kite\": \"fly kites\",\n  \"building\": \"city skyline\",\n  \"car\": null,\n  \"tree\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "sky": "cloudy",
+        "person": null,
+        "kite": null,
+        "building": "cityscape",
+        "car": null,
+        "tree": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"sky\": \"cloudy\",\n  \"person\": null,\n  \"kite\": null,\n  \"building\": \"cityscape\",\n  \"car\": null,\n  \"tree\": null\n}",
+          "generated_tokens": 44,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "489",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "sky",
+        "label": "sky",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "kite",
+        "label": "kite",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "car",
+        "label": "car",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

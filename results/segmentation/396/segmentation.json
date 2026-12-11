@@ -1,0 +1,352 @@
+{
+  "input": {
+    "id": "396",
+    "prompts": [
+      "sign",
+      "cow",
+      "house",
+      "brick path",
+      "plant",
+      "bird",
+      "grass"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/396.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 425,
+    "candidates": 27,
+    "count": 27,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "cow",
+        "score": 0.96875,
+        "box_xyxy": [
+          148,
+          196,
+          388,
+          393
+        ],
+        "area_pixels": 22301
+      },
+      {
+        "id": "2",
+        "prompt": "sign",
+        "score": 0.94921875,
+        "box_xyxy": [
+          127,
+          84,
+          380,
+          193
+        ],
+        "area_pixels": 21621
+      },
+      {
+        "id": "3",
+        "prompt": "brick path",
+        "score": 0.94921875,
+        "box_xyxy": [
+          382,
+          135,
+          640,
+          388
+        ],
+        "area_pixels": 19379
+      },
+      {
+        "id": "4",
+        "prompt": "sign",
+        "score": 0.90234375,
+        "box_xyxy": [
+          0,
+          212,
+          40,
+          267
+        ],
+        "area_pixels": 1855
+      },
+      {
+        "id": "5",
+        "prompt": "grass",
+        "score": 0.87890625,
+        "box_xyxy": [
+          0,
+          181,
+          500,
+          424
+        ],
+        "area_pixels": 46542
+      },
+      {
+        "id": "6",
+        "prompt": "house",
+        "score": 0.84765625,
+        "box_xyxy": [
+          0,
+          0,
+          176,
+          164
+        ],
+        "area_pixels": 12685
+      },
+      {
+        "id": "7",
+        "prompt": "plant",
+        "score": 0.80078125,
+        "box_xyxy": [
+          580,
+          181,
+          640,
+          236
+        ],
+        "area_pixels": 2598
+      },
+      {
+        "id": "8",
+        "prompt": "house",
+        "score": 0.79296875,
+        "box_xyxy": [
+          500,
+          2,
+          640,
+          159
+        ],
+        "area_pixels": 13510
+      },
+      {
+        "id": "9",
+        "prompt": "plant",
+        "score": 0.7890625,
+        "box_xyxy": [
+          544,
+          320,
+          615,
+          387
+        ],
+        "area_pixels": 2294
+      },
+      {
+        "id": "10",
+        "prompt": "plant",
+        "score": 0.78125,
+        "box_xyxy": [
+          502,
+          273,
+          542,
+          320
+        ],
+        "area_pixels": 1168
+      },
+      {
+        "id": "11",
+        "prompt": "house",
+        "score": 0.765625,
+        "box_xyxy": [
+          313,
+          74,
+          423,
+          107
+        ],
+        "area_pixels": 2252
+      },
+      {
+        "id": "12",
+        "prompt": "plant",
+        "score": 0.75390625,
+        "box_xyxy": [
+          445,
+          232,
+          472,
+          266
+        ],
+        "area_pixels": 625
+      },
+      {
+        "id": "13",
+        "prompt": "bird",
+        "score": 0.75,
+        "box_xyxy": [
+          334,
+          34,
+          360,
+          97
+        ],
+        "area_pixels": 862
+      },
+      {
+        "id": "14",
+        "prompt": "plant",
+        "score": 0.73828125,
+        "box_xyxy": [
+          465,
+          221,
+          497,
+          260
+        ],
+        "area_pixels": 745
+      },
+      {
+        "id": "15",
+        "prompt": "grass",
+        "score": 0.73828125,
+        "box_xyxy": [
+          482,
+          169,
+          602,
+          209
+        ],
+        "area_pixels": 2543
+      },
+      {
+        "id": "16",
+        "prompt": "plant",
+        "score": 0.72265625,
+        "box_xyxy": [
+          516,
+          379,
+          640,
+          425
+        ],
+        "area_pixels": 4021
+      },
+      {
+        "id": "17",
+        "prompt": "plant",
+        "score": 0.6953125,
+        "box_xyxy": [
+          0,
+          266,
+          24,
+          354
+        ],
+        "area_pixels": 1576
+      },
+      {
+        "id": "18",
+        "prompt": "plant",
+        "score": 0.65234375,
+        "box_xyxy": [
+          371,
+          167,
+          412,
+          211
+        ],
+        "area_pixels": 955
+      },
+      {
+        "id": "19",
+        "prompt": "plant",
+        "score": 0.640625,
+        "box_xyxy": [
+          433,
+          247,
+          445,
+          263
+        ],
+        "area_pixels": 151
+      },
+      {
+        "id": "20",
+        "prompt": "plant",
+        "score": 0.6171875,
+        "box_xyxy": [
+          0,
+          151,
+          169,
+          324
+        ],
+        "area_pixels": 13062
+      },
+      {
+        "id": "21",
+        "prompt": "plant",
+        "score": 0.56640625,
+        "box_xyxy": [
+          502,
+          320,
+          519,
+          339
+        ],
+        "area_pixels": 241
+      },
+      {
+        "id": "22",
+        "prompt": "plant",
+        "score": 0.5625,
+        "box_xyxy": [
+          396,
+          193,
+          431,
+          236
+        ],
+        "area_pixels": 997
+      },
+      {
+        "id": "23",
+        "prompt": "plant",
+        "score": 0.5625,
+        "box_xyxy": [
+          336,
+          95,
+          392,
+          133
+        ],
+        "area_pixels": 664
+      },
+      {
+        "id": "24",
+        "prompt": "plant",
+        "score": 0.53515625,
+        "box_xyxy": [
+          420,
+          209,
+          452,
+          240
+        ],
+        "area_pixels": 717
+      },
+      {
+        "id": "25",
+        "prompt": "plant",
+        "score": 0.53125,
+        "box_xyxy": [
+          392,
+          104,
+          428,
+          139
+        ],
+        "area_pixels": 933
+      },
+      {
+        "id": "26",
+        "prompt": "plant",
+        "score": 0.5078125,
+        "box_xyxy": [
+          474,
+          322,
+          490,
+          332
+        ],
+        "area_pixels": 122
+      },
+      {
+        "id": "27",
+        "prompt": "plant",
+        "score": 0.50390625,
+        "box_xyxy": [
+          464,
+          263,
+          500,
+          302
+        ],
+        "area_pixels": 779
+      }
+    ]
+  }
+}

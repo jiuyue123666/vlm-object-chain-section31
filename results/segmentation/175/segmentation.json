@@ -1,0 +1,97 @@
+{
+  "input": {
+    "id": "175",
+    "prompts": [
+      "person",
+      "baseball bat",
+      "baseball",
+      "base"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/175.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 6,
+    "count": 6,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.984375,
+        "box_xyxy": [
+          250,
+          125,
+          430,
+          386
+        ],
+        "area_pixels": 16237
+      },
+      {
+        "id": "2",
+        "prompt": "person",
+        "score": 0.96875,
+        "box_xyxy": [
+          380,
+          89,
+          440,
+          248
+        ],
+        "area_pixels": 5272
+      },
+      {
+        "id": "3",
+        "prompt": "person",
+        "score": 0.96484375,
+        "box_xyxy": [
+          544,
+          99,
+          601,
+          260
+        ],
+        "area_pixels": 5360
+      },
+      {
+        "id": "4",
+        "prompt": "person",
+        "score": 0.9609375,
+        "box_xyxy": [
+          483,
+          99,
+          542,
+          261
+        ],
+        "area_pixels": 5613
+      },
+      {
+        "id": "5",
+        "prompt": "baseball bat",
+        "score": 0.8984375,
+        "box_xyxy": [
+          151,
+          178,
+          263,
+          193
+        ],
+        "area_pixels": 902
+      },
+      {
+        "id": "6",
+        "prompt": "baseball",
+        "score": 0.79296875,
+        "box_xyxy": [
+          201,
+          86,
+          215,
+          100
+        ],
+        "area_pixels": 163
+      }
+    ]
+  }
+}

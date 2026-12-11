@@ -1,0 +1,146 @@
+{
+  "input": {
+    "id": "909",
+    "prompts": [
+      "airplane",
+      "cart",
+      "cone",
+      "truck",
+      "tarmac"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/909.jpg"
+  },
+  "target": {
+    "width": 612,
+    "height": 612,
+    "candidates": 12,
+    "count": 10,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "airplane",
+        "score": 0.96875,
+        "box_xyxy": [
+          0,
+          163,
+          564,
+          399
+        ],
+        "area_pixels": 46587
+      },
+      {
+        "id": "2",
+        "prompt": "truck",
+        "score": 0.88671875,
+        "box_xyxy": [
+          401,
+          467,
+          587,
+          535
+        ],
+        "area_pixels": 11492
+      },
+      {
+        "id": "3",
+        "prompt": "truck",
+        "score": 0.8125,
+        "box_xyxy": [
+          449,
+          382,
+          571,
+          448
+        ],
+        "area_pixels": 5130
+      },
+      {
+        "id": "4",
+        "prompt": "cone",
+        "score": 0.80859375,
+        "box_xyxy": [
+          229,
+          400,
+          239,
+          420
+        ],
+        "area_pixels": 116
+      },
+      {
+        "id": "5",
+        "prompt": "cone",
+        "score": 0.796875,
+        "box_xyxy": [
+          310,
+          400,
+          318,
+          418
+        ],
+        "area_pixels": 97
+      },
+      {
+        "id": "6",
+        "prompt": "tarmac",
+        "score": 0.79296875,
+        "box_xyxy": [
+          0,
+          291,
+          612,
+          535
+        ],
+        "area_pixels": 85587
+      },
+      {
+        "id": "7",
+        "prompt": "cone",
+        "score": 0.703125,
+        "box_xyxy": [
+          358,
+          376,
+          365,
+          391
+        ],
+        "area_pixels": 83
+      },
+      {
+        "id": "8",
+        "prompt": "cone",
+        "score": 0.69140625,
+        "box_xyxy": [
+          144,
+          376,
+          150,
+          391
+        ],
+        "area_pixels": 74
+      },
+      {
+        "id": "9",
+        "prompt": "cart",
+        "score": 0.67578125,
+        "box_xyxy": [
+          22,
+          353,
+          81,
+          404
+        ],
+        "area_pixels": 2388
+      },
+      {
+        "id": "10",
+        "prompt": "cart",
+        "score": 0.640625,
+        "box_xyxy": [
+          81,
+          334,
+          184,
+          387
+        ],
+        "area_pixels": 3146
+      }
+    ]
+  }
+}

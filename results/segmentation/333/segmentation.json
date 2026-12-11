@@ -1,0 +1,135 @@
+{
+  "input": {
+    "id": "333",
+    "prompts": [
+      "bicycle",
+      "motorcycle",
+      "sidewalk",
+      "manhole cover",
+      "helmet",
+      "basket"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/333.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 456,
+    "candidates": 10,
+    "count": 9,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "manhole cover",
+        "score": 0.9609375,
+        "box_xyxy": [
+          509,
+          298,
+          640,
+          367
+        ],
+        "area_pixels": 6568
+      },
+      {
+        "id": "2",
+        "prompt": "helmet",
+        "score": 0.94921875,
+        "box_xyxy": [
+          332,
+          48,
+          372,
+          93
+        ],
+        "area_pixels": 1352
+      },
+      {
+        "id": "3",
+        "prompt": "bicycle",
+        "score": 0.91796875,
+        "box_xyxy": [
+          165,
+          136,
+          435,
+          304
+        ],
+        "area_pixels": 26234
+      },
+      {
+        "id": "4",
+        "prompt": "bicycle",
+        "score": 0.83984375,
+        "box_xyxy": [
+          594,
+          36,
+          640,
+          74
+        ],
+        "area_pixels": 1168
+      },
+      {
+        "id": "5",
+        "prompt": "motorcycle",
+        "score": 0.80859375,
+        "box_xyxy": [
+          242,
+          126,
+          462,
+          258
+        ],
+        "area_pixels": 5664
+      },
+      {
+        "id": "6",
+        "prompt": "sidewalk",
+        "score": 0.7734375,
+        "box_xyxy": [
+          0,
+          46,
+          640,
+          84
+        ],
+        "area_pixels": 11292
+      },
+      {
+        "id": "7",
+        "prompt": "sidewalk",
+        "score": 0.73046875,
+        "box_xyxy": [
+          0,
+          218,
+          640,
+          455
+        ],
+        "area_pixels": 106611
+      },
+      {
+        "id": "8",
+        "prompt": "motorcycle",
+        "score": 0.69921875,
+        "box_xyxy": [
+          514,
+          14,
+          563,
+          35
+        ],
+        "area_pixels": 565
+      },
+      {
+        "id": "9",
+        "prompt": "basket",
+        "score": 0.69921875,
+        "box_xyxy": [
+          212,
+          141,
+          243,
+          173
+        ],
+        "area_pixels": 653
+      }
+    ]
+  }
+}

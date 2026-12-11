@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "donut",
+    "cup",
+    "tray",
+    "napkin"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "donut": "chocolate donut",
+        "cup": "coffee cup",
+        "tray": "Dunkin' Donuts tray",
+        "napkin": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"donut\": \"chocolate donut\",\n  \"cup\": \"coffee cup\",\n  \"tray\": \"Dunkin' Donuts tray\",\n  \"napkin\": null\n}",
+          "generated_tokens": 43,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "donut": "donuts",
+        "cup": "coffee cup",
+        "tray": null,
+        "napkin": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"donut\": \"donuts\",\n  \"cup\": \"coffee cup\",\n  \"tray\": null,\n  \"napkin\": null\n}",
+          "generated_tokens": 34,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "859",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "donut",
+        "label": "donut",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "cup",
+        "label": "cup",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tray",
+        "label": "tray",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "napkin",
+        "label": "napkin",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

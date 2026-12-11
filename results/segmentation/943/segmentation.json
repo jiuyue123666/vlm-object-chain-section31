@@ -1,0 +1,86 @@
+{
+  "input": {
+    "id": "943",
+    "prompts": [
+      "cake",
+      "whipped cream",
+      "orange slices",
+      "plate",
+      "spoon"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/943.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 427,
+    "candidates": 5,
+    "count": 5,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "plate",
+        "score": 0.984375,
+        "box_xyxy": [
+          0,
+          34,
+          627,
+          398
+        ],
+        "area_pixels": 85641
+      },
+      {
+        "id": "2",
+        "prompt": "spoon",
+        "score": 0.96875,
+        "box_xyxy": [
+          389,
+          279,
+          640,
+          426
+        ],
+        "area_pixels": 12522
+      },
+      {
+        "id": "3",
+        "prompt": "whipped cream",
+        "score": 0.94140625,
+        "box_xyxy": [
+          150,
+          39,
+          362,
+          243
+        ],
+        "area_pixels": 30648
+      },
+      {
+        "id": "4",
+        "prompt": "cake",
+        "score": 0.8359375,
+        "box_xyxy": [
+          21,
+          85,
+          501,
+          308
+        ],
+        "area_pixels": 53108
+      },
+      {
+        "id": "5",
+        "prompt": "orange slices",
+        "score": 0.7109375,
+        "box_xyxy": [
+          329,
+          97,
+          470,
+          200
+        ],
+        "area_pixels": 9085
+      }
+    ]
+  }
+}

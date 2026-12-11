@@ -1,0 +1,119 @@
+{
+  "input": {
+    "id": "778",
+    "prompts": [
+      "cow",
+      "fence"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/778.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 428,
+    "candidates": 8,
+    "count": 8,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "cow",
+        "score": 0.96875,
+        "box_xyxy": [
+          150,
+          63,
+          329,
+          403
+        ],
+        "area_pixels": 28228
+      },
+      {
+        "id": "2",
+        "prompt": "cow",
+        "score": 0.9609375,
+        "box_xyxy": [
+          281,
+          52,
+          464,
+          280
+        ],
+        "area_pixels": 18221
+      },
+      {
+        "id": "3",
+        "prompt": "cow",
+        "score": 0.953125,
+        "box_xyxy": [
+          541,
+          49,
+          581,
+          157
+        ],
+        "area_pixels": 3172
+      },
+      {
+        "id": "4",
+        "prompt": "cow",
+        "score": 0.92578125,
+        "box_xyxy": [
+          97,
+          50,
+          150,
+          148
+        ],
+        "area_pixels": 3089
+      },
+      {
+        "id": "5",
+        "prompt": "fence",
+        "score": 0.8203125,
+        "box_xyxy": [
+          488,
+          33,
+          640,
+          127
+        ],
+        "area_pixels": 8354
+      },
+      {
+        "id": "6",
+        "prompt": "fence",
+        "score": 0.76953125,
+        "box_xyxy": [
+          0,
+          0,
+          112,
+          277
+        ],
+        "area_pixels": 15754
+      },
+      {
+        "id": "7",
+        "prompt": "cow",
+        "score": 0.546875,
+        "box_xyxy": [
+          0,
+          15,
+          65,
+          166
+        ],
+        "area_pixels": 2039
+      },
+      {
+        "id": "8",
+        "prompt": "cow",
+        "score": 0.515625,
+        "box_xyxy": [
+          0,
+          91,
+          11,
+          166
+        ],
+        "area_pixels": 546
+      }
+    ]
+  }
+}

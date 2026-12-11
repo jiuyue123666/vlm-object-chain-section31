@@ -1,0 +1,84 @@
+{
+  "input": {
+    "id": "107",
+    "prompts": [
+      "flower pot",
+      "jar",
+      "window"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/107.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 5,
+    "count": 5,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "flower pot",
+        "score": 0.921875,
+        "box_xyxy": [
+          334,
+          326,
+          457,
+          476
+        ],
+        "area_pixels": 13649
+      },
+      {
+        "id": "2",
+        "prompt": "flower pot",
+        "score": 0.8984375,
+        "box_xyxy": [
+          463,
+          279,
+          563,
+          406
+        ],
+        "area_pixels": 8993
+      },
+      {
+        "id": "3",
+        "prompt": "flower pot",
+        "score": 0.8984375,
+        "box_xyxy": [
+          151,
+          384,
+          322,
+          480
+        ],
+        "area_pixels": 11924
+      },
+      {
+        "id": "4",
+        "prompt": "flower pot",
+        "score": 0.53125,
+        "box_xyxy": [
+          558,
+          286,
+          597,
+          352
+        ],
+        "area_pixels": 1661
+      },
+      {
+        "id": "5",
+        "prompt": "window",
+        "score": 0.515625,
+        "box_xyxy": [
+          46,
+          0,
+          522,
+          199
+        ],
+        "area_pixels": 57740
+      }
+    ]
+  }
+}

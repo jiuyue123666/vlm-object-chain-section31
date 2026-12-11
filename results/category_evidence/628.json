@@ -1,0 +1,69 @@
+{
+  "status": "complete",
+  "categories": [
+    "knife",
+    "plate",
+    "pizza"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "knife": null,
+        "plate": "a plate",
+        "pizza": "A partially eaten pizza"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"knife\": null,\n  \"plate\": \"a plate\",\n  \"pizza\": \"a partially eaten pizza\"\n}",
+          "generated_tokens": 27,
+          "hit_token_limit": false,
+          "parse_error": "pizza: evidence must be copied from the description"
+        },
+        {
+          "text": "{\n  \"knife\": null,\n  \"plate\": \"a plate\",\n  \"pizza\": \"a partially eaten pizza\"\n}",
+          "generated_tokens": 27,
+          "hit_token_limit": false,
+          "parse_error": "pizza: evidence must be copied from the description"
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "knife": null,
+        "plate": "vintage-style plate",
+        "pizza": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"knife\": null,\n  \"plate\": \"vintage-style plate\",\n  \"pizza\": null\n}",
+          "generated_tokens": 25,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "628",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "knife",
+        "label": "knife",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "plate",
+        "label": "plate",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pizza",
+        "label": "pizza",
+        "key": true,
+        "recognized": false
+      }
+    ]
+  }
+}

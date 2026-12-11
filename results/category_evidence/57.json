@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "crosswalk",
+    "people",
+    "elephant",
+    "building",
+    "street",
+    "sign"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "crosswalk": null,
+        "people": null,
+        "elephant": "Elephants",
+        "building": null,
+        "street": "street",
+        "sign": "\"I ♥ NY\" sign"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"crosswalk\": null,\n  \"people\": null,\n  \"elephant\": \"Elephants\",\n  \"building\": null,\n  \"street\": \"street\",\n  \"sign\": \"\\\"I ♥ NY\\\" sign\"\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "crosswalk": null,
+        "people": "people",
+        "elephant": "elephants",
+        "building": "building",
+        "street": null,
+        "sign": "\"I love NY\""
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"crosswalk\": null,\n  \"people\": \"people\",\n  \"elephant\": \"elephants\",\n  \"building\": \"building\",\n  \"street\": null,\n  \"sign\": \"\\\"I love NY\\\"\"\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "57",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "crosswalk",
+        "label": "crosswalk",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "people",
+        "label": "people",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "elephant",
+        "label": "elephant",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "street",
+        "label": "street",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

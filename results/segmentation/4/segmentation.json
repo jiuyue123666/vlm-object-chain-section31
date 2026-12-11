@@ -1,0 +1,123 @@
+{
+  "input": {
+    "id": "4",
+    "prompts": [
+      "chair",
+      "cat",
+      "book",
+      "fan",
+      "table",
+      "rug"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/4.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 383,
+    "candidates": 8,
+    "count": 8,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "rug",
+        "score": 0.96484375,
+        "box_xyxy": [
+          368,
+          198,
+          640,
+          382
+        ],
+        "area_pixels": 37578
+      },
+      {
+        "id": "2",
+        "prompt": "table",
+        "score": 0.95703125,
+        "box_xyxy": [
+          0,
+          144,
+          348,
+          382
+        ],
+        "area_pixels": 40198
+      },
+      {
+        "id": "3",
+        "prompt": "book",
+        "score": 0.94921875,
+        "box_xyxy": [
+          0,
+          187,
+          195,
+          339
+        ],
+        "area_pixels": 20232
+      },
+      {
+        "id": "4",
+        "prompt": "chair",
+        "score": 0.9453125,
+        "box_xyxy": [
+          214,
+          0,
+          474,
+          376
+        ],
+        "area_pixels": 27282
+      },
+      {
+        "id": "5",
+        "prompt": "fan",
+        "score": 0.9375,
+        "box_xyxy": [
+          561,
+          9,
+          640,
+          153
+        ],
+        "area_pixels": 8911
+      },
+      {
+        "id": "6",
+        "prompt": "fan",
+        "score": 0.9140625,
+        "box_xyxy": [
+          22,
+          63,
+          204,
+          187
+        ],
+        "area_pixels": 14997
+      },
+      {
+        "id": "7",
+        "prompt": "cat",
+        "score": 0.90625,
+        "box_xyxy": [
+          234,
+          113,
+          428,
+          382
+        ],
+        "area_pixels": 18443
+      },
+      {
+        "id": "8",
+        "prompt": "table",
+        "score": 0.734375,
+        "box_xyxy": [
+          487,
+          9,
+          586,
+          106
+        ],
+        "area_pixels": 7076
+      }
+    ]
+  }
+}

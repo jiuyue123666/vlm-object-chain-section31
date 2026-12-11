@@ -1,0 +1,56 @@
+{
+  "status": "complete",
+  "categories": [
+    "key"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "key": "A hearing aid"
+      },
+      "attempts": [
+        {
+          "text": "{\"categories\": [\"key\"], \"description\": \"A hearing aid with a cord is placed on a white surface.\"}",
+          "generated_tokens": 25,
+          "hit_token_limit": false,
+          "parse_error": "Expected a JSON object with exactly the supplied category keys"
+        },
+        {
+          "text": "{\"key\":\"A hearing aid\"}",
+          "generated_tokens": 8,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "key": "earbud"
+      },
+      "attempts": [
+        {
+          "text": "{\"categories\": [\"key\"], \"description\": \"A white and black earbud rests on a light blue surface with faint writing.\"}",
+          "generated_tokens": 28,
+          "hit_token_limit": false,
+          "parse_error": "Expected a JSON object with exactly the supplied category keys"
+        },
+        {
+          "text": "{\"key\":\"earbud\"}",
+          "generated_tokens": 7,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "669",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "key",
+        "label": "key",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

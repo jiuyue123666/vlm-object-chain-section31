@@ -1,0 +1,87 @@
+{
+  "input": {
+    "id": "608",
+    "prompts": [
+      "dog",
+      "person",
+      "suitcase",
+      "tie",
+      "leash",
+      "curtain"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/608.jpg"
+  },
+  "target": {
+    "width": 480,
+    "height": 640,
+    "candidates": 5,
+    "count": 5,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "person",
+        "score": 0.9765625,
+        "box_xyxy": [
+          204,
+          192,
+          480,
+          640
+        ],
+        "area_pixels": 92112
+      },
+      {
+        "id": "2",
+        "prompt": "tie",
+        "score": 0.95703125,
+        "box_xyxy": [
+          128,
+          169,
+          204,
+          375
+        ],
+        "area_pixels": 9550
+      },
+      {
+        "id": "3",
+        "prompt": "dog",
+        "score": 0.94140625,
+        "box_xyxy": [
+          14,
+          15,
+          264,
+          419
+        ],
+        "area_pixels": 61061
+      },
+      {
+        "id": "4",
+        "prompt": "curtain",
+        "score": 0.8828125,
+        "box_xyxy": [
+          1,
+          0,
+          480,
+          308
+        ],
+        "area_pixels": 68596
+      },
+      {
+        "id": "5",
+        "prompt": "leash",
+        "score": 0.8515625,
+        "box_xyxy": [
+          84,
+          431,
+          226,
+          640
+        ],
+        "area_pixels": 4551
+      }
+    ]
+  }
+}

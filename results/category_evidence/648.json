@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "skateboard",
+    "building",
+    "shadow"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "skateboarder",
+        "skateboard": "ramp",
+        "building": null,
+        "shadow": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"skateboarder\",\n  \"skateboard\": \"ramp\",\n  \"building\": null,\n  \"shadow\": null\n}",
+          "generated_tokens": 35,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "skateboarder",
+        "skateboard": "board",
+        "building": "urban structures",
+        "shadow": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"skateboarder\",\n  \"skateboard\": \"board\",\n  \"building\": \"urban structures\",\n  \"shadow\": null\n}",
+          "generated_tokens": 36,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "648",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "skateboard",
+        "label": "skateboard",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "shadow",
+        "label": "shadow",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

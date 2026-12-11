@@ -1,0 +1,118 @@
+{
+  "input": {
+    "id": "996",
+    "prompts": [
+      "keyboard"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/996.jpg"
+  },
+  "target": {
+    "width": 156,
+    "height": 640,
+    "candidates": 8,
+    "count": 8,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "keyboard",
+        "score": 0.90625,
+        "box_xyxy": [
+          0,
+          567,
+          146,
+          640
+        ],
+        "area_pixels": 10180
+      },
+      {
+        "id": "2",
+        "prompt": "keyboard",
+        "score": 0.90625,
+        "box_xyxy": [
+          0,
+          0,
+          156,
+          60
+        ],
+        "area_pixels": 9009
+      },
+      {
+        "id": "3",
+        "prompt": "keyboard",
+        "score": 0.8984375,
+        "box_xyxy": [
+          11,
+          206,
+          156,
+          307
+        ],
+        "area_pixels": 13843
+      },
+      {
+        "id": "4",
+        "prompt": "keyboard",
+        "score": 0.890625,
+        "box_xyxy": [
+          14,
+          307,
+          156,
+          407
+        ],
+        "area_pixels": 13105
+      },
+      {
+        "id": "5",
+        "prompt": "keyboard",
+        "score": 0.88671875,
+        "box_xyxy": [
+          24,
+          396,
+          156,
+          499
+        ],
+        "area_pixels": 11438
+      },
+      {
+        "id": "6",
+        "prompt": "keyboard",
+        "score": 0.87109375,
+        "box_xyxy": [
+          14,
+          497,
+          133,
+          567
+        ],
+        "area_pixels": 6954
+      },
+      {
+        "id": "7",
+        "prompt": "keyboard",
+        "score": 0.8671875,
+        "box_xyxy": [
+          13,
+          118,
+          154,
+          206
+        ],
+        "area_pixels": 11131
+      },
+      {
+        "id": "8",
+        "prompt": "keyboard",
+        "score": 0.7265625,
+        "box_xyxy": [
+          18,
+          60,
+          125,
+          119
+        ],
+        "area_pixels": 4702
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "input": {
+    "id": "701",
+    "prompts": [
+      "dog",
+      "fire hydrant",
+      "sidewalk"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/701.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 3,
+    "count": 3,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "dog",
+        "score": 0.97265625,
+        "box_xyxy": [
+          134,
+          243,
+          410,
+          386
+        ],
+        "area_pixels": 12133
+      },
+      {
+        "id": "2",
+        "prompt": "fire hydrant",
+        "score": 0.97265625,
+        "box_xyxy": [
+          454,
+          45,
+          548,
+          229
+        ],
+        "area_pixels": 10489
+      },
+      {
+        "id": "3",
+        "prompt": "sidewalk",
+        "score": 0.92578125,
+        "box_xyxy": [
+          0,
+          300,
+          640,
+          480
+        ],
+        "area_pixels": 59684
+      }
+    ]
+  }
+}

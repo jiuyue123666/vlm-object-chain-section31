@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "dog",
+    "box",
+    "curtain",
+    "chair",
+    "door",
+    "painting easel"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "dog": "A dog wearing a red bandana",
+        "box": null,
+        "curtain": null,
+        "chair": null,
+        "door": "open sliding glass door",
+        "painting easel": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"dog\": \"A dog wearing a red bandana\",\n  \"box\": null,\n  \"curtain\": null,\n  \"chair\": null,\n  \"door\": \"open sliding glass door\",\n  \"painting easel\": null\n}",
+          "generated_tokens": 54,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "dog": "A dog wearing a harness",
+        "box": null,
+        "curtain": null,
+        "chair": null,
+        "door": null,
+        "painting easel": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"dog\": \"A dog wearing a harness\",\n  \"box\": null,\n  \"curtain\": null,\n  \"chair\": null,\n  \"door\": null,\n  \"painting easel\": null\n}",
+          "generated_tokens": 48,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "298",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "dog",
+        "label": "dog",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "box",
+        "label": "box",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "curtain",
+        "label": "curtain",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "painting easel",
+        "label": "painting easel",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

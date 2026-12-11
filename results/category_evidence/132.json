@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "person",
+    "sand",
+    "tent",
+    "flag",
+    "ocean",
+    "surfboard"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "person": "people",
+        "sand": null,
+        "tent": "tent",
+        "flag": null,
+        "ocean": null,
+        "surfboard": "surfboards"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"people\",\n  \"sand\": null,\n  \"tent\": \"tent\",\n  \"flag\": null,\n  \"ocean\": null,\n  \"surfboard\": \"surfboards\"\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "person": "people",
+        "sand": null,
+        "tent": null,
+        "flag": "flags",
+        "ocean": null,
+        "surfboard": "surfboards"
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"person\": \"people\",\n  \"sand\": null,\n  \"tent\": null,\n  \"flag\": \"flags\",\n  \"ocean\": null,\n  \"surfboard\": \"surfboards\"\n}",
+          "generated_tokens": 45,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "132",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "person",
+        "label": "person",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sand",
+        "label": "sand",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "tent",
+        "label": "tent",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "flag",
+        "label": "flag",
+        "key": false,
+        "recognized": true
+      },
+      {
+        "id": "ocean",
+        "label": "ocean",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "surfboard",
+        "label": "surfboard",
+        "key": true,
+        "recognized": true
+      }
+    ]
+  }
+}

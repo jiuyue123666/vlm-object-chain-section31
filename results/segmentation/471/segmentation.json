@@ -1,0 +1,233 @@
+{
+  "input": {
+    "id": "471",
+    "prompts": [
+      "toilet",
+      "trash can",
+      "driveway",
+      "sidewalk",
+      "house",
+      "plant",
+      "curb",
+      "street"
+    ],
+    "sam3_version": "0.1.0",
+    "device": "cuda",
+    "cuda_autocast": "bfloat16",
+    "confidence": 0.5,
+    "duplicate_iou": 0.8,
+    "target": "resources/target/471.jpg"
+  },
+  "target": {
+    "width": 640,
+    "height": 480,
+    "candidates": 17,
+    "count": 17,
+    "instances": [
+      {
+        "id": "1",
+        "prompt": "toilet",
+        "score": 0.97265625,
+        "box_xyxy": [
+          219,
+          128,
+          416,
+          327
+        ],
+        "area_pixels": 21968
+      },
+      {
+        "id": "2",
+        "prompt": "trash can",
+        "score": 0.87890625,
+        "box_xyxy": [
+          456,
+          56,
+          510,
+          125
+        ],
+        "area_pixels": 3055
+      },
+      {
+        "id": "3",
+        "prompt": "house",
+        "score": 0.85546875,
+        "box_xyxy": [
+          0,
+          0,
+          446,
+          116
+        ],
+        "area_pixels": 35745
+      },
+      {
+        "id": "4",
+        "prompt": "driveway",
+        "score": 0.8515625,
+        "box_xyxy": [
+          500,
+          62,
+          640,
+          150
+        ],
+        "area_pixels": 8814
+      },
+      {
+        "id": "5",
+        "prompt": "plant",
+        "score": 0.84375,
+        "box_xyxy": [
+          492,
+          120,
+          618,
+          202
+        ],
+        "area_pixels": 4797
+      },
+      {
+        "id": "6",
+        "prompt": "plant",
+        "score": 0.828125,
+        "box_xyxy": [
+          0,
+          60,
+          70,
+          107
+        ],
+        "area_pixels": 2602
+      },
+      {
+        "id": "7",
+        "prompt": "curb",
+        "score": 0.8046875,
+        "box_xyxy": [
+          0,
+          135,
+          112,
+          235
+        ],
+        "area_pixels": 2742
+      },
+      {
+        "id": "8",
+        "prompt": "plant",
+        "score": 0.796875,
+        "box_xyxy": [
+          324,
+          16,
+          398,
+          93
+        ],
+        "area_pixels": 3658
+      },
+      {
+        "id": "9",
+        "prompt": "curb",
+        "score": 0.73046875,
+        "box_xyxy": [
+          296,
+          124,
+          640,
+          221
+        ],
+        "area_pixels": 4011
+      },
+      {
+        "id": "10",
+        "prompt": "sidewalk",
+        "score": 0.7265625,
+        "box_xyxy": [
+          69,
+          132,
+          317,
+          229
+        ],
+        "area_pixels": 17405
+      },
+      {
+        "id": "11",
+        "prompt": "plant",
+        "score": 0.68359375,
+        "box_xyxy": [
+          415,
+          22,
+          458,
+          105
+        ],
+        "area_pixels": 1647
+      },
+      {
+        "id": "12",
+        "prompt": "plant",
+        "score": 0.65625,
+        "box_xyxy": [
+          60,
+          103,
+          87,
+          129
+        ],
+        "area_pixels": 505
+      },
+      {
+        "id": "13",
+        "prompt": "trash can",
+        "score": 0.6015625,
+        "box_xyxy": [
+          467,
+          27,
+          505,
+          60
+        ],
+        "area_pixels": 852
+      },
+      {
+        "id": "14",
+        "prompt": "plant",
+        "score": 0.5546875,
+        "box_xyxy": [
+          3,
+          153,
+          63,
+          211
+        ],
+        "area_pixels": 2115
+      },
+      {
+        "id": "15",
+        "prompt": "plant",
+        "score": 0.5546875,
+        "box_xyxy": [
+          367,
+          46,
+          409,
+          103
+        ],
+        "area_pixels": 1390
+      },
+      {
+        "id": "16",
+        "prompt": "plant",
+        "score": 0.55078125,
+        "box_xyxy": [
+          0,
+          111,
+          28,
+          138
+        ],
+        "area_pixels": 582
+      },
+      {
+        "id": "17",
+        "prompt": "plant",
+        "score": 0.5234375,
+        "box_xyxy": [
+          0,
+          102,
+          28,
+          137
+        ],
+        "area_pixels": 739
+      }
+    ]
+  }
+}

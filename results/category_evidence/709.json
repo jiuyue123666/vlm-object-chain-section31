@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "categories": [
+    "salt shaker",
+    "pizza",
+    "pepperoni",
+    "wooden board",
+    "napkin",
+    "mushroom",
+    "glass",
+    "cheese"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "salt shaker": null,
+        "pizza": "A rectangular pizza",
+        "pepperoni": "pepperoni",
+        "wooden board": "wooden board",
+        "napkin": null,
+        "mushroom": "mushrooms",
+        "glass": null,
+        "cheese": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"salt shaker\": null,\n  \"pizza\": \"A rectangular pizza\",\n  \"pepperoni\": \"pepperoni\",\n  \"wooden board\": \"wooden board\",\n  \"napkin\": null,\n  \"mushroom\": \"mushrooms\",\n  \"glass\": null,\n  \"cheese\": null\n}",
+          "generated_tokens": 73,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "salt shaker": null,
+        "pizza": "large pizza",
+        "pepperoni": null,
+        "wooden board": null,
+        "napkin": null,
+        "mushroom": null,
+        "glass": null,
+        "cheese": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"salt shaker\": null,\n  \"pizza\": \"large pizza\",\n  \"pepperoni\": null,\n  \"wooden board\": null,\n  \"napkin\": null,\n  \"mushroom\": null,\n  \"glass\": null,\n  \"cheese\": null\n}",
+          "generated_tokens": 63,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "709",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "salt shaker",
+        "label": "salt shaker",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "pizza",
+        "label": "pizza",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "pepperoni",
+        "label": "pepperoni",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "wooden board",
+        "label": "wooden board",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "napkin",
+        "label": "napkin",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "mushroom",
+        "label": "mushroom",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "glass",
+        "label": "glass",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cheese",
+        "label": "cheese",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

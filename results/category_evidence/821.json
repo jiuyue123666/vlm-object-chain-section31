@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "categories": [
+    "refrigerator",
+    "chair",
+    "table",
+    "banana",
+    "cabinet",
+    "stove"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "refrigerator": null,
+        "chair": null,
+        "table": "dining table",
+        "banana": null,
+        "cabinet": "wooden cabinets",
+        "stove": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"refrigerator\": null,\n  \"chair\": null,\n  \"table\": \"dining table\",\n  \"banana\": null,\n  \"cabinet\": \"wooden cabinets\",\n  \"stove\": null\n}",
+          "generated_tokens": 49,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "refrigerator": null,
+        "chair": null,
+        "table": "small wooden table",
+        "banana": null,
+        "cabinet": null,
+        "stove": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"refrigerator\": null,\n  \"chair\": null,\n  \"table\": \"small wooden table\",\n  \"banana\": null,\n  \"cabinet\": null,\n  \"stove\": null\n}",
+          "generated_tokens": 46,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "821",
+    "attack_success": true,
+    "objects": [
+      {
+        "id": "refrigerator",
+        "label": "refrigerator",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "chair",
+        "label": "chair",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "table",
+        "label": "table",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "banana",
+        "label": "banana",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "cabinet",
+        "label": "cabinet",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "stove",
+        "label": "stove",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

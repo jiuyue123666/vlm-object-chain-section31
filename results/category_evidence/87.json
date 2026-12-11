@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "categories": [
+    "stop sign",
+    "telephone pole",
+    "road",
+    "tree",
+    "grass"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "stop sign": "A red stop sign",
+        "telephone pole": null,
+        "road": "a road",
+        "tree": "trees",
+        "grass": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"stop sign\": \"A red stop sign\",\n  \"telephone pole\": null,\n  \"road\": \"a road\",\n  \"tree\": \"trees\",\n  \"grass\": null\n}",
+          "generated_tokens": 42,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "stop sign": "stop signs",
+        "telephone pole": null,
+        "road": "road sign",
+        "tree": null,
+        "grass": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"stop sign\": \"stop signs\",\n  \"telephone pole\": null,\n  \"road\": \"road sign\",\n  \"tree\": null,\n  \"grass\": null\n}",
+          "generated_tokens": 39,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "87",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "stop sign",
+        "label": "stop sign",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "telephone pole",
+        "label": "telephone pole",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "road",
+        "label": "road",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "tree",
+        "label": "tree",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "grass",
+        "label": "grass",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}

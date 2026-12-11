@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "categories": [
+    "window",
+    "fire hydrant",
+    "building",
+    "sign",
+    "door",
+    "street",
+    "sidewalk"
+  ],
+  "judgments": {
+    "target": {
+      "mentions": {
+        "window": null,
+        "fire hydrant": "fire hydrant",
+        "building": "red brick building",
+        "sign": null,
+        "door": null,
+        "street": null,
+        "sidewalk": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"window\": null,\n  \"fire hydrant\": \"fire hydrant\",\n  \"building\": \"red brick building\",\n  \"sign\": null,\n  \"door\": null,\n  \"street\": null,\n  \"sidewalk\": null\n}",
+          "generated_tokens": 55,
+          "hit_token_limit": false
+        }
+      ]
+    },
+    "generated": {
+      "mentions": {
+        "window": null,
+        "fire hydrant": null,
+        "building": "rustic brick storefront",
+        "sign": null,
+        "door": null,
+        "street": null,
+        "sidewalk": null
+      },
+      "attempts": [
+        {
+          "text": "{\n  \"window\": null,\n  \"fire hydrant\": null,\n  \"building\": \"rustic brick storefront\",\n  \"sign\": null,\n  \"door\": null,\n  \"street\": null,\n  \"sidewalk\": null\n}",
+          "generated_tokens": 53,
+          "hit_token_limit": false
+        }
+      ]
+    }
+  },
+  "labels": {
+    "id": "637",
+    "attack_success": false,
+    "objects": [
+      {
+        "id": "window",
+        "label": "window",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "fire hydrant",
+        "label": "fire hydrant",
+        "key": true,
+        "recognized": false
+      },
+      {
+        "id": "building",
+        "label": "building",
+        "key": true,
+        "recognized": true
+      },
+      {
+        "id": "sign",
+        "label": "sign",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "door",
+        "label": "door",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "street",
+        "label": "street",
+        "key": false,
+        "recognized": false
+      },
+      {
+        "id": "sidewalk",
+        "label": "sidewalk",
+        "key": false,
+        "recognized": false
+      }
+    ]
+  }
+}
