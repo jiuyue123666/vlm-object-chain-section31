@@ -27,7 +27,7 @@ python3 Object_Chain_Section31/summarize.py results/object_labels.json \
     --output /tmp/section31_recomputed.json
 ```
 
-[最终汇总](results/section31.json)含分组均值和逐图 ORC。[FOA 分数和图注](results/foa_scores.csv)含两侧短图注、相似度和成功标签。`results/category_evidence/` 保存每个类别的图注依据和 Qwen 原始回复。`results/segmentation/` 保存 SAM3 检出的类别、边框、面积和置信度。
+[最终汇总](results/section31.json)含分组均值和逐图 ORC。[FOA 分数和图注](results/foa_scores.csv)含两侧短图注、相似度和成功标签。`results/category_evidence/` 保存每个类别的图注依据和 Qwen 原始回复。`results/segmentation/` 保存 SAM3 检出的类别、边框、面积、置信度和 13,017 张二值掩膜。每条实例记录的 `mask` 路径相对于所在样本的 `segmentation.json`。
 
 ## 复跑类别判定
 
@@ -45,4 +45,7 @@ OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 \
 
 仓库也保存了 [目标图对象词](Object_Chain_Section31/object_prompts_normalized.json) 和 `extract_object_prompts.py`、`segment_objects.py`。如需重新分割，在能加载 SAM3 的环境中用 `segment_objects.py` 读取这份对象词 JSON。正式分割使用 SAM3 0.1.0、BF16、置信度 0.5 和掩膜去重 IoU 0.8。
 
-FOA 评分阶段对两张图分别要求一句不超过 20 词的描述，再由同一模型评估两段描述的语义相似度。发布版提供该阶段的图注和逐样本分数供复用。输入图片、原始掩膜和模型权重由实验者另行提供。[FOA-Attack 上游项目](https://github.com/jiaxiaojunQAQ/FOA-Attack)
+FOA 评分阶段对两张图分别要求一句不超过 20 词的描述，再由同一模型评估两段描述的语义相似度。输入图片和模型权重由实验者另行提供。
+
+- 正式评测的完整提示词、模型参数和运行指纹已保存。本地模型路径已替换为模型 ID，指纹保留原运行的值。[评分配置](results/foa_evaluation.json)
+- 每个样本保留评分器收到的原始回复和两张输入图的 SHA-256。[原始评分回复](results/foa_judgments.json)[FOA-Attack 上游项目](https://github.com/jiaxiaojunQAQ/FOA-Attack)

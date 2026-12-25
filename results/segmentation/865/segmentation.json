@@ -34,7 +34,8 @@
           640,
           480
         ],
-        "area_pixels": 103121
+        "area_pixels": 103121,
+        "mask": "target/001.png"
       },
       {
         "id": "2",
@@ -46,7 +47,8 @@
           476,
           324
         ],
-        "area_pixels": 6949
+        "area_pixels": 6949,
+        "mask": "target/002.png"
       },
       {
         "id": "3",
@@ -58,7 +60,8 @@
           298,
           480
         ],
-        "area_pixels": 8088
+        "area_pixels": 8088,
+        "mask": "target/003.png"
       },
       {
         "id": "4",
@@ -70,7 +73,8 @@
           371,
           378
         ],
-        "area_pixels": 10313
+        "area_pixels": 10313,
+        "mask": "target/004.png"
       },
       {
         "id": "5",
@@ -82,7 +86,8 @@
           441,
           226
         ],
-        "area_pixels": 775
+        "area_pixels": 775,
+        "mask": "target/005.png"
       },
       {
         "id": "6",
@@ -94,7 +99,8 @@
           459,
           336
         ],
-        "area_pixels": 8324
+        "area_pixels": 8324,
+        "mask": "target/006.png"
       },
       {
         "id": "7",
@@ -106,7 +112,8 @@
           299,
           413
         ],
-        "area_pixels": 509
+        "area_pixels": 509,
+        "mask": "target/007.png"
       }
     ]
   }

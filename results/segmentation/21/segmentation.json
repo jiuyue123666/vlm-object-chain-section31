@@ -27,7 +27,8 @@
           322,
           104
         ],
-        "area_pixels": 2022
+        "area_pixels": 2022,
+        "mask": "target/001.png"
       },
       {
         "id": "2",
@@ -39,7 +40,8 @@
           189,
           157
         ],
-        "area_pixels": 3128
+        "area_pixels": 3128,
+        "mask": "target/002.png"
       },
       {
         "id": "3",
@@ -51,7 +53,8 @@
           342,
           146
         ],
-        "area_pixels": 2520
+        "area_pixels": 2520,
+        "mask": "target/003.png"
       },
       {
         "id": "4",
@@ -63,7 +66,8 @@
           530,
           95
         ],
-        "area_pixels": 1658
+        "area_pixels": 1658,
+        "mask": "target/004.png"
       },
       {
         "id": "5",
@@ -75,7 +79,8 @@
           628,
           110
         ],
-        "area_pixels": 1507
+        "area_pixels": 1507,
+        "mask": "target/005.png"
       },
       {
         "id": "6",
@@ -87,7 +92,8 @@
           153,
           211
         ],
-        "area_pixels": 3810
+        "area_pixels": 3810,
+        "mask": "target/006.png"
       },
       {
         "id": "7",
@@ -99,7 +105,8 @@
           569,
           169
         ],
-        "area_pixels": 2412
+        "area_pixels": 2412,
+        "mask": "target/007.png"
       },
       {
         "id": "8",
@@ -111,7 +118,8 @@
           511,
           136
         ],
-        "area_pixels": 1187
+        "area_pixels": 1187,
+        "mask": "target/008.png"
       },
       {
         "id": "9",
@@ -123,7 +131,8 @@
           395,
           97
         ],
-        "area_pixels": 683
+        "area_pixels": 683,
+        "mask": "target/009.png"
       },
       {
         "id": "10",
@@ -135,7 +144,8 @@
           448,
           124
         ],
-        "area_pixels": 2711
+        "area_pixels": 2711,
+        "mask": "target/010.png"
       },
       {
         "id": "11",
@@ -147,7 +157,8 @@
           449,
           124
         ],
-        "area_pixels": 1761
+        "area_pixels": 1761,
+        "mask": "target/011.png"
       }
     ]
   }

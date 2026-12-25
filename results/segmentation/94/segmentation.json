@@ -27,7 +27,8 @@
           489,
           356
         ],
-        "area_pixels": 69093
+        "area_pixels": 69093,
+        "mask": "target/001.png"
       }
     ]
   }

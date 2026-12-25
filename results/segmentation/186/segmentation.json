@@ -28,7 +28,8 @@
           578,
           474
         ],
-        "area_pixels": 59396
+        "area_pixels": 59396,
+        "mask": "target/001.png"
       },
       {
         "id": "2",
@@ -40,7 +41,8 @@
           311,
           416
         ],
-        "area_pixels": 57588
+        "area_pixels": 57588,
+        "mask": "target/002.png"
       },
       {
         "id": "3",
@@ -52,7 +54,8 @@
           615,
           474
         ],
-        "area_pixels": 59307
+        "area_pixels": 59307,
+        "mask": "target/003.png"
       },
       {
         "id": "4",
@@ -64,7 +67,8 @@
           312,
           472
         ],
-        "area_pixels": 40886
+        "area_pixels": 40886,
+        "mask": "target/004.png"
       }
     ]
   }

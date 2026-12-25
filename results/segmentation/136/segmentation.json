@@ -34,7 +34,8 @@
           398,
           382
         ],
-        "area_pixels": 7350
+        "area_pixels": 7350,
+        "mask": "target/001.png"
       },
       {
         "id": "2",
@@ -46,7 +47,8 @@
           297,
           410
         ],
-        "area_pixels": 3418
+        "area_pixels": 3418,
+        "mask": "target/002.png"
       },
       {
         "id": "3",
@@ -58,7 +60,8 @@
           80,
           395
         ],
-        "area_pixels": 4157
+        "area_pixels": 4157,
+        "mask": "target/003.png"
       },
       {
         "id": "4",
@@ -70,7 +73,8 @@
           343,
           640
         ],
-        "area_pixels": 24886
+        "area_pixels": 24886,
+        "mask": "target/004.png"
       },
       {
         "id": "5",
@@ -82,7 +86,8 @@
           205,
           229
         ],
-        "area_pixels": 583
+        "area_pixels": 583,
+        "mask": "target/005.png"
       },
       {
         "id": "6",
@@ -94,7 +99,8 @@
           355,
           514
         ],
-        "area_pixels": 2294
+        "area_pixels": 2294,
+        "mask": "target/006.png"
       },
       {
         "id": "7",
@@ -106,7 +112,8 @@
           226,
           525
         ],
-        "area_pixels": 1737
+        "area_pixels": 1737,
+        "mask": "target/007.png"
       },
       {
         "id": "8",
@@ -118,7 +125,8 @@
           412,
           567
         ],
-        "area_pixels": 3002
+        "area_pixels": 3002,
+        "mask": "target/008.png"
       },
       {
         "id": "9",
@@ -130,7 +138,8 @@
           302,
           556
         ],
-        "area_pixels": 1547
+        "area_pixels": 1547,
+        "mask": "target/009.png"
       },
       {
         "id": "10",
@@ -142,7 +151,8 @@
           185,
           353
         ],
-        "area_pixels": 250
+        "area_pixels": 250,
+        "mask": "target/010.png"
       },
       {
         "id": "11",
@@ -154,7 +164,8 @@
           254,
           331
         ],
-        "area_pixels": 319
+        "area_pixels": 319,
+        "mask": "target/011.png"
       },
       {
         "id": "12",
@@ -166,7 +177,8 @@
           427,
           640
         ],
-        "area_pixels": 4019
+        "area_pixels": 4019,
+        "mask": "target/012.png"
       },
       {
         "id": "13",
@@ -178,7 +190,8 @@
           106,
           559
         ],
-        "area_pixels": 28770
+        "area_pixels": 28770,
+        "mask": "target/013.png"
       },
       {
         "id": "14",
@@ -190,7 +203,8 @@
           269,
           518
         ],
-        "area_pixels": 35276
+        "area_pixels": 35276,
+        "mask": "target/014.png"
       },
       {
         "id": "15",
@@ -202,7 +216,8 @@
           427,
           630
         ],
-        "area_pixels": 69632
+        "area_pixels": 69632,
+        "mask": "target/015.png"
       },
       {
         "id": "16",
@@ -214,7 +229,8 @@
           133,
           512
         ],
-        "area_pixels": 741
+        "area_pixels": 741,
+        "mask": "target/016.png"
       },
       {
         "id": "17",
@@ -226,7 +242,8 @@
           42,
           558
         ],
-        "area_pixels": 3256
+        "area_pixels": 3256,
+        "mask": "target/017.png"
       },
       {
         "id": "18",
@@ -238,7 +255,8 @@
           261,
           532
         ],
-        "area_pixels": 21687
+        "area_pixels": 21687,
+        "mask": "target/018.png"
       },
       {
         "id": "19",
@@ -250,7 +268,8 @@
           134,
           429
         ],
-        "area_pixels": 655
+        "area_pixels": 655,
+        "mask": "target/019.png"
       },
       {
         "id": "20",
@@ -262,7 +281,8 @@
           137,
           425
         ],
-        "area_pixels": 1409
+        "area_pixels": 1409,
+        "mask": "target/020.png"
       },
       {
         "id": "21",
@@ -274,7 +294,8 @@
           376,
           351
         ],
-        "area_pixels": 2242
+        "area_pixels": 2242,
+        "mask": "target/021.png"
       },
       {
         "id": "22",
@@ -286,7 +307,8 @@
           47,
           374
         ],
-        "area_pixels": 2010
+        "area_pixels": 2010,
+        "mask": "target/022.png"
       },
       {
         "id": "23",
@@ -298,7 +320,8 @@
           33,
           599
         ],
-        "area_pixels": 676
+        "area_pixels": 676,
+        "mask": "target/023.png"
       },
       {
         "id": "24",
@@ -310,7 +333,8 @@
           289,
           385
         ],
-        "area_pixels": 1163
+        "area_pixels": 1163,
+        "mask": "target/024.png"
       }
     ]
   }
